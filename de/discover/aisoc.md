@@ -2,16 +2,16 @@
 
 AiSOC ist ein Open-Source-KI-Sicherheitszentrum zur Automatisierung von Sicherheitsoperationen. Das Tool, das Warnungen mithilfe großer Sprachmodelle (LLMs) klassifiziert und Untersuchungen im Rahmen des MITRE ATT&CK-Frameworks durchführt, kann ohne API-Schlüssel auf Ihrem eigenen Server ausgeführt werden.
 
-- ★ 8.018
+- ★ 8.517
 - Python
 - GitHub Trending · 2026-11-02
 
 ## Aktualisierungen
 
+- **29. November 2026:** Sterne 8,018 → 8,517, neueste Version v23.8.0 (29. November 2026).
 - **26. November 2026:** Sterne 7,859 → 8,018, neueste Version v23.7.2 (25. November 2026).
 - **25. November 2026:** Sterne 7,753 → 7,859, neueste Version v23.7.1 (24. November 2026).
 - **24. November 2026:** Sterne 7,332 → 7,753, neueste Version v23.7.0 (24. November 2026).
-- **22. November 2026:** Sterne 6,976 → 7,332, neueste Version v23.6.1 (22. November 2026).
 
 ## Was es bringt
 

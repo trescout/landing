@@ -8,10 +8,10 @@ Transcribe.cpp es una biblioteca de inferencia de voz a texto desarrollada en C+
 
 ## Actualizaciones
 
+- **29 de noviembre de 2026:** Estrellas 2,215 → 2,215, última versión v0.5.2 (29 de noviembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 2,211 → 2,215, última versión v0.5.1 (27 de noviembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 2,168 → 2,211, última versión v0.5.0 (26 de noviembre de 2026).
 - **13 de noviembre de 2026:** Estrellas 2,076 → 2,168, última versión v0.4.2 (12 de noviembre de 2026).
-- **23 de octubre de 2026:** Estrellas 2,003 → 2,076, última versión v0.4.1 (22 de octubre de 2026).
 
 ## Qué aporta
 

@@ -2,16 +2,16 @@
 
 Coolify es una herramienta de despliegue de código abierto que se ofrece como alternativa a las plataformas como servicio (PaaS) como Vercel, Heroku y Netlify. Te permite alojar fácilmente más de 360 servicios, incluyendo sitios estáticos, bases de datos y aplicaciones complejas, en tus propios servidores.
 
-- ★ 66.493
+- ★ 67.251
 - PHP
 - GitHub Trending · 2026-10-26
 
 ## Actualizaciones
 
+- **29 de noviembre de 2026:** Estrellas 66,493 → 67,251, última versión v4.7.10 (28 de noviembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 66,456 → 66,493, última versión v4.7.9 (26 de noviembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 66,279 → 66,456, última versión v4.7.8 (25 de noviembre de 2026).
 - **20 de noviembre de 2026:** Estrellas 65,900 → 66,279, última versión v4.7.6 (19 de noviembre de 2026).
-- **10 de noviembre de 2026:** Estrellas 65,870 → 65,900, última versión v4.7.5 (10 de noviembre de 2026).
 
 ## Qué aporta
 

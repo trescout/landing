@@ -2,16 +2,16 @@
 
 OpenLogi ist eine native Open-Source-Alternative zu Logitech Options+, die in Rust geschrieben wurde. Konfiguriert Tasten, DPI und SmartShift, ohne dass Kontoführung oder Telemetrie erforderlich sind.
 
-- ★ 25.061
+- ★ 26.327
 - Rust
 - GitHub Trending · 2026-08-20
 
 ## Aktualisierungen
 
+- **29. November 2026:** Sterne 25,061 → 26,327, neueste Version v0.9.0 (3. November 2026).
 - **4. November 2026:** Sterne 24,912 → 25,061, neueste Version v0.9.0 (3. November 2026).
 - **2. November 2026:** Sterne 24,606 → 24,912, neueste Version v0.8.20 (1. November 2026).
 - **30. Oktober 2026:** Sterne 24,109 → 24,606, neueste Version v0.8.19 (29. Oktober 2026).
-- **26. Oktober 2026:** Sterne 23,972 → 24,109, neueste Version v0.8.18 (25. Oktober 2026).
 
 ## Was es bringt
 

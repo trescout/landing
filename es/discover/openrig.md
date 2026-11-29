@@ -2,16 +2,16 @@
 
 Openrig es una infraestructura multiagente que combina la herramienta de codificación Claude Code de Anthropic y el modelo de codificación Codex de OpenAI en un solo sistema. Permite a los desarrolladores utilizar diferentes modelos de inteligencia artificial simultáneamente en el mismo flujo de trabajo.
 
-- ★ 9.005
+- ★ 9.013
 - TypeScript
 - GitHub Trending · 2026-09-28
 
 ## Actualizaciones
 
+- **29 de noviembre de 2026:** Estrellas 9,005 → 9,013, última versión v0.7.26 (29 de noviembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 9,000 → 9,005, última versión v0.7.25 (28 de noviembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 8,977 → 9,000, última versión v0.7.24 (27 de noviembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 8,960 → 8,977, última versión v0.7.23 (25 de noviembre de 2026).
-- **24 de noviembre de 2026:** Estrellas 8,935 → 8,960, última versión v0.7.22 (23 de noviembre de 2026).
 
 ## Qué aporta
 

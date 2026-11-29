@@ -11035,5 +11035,18 @@
     "kisa_es": "Son paquetes de complementos ofrecidos de forma modular con el fin de dotar a un software de nuevas capacidades o ampliar las funciones existentes.",
     "kisa_pt": "São pacotes de plug-ins oferecidos de forma modular com o objetivo de adicionar novos recursos a um software ou expandir as funções existentes.",
     "kisa_de": "Es handelt sich um modulartig bereitgestellte Erweiterungspakete, um einer Software neue Funktionen hinzuzufügen oder bestehende Funktionalitäten zu erweitern."
+  },
+  {
+    "slug": "cloud-player",
+    "en": "Cloud Player",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Dijital içeriklerin cihaza indirilmeden doğrudan bulut sunucuları üzerinden akışla oynatılmasını sağlayan yazılımdır.",
+    "date": "2026-11-29",
+    "kisa_en": "It is software that allows digital content to be streamed directly via cloud servers without being downloaded to the device.",
+    "kisa_fr": "C'est un logiciel qui permet de diffuser des contenus numériques en streaming directement depuis des serveurs cloud sans les télécharger sur l'appareil.",
+    "kisa_es": "Es un software que permite transmitir y reproducir contenidos digitales directamente a través de servidores en la nube sin descargarlos en el dispositivo.",
+    "kisa_pt": "É um software que permite a transmissão de conteúdos digitais por streaming diretamente a partir de servidores em nuvem, sem baixá-los para o dispositivo.",
+    "kisa_de": "Software, die das Streamen von digitalen Inhalten direkt über Cloud-Server ermöglicht, ohne dass diese auf das Gerät heruntergeladen werden."
   }
 ]

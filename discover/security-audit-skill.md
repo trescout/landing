@@ -2,16 +2,16 @@
 
 Cloudflare tarafından geliştirilen security-audit-skill, kodlama ajanlarının çok aşamalı güvenlik denetimleri yapmasını sağlayan bir yetenek paketi (skill). Makine tarafından okunabilir ve bağımsız olarak doğrulanmış bulgular üreterek yazılım geliştirme süreçlerinde güvenlik standartlarını otomatize ediyor.
 
-- ★ 75.933
+- ★ 79.873
 - JavaScript
 - GitHub Trending · 2026-09-18
 
 ## Güncelleme
 
+- **29 Kasım 2026:** Yıldız 75.933 → 79.873.
 - **20 Kasım 2026:** Yıldız 72.036 → 75.933.
 - **14 Kasım 2026:** Yıldız 68.452 → 72.036.
 - **10 Kasım 2026:** Yıldız 64.344 → 68.452.
-- **7 Kasım 2026:** Yıldız 59.720 → 64.344.
 
 ## Ne kazandırır?
 

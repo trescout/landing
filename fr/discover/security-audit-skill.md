@@ -2,16 +2,16 @@
 
 Développé par Cloudflare, security-audit-skill est un pack de compétences (skill) permettant aux agents de codage d'effectuer des audits de sécurité en plusieurs étapes. Il automatise les normes de sécurité dans les processus de développement logiciel en produisant des résultats lisibles par machine et vérifiés de manière indépendante.
 
-- ★ 75 933
+- ★ 79 873
 - JavaScript
 - GitHub Trending · 2026-09-18
 
 ## Mises à jour
 
+- **29 novembre 2026:** Étoiles 75,933 → 79,873.
 - **20 novembre 2026:** Étoiles 72,036 → 75,933.
 - **14 novembre 2026:** Étoiles 68,452 → 72,036.
 - **10 novembre 2026:** Étoiles 64,344 → 68,452.
-- **7 novembre 2026:** Étoiles 59,720 → 64,344.
 
 ## Ce que ça vous apporte
 

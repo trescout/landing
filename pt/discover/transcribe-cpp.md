@@ -8,10 +8,10 @@ Transcribe.cpp é uma biblioteca de inferência de fala para texto desenvolvida 
 
 ## Atualizações
 
+- **29 de novembro de 2026:** Estrelas 2,215 → 2,215, versão mais recente v0.5.2 (29 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 2,211 → 2,215, versão mais recente v0.5.1 (27 de novembro de 2026).
 - **26 de novembro de 2026:** Estrelas 2,168 → 2,211, versão mais recente v0.5.0 (26 de novembro de 2026).
 - **13 de novembro de 2026:** Estrelas 2,076 → 2,168, versão mais recente v0.4.2 (12 de novembro de 2026).
-- **23 de outubro de 2026:** Estrelas 2,003 → 2,076, versão mais recente v0.4.1 (22 de outubro de 2026).
 
 ## O que você ganha
 

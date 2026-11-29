@@ -2,16 +2,16 @@
 
 Video-use kütüphanesi, kodlama ajanlarının (coding agents) video düzenleme süreçlerini otomatize etmesine olanak tanıyor. Python tabanlı bu araç, görsel düzenleme görevlerini yazılım komutları aracılığıyla yerine getirerek iş akışlarını hızlandırıyor.
 
-- ★ 30.202
+- ★ 31.727
 - Python
 - GitHub Trending · 2026-06-29
 
 ## Güncelleme
 
+- **29 Kasım 2026:** Yıldız 30.202 → 31.727.
 - **31 Ekim 2026:** Yıldız 28.728 → 30.202.
 - **12 Ekim 2026:** Yıldız 27.331 → 28.728.
 - **27 Eylül 2026:** Yıldız 24.903 → 27.331.
-- **15 Eylül 2026:** Yıldız 23.697 → 24.903.
 
 ## Ne kazandırır?
 

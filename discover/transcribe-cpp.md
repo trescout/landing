@@ -8,10 +8,10 @@ Transcribe.cpp, 16'dan fazla model ailesini destekleyen ve C++ diliyle geliştir
 
 ## Güncelleme
 
+- **29 Kasım 2026:** Yıldız 2.215 → 2.215, son sürüm v0.5.2 (29 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 2.211 → 2.215, son sürüm v0.5.1 (27 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 2.168 → 2.211, son sürüm v0.5.0 (26 Kasım 2026).
 - **13 Kasım 2026:** Yıldız 2.076 → 2.168, son sürüm v0.4.2 (12 Kasım 2026).
-- **23 Ekim 2026:** Yıldız 2.003 → 2.076, son sürüm v0.4.1 (22 Ekim 2026).
 
 ## Ne kazandırır?
 

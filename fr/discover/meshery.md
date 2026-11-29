@@ -2,16 +2,16 @@
 
 Meshery est une plateforme de gestion de maillage de services conçue pour la gestion des infrastructures cloud natives. La plateforme permet d'effectuer les processus de configuration, de gestion du cycle de vie et d'analyse des performances dans des environnements cloud complexes à partir d'un centre unique.
 
-- ★ 12 288
+- ★ 12 368
 - TypeScript
 - GitHub Trending · 2026-06-15
 
 ## Mises à jour
 
+- **29 novembre 2026:** Étoiles 12,288 → 12,368, dernière version v1.0.84 (28 novembre 2026).
 - **22 novembre 2026:** Étoiles 12,244 → 12,288, dernière version v1.0.83 (21 novembre 2026).
 - **18 novembre 2026:** Étoiles 12,222 → 12,244, dernière version v1.0.82 (18 novembre 2026).
 - **17 novembre 2026:** Étoiles 12,180 → 12,222, dernière version v1.0.80 (16 novembre 2026).
-- **13 novembre 2026:** Étoiles 12,181 → 12,180, dernière version v1.0.79 (13 novembre 2026).
 
 ## Ce que ça vous apporte
 

@@ -2,16 +2,16 @@
 
 La biblioteca de uso de video permite a los agentes de codificación automatizar los procesos de edición de video. Esta herramienta basada en Python acelera los flujos de trabajo al realizar tareas de edición visual mediante comandos de software.
 
-- ★ 30.202
+- ★ 31.727
 - Python
 - GitHub Trending · 2026-06-29
 
 ## Actualizaciones
 
+- **29 de noviembre de 2026:** Estrellas 30,202 → 31,727.
 - **31 de octubre de 2026:** Estrellas 28,728 → 30,202.
 - **12 de octubre de 2026:** Estrellas 27,331 → 28,728.
 - **27 de septiembre de 2026:** Estrellas 24,903 → 27,331.
-- **15 de septiembre de 2026:** Estrellas 23,697 → 24,903.
 
 ## Qué aporta
 

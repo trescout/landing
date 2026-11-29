@@ -2,16 +2,16 @@
 
 Clypra, Tauri, React ve TypeScript kullanılarak geliştirilen açık kaynak kodlu bir video düzenleyici (video editor) uygulamasıdır. Yazılım, ücretli video düzenleme araçlarında bulunan gelişmiş özellikleri ücretsiz bir alternatif olarak sunmayı hedefler.
 
-- ★ 3.389
+- ★ 3.393
 - TypeScript
 - GitHub Trending · 2026-07-15
 
 ## Güncelleme
 
+- **29 Kasım 2026:** Yıldız 3.389 → 3.393, son sürüm v1.7.6 (29 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 3.389 → 3.389, son sürüm v1.7.3 (28 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 3.367 → 3.389, son sürüm v1.7.1 (28 Kasım 2026).
 - **17 Kasım 2026:** Yıldız 3.362 → 3.367, son sürüm v1.6.6 (17 Kasım 2026).
-- **16 Kasım 2026:** Yıldız 3.361 → 3.362, son sürüm v1.6.5 (15 Kasım 2026).
 
 ## Ne kazandırır?
 

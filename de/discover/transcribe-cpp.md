@@ -8,10 +8,10 @@ Transcribe.cpp ist eine in C++ entwickelte Sprache-zu-Text-Inferenzbibliothek, d
 
 ## Aktualisierungen
 
+- **29. November 2026:** Sterne 2,215 → 2,215, neueste Version v0.5.2 (29. November 2026).
 - **27. November 2026:** Sterne 2,211 → 2,215, neueste Version v0.5.1 (27. November 2026).
 - **26. November 2026:** Sterne 2,168 → 2,211, neueste Version v0.5.0 (26. November 2026).
 - **13. November 2026:** Sterne 2,076 → 2,168, neueste Version v0.4.2 (12. November 2026).
-- **23. Oktober 2026:** Sterne 2,003 → 2,076, neueste Version v0.4.1 (22. Oktober 2026).
 
 ## Was es bringt
 

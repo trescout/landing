@@ -8,10 +8,10 @@ Transcribe.cpp is a speech-to-text inference library developed in C++ that suppo
 
 ## Updates
 
+- **November 29, 2026:** Stars 2,215 → 2,215, latest release v0.5.2 (November 29, 2026).
 - **November 27, 2026:** Stars 2,211 → 2,215, latest release v0.5.1 (November 27, 2026).
 - **November 26, 2026:** Stars 2,168 → 2,211, latest release v0.5.0 (November 26, 2026).
 - **November 13, 2026:** Stars 2,076 → 2,168, latest release v0.4.2 (November 12, 2026).
-- **October 23, 2026:** Stars 2,003 → 2,076, latest release v0.4.1 (October 22, 2026).
 
 ## What you get
 
