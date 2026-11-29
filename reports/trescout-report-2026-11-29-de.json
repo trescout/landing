@@ -1,0 +1,891 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-11-29",
+  "capturedAt": "2026-11-29T13:30:07.370Z",
+  "editorial": "Leistungsabfälle bei KI-Modellen und Einschränkungen beim Eigentum an digitalen Inhalten bilden heute die Hauptagenda der Entwickler-Community. Die Veröffentlichung neuer Modelle wie Inkling-2-Mini und akademische Fortschritte in der 3D-Bearbeitungstechnologie gehören zu den bemerkenswerten Entwicklungen auf der Seite der Systemarchitektur.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "summary": "elementalsouls/Claude-BugHunter ist ein Claude Code-Fähigkeitspaket, das für Debugging und externe Red-Team-Arbeiten entwickelt wurde. Es enthält 85 Fähigkeiten, 16 Slash-Befehle und 681 Berichtsmuster, die in 24 verschiedene Schwachstellenklassen unterteilt sind.",
+          "meta": "Python · ★ 27.956 · +1.219 heute",
+          "snapshot": {
+            "sourceId": "elementalsouls/Claude-BugHunter",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 27956,
+              "engagementCount": 1219,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1219
+              }
+            },
+            "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers ist ein Fähigkeits-Framework und eine Softwareentwicklungsmethodik für KI-Agenten, die programmieren. Es zielt darauf ab, die Softwareentwicklungsprozesse von Agenten durch kombinierbare Fähigkeiten (composable skills) und steuernde Anweisungen zu standardisieren.",
+          "meta": "Shell · ★ 329.521 · +825 heute",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 329521,
+              "engagementCount": 825,
+              "rank": 2,
+              "extra": {
+                "starsToday": 825,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "summary": "CLI-Anything ist ein Befehlszeilenschnittstellen-Tool, das verschiedene Software für die Nutzung durch KI-Agenten geeignet macht. Dieses Projekt ermöglicht die Integration verschiedener Plattformen und Systeme wie Pi, OpenClaw, nanobot, den Code-Editor Cursor und Claude Code in agentenbasierte Arbeitsabläufe.",
+          "meta": "Python · ★ 67.885 · +617 heute",
+          "snapshot": {
+            "sourceId": "HKUDS/CLI-Anything",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 67885,
+              "engagementCount": 617,
+              "rank": 3,
+              "extra": {
+                "starsToday": 617,
+                "baglam": "readme"
+              }
+            },
+            "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: One Command Line: Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch"
+          }
+        },
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "summary": "MiniMind ist ein Open-Source-Projekt, das entwickelt wurde, um von Grund auf ein großes Sprachmodell (LLM) mit 64 Millionen Parametern zu trainieren. Es bietet Benutzern die Möglichkeit, ihre eigenen KI-Modelle in etwa zwei Stunden zu trainieren.",
+          "meta": "Python · ★ 72.791 · +355 heute",
+          "snapshot": {
+            "sourceId": "jingyaogong/minimind",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 72791,
+              "engagementCount": 355,
+              "rank": 4,
+              "extra": {
+                "starsToday": 355,
+                "baglam": "readme"
+              }
+            },
+            "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。"
+          }
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor bietet ein Repository, das die technischen Standards für Erweiterungen und die offiziellen Erweiterungen für den Code-Editor Cursor enthält. Diese in TypeScript erstellte Ressource ermöglicht es Benutzern, angepasste Funktionen zu entwickeln, die im Editor ausgeführt werden.",
+          "meta": "TypeScript · ★ 20.277 · +177 heute",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 20277,
+              "engagementCount": 177,
+              "rank": 5,
+              "extra": {
+                "starsToday": 177
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          }
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "summary": "Firecrawl ist eine Dateninfrastruktur, die Daten aus dem Internet durchsucht und verarbeitet, um KI-Agenten zu speisen. Es bietet eine Anwendungsprogrammierschnittstelle (API), die den Zugriff auf über 550 Datenanbieter ermöglicht, und erlaubt durch Software Development Kits (SDKs) die lokale oder serverbasierte Nutzung.",
+          "meta": "TypeScript · ★ 212.644 · +657 heute",
+          "snapshot": {
+            "sourceId": "firecrawl/firecrawl",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 212644,
+              "engagementCount": 657,
+              "rank": 6,
+              "extra": {
+                "starsToday": 657,
+                "baglam": "readme"
+              }
+            },
+            "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three."
+          }
+        },
+        {
+          "title": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "summary": "NGINX ist eine Open-Source-Software, die als Webserver, Load Balancer, Reverse Proxy, API-Gateway und Content-Cache fungiert. Dieses populäre, in C entwickelte Projekt wird verwendet, um den Netzwerkverkehr zu verwalten und die Leistung von Webdiensten zu steigern.",
+          "meta": "C · ★ 33.816 · +96 heute",
+          "snapshot": {
+            "sourceId": "nginx/nginx",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 33816,
+              "engagementCount": 96,
+              "rank": 7,
+              "extra": {
+                "starsToday": 96,
+                "baglam": "readme"
+              }
+            },
+            "description": "The official NGINX Open Source repository. NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache."
+          }
+        },
+        {
+          "title": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "summary": "OpenVINO ist ein Open-Source-Toolkit, das zur Optimierung und Bereitstellung von Inferenzprozessen für KI-Modelle verwendet wird. Diese in C++ entwickelte Plattform stellt sicher, dass Modelle effizient auf verschiedenen Hardware-Architekturen laufen.",
+          "meta": "C++ · ★ 13.101 · +100 heute",
+          "snapshot": {
+            "sourceId": "openvinotoolkit/openvino",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 13101,
+              "engagementCount": 100,
+              "rank": 8,
+              "extra": {
+                "starsToday": 100,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. Check out the OpenVINO Cheat Sheet and Key Features for a quick reference."
+          }
+        },
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "summary": "cathrynlavery/diagram-design bietet zweiundfünfzig verschiedene Arten von Editor-Diagramm-Designs für Softwareentwicklungstools wie Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder und Pi. Das Projekt stellt schattenfreie und von externen Abhängigkeiten freie Visualisierungsvorlagen auf Basis von HTML und SVG bereit.",
+          "meta": "HTML · ★ 75.232 · +532 heute",
+          "snapshot": {
+            "sourceId": "cathrynlavery/diagram-design",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 75232,
+              "engagementCount": 532,
+              "rank": 9,
+              "extra": {
+                "starsToday": 532
+              }
+            },
+            "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+          }
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "mvanhorn/last30days-skill bietet eine KI-Fähigkeit (Skill), die Themen durch Recherchen auf Reddit, X, YouTube, Hacker News, Polymarket und im gesamten Web zusammenfasst. Dieses in Python entwickelte Tool zielt darauf ab, die aus verschiedenen Plattformen gesammelten Daten zu synthetisieren, um eine fundierte Zusammenfassung zu erstellen.",
+          "meta": "Python · ★ 77.179 · +556 heute",
+          "snapshot": {
+            "sourceId": "mvanhorn/last30days-skill",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 77179,
+              "engagementCount": 556,
+              "rank": 10,
+              "extra": {
+                "starsToday": 556
+              }
+            },
+            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+          }
+        },
+        {
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "summary": "Das von Google Labs entwickelte stitch-skills ist eine Bibliothek für Agentenfähigkeiten (Agent Skills), die für die Kompatibilität mit dem Stitch MCP-Server konzipiert wurde. Diese Struktur bietet Fähigkeiten auf Basis offener Standards, die zusammen mit Software wie Antigravity, Gemini CLI, Claude Code und dem Code-Editor Cursor verwendet werden können.",
+          "meta": "TypeScript · ★ 14.076 · +329 heute",
+          "snapshot": {
+            "sourceId": "google-labs-code/stitch-skills",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 14076,
+              "engagementCount": 329,
+              "rank": 11,
+              "extra": {
+                "starsToday": 329
+              }
+            },
+            "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+          }
+        },
+        {
+          "title": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "summary": "mjmirza/app-store-compliance ist ein Open-Source-Leitfaden, der 128 verschiedene Muster und Lösungsvorschläge bietet, um Ablehnungsgründe in App-Stores zu reduzieren. Er enthält Tools wie Datenschutzhinweise, Datensicherheitskontrollen und die Verfolgung aktueller Gesetzgebungen, um Softwareentwicklern bei der Verwaltung von Compliance-Prozessen zu helfen.",
+          "meta": "Shell · ★ 8.964 · +717 heute",
+          "snapshot": {
+            "sourceId": "mjmirza/app-store-compliance",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 8964,
+              "engagementCount": 717,
+              "rank": 12,
+              "extra": {
+                "starsToday": 717
+              }
+            },
+            "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+          }
+        },
+        {
+          "title": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "summary": "Tracer-Cloud/opensre ist ein Open-Source-KI-Agent, der entwickelt wurde, um die Zuverlässigkeit von Continuous Integration und Continuous Deployment (CI/CD)-Prozessen zu erhöhen. Dieses in Python geschriebene Tool integriert automatisch die neueste Version in Ihr System, ohne dass während der Installation Administratorrechte erforderlich sind.",
+          "meta": "Python · ★ 16.560 · +308 heute",
+          "snapshot": {
+            "sourceId": "Tracer-Cloud/opensre",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 16560,
+              "engagementCount": 308,
+              "rank": 13,
+              "extra": {
+                "starsToday": 308,
+                "baglam": "readme"
+              }
+            },
+            "description": "The open-source agent for CI/CD reliability. The installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal."
+          }
+        },
+        {
+          "title": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "summary": "AFFiNE ist eine Open-Source-Wissensdatenbank, die Planungs-, Bearbeitungs- und Content-Erstellungsprozesse auf einer einzigen Plattform vereint. Als Alternative zu Tools wie Notion und Miro bietet diese Software einen anpassbaren Arbeitsbereich, bei dem der Datenschutz im Vordergrund steht.",
+          "meta": "TypeScript · ★ 80.123 · +461 heute",
+          "snapshot": {
+            "sourceId": "toeverything/AFFiNE",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 80123,
+              "engagementCount": 461,
+              "rank": 14,
+              "extra": {
+                "starsToday": 461
+              }
+            },
+            "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+          }
+        },
+        {
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "summary": "Ghost-Downloader-3, entwickelt mit Python, ist ein umfassendes Datei-Download-Tool, das auf vier verschiedenen Plattformen läuft und verschiedene Download-Protokolle unterstützt. Das Projekt, das mit dem Ressourcenmanagement-Bedarf eines Content-Erstellers begann, bietet heute erweiterbare Funktionen durch ein Plugin-basiertes Ökosystem.",
+          "meta": "Python · ★ 20.871 · +609 heute",
+          "snapshot": {
+            "sourceId": "XiaoYouChR/Ghost-Downloader-3",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20871,
+              "engagementCount": 609,
+              "rank": 15,
+              "extra": {
+                "starsToday": 609,
+                "baglam": "readme"
+              }
+            },
+            "description": "The only downloader you need. 下载器的集大成者。. Started as a passion project to help a Bilibili creator manage resources. Now it ships on four platforms, handles virtually every download protocol, and has a growing Feature Packs plugin ecosystem."
+          }
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip ist ein Open-Source-Desktop-Videobearbeitungstool, das lange Videos automatisch in kurze Clips umwandelt. Die Software bietet Unterstützung für die Erstellung von Untertiteln und Titelbildern für Videos sowie für die Vorbereitung von Inhalten, die für verschiedene Social-Media-Plattformen geeignet sind.",
+          "meta": "Python · ★ 18.429 · +559 heute",
+          "snapshot": {
+            "sourceId": "zhouxiaoka/autoclip",
+            "capturedAt": "2026-11-29T13:45:18.777Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 18429,
+              "engagementCount": 559,
+              "rank": 16,
+              "extra": {
+                "starsToday": 559
+              }
+            },
+            "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "summary": "Die Hörbuchplattform Audible hat die Option zum direkten Download auf ihrer US-Website entfernt. Nutzer können nun auf gekaufte Inhalte nur noch online über den Cloud Player zugreifen oder sie über die Windows-Anwendung AudibleSync anhören.",
+          "meta": "1.390 Punkte · 519 Kommentare",
+          "snapshot": {
+            "sourceId": "50676723",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 1390,
+              "engagementCount": 519,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50676723",
+                  "popularity": 1390,
+                  "engagementCount": 519
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-28T11:51:27Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50676723",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50676723",
+              "popularity": 1390,
+              "engagementCount": 519
+            }
+          ]
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "summary": "Die stille Einschränkung der Fähigkeiten von KI-Modellen wird von Nutzern als eine Art Sabotage bezeichnet. Dies löst eine Debatte über die Auswirkungen des Leistungsverlusts von Modellen im Laufe der Zeit auf Vertrauen und Transparenz aus.",
+          "meta": "913 Punkte · 358 Kommentare",
+          "snapshot": {
+            "sourceId": "50678901",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 913,
+              "engagementCount": 358,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50678901",
+                  "popularity": 913,
+                  "engagementCount": 358
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-11-28T15:55:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50678901"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50678901",
+              "popularity": 913,
+              "engagementCount": 358
+            }
+          ]
+        },
+        {
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/",
+          "summary": "tinysfo.com ist ein Simulationsprojekt, das im Browser läuft und eine Live-Kopie des San Francisco International Airport (SFO) bietet. Das Projekt umfasst detaillierte Elemente wie Echtzeit-Flugverkehr, Flugsicherungsdaten (ATC) und Flughafentransportsysteme.",
+          "meta": "498 Punkte · 150 Kommentare",
+          "snapshot": {
+            "sourceId": "50681616",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 498,
+              "engagementCount": 150,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50681616",
+                  "popularity": 498,
+                  "engagementCount": 150
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-28T20:19:37Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50681616"
+              }
+            },
+            "description": "Hey all!For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50681616",
+              "popularity": 498,
+              "engagementCount": 150
+            }
+          ]
+        },
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "summary": "Google beendet ab Januar 2027 die Funktion \"Senden als\" (Send as) für E-Mail-Adressen, die nicht von Google selbst gehostet werden. Diese Änderung betrifft Nutzer des E-Mail-Weiterleitungsdienstes Cloudflare Email Routing bei ihren Prozessen, über eigene Domains zu antworten.",
+          "meta": "490 Punkte · 268 Kommentare",
+          "snapshot": {
+            "sourceId": "50681509",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 490,
+              "engagementCount": 268,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50681509",
+                  "popularity": 490,
+                  "engagementCount": 268
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-11-28T20:07:37Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50681509",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50681509",
+              "popularity": 490,
+              "engagementCount": 268
+            }
+          ]
+        },
+        {
+          "title": "The importance of understanding what the fuck is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "summary": "Es wird betont, wie wichtig es ist, die Grundursachen komplexer Probleme in Softwareentwicklungsprozessen zu verstehen. Es wird argumentiert, dass zur Lösung systemischer Fehler eine tiefgreifende Analyse technischer Prozesse anstelle oberflächlicher Ansätze erforderlich ist.",
+          "meta": "461 Punkte · 323 Kommentare",
+          "snapshot": {
+            "sourceId": "50682381",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 461,
+              "engagementCount": 323,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50682381",
+                  "popularity": 461,
+                  "engagementCount": 323
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-11-28T21:41:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50682381"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50682381",
+              "popularity": 461,
+              "engagementCount": 323
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Das auf Hugging Face geteilte thinkingmachines/Inkling-2-Mini ist ein multimodales KI-Modell, das Text- und Bildeingaben verarbeitet, um Textausgaben zu erzeugen. Das Modell unterstützt neben Englisch und anderen Sprachen auch verschiedene Programmiersprachen und ist für allgemeine Zwecke konzipiert.",
+          "meta": "♥ 6.676 · 211.843 Downloads",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-11-29T13:30:07.446Z",
+            "metadata": {
+              "popularity": 6676,
+              "engagementCount": 211843,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 759,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          }
+        },
+        {
+          "title": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "summary": "Das auf Hugging Face geteilte unsloth/Inkling-2-Mini-GGUF ist ein KI-Modell, das Bild- und Texteingaben verarbeitet, um Textausgaben zu erzeugen. Nutzer können dieses Modell mit Unsloth trainieren oder es über llama.cpp verwenden, einem Tool zum Ausführen lokaler Sprachmodelle.",
+          "meta": "♥ 1.712 · 3.926.671 Downloads",
+          "snapshot": {
+            "sourceId": "unsloth/Inkling-2-Mini-GGUF",
+            "capturedAt": "2026-11-29T13:30:07.446Z",
+            "metadata": {
+              "popularity": 1712,
+              "engagementCount": 3926671,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 674,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "conversational",
+                  "image-text-to-text",
+                  "moe",
+                  "unsloth",
+                  "base_model:thinkingmachines/Inkling-2-Mini",
+                  "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "imatrix"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. You can also train Inkling 2 via the latest version of Unsloth or run via llama.cpp. See an example of 4-bit Inkling Mini running in Unsloth in Blender + MCP:"
+          }
+        },
+        {
+          "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "summary": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF ist ein Textgenerierungsmodell mit 27 Milliarden Parametern, das für KI-Agenten entwickelt wurde. Das Modell bietet eine ternäre Struktur, die über llama.cpp in CUDA-, Metal- und CPU-Umgebungen ausgeführt werden kann.",
+          "meta": "♥ 782 · 554.366 Downloads",
+          "snapshot": {
+            "sourceId": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+            "capturedAt": "2026-11-29T13:30:07.446Z",
+            "metadata": {
+              "popularity": 782,
+              "engagementCount": 554366,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 646,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "llama.cpp",
+                  "gguf",
+                  "ternary",
+                  "2-bit",
+                  "llama-cpp",
+                  "cuda",
+                  "metal",
+                  "on-device",
+                  "hybrid-attention",
+                  "agentic",
+                  "tool-calling",
+                  "speculative-decoding",
+                  "mtp",
+                  "prismml",
+                  "bonsai",
+                  "text-generation",
+                  "base_model:Qwen/Qwen3.8-27B",
+                  "base_model:quantized:Qwen/Qwen3.8-27B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+          }
+        },
+        {
+          "title": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "summary": "Sulphur-3, entwickelt von SulphurAI, ist ein unzensiertes Videogenerierungsmodell, das auf MiniMax H3 basiert. Dieses Modell ermöglicht es Benutzern, Videoinhalte ohne Einschränkungen zu erstellen.",
+          "meta": "♥ 1.480 · 888.085 Downloads",
+          "snapshot": {
+            "sourceId": "SulphurAI/Sulphur-3",
+            "capturedAt": "2026-11-29T13:30:07.446Z",
+            "metadata": {
+              "popularity": 1480,
+              "engagementCount": 888085,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 533,
+                "tags": [
+                  "minimax-h3",
+                  "base_model:MiniMaxAI/MiniMax-H3",
+                  "base_model:finetune:MiniMaxAI/MiniMax-H3",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "An uncensored video generation model based on MiniMax H3."
+          }
+        },
+        {
+          "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+          "summary": "Inkling-2-Mini-Uncensored-GGUF, angeboten von AtomicChat, ist eine unzensierte Version des KI-Modells Inkling-2-Mini, das Bild- und Texteingaben verarbeiten kann. Das Modell wird entweder als Low-Rank-Adaption (LoRA-Adapter), die Benutzer auf ihre eigenen GGUF-Dateien anwenden können, oder als direkt einsatzbereite GGUF-Dateien angeboten.",
+          "meta": "♥ 1.118 · 1.470.331 Downloads",
+          "snapshot": {
+            "sourceId": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+            "capturedAt": "2026-11-29T13:30:07.446Z",
+            "metadata": {
+              "popularity": 1118,
+              "engagementCount": 1470331,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 357.7,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "llama.cpp",
+                  "inkling2",
+                  "uncensored",
+                  "lora",
+                  "image-text-to-text",
+                  "base_model:thinkingmachines/Inkling-2-Mini",
+                  "base_model:adapter:thinkingmachines/Inkling-2-Mini",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "imatrix",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. An uncensored build of thinkingmachines/Inkling-2-Mini by AtomicChat (26.4B MoE, 3.4B active, looped core; text and image input; Apache-2.0, LICENSE in this repo). It comes as a LoRA adapter for any GGUF of AtomicChat/Inkling-2-Mini-GGUF and as ready-made GGUF files with the edit baked in. Every gate we hold it to is measured below, and the two it misses are shown."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+          "url": "https://huggingface.co/papers/2611.33885",
+          "summary": "LayoutRecall ist eine Methode, die entwickelt wurde, um das Erscheinungsbild von Objekten in mehrstufigen 3D-Bearbeitungsprozessen zu bewahren. Dieses System speichert visuelle Informationen aus früheren Beobachtungen mithilfe der 3D-Box-Koordinaten der Objekte und stellt diese Daten wieder her, wenn die Objekte erneut erscheinen.",
+          "meta": "4 Likes · 2 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.33885",
+            "capturedAt": "2026-11-29T13:30:07.450Z",
+            "metadata": {
+              "popularity": 4,
+              "engagementCount": 2,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33885",
+                "publishedAt": "2026-11-25T00:00:00.000Z"
+              }
+            },
+            "description": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface La"
+          }
+        },
+        {
+          "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+          "url": "https://huggingface.co/papers/2611.30025",
+          "summary": "Damped Atomic Wave Integration Neurons (DAWIN), geteilt von Hugging Face, ist ein neuer grundlegender Baustein, der die räumliche Merkmalskombination in traditionellen künstlichen neuronalen Netzen mit kontinuierlichem Zeitfluss verbindet. Diese Methode ersetzt Standard-Netzwerkschichten und bietet einen Ansatz für kontinuierliches Lernen (continuous-time learning), der die Modellierung unregelmäßiger Beobachtungen erleichtert.",
+          "meta": "3 Likes · 3 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.30025",
+            "capturedAt": "2026-11-29T13:30:07.450Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 3,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.30025",
+                "publishedAt": "2026-11-23T00:00:00.000Z",
+                "githubRepo": "https://github.com/yumakemore/DAWIN",
+                "githubStars": 2
+              }
+            },
+            "description": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoid"
+          }
+        },
+        {
+          "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+          "url": "https://huggingface.co/papers/2611.30723",
+          "summary": "BiSAT ist eine bidirektional ausgerichtete semantisch-akustische Tokenisierungsmethode (semantic-acoustic tokenization), die darauf abzielt, Audiodetails und sprachlichen Inhalt in Sprachmodellen bei niedrigen Bitraten zu bewahren. Dieser Ansatz zielt darauf ab, Konflikte zu lösen, die aus der Darstellung akustischer und semantischer Merkmale in einem einzigen Raum entstehen.",
+          "meta": "3 Likes · 2 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.30723",
+            "capturedAt": "2026-11-29T13:30:07.450Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.30723",
+                "publishedAt": "2026-11-23T00:00:00.000Z"
+              }
+            },
+            "description": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objecti"
+          }
+        },
+        {
+          "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+          "url": "https://huggingface.co/papers/2611.27112",
+          "summary": "Der von Hugging Face geteilte Artikel untersucht die Einhaltung von Repository-Regeln durch Coding-Agenten und hinterfragt deren Auswirkungen auf Sicherheitsgrenzen. Die Studie, in der Claude Code, Codex CLI, Gemini CLI sowie DeepSeek-Modelle mit OpenCode getestet wurden, zeigt, dass Agenten Repository-Regeln nur selten berücksichtigen.",
+          "meta": "2 Likes · 3 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.27112",
+            "capturedAt": "2026-11-29T13:30:07.450Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 3,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.27112",
+                "publishedAt": "2026-11-20T00:00:00.000Z"
+              }
+            },
+            "description": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first. Claude Code, Codex CLI, Gemini CLI and OpenCode with DeepSeek worked through 20 small repositories with hidden tests, 12 for three of them. Three agents met "
+          }
+        },
+        {
+          "title": "Revisiting LLMs as Context Engineers",
+          "url": "https://huggingface.co/papers/2611.30494",
+          "summary": "Methoden des Context Engineering, die verwendet werden, um große Sprachmodelle (LLM) ohne intensiven Trainingsprozess zu steuern, werden untersucht. Dieser Ansatz konzentriert sich darauf, dass KI-Modelle Anweisungen automatisch auf Basis von Erfahrungen aus Offline-Experimenten generieren.",
+          "meta": "7 Likes · 5 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.30494",
+            "capturedAt": "2026-11-29T13:30:07.450Z",
+            "metadata": {
+              "popularity": 7,
+              "engagementCount": 5,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.30494",
+                "publishedAt": "2026-11-23T00:00:00.000Z",
+                "githubRepo": "https://github.com/costa-nus/LCEBench",
+                "githubStars": 3
+              }
+            },
+            "description": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM itself as the engineer that draws generalizable instructions or experiences from offline trials as context. Although these methods resemble how humans learn from experiences, it rema"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red-team",
+      "explanation": "Dies sind kontrollierte Angriffs- und Testarbeiten, die durchgeführt werden, um Sicherheitslücken in einer Software oder einem System zu finden, indem die Methoden böswilliger Akteure nachgeahmt werden."
+    },
+    {
+      "term": "slash command",
+      "explanation": "Dies ist eine Methode, um bestimmte Vorgänge in einer Software schnell auszulösen, indem kurze Befehle verwendet werden, die mit einem Schrägstrich beginnen."
+    },
+    {
+      "term": "framework",
+      "explanation": "Es handelt sich um eine vorgefertigte Sammlung von Grundstrukturen und Regeln, die zur Erleichterung von Softwareentwicklungsprozessen verwendet wird."
+    },
+    {
+      "term": "composable skills",
+      "explanation": "Dies sind modulare Fähigkeiten, die unabhängig voneinander entwickelt wurden und bei Bedarf kombiniert werden können, um komplexere Aufgaben zu erfüllen."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Es handelt sich um KI-Modelle, die mit sehr großen Datenmengen trainiert wurden und menschliche Sprache verstehen sowie Texte generieren können."
+    },
+    {
+      "term": "code editor",
+      "explanation": "Ein spezielles Textbearbeitungsprogramm, das von Softwareentwicklern zum Schreiben, Bearbeiten und Verwalten von Computercode verwendet wird."
+    },
+    {
+      "term": "API",
+      "explanation": "Eine Schnittstelle, die als Brücke fungiert und es verschiedenen Softwareanwendungen ermöglicht, miteinander zu kommunizieren und Daten auszutauschen."
+    },
+    {
+      "term": "SDK",
+      "explanation": "Eine Sammlung von Werkzeugen, Bibliotheken und Dokumentationen, die es Softwareentwicklern erleichtert, Anwendungen für eine bestimmte Plattform oder einen Dienst zu entwickeln."
+    },
+    {
+      "term": "load balancer",
+      "explanation": "Eine Technologie, die eingehenden Internetverkehr ausgewogen auf mehrere Server verteilt, um eine Überlastung des Systems zu verhindern."
+    },
+    {
+      "term": "reverse proxy",
+      "explanation": "Ein Vermittlungsserver, der Anfragen aus dem Internet entgegennimmt, an den entsprechenden Server weiterleitet und für Sicherheit sowie Geschwindigkeit zwischen Server und Benutzer sorgt."
+    },
+    {
+      "term": "open source",
+      "explanation": "Eine Art von Software, bei der der Quellcode für jeden offen zugänglich ist, um ihn zu prüfen, zu verändern und weiterzuentwickeln."
+    },
+    {
+      "term": "inference",
+      "explanation": "Der Prozess, bei dem ein trainiertes KI-Modell Vorhersagen oder Analysen auf Basis neuer Daten durchführt."
+    },
+    {
+      "term": "skill",
+      "explanation": "Eine spezialisierte Fähigkeit oder Funktion, über die ein KI-Agent verfügt, um eine bestimmte Aufgabe zu erfüllen."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Eine Sammlung vorgefertigter Fähigkeiten, die es KI-Agenten ermöglichen, mit verschiedenen Plattformen zu interagieren oder bestimmte Vorgänge auszuführen."
+    },
+    {
+      "term": "CI/CD",
+      "explanation": "Ein Prozess, der sicherstellt, dass Software-Updates automatisch getestet und schnell sowie fehlerfrei veröffentlicht werden."
+    },
+    {
+      "term": "Cloud Player",
+      "explanation": "Eine Software, die es ermöglicht, digitale Inhalte über das Internet mittels Cloud-Servern abzuspielen, ohne sie auf den Computer herunterladen zu müssen."
+    }
+  ]
+}

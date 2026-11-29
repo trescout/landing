@@ -1,0 +1,219 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-11-29",
+  "capturedAt": "2026-11-29T13:30:07.370Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "summary": "La plateforme de livres audio Audible a supprimé l'option de téléchargement direct sur son site web américain. Les utilisateurs ne peuvent désormais accéder au contenu acheté qu'en ligne via le lecteur basé sur le cloud (Cloud Player) ou écouter via l'application Windows AudibleSync.",
+          "meta": "1 390 votes · 519 commentaires",
+          "snapshot": {
+            "sourceId": "50676723",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 1390,
+              "engagementCount": 519,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50676723",
+                  "popularity": 1390,
+                  "engagementCount": 519
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-28T11:51:27Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50676723",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50676723",
+              "popularity": 1390,
+              "engagementCount": 519
+            }
+          ]
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "summary": "La limitation silencieuse des capacités des modèles d'intelligence artificielle est qualifiée par les utilisateurs de forme de sabotage. Cette situation ouvre le débat sur l'impact de la perte de performance des modèles au fil du temps sur la confiance et la transparence.",
+          "meta": "913 votes · 358 commentaires",
+          "snapshot": {
+            "sourceId": "50678901",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 913,
+              "engagementCount": 358,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50678901",
+                  "popularity": 913,
+                  "engagementCount": 358
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-11-28T15:55:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50678901"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50678901",
+              "popularity": 913,
+              "engagementCount": 358
+            }
+          ]
+        },
+        {
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/",
+          "summary": "tinysfo.com est un projet de simulation qui fonctionne sur navigateur et propose une réplique en direct de l'aéroport international de San Francisco (SFO). Le projet intègre des éléments détaillés tels que le trafic aérien en temps réel, les données de contrôle du trafic aérien (ATC) et les systèmes de transport aéroportuaire.",
+          "meta": "498 votes · 150 commentaires",
+          "snapshot": {
+            "sourceId": "50681616",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 498,
+              "engagementCount": 150,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50681616",
+                  "popularity": 498,
+                  "engagementCount": 150
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-28T20:19:37Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50681616"
+              }
+            },
+            "description": "Hey all!For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50681616",
+              "popularity": 498,
+              "engagementCount": 150
+            }
+          ]
+        },
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "summary": "Google mettra fin à la fonctionnalité \"Envoyer en tant que\" (Send as) pour les adresses e-mail qu'il n'héberge pas à partir de janvier 2027. Ce changement affecte les processus de réponse via leurs propres noms de domaine pour les utilisateurs du service de transfert d'e-mails Cloudflare Email Routing.",
+          "meta": "490 votes · 268 commentaires",
+          "snapshot": {
+            "sourceId": "50681509",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 490,
+              "engagementCount": 268,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50681509",
+                  "popularity": 490,
+                  "engagementCount": 268
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-11-28T20:07:37Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50681509",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Gmail drops “Send as” for addresses it doesn't host in January 2027. What breaks for Cloudflare Email Routing users, and four ways to keep replying from your domain."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50681509",
+              "popularity": 490,
+              "engagementCount": 268
+            }
+          ]
+        },
+        {
+          "title": "The importance of understanding what the fuck is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "summary": "L'importance de comprendre les causes profondes des problèmes complexes rencontrés dans les processus de développement logiciel est soulignée. Il est soutenu qu'au lieu d'approches superficielles, une analyse approfondie des processus techniques est nécessaire pour résoudre les erreurs systémiques.",
+          "meta": "461 votes · 323 commentaires",
+          "snapshot": {
+            "sourceId": "50682381",
+            "capturedAt": "2026-11-29T13:30:17.361Z",
+            "metadata": {
+              "popularity": 461,
+              "engagementCount": 323,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50682381",
+                  "popularity": 461,
+                  "engagementCount": 323
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-11-28T21:41:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50682381"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50682381",
+              "popularity": 461,
+              "engagementCount": 323
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": []
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Cloud Player",
+      "explanation": "Il s'agit d'un logiciel qui permet de lire des contenus numériques via Internet, grâce à des serveurs cloud, sans avoir à les télécharger sur l'ordinateur."
+    }
+  ]
+}
