@@ -2,11 +2,12 @@
 
 Diese von Stefan Jansen erstellte Ressource bietet umfassende Codebeispiele und Jupyter-Notebooks für maschinelle Lernanwendungen im algorithmischen Handel. Es dient als praktischer Leitfaden für diejenigen, die Datenanalyse- und Prognosemodelle für Finanzmärkte entwickeln möchten.
 
-- ★ 21.060
+- ★ 22.113
 - GitHub Trending · 2026-06-02
 
 ## Aktualisierungen
 
+- **29. November 2026:** Sterne 21,060 → 22,113, neueste Version v3.1.0-artifacts (20. September 2026).
 - **27. September 2026:** Sterne 20,241 → 21,060, neueste Version v3.1.0-artifacts (20. September 2026).
 - **2. August 2026:** Sterne 18,065 → 20,241, neueste Version v3.0.0-artifacts (24. Juli 2026).
 

@@ -2,11 +2,12 @@
 
 Prepared by Stefan Jansen, this resource provides comprehensive code examples and Jupyter notebooks for machine learning applications in algorithmic trading. It serves as a practical guide for those who want to develop data analysis and forecast models in financial markets.
 
-- ★ 21,060
+- ★ 22,113
 - GitHub Trending · 2026-06-02
 
 ## Updates
 
+- **November 29, 2026:** Stars 21,060 → 22,113, latest release v3.1.0-artifacts (September 20, 2026).
 - **September 27, 2026:** Stars 20,241 → 21,060, latest release v3.1.0-artifacts (September 20, 2026).
 - **August 2, 2026:** Stars 18,065 → 20,241, latest release v3.0.0-artifacts (July 24, 2026).
 

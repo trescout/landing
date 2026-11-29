@@ -6846,7 +6846,7 @@
     "slug": "machine-learning-for-trading",
     "title": "Machine Learning for Trading",
     "tagline": "Stefan Jansen tarafından hazırlanan bu kaynak, algoritmik ticarette makine öğrenimi (machine learning) uygulamaları için…",
-    "meta": "★ 21.060",
+    "meta": "★ 22.113",
     "image": "/assets/discover/og/machine-learning-for-trading.webp",
     "source": "GitHub",
     "date": "2026-06-02",
@@ -6854,7 +6854,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 21060,
+    "stars": 22113,
     "lite": false,
     "headline": "Algoritmik ticarette yapay zekâ uygulamaları",
     "cmds": {
@@ -6879,6 +6879,13 @@
         "tarih": "2026-09-27",
         "yildiz": 21060,
         "onceki_yildiz": 20241,
+        "surum": "v3.1.0-artifacts",
+        "surum_tarihi": "2026-09-20"
+      },
+      {
+        "tarih": "2026-11-29",
+        "yildiz": 22113,
+        "onceki_yildiz": 21060,
         "surum": "v3.1.0-artifacts",
         "surum_tarihi": "2026-09-20"
       }
@@ -10968,14 +10975,14 @@
     "slug": "tolaria",
     "title": "Tolaria",
     "tagline": "Tolaria, Markdown tabanlı bilgi tabanlarını yönetmek için geliştirilen bir masaüstü uygulamasıdır.",
-    "meta": "★ 20.583 · TypeScript",
+    "meta": "★ 20.637 · TypeScript",
     "image": "/assets/discover/og/tolaria.webp",
     "source": "GitHub",
     "date": "2026-06-08",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 20583,
+    "stars": 20637,
     "lite": false,
     "headline": "Markdown bilgi tabanı masaüstü uygulaması",
     "last_review": "2026-11-29",
@@ -11070,6 +11077,13 @@
         "onceki_yildiz": 20495,
         "surum": "v2026-11-18",
         "surum_tarihi": "2026-11-18"
+      },
+      {
+        "tarih": "2026-11-29",
+        "yildiz": 20637,
+        "onceki_yildiz": 20583,
+        "surum": "v2026-11-29",
+        "surum_tarihi": "2026-11-29"
       }
     ],
     "tagline_en": "Tolaria is a desktop application developed for managing Markdown-based knowledge bases.",
@@ -32080,7 +32094,7 @@
     "slug": "deeptutor",
     "title": "DeepTutor",
     "tagline": "DeepTutor, öğrenci verilerini kullanarak kişiselleştirilmiş eğitim süreçleri sunan yaşam boyu öğrenme (lifelong learning)…",
-    "meta": "★ 61.163 · Python",
+    "meta": "★ 64.233 · Python",
     "image": "/assets/discover/og/deeptutor.webp",
     "source": "GitHub",
     "date": "2026-07-16",
@@ -32088,7 +32102,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 61163,
+    "stars": 64233,
     "lite": false,
     "headline": "Yapay zekâ destekli kişiselleştirilmiş eğitim",
     "last_review": "2026-11-29",
@@ -32314,6 +32328,13 @@
         "tarih": "2026-11-21",
         "yildiz": 61163,
         "onceki_yildiz": 59553,
+        "surum": "v1.7.4",
+        "surum_tarihi": "2026-11-20"
+      },
+      {
+        "tarih": "2026-11-29",
+        "yildiz": 64233,
+        "onceki_yildiz": 61163,
         "surum": "v1.7.4",
         "surum_tarihi": "2026-11-20"
       }
@@ -43321,14 +43342,14 @@
     "slug": "mise",
     "title": "Mise",
     "tagline": "Mise, yazılım geliştirme araçlarını, ortam değişkenlerini (environment variables) ve görev çalıştırıcılarını (task runner) tek…",
-    "meta": "★ 36.466 · Rust",
+    "meta": "★ 36.625 · Rust",
     "image": "/assets/discover/og/mise.webp",
     "source": "GitHub",
     "date": "2026-08-08",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 36466,
+    "stars": 36625,
     "lite": false,
     "headline": "Geliştirme ortamınızı tek merkezden yönetin",
     "needs_enrichment": true,
@@ -43797,6 +43818,13 @@
         "onceki_yildiz": 36438,
         "surum": "v2026.11.14",
         "surum_tarihi": "2026-11-24"
+      },
+      {
+        "tarih": "2026-11-29",
+        "yildiz": 36625,
+        "onceki_yildiz": 36466,
+        "surum": "v2026.11.15",
+        "surum_tarihi": "2026-11-29"
       }
     ],
     "tagline_fr": "Mise combine des outils de développement logiciel, des variables d'environnement et des exécuteurs de tâches en un seul…",
@@ -67675,14 +67703,14 @@
     "slug": "freehire",
     "title": "Freehire",
     "tagline": "Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve…",
-    "meta": "★ 3.793 · Go",
+    "meta": "★ 3.794 · Go",
     "image": "/assets/discover/og/freehire.webp",
     "source": "GitHub",
     "date": "2026-10-22",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 3793,
+    "stars": 3794,
     "last_seen": "2026-10-22",
     "summary": "Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir arama motorudur. Kullanıcıların iş ilanlarını taramasına ve bulmasına olanak tanıyan bir platform sunar.",
     "lite": false,
@@ -67939,6 +67967,13 @@
         "yildiz": 3793,
         "onceki_yildiz": 3782,
         "surum": "deploy-20261129-1335",
+        "surum_tarihi": "2026-11-29"
+      },
+      {
+        "tarih": "2026-11-29",
+        "yildiz": 3794,
+        "onceki_yildiz": 3793,
+        "surum": "deploy-20261129-1442",
         "surum_tarihi": "2026-11-29"
       }
     ],
@@ -73175,14 +73210,14 @@
     "slug": "ghost-downloader-3",
     "title": "Ghost-Downloader-3",
     "tagline": "XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir…",
-    "meta": "★ 20.279 · Python",
+    "meta": "★ 20.962 · Python",
     "image": "/assets/discover/og/ghost-downloader-3.webp",
     "source": "GitHub",
     "date": "2026-11-20",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 20279,
+    "stars": 20962,
     "last_seen": "2026-11-29",
     "summary": "XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir dosya indirme aracıdır. Python diliyle geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde işlevselliğini genişletebilen bir yapı sunar.",
     "lite": false,
@@ -73239,6 +73274,13 @@
         "onceki_yildiz": 18855,
         "surum": "v4.6.1",
         "surum_tarihi": "2026-11-26"
+      },
+      {
+        "tarih": "2026-11-29",
+        "yildiz": 20962,
+        "onceki_yildiz": 20279,
+        "surum": "v4.6.2",
+        "surum_tarihi": "2026-11-29"
       }
     ],
     "tagline_en": "XiaoYouChR/Ghost-Downloader-3, a comprehensive [tool] that runs on four different platforms and supports almost all download protocols...",

@@ -2,11 +2,12 @@
 
 Preparado por Stefan Jansen, este recurso fornece exemplos de código abrangentes e notebooks Jupyter para aplicações de aprendizado de máquina em negociação algorítmica. Serve como um guia prático para quem deseja desenvolver análises de dados e modelos de previsão nos mercados financeiros.
 
-- ★ 21.060
+- ★ 22.113
 - GitHub Trending · 2026-06-02
 
 ## Atualizações
 
+- **29 de novembro de 2026:** Estrelas 21,060 → 22,113, versão mais recente v3.1.0-artifacts (20 de setembro de 2026).
 - **27 de setembro de 2026:** Estrelas 20,241 → 21,060, versão mais recente v3.1.0-artifacts (20 de setembro de 2026).
 - **2 de agosto de 2026:** Estrelas 18,065 → 20,241, versão mais recente v3.0.0-artifacts (24 de julho de 2026).
 

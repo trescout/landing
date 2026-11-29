@@ -2,11 +2,12 @@
 
 Preparado por Stefan Jansen, este recurso proporciona ejemplos de código completos y cuadernos Jupyter para aplicaciones de aprendizaje automático en el comercio algorítmico. Sirve como una guía práctica para quienes desean desarrollar análisis de datos y modelos de pronóstico en los mercados financieros.
 
-- ★ 21.060
+- ★ 22.113
 - GitHub Trending · 2026-06-02
 
 ## Actualizaciones
 
+- **29 de noviembre de 2026:** Estrellas 21,060 → 22,113, última versión v3.1.0-artifacts (20 de septiembre de 2026).
 - **27 de septiembre de 2026:** Estrellas 20,241 → 21,060, última versión v3.1.0-artifacts (20 de septiembre de 2026).
 - **2 de agosto de 2026:** Estrellas 18,065 → 20,241, última versión v3.0.0-artifacts (24 de julio de 2026).
 

@@ -2,16 +2,16 @@
 
 Mise é uma ferramenta que permite gerenciar ferramentas de desenvolvimento de software, variáveis de ambiente e executores de tarefas sob o mesmo teto. Este software, desenvolvido em linguagem Rust, tem como objetivo padronizar e agilizar os ambientes de trabalho necessários aos diversos projetos.
 
-- ★ 36.466
+- ★ 36.625
 - Rust
 - GitHub Trending · 2026-08-08
 
 ## Atualizações
 
+- **29 de novembro de 2026:** Estrelas 36,466 → 36,625, versão mais recente v2026.11.15 (29 de novembro de 2026).
 - **24 de novembro de 2026:** Estrelas 36,438 → 36,466, versão mais recente v2026.11.14 (24 de novembro de 2026).
 - **24 de novembro de 2026:** Estrelas 36,373 → 36,438, versão mais recente v2026.11.13 (23 de novembro de 2026).
 - **21 de novembro de 2026:** Estrelas 36,351 → 36,373, versão mais recente v2026.11.12 (21 de novembro de 2026).
-- **21 de novembro de 2026:** Estrelas 36,289 → 36,351, versão mais recente v2026.11.11 (20 de novembro de 2026).
 
 ## O que você ganha
 
