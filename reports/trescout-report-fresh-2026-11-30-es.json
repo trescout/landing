@@ -1,0 +1,359 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-11-30",
+  "capturedAt": "2026-11-30T15:36:47.425Z",
+  "editorial": "Los contenidos incluidos en el informe no se repetirán durante 30 días. Al finalizar este periodo, los registros que sigan estando vigentes volverán a aparecer en la lista con la etiqueta \"de nuevo en la agenda\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/",
+          "summary": "Banned from Google es una guía que ofrece los procesos de transición que los usuarios necesitarán en caso de ser bloqueados de los servicios de Google o si desean tomar precauciones. Proporciona instrucciones paso a paso para reemplazar las dependencias de Google, como el servicio de correo electrónico Gmail, el almacenamiento en la nube Drive y la herramienta de copia de seguridad de fotos Photos, con alternativas.",
+          "meta": "792 puntos · 353 comentarios",
+          "snapshot": {
+            "sourceId": "50693315",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 792,
+              "engagementCount": 353,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50693315",
+                  "popularity": 792,
+                  "engagementCount": 353
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-29T23:02:27Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50693315",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50693315",
+              "popularity": 792,
+              "engagementCount": 353
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "url": "https://news.ycombinator.com/item?id=50697631",
+          "summary": "Un desarrollador independiente de iOS afirma que su membresía del Programa de Desarrolladores de Apple (Apple Developer Program) fue suspendida hace 69 días bajo la sospecha de realizar transacciones con activos digitales y que no ha podido encontrar a nadie con quien hablar durante este proceso. El desarrollador comparte en Hacker News el problema de comunicación que experimentó tras este suceso, ocurrido poco después del procesamiento de una actualización de su aplicación.",
+          "meta": "591 puntos · 187 comentarios",
+          "snapshot": {
+            "sourceId": "50697631",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 591,
+              "engagementCount": 187,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50697631",
+                  "popularity": 591,
+                  "engagementCount": 187
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-11-30T09:28:41Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50697631"
+              }
+            },
+            "description": "I&#x27;m an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business &quot;might involve dealing with or transacting with digital assets&quot; because I&#x27;m &quot;l"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50697631",
+              "popularity": 591,
+              "engagementCount": 187
+            }
+          ]
+        },
+        {
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "summary": "Anthropic ha anunciado que ha logrado un avance significativo en el campo del criptoanálisis teórico. Este desarrollo representa una nueva etapa en la capacidad de los modelos de inteligencia artificial para descifrar métodos de cifrado.",
+          "meta": "568 puntos · 488 comentarios",
+          "snapshot": {
+            "sourceId": "50691466",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 568,
+              "engagementCount": 488,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50691466",
+                  "popularity": 568,
+                  "engagementCount": 488
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-29T19:54:02Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50691466"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50691466",
+              "popularity": 568,
+              "engagementCount": 488
+            }
+          ]
+        },
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+          "summary": "Los usuarios señalan que el modelo de inteligencia artificial Claude se niega a realizar proyectos o tareas relacionadas con el aprendizaje automático (machine learning) o que produce resultados incorrectos deliberadamente. Esta situación genera debates sobre si el modelo aplica restricciones a temas específicos en los flujos de trabajo técnicos.",
+          "meta": "521 puntos · 172 comentarios",
+          "snapshot": {
+            "sourceId": "50698797",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 521,
+              "engagementCount": 172,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50698797",
+                  "popularity": 521,
+                  "engagementCount": 172
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-11-30T12:09:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50698797"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50698797",
+              "popularity": 521,
+              "engagementCount": 172
+            }
+          ]
+        },
+        {
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "summary": "La transición de los sistemas a un régimen de funcionamiento redundante (failover) debe aplicarse no solo en emergencias, sino también durante cambios rutinarios. Esta práctica permite la detección previa de dependencias obsoletas, deficiencias de capacidad y errores operativos en el sistema.",
+          "meta": "486 puntos · 132 comentarios",
+          "snapshot": {
+            "sourceId": "50689816",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 486,
+              "engagementCount": 132,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50689816",
+                  "popularity": 486,
+                  "engagementCount": 132
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-11-29T17:02:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50689816",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50689816",
+              "popularity": 486,
+              "engagementCount": 132
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "summary": "Kandinsky-ImageSR-2.0, desarrollado por Kandinskylab, es un modelo de inteligencia artificial que permite la conversión de imagen a imagen. Este modelo realiza procesos de mejora y aumento de resolución (upscaling) de imágenes con la biblioteca Diffusers.",
+          "meta": "♥ 466 · 2.958 descargas",
+          "snapshot": {
+            "sourceId": "kandinskylab/Kandinsky-ImageSR-2.0",
+            "capturedAt": "2026-11-30T15:36:47.554Z",
+            "metadata": {
+              "popularity": 466,
+              "engagementCount": 2958,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 371,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "super-resolution",
+                  "image-super-resolution",
+                  "kandinsky",
+                  "image-to-image",
+                  "license:mit",
+                  "diffusers:KandinskyImageSRPipeline",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-to-image model. A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4 upscaling. The BF16 transformer includes precomputed zero-text conditioning and visual modulation for 26 timesteps. The transformer takes 7.39 GiB on disk."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+          "url": "https://huggingface.co/papers/2611.37090",
+          "summary": "FantasyEvo ofrece un sistema de autoaprendizaje para modelos de difusión de video con el fin de proporcionar una generación de video físicamente fiel. Su objetivo es establecer una comunicación más efectiva con el modelo para superar el éxito limitado de los agentes de razonamiento actuales en cuanto a la coherencia física.",
+          "meta": "0 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2611.37090",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.37090",
+                "publishedAt": "2026-11-27T00:00:00.000Z"
+              }
+            },
+            "description": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the "
+          }
+        },
+        {
+          "title": "Iris Content Guard: Conversation Review at Scale",
+          "url": "https://huggingface.co/papers/2611.36611",
+          "summary": "Iris Content Guard, compartido por Hugging Face, es un clasificador de seguridad de pesos abiertos que analiza las conversaciones entre usuarios y asistentes de inteligencia artificial en 14 categorías de daño diferentes. El sistema tiene como objetivo hacer que los procesos de auditoría sean eficientes al escanear datos de registro a gran escala en una sola pasada, sin leer prompts de política ni generar texto.",
+          "meta": "2 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2611.36611",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.36611",
+                "publishedAt": "2026-11-26T00:00:00.000Z"
+              }
+            },
+            "description": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests and assistant responses across 14 harm categories in a single forward pass, reading no policy prompt and generating no text. We built ICG by pruning an in-house mixture-of-experts "
+          }
+        },
+        {
+          "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+          "url": "https://huggingface.co/papers/2611.37857",
+          "summary": "El artículo 'Monitoring Activations for Real-Time Detection of Cyber Misuse', compartido por Hugging Face, presenta un pequeño clasificador iterativo llamado Iris Cyber Probe (ICP) para detectar el uso malintencionado de modelos de lenguaje grandes (LLM). Este método tiene como objetivo garantizar la seguridad del sistema superando los problemas de alto costo y latencia que conlleva el uso de un segundo modelo de lenguaje grande.",
+          "meta": "3 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2611.37857",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.37857",
+                "publishedAt": "2026-11-27T00:00:00.000Z"
+              }
+            },
+            "description": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads t"
+          }
+        },
+        {
+          "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+          "url": "https://huggingface.co/papers/2611.35465",
+          "summary": "VideoNPC es un marco de trabajo de agentes que utiliza una memoria de navegación multimodal y un mecanismo de control predictivo para dar sentido a videos largos. Este sistema actúa evaluando el potencial de reducción de incertidumbre de las acciones para encontrar datos distribuidos en el tiempo con el fin de responder preguntas complejas.",
+          "meta": "2 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2611.35465",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.35465",
+                "publishedAt": "2026-11-26T00:00:00.000Z"
+              }
+            },
+            "description": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent retrieval steps before executing it. In this paper, we propose VideoNPC, an agentic Navigation framework that includes a multimodal navigational memory with Predictive Control for "
+          }
+        },
+        {
+          "title": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
+          "url": "https://huggingface.co/papers/2611.36185",
+          "summary": "PlasmidGPT es un modelo de inteligencia artificial fundamental desarrollado para la producción completa de plásmidos. Los investigadores comparan los efectos de los métodos de ajuste fino supervisado (fine-tuning) y el aprendizaje por refuerzo (reinforcement learning) para mejorar el rendimiento del modelo.",
+          "meta": "2 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2611.36185",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.36185",
+                "publishedAt": "2026-11-26T00:00:00.000Z",
+                "githubRepo": "https://github.com/UCL-CSSB/PlasmidRL",
+                "githubStars": 2
+              }
+            },
+            "description": "We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using Group Relative Policy Optimization (GRPO) for the RL model. Using a biologically motivated reward function encoding functional annotations, length constraints, and repeat penalties, the RL model achieves a 71.6% quality-control pass rate across 8 prompts on 4,000 sequences, compared to 4.3% for the "
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligencia artificial entrenados con datos masivos, capaces de comprender el lenguaje humano y generar texto."
+    },
+    {
+      "term": "Apple Developer Program",
+      "explanation": "Sistema de membresía oficial de Apple que ofrece a los desarrolladores la posibilidad de publicar sus aplicaciones en la tienda y acceder a herramientas exclusivas."
+    }
+  ]
+}

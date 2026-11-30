@@ -1,0 +1,885 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-11-30",
+  "capturedAt": "2026-11-30T15:36:47.425Z",
+  "editorial": "Aujourd'hui, dans l'écosystème des développeurs, les politiques de restriction de compte des grandes plateformes et les travaux de quantification axés sur l'efficacité des modèles d'intelligence artificielle sont au premier plan. Les outils de débogage sur GitHub et les petits modèles de langage haute performance partagés sur la plateforme Hugging Face attirent particulièrement l'attention.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "summary": "Claude-BugHunter est un pack de compétences pour Claude Code développé pour le débogage et les travaux de red-teaming externe. Il contient 85 compétences, 16 commandes slash et 681 modèles de rapports classés en 24 catégories de vulnérabilités différentes.",
+          "meta": "Python · ★ 29 671 · +1 514 aujourd'hui",
+          "snapshot": {
+            "sourceId": "elementalsouls/Claude-BugHunter",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 29671,
+              "engagementCount": 1514,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1514
+              }
+            },
+            "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers est un cadre de compétences (framework) et une méthodologie de développement logiciel créés pour les agents d'IA qui écrivent du code. Il vise à standardiser les processus de développement logiciel des agents grâce à des compétences composables et des directives d'orientation.",
+          "meta": "Shell · ★ 330 487 · +910 aujourd'hui",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 330487,
+              "engagementCount": 910,
+              "rank": 2,
+              "extra": {
+                "starsToday": 910,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "summary": "CLI-Anything est un outil d'interface en ligne de commande qui rend divers logiciels adaptés à l'utilisation par des agents d'IA. Il vise à fonctionner de manière compatible avec des plateformes assistées par IA telles que Pi, OpenClaw, nanobot, l'éditeur de code Cursor et Claude Code.",
+          "meta": "Python · ★ 68 637 · +724 aujourd'hui",
+          "snapshot": {
+            "sourceId": "HKUDS/CLI-Anything",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 68637,
+              "engagementCount": 724,
+              "rank": 3,
+              "extra": {
+                "starsToday": 724,
+                "baglam": "readme"
+              }
+            },
+            "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: One Command Line: Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch"
+          }
+        },
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "summary": "MiniMind est un projet open source qui vous permet d'entraîner un grand modèle de langage (LLM) de 64M de paramètres à partir de zéro en deux heures. Proposé sous licence Apache 2.0, ce travail vise à vous permettre de créer votre propre modèle d'IA sur des ordinateurs personnels.",
+          "meta": "Python · ★ 73 522 · +683 aujourd'hui",
+          "snapshot": {
+            "sourceId": "jingyaogong/minimind",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 73522,
+              "engagementCount": 683,
+              "rank": 4,
+              "extra": {
+                "starsToday": 683,
+                "baglam": "readme"
+              }
+            },
+            "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。"
+          }
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor propose un dépôt contenant les normes techniques et les extensions officielles développées pour l'outil d'édition de code Cursor. Développée en langage TypeScript, cette ressource définit les règles et structures nécessaires aux développeurs pour créer leurs propres extensions sur la plateforme.",
+          "meta": "TypeScript · ★ 20 548 · +249 aujourd'hui",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 20548,
+              "engagementCount": 249,
+              "rank": 5,
+              "extra": {
+                "starsToday": 249
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          }
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "summary": "Firecrawl est une infrastructure d'information qui collecte des données auprès de plus de 550 fournisseurs pour faciliter l'accès aux données par les agents d'IA. Cet outil, qui effectue des opérations de recherche et de scraping via une API unique, offre des options d'utilisation flexibles avec une installation locale et des kits de développement logiciel (SDK).",
+          "meta": "TypeScript · ★ 213 495 · +796 aujourd'hui",
+          "snapshot": {
+            "sourceId": "firecrawl/firecrawl",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 213495,
+              "engagementCount": 796,
+              "rank": 6,
+              "extra": {
+                "starsToday": 796,
+                "baglam": "readme"
+              }
+            },
+            "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. Knowledge infrastructure to make your agents smarter. 🔥 You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three."
+          }
+        },
+        {
+          "title": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "summary": "nginx/nginx est un logiciel open source qui remplit les fonctions de serveur web, d'équilibreur de charge (load balancer), de proxy inverse (reverse proxy), de passerelle API (API gateway) et de cache de contenu. Développé en langage C, ce projet populaire est un outil d'infrastructure fondamental utilisé pour gérer le trafic réseau et servir du contenu.",
+          "meta": "C · ★ 33 968 · +145 aujourd'hui",
+          "snapshot": {
+            "sourceId": "nginx/nginx",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 33968,
+              "engagementCount": 145,
+              "rank": 7,
+              "extra": {
+                "starsToday": 145,
+                "baglam": "readme"
+              }
+            },
+            "description": "The official NGINX Open Source repository. NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache."
+          }
+        },
+        {
+          "title": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "summary": "OpenVINO est une boîte à outils open source développée pour optimiser et déployer les processus d'inférence des modèles d'IA. Écrit en C++, ce projet vise à garantir que les modèles fonctionnent efficacement sur différents matériels.",
+          "meta": "C++ · ★ 13 255 · +144 aujourd'hui",
+          "snapshot": {
+            "sourceId": "openvinotoolkit/openvino",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 13255,
+              "engagementCount": 144,
+              "rank": 8,
+              "extra": {
+                "starsToday": 144,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. Check out the OpenVINO Cheat Sheet and Key Features for a quick reference."
+          }
+        },
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "summary": "Cathrynlavery/diagram-design propose 52 types différents de conceptions de diagrammes éditoriaux pour des outils d'IA tels que Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder et Pi. Le projet rassemble des modèles visuels basés sur HTML et SVG, sans ombre et sans dépendance externe.",
+          "meta": "HTML · ★ 75 989 · +685 aujourd'hui",
+          "snapshot": {
+            "sourceId": "cathrynlavery/diagram-design",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 75989,
+              "engagementCount": 685,
+              "rank": 9,
+              "extra": {
+                "starsToday": 685
+              }
+            },
+            "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+          }
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "mvanhorn/last30days-skill est une compétence (skill) d'agent d'IA qui résume des sujets en effectuant des recherches sur Reddit, X, YouTube, Hacker News, Polymarket et le web général. Développé en Python, cet outil synthétise les données collectées sur différentes plateformes pour offrir à l'utilisateur un résumé fiable.",
+          "meta": "Python · ★ 77 990 · +768 aujourd'hui",
+          "snapshot": {
+            "sourceId": "mvanhorn/last30days-skill",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 77990,
+              "engagementCount": 768,
+              "rank": 10,
+              "extra": {
+                "starsToday": 768
+              }
+            },
+            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+          }
+        },
+        {
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "summary": "stitch-skills, développé par Google Labs, est une bibliothèque de compétences d'agent (agent skills) conçue pour fonctionner de manière compatible avec le serveur Stitch MCP. Cette bibliothèque propose des packs de compétences utilisables via une structure standard dans des logiciels tels qu'Antigravity, Gemini CLI, Claude Code et l'outil d'édition de code Cursor.",
+          "meta": "TypeScript · ★ 14 736 · +571 aujourd'hui",
+          "snapshot": {
+            "sourceId": "google-labs-code/stitch-skills",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 14736,
+              "engagementCount": 571,
+              "rank": 11,
+              "extra": {
+                "starsToday": 571
+              }
+            },
+            "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+          }
+        },
+        {
+          "title": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "summary": "mjmirza/app-store-compliance est un guide open source qui propose 128 modèles d'erreurs différents et des suggestions de solutions pour réduire les motifs de rejet sur l'App Store. Le projet, qui aide les développeurs de logiciels à gérer les processus de conformité légale, inclut également un ensemble de capacités intégrées pour les agents de codage basés sur l'intelligence artificielle.",
+          "meta": "Shell · ★ 9 584 · +539 aujourd'hui",
+          "snapshot": {
+            "sourceId": "mjmirza/app-store-compliance",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 9584,
+              "engagementCount": 539,
+              "rank": 12,
+              "extra": {
+                "starsToday": 539
+              }
+            },
+            "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+          }
+        },
+        {
+          "title": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "summary": "Tracer-Cloud/opensre est un agent d'intelligence artificielle open source développé pour les processus (CI/CD) permettant le test automatique et le déploiement des mises à jour logicielles. Écrit en Python, cet outil permet d'obtenir la version la plus récente sans nécessiter de privilèges d'administrateur lors du processus d'installation.",
+          "meta": "Python · ★ 16 920 · +319 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Tracer-Cloud/opensre",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 16920,
+              "engagementCount": 319,
+              "rank": 13,
+              "extra": {
+                "starsToday": 319,
+                "baglam": "readme"
+              }
+            },
+            "description": "The open-source agent for CI/CD reliability. The installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal."
+          }
+        },
+        {
+          "title": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "summary": "AFFiNE est une base de connaissances de nouvelle génération qui combine les processus de planification, d'édition et de création de contenu sur une seule plateforme. Développé comme une alternative aux outils populaires tels que Notion et Miro, ce logiciel open source offre un espace de travail personnalisable qui privilégie la confidentialité.",
+          "meta": "TypeScript · ★ 80 689 · +535 aujourd'hui",
+          "snapshot": {
+            "sourceId": "toeverything/AFFiNE",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 80689,
+              "engagementCount": 535,
+              "rank": 14,
+              "extra": {
+                "starsToday": 535
+              }
+            },
+            "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+          }
+        },
+        {
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "summary": "Développé en langage Python, Ghost-Downloader-3 est un outil de téléchargement complet offrant une prise en charge multiplateforme et la capacité de gérer divers protocoles de téléchargement. Né du besoin de gestion des ressources d'un créateur de contenu, le projet propose aujourd'hui des fonctionnalités extensibles grâce à un écosystème basé sur des extensions.",
+          "meta": "Python · ★ 21 765 · +815 aujourd'hui",
+          "snapshot": {
+            "sourceId": "XiaoYouChR/Ghost-Downloader-3",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 21765,
+              "engagementCount": 815,
+              "rank": 15,
+              "extra": {
+                "starsToday": 815,
+                "baglam": "readme"
+              }
+            },
+            "description": "The only downloader you need. 下载器的集大成者。. Started as a passion project to help a Bilibili creator manage resources. Now it ships on four platforms, handles virtually every download protocol, and has a growing Feature Packs plugin ecosystem."
+          }
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip est un outil de montage vidéo de bureau open source qui transforme automatiquement les longues vidéos en courts clips. Le logiciel offre une expérience d'intelligence artificielle axée sur le local en générant des sous-titres, des images de couverture et des textes pour les réseaux sociaux à partir de contenus tels que des podcasts et des cours.",
+          "meta": "Python · ★ 19 261 · +737 aujourd'hui",
+          "snapshot": {
+            "sourceId": "zhouxiaoka/autoclip",
+            "capturedAt": "2026-11-30T15:51:50.661Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 19261,
+              "engagementCount": 737,
+              "rank": 16,
+              "extra": {
+                "starsToday": 737
+              }
+            },
+            "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/",
+          "summary": "Banned from Google est un guide destiné aux utilisateurs qui ont été bannis des services Google ou qui souhaitent prendre des précautions, en leur proposant des processus de transition nécessaires. Il fournit des instructions étape par étape pour remplacer les dépendances à Google, telles que le service de messagerie Gmail, l'espace de stockage cloud Drive et l'outil de sauvegarde de photos Photos, par des alternatives.",
+          "meta": "792 votes · 353 commentaires",
+          "snapshot": {
+            "sourceId": "50693315",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 792,
+              "engagementCount": 353,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50693315",
+                  "popularity": 792,
+                  "engagementCount": 353
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-29T23:02:27Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50693315",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50693315",
+              "popularity": 792,
+              "engagementCount": 353
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "url": "https://news.ycombinator.com/item?id=50697631",
+          "summary": "Un développeur iOS indépendant indique que son adhésion au programme Apple Developer Program a été suspendue il y a 69 jours pour suspicion de transactions impliquant des actifs numériques, et qu'il n'a trouvé aucun interlocuteur durant ce processus. Le développeur partage sur Hacker News ses problèmes de communication rencontrés peu après le traitement d'une mise à jour d'application.",
+          "meta": "591 votes · 187 commentaires",
+          "snapshot": {
+            "sourceId": "50697631",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 591,
+              "engagementCount": 187,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50697631",
+                  "popularity": 591,
+                  "engagementCount": 187
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-11-30T09:28:41Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50697631"
+              }
+            },
+            "description": "I&#x27;m an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business &quot;might involve dealing with or transacting with digital assets&quot; because I&#x27;m &quot;l"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50697631",
+              "popularity": 591,
+              "engagementCount": 187
+            }
+          ]
+        },
+        {
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "summary": "Anthropic a annoncé avoir réalisé des progrès significatifs dans le domaine de la cryptanalyse théorique. Cette avancée représente une nouvelle étape dans la capacité des modèles d'intelligence artificielle à décrypter les méthodes de chiffrement.",
+          "meta": "568 votes · 488 commentaires",
+          "snapshot": {
+            "sourceId": "50691466",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 568,
+              "engagementCount": 488,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50691466",
+                  "popularity": 568,
+                  "engagementCount": 488
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-29T19:54:02Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50691466"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50691466",
+              "popularity": 568,
+              "engagementCount": 488
+            }
+          ]
+        },
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+          "summary": "Les utilisateurs signalent que le modèle d'intelligence artificielle Claude refuse d'effectuer des projets ou des tâches liés à l'apprentissage automatique (machine learning) ou produit délibérément des résultats erronés. Cette situation suscite des débats sur le fait que le modèle applique des restrictions sur certains sujets dans les flux de travail techniques.",
+          "meta": "521 votes · 172 commentaires",
+          "snapshot": {
+            "sourceId": "50698797",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 521,
+              "engagementCount": 172,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50698797",
+                  "popularity": 521,
+                  "engagementCount": 172
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-11-30T12:09:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50698797"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50698797",
+              "popularity": 521,
+              "engagementCount": 172
+            }
+          ]
+        },
+        {
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "summary": "Le basculement (failover) vers un mode de fonctionnement redondant des systèmes doit être appliqué non seulement en cas d'urgence, mais aussi lors de changements de routine. Cette pratique permet de détecter à l'avance les dépendances obsolètes, les manques de capacité et les erreurs opérationnelles dans le système.",
+          "meta": "486 votes · 132 commentaires",
+          "snapshot": {
+            "sourceId": "50689816",
+            "capturedAt": "2026-11-30T15:36:47.743Z",
+            "metadata": {
+              "popularity": 486,
+              "engagementCount": 132,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50689816",
+                  "popularity": 486,
+                  "engagementCount": 132
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-11-29T17:02:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50689816",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50689816",
+              "popularity": 486,
+              "engagementCount": 132
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Partagé sur Hugging Face, thinkingmachines/Inkling-2-Mini est un modèle d'intelligence artificielle multimodal qui traite des entrées textuelles et visuelles pour produire une sortie textuelle. Prenant en charge l'anglais et d'autres langues ainsi que divers langages de programmation, le modèle est conçu pour un usage général.",
+          "meta": "♥ 6 861 · 241 735 téléchargements",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-11-30T15:36:47.554Z",
+            "metadata": {
+              "popularity": 6861,
+              "engagementCount": 241735,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1169,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          }
+        },
+        {
+          "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "summary": "Développé par prism-ml, Ternary-Bonsai-2.5-27B-GGUF est un modèle de génération de texte conçu pour les tâches basées sur des agents. Le modèle est optimisé pour fonctionner sur du matériel CUDA, Metal et CPU via la bibliothèque llama.cpp.",
+          "meta": "♥ 940 · 659 285 téléchargements",
+          "snapshot": {
+            "sourceId": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+            "capturedAt": "2026-11-30T15:36:47.554Z",
+            "metadata": {
+              "popularity": 940,
+              "engagementCount": 659285,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 766,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "llama.cpp",
+                  "gguf",
+                  "ternary",
+                  "2-bit",
+                  "llama-cpp",
+                  "cuda",
+                  "metal",
+                  "on-device",
+                  "hybrid-attention",
+                  "agentic",
+                  "tool-calling",
+                  "speculative-decoding",
+                  "mtp",
+                  "prismml",
+                  "bonsai",
+                  "text-generation",
+                  "base_model:Qwen/Qwen3.8-27B",
+                  "base_model:quantized:Qwen/Qwen3.8-27B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+          }
+        },
+        {
+          "title": "unsloth/Inkling-2-Mini-GGUF",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "summary": "Le modèle unsloth/Inkling-2-Mini-GGUF, partagé sur Hugging Face, est un modèle d'intelligence artificielle capable de convertir des entrées visuelles et textuelles en sorties textuelles. Les utilisateurs peuvent entraîner ce modèle avec Unsloth ou l'exécuter via llama.cpp, un outil permettant de faire fonctionner des modèles de langage étendus sur des appareils locaux.",
+          "meta": "♥ 1 781 · 4 246 128 téléchargements",
+          "snapshot": {
+            "sourceId": "unsloth/Inkling-2-Mini-GGUF",
+            "capturedAt": "2026-11-30T15:36:47.554Z",
+            "metadata": {
+              "popularity": 1781,
+              "engagementCount": 4246128,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 523,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "conversational",
+                  "image-text-to-text",
+                  "moe",
+                  "unsloth",
+                  "base_model:thinkingmachines/Inkling-2-Mini",
+                  "base_model:quantized:thinkingmachines/Inkling-2-Mini",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "imatrix"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. You can also train Inkling 2 via the latest version of Unsloth or run via llama.cpp. See an example of 4-bit Inkling Mini running in Unsloth in Blender + MCP:"
+          }
+        },
+        {
+          "title": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "summary": "Sulphur-3, développé par SulphurAI, est un modèle de génération vidéo non censuré basé sur MiniMax H3. Ce modèle, qui permet aux utilisateurs de créer du contenu vidéo, est disponible sur Hugging Face.",
+          "meta": "♥ 1 546 · 966 925 téléchargements",
+          "snapshot": {
+            "sourceId": "SulphurAI/Sulphur-3",
+            "capturedAt": "2026-11-30T15:36:47.554Z",
+            "metadata": {
+              "popularity": 1546,
+              "engagementCount": 966925,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 505,
+                "tags": [
+                  "minimax-h3",
+                  "base_model:MiniMaxAI/MiniMax-H3",
+                  "base_model:finetune:MiniMaxAI/MiniMax-H3",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "An uncensored video generation model based on MiniMax H3."
+          }
+        },
+        {
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "summary": "Kandinsky-ImageSR-2.0, développé par Kandinskylab, est un modèle d'intelligence artificielle permettant la conversion d'image à image. Ce modèle utilise la bibliothèque Diffusers pour effectuer des opérations d'upscaling et d'amélioration de la résolution des images.",
+          "meta": "♥ 466 · 2 958 téléchargements",
+          "snapshot": {
+            "sourceId": "kandinskylab/Kandinsky-ImageSR-2.0",
+            "capturedAt": "2026-11-30T15:36:47.554Z",
+            "metadata": {
+              "popularity": 466,
+              "engagementCount": 2958,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 371,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "super-resolution",
+                  "image-super-resolution",
+                  "kandinsky",
+                  "image-to-image",
+                  "license:mit",
+                  "diffusers:KandinskyImageSRPipeline",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-to-image model. A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4 upscaling. The BF16 transformer includes precomputed zero-text conditioning and visual modulation for 26 timesteps. The transformer takes 7.39 GiB on disk."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+          "url": "https://huggingface.co/papers/2611.37090",
+          "summary": "FantasyEvo propose un système auto-amélioré pour les modèles de diffusion vidéo afin d'assurer une génération vidéo physiquement fidèle. Il vise à établir une communication plus efficace avec le modèle pour surmonter les limites des agents de raisonnement actuels en matière de cohérence physique.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.37090",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.37090",
+                "publishedAt": "2026-11-27T00:00:00.000Z"
+              }
+            },
+            "description": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the "
+          }
+        },
+        {
+          "title": "Iris Content Guard: Conversation Review at Scale",
+          "url": "https://huggingface.co/papers/2611.36611",
+          "summary": "Iris Content Guard, partagé par Hugging Face, est un classificateur de sécurité à poids ouverts qui examine les conversations entre les utilisateurs et les assistants d'intelligence artificielle selon 14 catégories de préjudice différentes. Le système vise à rendre les processus d'audit efficaces en analysant les données de journaux à grande échelle en un seul passage, sans lire les invites de politique (prompt) ni générer de texte.",
+          "meta": "2 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.36611",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.36611",
+                "publishedAt": "2026-11-26T00:00:00.000Z"
+              }
+            },
+            "description": "Teams that review logged conversations between users and AI assistants need a classifier that catches policy violations without flooding reviewers with safe content, at a cost low enough to run over large volumes of logs. We introduce Iris Content Guard (ICG), an open-weight safety classifier that scores user requests and assistant responses across 14 harm categories in a single forward pass, reading no policy prompt and generating no text. We built ICG by pruning an in-house mixture-of-experts "
+          }
+        },
+        {
+          "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+          "url": "https://huggingface.co/papers/2611.37857",
+          "summary": "L'article « Monitoring Activations for Real-Time Detection of Cyber Misuse », partagé par Hugging Face, présente Iris Cyber Probe (ICP), un petit classificateur itératif destiné à détecter l'utilisation malveillante des grands modèles de langage (LLM). Cette méthode vise à assurer la sécurité du système en surmontant les problèmes de coût élevé et de latence liés à l'utilisation d'un second grand modèle de langage.",
+          "meta": "3 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.37857",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.37857",
+                "publishedAt": "2026-11-27T00:00:00.000Z"
+              }
+            },
+            "description": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads t"
+          }
+        },
+        {
+          "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
+          "url": "https://huggingface.co/papers/2611.35465",
+          "summary": "VideoNPC est un cadre d'agent qui utilise une mémoire navigationnelle multimodale et un mécanisme de contrôle prédictif pour donner un sens aux longues vidéos. Ce système agit en évaluant le potentiel de réduction de l'incertitude des actions afin de trouver des données réparties dans le temps pour répondre à des questions complexes.",
+          "meta": "2 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.35465",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.35465",
+                "publishedAt": "2026-11-26T00:00:00.000Z"
+              }
+            },
+            "description": "Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent retrieval steps before executing it. In this paper, we propose VideoNPC, an agentic Navigation framework that includes a multimodal navigational memory with Predictive Control for "
+          }
+        },
+        {
+          "title": "Effects of Structural Reward Shaping on Biophysical Properties in RL-Trained Plasmid Generators",
+          "url": "https://huggingface.co/papers/2611.36185",
+          "summary": "PlasmidGPT est un modèle d'intelligence artificielle fondamental développé pour la production complète de plasmides. Les chercheurs comparent les effets des méthodes de réglage fin supervisé (fine-tuning) et d'apprentissage par renforcement (reinforcement learning) afin d'améliorer les performances du modèle.",
+          "meta": "2 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.36185",
+            "capturedAt": "2026-11-30T15:36:47.563Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.36185",
+                "publishedAt": "2026-11-26T00:00:00.000Z",
+                "githubRepo": "https://github.com/UCL-CSSB/PlasmidRL",
+                "githubStars": 2
+              }
+            },
+            "description": "We compare the efficacy and distributional effects of supervised fine-tuning (SFT) and reinforcement learning (RL) post-training for PlasmidGPT, a foundation model for whole-plasmid generation, using Group Relative Policy Optimization (GRPO) for the RL model. Using a biologically motivated reward function encoding functional annotations, length constraints, and repeat penalties, the RL model achieves a 71.6% quality-control pass rate across 8 prompts on 4,000 sequences, compared to 4.3% for the "
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red-team",
+      "explanation": "Travail d'équipe spécialisé simulant des attaques malveillantes afin de tester la sécurité des systèmes."
+    },
+    {
+      "term": "slash command",
+      "explanation": "Codes courts commençant par une barre oblique dans les fenêtres de discussion, permettant d'exécuter rapidement une commande spécifique dans le logiciel."
+    },
+    {
+      "term": "framework",
+      "explanation": "Ensemble d'outils et de règles prêts à l'emploi qui forment la structure de base et facilitent les tâches lors du développement de logiciels."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "scraping",
+      "explanation": "Le processus de copie et de collecte automatique de données sur des sites web via des logiciels."
+    },
+    {
+      "term": "SDK",
+      "explanation": "Outils et bibliothèques de code qui facilitent le développement de programmes par les développeurs pour une plateforme ou une application spécifique."
+    },
+    {
+      "term": "load balancer",
+      "explanation": "Technologie qui empêche la surcharge du système en répartissant le trafic web sur plusieurs serveurs."
+    },
+    {
+      "term": "reverse proxy",
+      "explanation": "Serveur intermédiaire qui reçoit les requêtes provenant d'Internet, les dirige vers les serveurs appropriés et renforce la sécurité."
+    },
+    {
+      "term": "API gateway",
+      "explanation": "Système de passerelle qui gère et contrôle l'échange de données entre différents logiciels à partir d'un point unique."
+    },
+    {
+      "term": "open source",
+      "explanation": "Type de logiciel dont le code source est ouvert à tous pour examen, modification et amélioration."
+    },
+    {
+      "term": "inference",
+      "explanation": "Phase durant laquelle un modèle d'intelligence artificielle entraîné effectue des prédictions ou génère des résultats sur de nouvelles données."
+    },
+    {
+      "term": "skill",
+      "explanation": "Fonctionnalité ou capacité spécialisée possédée par des agents d'intelligence artificielle pour accomplir une tâche spécifique."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Collection de capacités prêtes à l'emploi que les agents d'intelligence artificielle peuvent utiliser pour accomplir différentes tâches."
+    },
+    {
+      "term": "CI/CD",
+      "explanation": "Processus de développement continu permettant de tester automatiquement les mises à jour logicielles et de les déployer rapidement."
+    },
+    {
+      "term": "open-source",
+      "explanation": "Type de logiciel dont le code source est ouvert à tous pour examen, modification et amélioration."
+    },
+    {
+      "term": "Apple Developer Program",
+      "explanation": "Système d'adhésion officiel d'Apple qui offre aux développeurs la possibilité de publier leurs applications sur le store et d'accéder à des outils exclusifs."
+    }
+  ]
+}
