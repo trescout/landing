@@ -2,16 +2,16 @@
 
 GoogleChrome/modern-web-guidance-src est un dépôt de ressources contenant le code et la documentation nécessaires à la création, à l'étalonnage et à l'évaluation de guides de développement web moderne. Développé en TypeScript, ce projet permet de gérer le contenu des guides orientés vers les standards du web.
 
-- ★ 10 973
+- ★ 11 996
 - TypeScript
 - GitHub Trending · 2026-11-11
 
 ## Mises à jour
 
+- **30 novembre 2026:** Étoiles 10,973 → 11,996.
 - **25 novembre 2026:** Étoiles 9,848 → 10,973.
 - **21 novembre 2026:** Étoiles 8,795 → 9,848.
 - **18 novembre 2026:** Étoiles 7,416 → 8,795.
-- **16 novembre 2026:** Étoiles 6,243 → 7,416.
 
 ## Ce que ça vous apporte
 

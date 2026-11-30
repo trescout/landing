@@ -2,12 +2,13 @@
 
 Google tarafından geliştirilen TensorFlow, makine öğrenimi (machine learning) modelleri oluşturmak ve eğitmek için kullanılan açık kaynaklı bir kütüphane. Geliştiricilerin karmaşık sinir ağlarını (neural networks) tasarlamasına ve bu modelleri ölçeklenebilir şekilde dağıtmasına olanak tanıyor.
 
-- ★ 200.552
+- ★ 201.879
 - C++
 - GitHub Trending · 2026-09-27
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 200.552 → 201.879, son sürüm v2.22.0 (30 Kasım 2026).
 - **27 Eylül 2026:** Yıldız 200.528 → 200.552, son sürüm v2.21.0 (6 Mart 2026).
 
 ## Ne kazandırır?

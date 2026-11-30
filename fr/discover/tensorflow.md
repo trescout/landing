@@ -2,12 +2,13 @@
 
 Développée par Google, TensorFlow est une bibliothèque open source utilisée pour créer et entraîner des modèles d'apprentissage automatique. Il permet aux développeurs de concevoir des réseaux neuronaux complexes et de déployer ces modèles de manière évolutive.
 
-- ★ 200 552
+- ★ 201 879
 - C++
 - GitHub Trending · 2026-09-27
 
 ## Mises à jour
 
+- **30 novembre 2026:** Étoiles 200,552 → 201,879, dernière version v2.22.0 (30 novembre 2026).
 - **27 septembre 2026:** Étoiles 200,528 → 200,552, dernière version v2.21.0 (6 mars 2026).
 
 ## Ce que ça vous apporte

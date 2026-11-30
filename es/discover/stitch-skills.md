@@ -2,16 +2,16 @@
 
 Desarrollada por Google Labs, Stitch Skills es una biblioteca de habilidades de agente diseñada para funcionar con el servidor Stitch MCP. Siguiendo estándares abiertos, esta biblioteca tiene como objetivo estandarizar los flujos de trabajo para agentes de codificación como Gemini CLI y Cursor.
 
-- ★ 13.478
+- ★ 14.802
 - TypeScript
 - GitHub Trending · 2026-07-11
 
 ## Actualizaciones
 
+- **30 de noviembre de 2026:** Estrellas 13,478 → 14,802, última versión v1.0 (18 de mayo de 2026).
 - **27 de noviembre de 2026:** Estrellas 12,424 → 13,478, última versión v1.0 (18 de mayo de 2026).
 - **24 de noviembre de 2026:** Estrellas 11,369 → 12,424, última versión v1.0 (18 de mayo de 2026).
 - **21 de noviembre de 2026:** Estrellas 10,369 → 11,369, última versión v1.0 (18 de mayo de 2026).
-- **18 de noviembre de 2026:** Estrellas 8,968 → 10,369, última versión v1.0 (18 de mayo de 2026).
 
 ## Qué aporta
 

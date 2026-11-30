@@ -2,16 +2,16 @@
 
 Caveman ist ein für Claude Code entwickeltes Funktionspaket, das den Token-Verbrauch um 65 Prozent reduziert, indem es die Sprachverwendung des Modells der künstlichen Intelligenz vereinfacht. Ziel dieses Tools ist es, die Verarbeitungskosten zu senken, indem komplexe Befehle auf eine primitive Sprachstruktur reduziert werden.
 
-- ★ 123.632
+- ★ 123.947
 - JavaScript
 - GitHub Trending · 2026-07-03
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 123,632 → 123,947, neueste Version v5.1.0 (30. November 2026).
 - **29. November 2026:** Sterne 122,047 → 123,632, neueste Version v5.0.0 (29. November 2026).
 - **22. November 2026:** Sterne 118,195 → 122,047, neueste Version v4.2.0 (22. November 2026).
 - **8. November 2026:** Sterne 117,026 → 118,195, neueste Version v4.1.0 (8. November 2026).
-- **3. November 2026:** Sterne 111,432 → 117,026, neueste Version v4.0.1 (13. Oktober 2026).
 
 ## Was es bringt
 
@@ -57,7 +57,6 @@ Sag mir, was ich am Ende jedes Schrittes auf dem Bildschirm sehen sollte. Wenn e
 
 ## Verwandte Begriffe aus dem Glossar
 
-- [v4.0](https://trescout.com/de/dictionary/v4-0/)
 - [Token](https://trescout.com/de/dictionary/token/)
 - [Artificial Intelligence](https://trescout.com/de/dictionary/artificial-intelligence/)
 

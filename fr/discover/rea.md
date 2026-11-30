@@ -2,16 +2,16 @@
 
 Rea est un outil de rétro-ingénierie basé sur des agents d'intelligence artificielle qui analyse tout, des comportements des applications aux binaires natifs. Développé en TypeScript, ce logiciel vise à décoder la logique de fonctionnement de systèmes complexes grâce à des processus automatisés.
 
-- ★ 470 329
+- ★ 484 640
 - TypeScript
 - GitHub Trending · 2026-10-06
 
 ## Mises à jour
 
+- **30 novembre 2026:** Étoiles 470,329 → 484,640, dernière version rea-agents-7.0.0 (30 novembre 2026).
 - **20 novembre 2026:** Étoiles 455,777 → 470,329, dernière version rea-agents-6.10.1 (20 novembre 2026).
 - **13 novembre 2026:** Étoiles 453,309 → 455,777, dernière version rea-agents-6.9.0 (12 novembre 2026).
 - **12 novembre 2026:** Étoiles 431,681 → 453,309, dernière version rea-agents-6.8.0 (25 octobre 2026).
-- **5 novembre 2026:** Étoiles 408,719 → 431,681, dernière version rea-agents-6.8.0 (25 octobre 2026).
 
 ## Ce que ça vous apporte
 

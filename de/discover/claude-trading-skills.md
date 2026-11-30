@@ -2,12 +2,13 @@
 
 tradermonty/claude-trading-skills bietet Claude Code-Fähigkeiten (Skills), die Prozesse wie Marktanalyse, technische Charts und Strategieentwicklung für Aktieninvestoren und Trader automatisieren. Dieses in Python entwickelte Projekt zielt darauf ab, Finanzdatenverarbeitungsprozesse mit Wirtschafts- und Browser-Tools zu unterstützen.
 
-- ★ 8.150
+- ★ 9.211
 - Python
 - GitHub Trending · 2026-11-14
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 8,150 → 9,211.
 - **24. November 2026:** Sterne 7,058 → 8,150.
 - **18. November 2026:** Sterne 5,762 → 7,058.
 - **16. November 2026:** Sterne 4,266 → 5,762.

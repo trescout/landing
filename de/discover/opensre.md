@@ -2,16 +2,16 @@
 
 Tracer-Cloud/opensre ist ein Open-Source-KI-Agent, der für CI/CD-Prozesse entwickelt wurde, um Software-Updates automatisch zu testen und bereitzustellen. Dieses Tool, das bei der Installation keine Administratorrechte erfordert, zielt darauf ab, die Systemzuverlässigkeit zu erhöhen.
 
-- ★ 16.573
+- ★ 16.976
 - Python
 - GitHub Trending · 2026-11-20
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 16,573 → 16,976, neueste Version v0.1.2026.11.30 (30. November 2026).
 - **29. November 2026:** Sterne 16,274 → 16,573, neueste Version v0.1.2026.11.29 (29. November 2026).
 - **28. November 2026:** Sterne 16,011 → 16,274, neueste Version v0.1.2026.11.28 (28. November 2026).
 - **27. November 2026:** Sterne 15,696 → 16,011, neueste Version v0.1.2026.11.27 (27. November 2026).
-- **26. November 2026:** Sterne 15,402 → 15,696, neueste Version v0.1.2026.11.26 (26. November 2026).
 
 ## Was es bringt
 

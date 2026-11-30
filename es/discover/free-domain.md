@@ -2,7 +2,7 @@
 
 FreeDomain ofrece servicio gratuito de nombres de dominio para que cualquiera pueda tener una identidad digital. Puedes registrar una dirección única y administrarla con el proveedor de DNS de tu elección, como Cloudflare. Reduzca el coste de su presencia web a cero.
 
-- ★ 199.617
+- ★ 209.688
 - HTML
 - AGPL-3.0
 - GitHub Trending · 26 May 2026
@@ -11,6 +11,7 @@ FreeDomain ofrece servicio gratuito de nombres de dominio para que cualquiera pu
 
 ## Actualizaciones
 
+- **30 de noviembre de 2026:** Estrellas 199,617 → 209,688.
 - **16 de septiembre de 2026:** Estrellas 190,061 → 199,617.
 - **2 de agosto de 2026:** Estrellas 166,947 → 190,061.
 

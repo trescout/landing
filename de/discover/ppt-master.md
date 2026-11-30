@@ -2,16 +2,16 @@
 
 PPT-Master ist ein KI-gestütztes Tool, das Dokumente direkt in bearbeitbare Präsentationsdateien (PPTX) umwandelt. Das System übersetzt Texte in anpassbare Präsentationen mit nativen Figuren, Animationen und Audionotizen des Sprechers.
 
-- ★ 78.387
+- ★ 81.441
 - Python
 - GitHub Trending · 2026-06-28
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 78,387 → 81,441, neueste Version v6.10.1 (30. November 2026).
 - **19. November 2026:** Sterne 74,991 → 78,387, neueste Version v6.10.0 (19. November 2026).
 - **9. November 2026:** Sterne 74,661 → 74,991, neueste Version v6.9.0 (8. November 2026).
 - **8. November 2026:** Sterne 71,069 → 74,661, neueste Version v6.8.0 (30. Oktober 2026).
-- **30. Oktober 2026:** Sterne 69,230 → 71,069, neueste Version v6.8.0 (30. Oktober 2026).
 
 ## Was es bringt
 

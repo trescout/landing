@@ -2,16 +2,16 @@
 
 Strix, uygulamalardaki güvenlik açıklarını tespit etmek ve gidermek için tasarlanmış açık kaynaklı bir yapay zekâ tabanlı güvenlik aracıdır (AI security tool). Python diliyle geliştirilen bu sistem, yazılım geliştirme süreçlerinde zafiyet tarama ve düzeltme işlemlerini otomatize eder.
 
-- ★ 74.913
+- ★ 78.412
 - Python
 - GitHub Trending · 2026-06-29
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 74.913 → 78.412, son sürüm v1.8.0 (30 Kasım 2026).
 - **11 Kasım 2026:** Yıldız 73.810 → 74.913, son sürüm v1.7.1 (10 Kasım 2026).
 - **5 Kasım 2026:** Yıldız 70.225 → 73.810, son sürüm v1.7.0 (5 Ekim 2026).
 - **20 Ekim 2026:** Yıldız 66.569 → 70.225, son sürüm v1.7.0 (5 Ekim 2026).
-- **5 Ekim 2026:** Yıldız 65.046 → 66.569, son sürüm v1.7.0 (5 Ekim 2026).
 
 ## Ne kazandırır?
 

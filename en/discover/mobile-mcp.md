@@ -2,16 +2,16 @@
 
 Mobile-mcp is a Model Context Protocol server that performs automation and web scraping operations on mobile devices and simulators. This tool enables artificial intelligence models to interact directly with iOS and Android platforms to execute tasks.
 
-- ★ 10,847
+- ★ 11,008
 - TypeScript
 - GitHub Trending · 2026-09-27
 
 ## Updates
 
+- **November 30, 2026:** Stars 10,847 → 11,008, latest release 1.0.21 (November 30, 2026).
 - **November 24, 2026:** Stars 10,826 → 10,847, latest release 1.0.20 (November 24, 2026).
 - **November 23, 2026:** Stars 10,688 → 10,826, latest release 1.0.19 (November 22, 2026).
 - **November 18, 2026:** Stars 10,521 → 10,688, latest release 1.0.18 (November 18, 2026).
-- **November 12, 2026:** Stars 10,236 → 10,521, latest release 1.0.17 (November 11, 2026).
 
 ## What you get
 

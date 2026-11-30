@@ -2,15 +2,15 @@
 
 Mobile Verification Toolkit is a forensic tool used to detect security breaches on mobile devices. Developed in Python, this software analyzes device data to uncover potential traces of cyber attacks.
 
-- ★ 16,173
+- ★ 16,255
 - GitHub Trending · 2026-09-22
 
 ## Updates
 
+- **November 30, 2026:** Stars 16,173 → 16,255, latest release v2026.11.30 (November 30, 2026).
 - **November 23, 2026:** Stars 15,703 → 16,173, latest release v2026.11.23 (November 23, 2026).
 - **November 3, 2026:** Stars 15,558 → 15,703, latest release v2026.11.2 (November 2, 2026).
 - **October 27, 2026:** Stars 15,319 → 15,558, latest release v2026.10.26 (October 26, 2026).
-- **October 12, 2026:** Stars 15,221 → 15,319, latest release v2026.10.12 (October 12, 2026).
 
 ## What you get
 

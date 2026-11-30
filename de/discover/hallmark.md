@@ -2,16 +2,16 @@
 
 Hallmark ist eine Stildatei, die entwickelt wurde, um den Einfluss von Standardinhalten, die durch künstliche Intelligenz (KI-Slop) erzeugt werden, auf das Design zu reduzieren. Claude Code sorgt dafür, dass die in Tools wie Cursor und Codex verwendeten Schnittstellen eine einzigartige und menschliche Ästhetik erhalten.
 
-- ★ 60.419
+- ★ 63.538
 - CSS
 - GitHub Trending · 2026-07-13
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 60,419 → 63,538.
 - **24. November 2026:** Sterne 57,474 → 60,419.
 - **18. November 2026:** Sterne 54,122 → 57,474.
 - **13. November 2026:** Sterne 51,123 → 54,122.
-- **9. November 2026:** Sterne 48,121 → 51,123.
 
 ## Was es bringt
 

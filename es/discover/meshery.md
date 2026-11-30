@@ -2,16 +2,16 @@
 
 Meshery es una plataforma de gestión de malla de servicios diseñada para la gestión de infraestructuras nativas de la nube. La plataforma permite realizar procesos de configuración, gestión del ciclo de vida y análisis de rendimiento en entornos de nube complejos desde un único centro.
 
-- ★ 12.368
+- ★ 12.383
 - TypeScript
 - GitHub Trending · 2026-06-15
 
 ## Actualizaciones
 
+- **30 de noviembre de 2026:** Estrellas 12,368 → 12,383, última versión v1.0.85 (29 de noviembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 12,288 → 12,368, última versión v1.0.84 (28 de noviembre de 2026).
 - **22 de noviembre de 2026:** Estrellas 12,244 → 12,288, última versión v1.0.83 (21 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 12,222 → 12,244, última versión v1.0.82 (18 de noviembre de 2026).
-- **17 de noviembre de 2026:** Estrellas 12,180 → 12,222, última versión v1.0.80 (16 de noviembre de 2026).
 
 ## Qué aporta
 

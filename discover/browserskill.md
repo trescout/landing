@@ -2,16 +2,16 @@
 
 Tencent tarafından geliştirilen BrowserSkill, yapay zekâ ajanlarının aktif tarayıcı oturumlarını kullanıcının çalışmasını bölmeden yönetmesini sağlayan bir tarayıcı otomasyon aracıdır. Komut satırı arayüzü ve tarayıcı eklentisi aracılığıyla, herhangi bir yapay zekâ ajanının mevcut oturum açılmış tarayıcı verilerine erişmesine olanak tanır.
 
-- ★ 10.358
+- ★ 10.821
 - TypeScript
 - GitHub Trending · 2026-09-18
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 10.358 → 10.821, son sürüm cli-v0.6.0 (30 Kasım 2026).
 - **13 Kasım 2026:** Yıldız 10.084 → 10.358, son sürüm cli-v0.5.0 (12 Kasım 2026).
 - **6 Kasım 2026:** Yıldız 9.913 → 10.084, son sürüm cli-v0.4.2 (5 Kasım 2026).
 - **2 Kasım 2026:** Yıldız 9.791 → 9.913, son sürüm cli-v0.4.1 (1 Kasım 2026).
-- **30 Ekim 2026:** Yıldız 8.935 → 9.791, son sürüm cli-v0.4.0 (29 Ekim 2026).
 
 ## Ne kazandırır?
 

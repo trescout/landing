@@ -2,16 +2,16 @@
 
 Text-zu-CAD-Tools sind eine Sammlung von Agentenfähigkeiten, die zur Automatisierung von Robotik- und Hardware-Designprozessen entwickelt wurden. Diese JavaScript-basierte Bibliothek ermöglicht die Erstellung komplexer technischer Modelle mit Befehlen in natürlicher Sprache.
 
-- ★ 27.752
+- ★ 27.872
 - JavaScript
 - GitHub Trending · 2026-07-22
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 27,752 → 27,872, neueste Version v0.11.21 (29. November 2026).
 - **29. November 2026:** Sterne 27,666 → 27,752, neueste Version v0.11.20 (28. November 2026).
 - **28. November 2026:** Sterne 27,595 → 27,666, neueste Version v0.11.19 (28. November 2026).
 - **27. November 2026:** Sterne 27,221 → 27,595, neueste Version v0.11.18 (26. November 2026).
-- **23. November 2026:** Sterne 27,062 → 27,221, neueste Version v0.11.17 (23. November 2026).
 
 ## Was es bringt
 

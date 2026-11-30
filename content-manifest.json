@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-11-29T16:35:40.944164+00:00",
-  "source_git_commit": "d0c037b9d1efb328cefffe07dc640123fd445c64",
-  "content_version": "2026-11-29",
+  "generated_at": "2026-11-30T21:03:34.274667+00:00",
+  "source_git_commit": "bf1221ccc745f3997e853191511b3354d3b4d104",
+  "content_version": "2026-11-30",
   "locales": [
     "tr",
     "en",
@@ -13,58 +13,58 @@
   ],
   "summary": {
     "discover_tools_count": 713,
-    "dictionary_terms_count": 850,
-    "reports_count": 2089,
-    "fresh_report_pages_count": 165,
-    "reports_pdf_count": 1801,
-    "total_html_pages": 11516,
-    "locale_page_instances": 11516
+    "dictionary_terms_count": 851,
+    "reports_count": 2101,
+    "fresh_report_pages_count": 166,
+    "reports_pdf_count": 1813,
+    "total_html_pages": 11534,
+    "locale_page_instances": 11534
   },
   "locale_breakdown": {
     "tr": {
-      "dictionary_html": 851,
+      "dictionary_html": 852,
+      "discover_html": 714,
+      "reports_html": 354,
+      "total_html": 1925
+    },
+    "en": {
+      "dictionary_html": 852,
       "discover_html": 714,
       "reports_html": 352,
       "total_html": 1922
     },
-    "en": {
-      "dictionary_html": 851,
-      "discover_html": 714,
-      "reports_html": 350,
-      "total_html": 1919
-    },
     "fr": {
-      "dictionary_html": 851,
+      "dictionary_html": 852,
       "discover_html": 714,
-      "reports_html": 350,
-      "total_html": 1919
+      "reports_html": 352,
+      "total_html": 1922
     },
     "pt": {
-      "dictionary_html": 851,
+      "dictionary_html": 852,
       "discover_html": 714,
-      "reports_html": 350,
-      "total_html": 1919
+      "reports_html": 352,
+      "total_html": 1922
     },
     "es": {
-      "dictionary_html": 851,
+      "dictionary_html": 852,
       "discover_html": 714,
-      "reports_html": 350,
-      "total_html": 1919
+      "reports_html": 352,
+      "total_html": 1922
     },
     "de": {
-      "dictionary_html": 851,
+      "dictionary_html": 852,
       "discover_html": 714,
-      "reports_html": 349,
-      "total_html": 1918
+      "reports_html": 351,
+      "total_html": 1921
     }
   },
   "integrity_checksums": {
-    "assets/discover/catalog.json": "2750d8629b7b9dc2fd0d3d67c79bcbe97435b9571723abaa26aec47f34af506d",
-    "assets/dictionary/dictionary.json": "14107eae4cde99f29eee54e0219b45060d302a57d2d3f860f567c2936780992a",
-    "sitemap.xml": "a17b591c21a3f1cc831d3a52de7bdcd285ea42c9c547ca1339fd3318dd7b8626",
-    "llms.txt": "b1c60dee0975b20af8e8ab38218250b4dc3646083ec1e8a1460dd6037c849239",
-    "llms-full.txt": "57a003738e5e27609425afd81f3258627d47eef19a0bc69cf70726ceb21d6ecc",
-    "llms-en.txt": "987aaa7fecbb3b04213cd6939e585782533deb4e69d27f090e3f88b75a9df8f1",
+    "assets/discover/catalog.json": "e8c783fefd90d80d89e1e68d00a32084cb8fa7e9edcc86af1b0f852fa4c84594",
+    "assets/dictionary/dictionary.json": "a57a2f5b4e604b216fc7d7b8012f53be9797443ddc9b19b4c1eb74743b7f3a18",
+    "sitemap.xml": "775a46a17e08dad4f931f7ff36cb8bfc60168b2176c9fac0ce36320f7c54f29b",
+    "llms.txt": "5d4519df5556643b7794aa5256cbefc674c79e2715866d6767b71936291097e4",
+    "llms-full.txt": "6dc5fe15fb56d0ca4a8ea6449f411cbf248ba67c280fb26a18beffb200ab2ef8",
+    "llms-en.txt": "be0887b2666668b55b3e310abc8c4c4cb9fd679b63c5ebc2eebb637dd9b3a990",
     "vercel.json": "2e428a5fc9f9c63f6757a18902c0d67fc549f568d507e3ae682972e245e9b532"
   }
 }

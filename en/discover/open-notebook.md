@@ -2,16 +2,16 @@
 
 Open-notebook offers an open-source alternative to Google NotebookLM, allowing users to perform customizable AI-powered note analysis on their own data. Developed with TypeScript, this project provides greater flexibility and expanded feature set compared to the original platform.
 
-- ★ 41,600
+- ★ 42,356
 - TypeScript
 - GitHub Trending · 2026-06-05
 
 ## Updates
 
+- **November 30, 2026:** Stars 41,600 → 42,356, latest release v1.16.0 (November 29, 2026).
 - **November 5, 2026:** Stars 39,813 → 41,600, latest release v1.15.1 (November 4, 2026).
 - **October 5, 2026:** Stars 38,082 → 39,813, latest release v1.15.0 (October 4, 2026).
 - **September 2, 2026:** Stars 36,268 → 38,082, latest release v1.14.0 (July 21, 2026).
-- **August 2, 2026:** Stars 25,373 → 36,268, latest release v1.14.0 (July 21, 2026).
 
 ## What you get
 

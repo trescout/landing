@@ -2,16 +2,16 @@
 
 Prefect, Python tabanlı veri hatları oluşturmak için kullanılan bir iş akışı düzenleme çerçevesidir (workflow orchestration framework). Dayanıklı veri süreçleri geliştirmek amacıyla tasarlanan bu araç, karmaşık veri iş akışlarının yönetilmesini ve izlenmesini sağlar.
 
-- ★ 24.241
+- ★ 24.261
 - Python
 - GitHub Trending · 2026-07-13
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 24.241 → 24.261, son sürüm 3.9.6 (30 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 24.190 → 24.241, son sürüm 3.9.5 (24 Kasım 2026).
 - **20 Kasım 2026:** Yıldız 24.156 → 24.190, son sürüm 3.9.4 (19 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 24.127 → 24.156, son sürüm 3.9.3 (13 Kasım 2026).
-- **7 Kasım 2026:** Yıldız 24.102 → 24.127, son sürüm 3.9.2 (6 Kasım 2026).
 
 ## Ne kazandırır?
 

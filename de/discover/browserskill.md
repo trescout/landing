@@ -2,16 +2,16 @@
 
 BrowserSkill, entwickelt von Tencent, ist ein Browser-Automatisierungstool, das es KI-Agenten ermöglicht, aktive Browsersitzungen zu verwalten, ohne die Arbeit des Benutzers zu unterbrechen. Über eine Befehlszeilenschnittstelle und eine Browser-Erweiterung ermöglicht es jedem KI-Agenten den Zugriff auf die Daten bereits angemeldeter Browsersitzungen.
 
-- ★ 10.358
+- ★ 10.821
 - TypeScript
 - GitHub Trending · 2026-09-18
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 10,358 → 10,821, neueste Version cli-v0.6.0 (30. November 2026).
 - **13. November 2026:** Sterne 10,084 → 10,358, neueste Version cli-v0.5.0 (12. November 2026).
 - **6. November 2026:** Sterne 9,913 → 10,084, neueste Version cli-v0.4.2 (5. November 2026).
 - **2. November 2026:** Sterne 9,791 → 9,913, neueste Version cli-v0.4.1 (1. November 2026).
-- **30. Oktober 2026:** Sterne 8,935 → 9,791, neueste Version cli-v0.4.0 (29. Oktober 2026).
 
 ## Was es bringt
 

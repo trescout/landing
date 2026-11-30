@@ -2,16 +2,16 @@
 
 O Stremio é um aplicativo de media player que reúne diferentes provedores de conteúdo em uma única interface. Esta versão baseada na web permite que os usuários assistam a séries e filmes pelo navegador sem a necessidade de qualquer instalação.
 
-- ★ 15.193
+- ★ 15.680
 - JavaScript
 - GitHub Trending · 2026-09-07
 
 ## Atualizações
 
+- **30 de novembro de 2026:** Estrelas 15,193 → 15,680, versão mais recente v6.1.3 (30 de novembro de 2026).
 - **20 de novembro de 2026:** Estrelas 15,066 → 15,193, versão mais recente v5.2.0 (19 de novembro de 2026).
 - **13 de novembro de 2026:** Estrelas 14,721 → 15,066, versão mais recente v5.1.0 (12 de novembro de 2026).
 - **21 de outubro de 2026:** Estrelas 14,524 → 14,721, versão mais recente v5.0.0-beta.43 (20 de outubro de 2026).
-- **12 de outubro de 2026:** Estrelas 14,129 → 14,524, versão mais recente v5.0.0-beta.42 (12 de outubro de 2026).
 
 ## O que você ganha
 

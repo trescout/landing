@@ -2,16 +2,16 @@
 
 C# diliyle geliştirilen optimizerDuck, Windows işletim sistemlerinde performans artışı ve gizlilik odaklı yapılandırmalar sunan açık kaynaklı bir araçtır. Kullanıcıların sistem ayarlarını basitleştirmesini sağlayan bu yazılım, Windows optimizasyon süreçlerini tek bir arayüzde toplar.
 
-- ★ 12.650
+- ★ 13.666
 - C#
 - GitHub Trending · 2026-06-16
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 12.650 → 13.666, son sürüm v2.29.0 (7 Ekim 2026).
 - **18 Kasım 2026:** Yıldız 11.428 → 12.650, son sürüm v2.29.0 (7 Ekim 2026).
 - **10 Kasım 2026:** Yıldız 10.279 → 11.428, son sürüm v2.29.0 (7 Ekim 2026).
 - **7 Ekim 2026:** Yıldız 10.063 → 10.279, son sürüm v2.29.0 (7 Ekim 2026).
-- **5 Ekim 2026:** Yıldız 9.701 → 10.063, son sürüm v2.28.1 (4 Ekim 2026).
 
 ## Ne kazandırır?
 

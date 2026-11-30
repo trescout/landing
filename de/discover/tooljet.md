@@ -2,16 +2,16 @@
 
 ToolJet ist eine Open-Source-Plattform zur Anwendungserstellung für die Entwicklung interner Tools, Dashboards und Agenten für künstliche Intelligenz. Diese JavaScript-basierte Infrastruktur ermöglicht es Unternehmen, komplexe Arbeitsabläufe zu digitalisieren, indem sie die Notwendigkeit reduziert, Code zu schreiben.
 
-- ★ 41.302
+- ★ 41.333
 - JavaScript
 - GitHub Trending · 2026-08-15
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 41,302 → 41,333, neueste Version v4.0.6-lts (30. November 2026).
 - **25. November 2026:** Sterne 41,289 → 41,302, neueste Version v3.21.99-lts (25. November 2026).
 - **23. November 2026:** Sterne 41,231 → 41,289, neueste Version v3.21.98-lts (23. November 2026).
 - **14. November 2026:** Sterne 41,227 → 41,231, neueste Version v3.20.257-lts (12. November 2026).
-- **13. November 2026:** Sterne 41,223 → 41,227, neueste Version v3.21.96-lts (13. November 2026).
 
 ## Was es bringt
 
@@ -49,6 +49,7 @@ Sag mir, was ich am Ende jedes Schrittes auf dem Bildschirm sehen sollte. Wenn e
 
 ## Verwandte Begriffe aus dem Glossar
 
+- [v4.0](https://trescout.com/de/dictionary/v4-0/)
 - [API](https://trescout.com/de/dictionary/api/)
 - [Artificial Intelligence](https://trescout.com/de/dictionary/artificial-intelligence/)
 

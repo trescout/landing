@@ -2,16 +2,16 @@
 
 Les outils Text-to-CAD sont un ensemble de compétences d'agent développées pour automatiser les processus de conception robotique et matérielle. Cette bibliothèque basée sur JavaScript permet de créer des modèles d'ingénierie complexes avec des commandes en langage naturel.
 
-- ★ 27 752
+- ★ 27 872
 - JavaScript
 - GitHub Trending · 2026-07-22
 
 ## Mises à jour
 
+- **30 novembre 2026:** Étoiles 27,752 → 27,872, dernière version v0.11.21 (29 novembre 2026).
 - **29 novembre 2026:** Étoiles 27,666 → 27,752, dernière version v0.11.20 (28 novembre 2026).
 - **28 novembre 2026:** Étoiles 27,595 → 27,666, dernière version v0.11.19 (28 novembre 2026).
 - **27 novembre 2026:** Étoiles 27,221 → 27,595, dernière version v0.11.18 (26 novembre 2026).
-- **23 novembre 2026:** Étoiles 27,062 → 27,221, dernière version v0.11.17 (23 novembre 2026).
 
 ## Ce que ça vous apporte
 

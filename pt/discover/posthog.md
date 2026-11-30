@@ -2,16 +2,16 @@
 
 PostHog é uma plataforma abrangente que reúne ferramentas como observabilidade de inteligência artificial, análise e repetição de sessão para processos de desenvolvimento de produtos. Ele permite que desenvolvedores de software criem produtos autônomos rastreando bugs, gerenciando experimentos e analisando dados do usuário.
 
-- ★ 41.215
+- ★ 41.259
 - Python
 - GitHub Trending · 2026-07-17
 
 ## Atualizações
 
+- **30 de novembro de 2026:** Estrelas 41,215 → 41,259, versão mais recente desktop-v0.61.1150 (30 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 41,196 → 41,215, versão mais recente desktop-v0.61.1144 (28 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 41,151 → 41,196, versão mais recente desktop-v0.61.1137 (27 de novembro de 2026).
 - **26 de novembro de 2026:** Estrelas 41,111 → 41,151, versão mais recente desktop-v0.61.1121 (26 de novembro de 2026).
-- **25 de novembro de 2026:** Estrelas 41,060 → 41,111, versão mais recente desktop-v0.61.1107 (25 de novembro de 2026).
 
 ## O que você ganha
 

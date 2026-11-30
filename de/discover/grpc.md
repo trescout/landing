@@ -2,16 +2,16 @@
 
 gRPC ist ein Open-Source-Framework für Remote-Prozeduraufrufe, das eine leistungsstarke Kommunikation zwischen verschiedenen Programmiersprachen ermöglicht. Dank seiner C++-basierten Infrastruktur ermöglicht es die Entwicklung skalierbarer Netzwerkdienste für Sprachen wie Python, Ruby, C# und PHP.
 
-- ★ 45.456
+- ★ 45.473
 - C++
 - GitHub Trending · 2026-07-11
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 45,456 → 45,473, neueste Version v1.86.0 (30. November 2026).
 - **23. November 2026:** Sterne 45,459 → 45,456, neueste Version v1.85.4 (20. November 2026).
 - **21. November 2026:** Sterne 45,448 → 45,459, neueste Version v1.84.4 (20. November 2026).
 - **18. November 2026:** Sterne 45,442 → 45,448, neueste Version v1.85.3 (18. November 2026).
-- **12. November 2026:** Sterne 45,425 → 45,442, neueste Version v1.84.3 (12. November 2026).
 
 ## Was es bringt
 

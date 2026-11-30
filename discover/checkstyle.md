@@ -2,12 +2,13 @@
 
 Checkstyle, Java projelerinde Google Java Style ve Sun kod kurallarına uyumu otomatik denetleyen, CI/CD boru hatlarına entegre edilebilen öncü bir statik analiz aracıdır.
 
-- ★ 9.627
+- ★ 9.676
 - Java
 - GitHub Trending · 2026-08-31
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 9.627 → 9.676, son sürüm checkstyle-14.5.0 (29 Kasım 2026).
 - **1 Kasım 2026:** Yıldız 9.577 → 9.627, son sürüm checkstyle-14.4.0 (31 Ekim 2026).
 - **28 Eylül 2026:** Yıldız 9.575 → 9.577, son sürüm checkstyle-14.3.0 (27 Eylül 2026).
 - **27 Eylül 2026:** Yıldız 9.288 → 9.575, son sürüm checkstyle-14.1.0 (30 Ağustos 2026).

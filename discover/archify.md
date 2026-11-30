@@ -2,15 +2,15 @@
 
 Archify, mimari, veri akışı ve iş akışı şemalarını doğrulanabilir ve hareketli HTML dosyaları olarak oluşturan bir yapay zekâ yeteneğidir (agent skill). Karmaşık sistem tasarımlarını görselleştirmek için kullanılan bu araç, diyagramların yüksek çözünürlüklü dışa aktarımını destekler.
 
-- ★ 99.851
+- ★ 101.753
 - GitHub Trending · 2026-08-26
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 99.851 → 101.753, son sürüm v3.3.3 (30 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 99.428 → 99.851, son sürüm v3.3.2 (25 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 99.065 → 99.428, son sürüm v3.3.1 (24 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 94.555 → 99.065, son sürüm v3.3.0 (22 Kasım 2026).
-- **8 Kasım 2026:** Yıldız 90.051 → 94.555, son sürüm v3.2.0 (19 Ekim 2026).
 
 ## Ne kazandırır?
 

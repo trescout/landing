@@ -2,16 +2,16 @@
 
 ToolJet, kurum içi araçlar, gösterge panelleri ve yapay zekâ ajanları geliştirmeye yarayan açık kaynaklı bir uygulama oluşturma platformu. JavaScript tabanlı bu altyapı, işletmelerin karmaşık iş akışlarını kod yazma ihtiyacını azaltarak dijitalleştirmesini sağlıyor.
 
-- ★ 41.302
+- ★ 41.333
 - JavaScript
 - GitHub Trending · 2026-08-15
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 41.302 → 41.333, son sürüm v4.0.6-lts (30 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 41.289 → 41.302, son sürüm v3.21.99-lts (25 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 41.231 → 41.289, son sürüm v3.21.98-lts (23 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 41.227 → 41.231, son sürüm v3.20.257-lts (12 Kasım 2026).
-- **13 Kasım 2026:** Yıldız 41.223 → 41.227, son sürüm v3.21.96-lts (13 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -58,6 +58,7 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ## İlgili sözlük terimleri
 
+- [v4.0](https://trescout.com/dictionary/v4-0/)
 - [API](https://trescout.com/dictionary/api/)
 - [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
 

@@ -2,7 +2,7 @@
 
 Habilidades Antrópicas; Es el repositorio oficial de paquetes de habilidades que Claude carga dinámicamente para desempeñarse mejor en misiones específicas. Estas carpetas de instrucciones, guiones y recursos le enseñan a Claude cómo realizar determinadas tareas.
 
-- ★ 192.692
+- ★ 202.743
 - Python
 - Lisans: kontrol et
 - GitHub Trending · 29 May 2026
@@ -11,10 +11,10 @@ Habilidades Antrópicas; Es el repositorio oficial de paquetes de habilidades qu
 
 ## Actualizaciones
 
+- **30 de noviembre de 2026:** Estrellas 192,692 → 202,743.
 - **11 de noviembre de 2026:** Estrellas 183,154 → 192,692.
 - **23 de octubre de 2026:** Estrellas 174,279 → 183,154.
 - **5 de septiembre de 2026:** Estrellas 165,785 → 174,279.
-- **2 de agosto de 2026:** Estrellas 143,307 → 165,785.
 
 ## Qué aporta
 

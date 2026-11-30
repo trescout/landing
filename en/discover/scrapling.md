@@ -2,17 +2,17 @@
 
 Scrapling is an adaptable web scraping framework that can handle scale from a single request to large-scale crawling jobs. It aims to ensure high adaptability even if the page structure changes. It is Python based.
 
-- ★ 106,980
+- ★ 107,259
 - Python
 - BSD-3-Clause
 - GitHub Trending · 1 Haziran 2026
 
 ## Updates
 
+- **November 30, 2026:** Stars 106,980 → 107,259, latest release v0.5.2 (November 29, 2026).
 - **November 29, 2026:** Stars 101,762 → 106,980, latest release v0.5.1 (November 4, 2026).
 - **November 12, 2026:** Stars 96,882 → 101,762, latest release v0.5.1 (November 4, 2026).
 - **November 5, 2026:** Stars 93,246 → 96,882, latest release v0.5.1 (November 4, 2026).
-- **November 3, 2026:** Stars 88,365 → 93,246, latest release v0.5 (October 17, 2026).
 
 ## What you get
 

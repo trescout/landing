@@ -11048,5 +11048,18 @@
     "kisa_es": "Es un software que permite transmitir y reproducir contenidos digitales directamente a través de servidores en la nube sin descargarlos en el dispositivo.",
     "kisa_pt": "É um software que permite a transmissão de conteúdos digitais por streaming diretamente a partir de servidores em nuvem, sem baixá-los para o dispositivo.",
     "kisa_de": "Software, die das Streamen von digitalen Inhalten direkt über Cloud-Server ermöglicht, ohne dass diese auf das Gerät heruntergeladen werden."
+  },
+  {
+    "slug": "apple-developer-program",
+    "en": "Apple Developer Program",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Apple cihazları için yazılım geliştirmek ve uygulamaları resmi mağazada yayınlamak amacıyla gereken resmi üyelik sistemidir.",
+    "date": "2026-11-30",
+    "kisa_en": "It is the official membership system required to develop software for Apple devices and publish applications in the official store.",
+    "kisa_fr": "Il s'agit du système d'adhésion officiel requis pour développer des logiciels pour les appareils Apple et publier des applications sur la boutique officielle.",
+    "kisa_es": "Es el sistema de membresía oficial necesario para desarrollar software para dispositivos Apple y publicar aplicaciones en la tienda oficial.",
+    "kisa_pt": "É o sistema de associação oficial necessário para desenvolver software para dispositivos Apple e publicar aplicativos na loja oficial.",
+    "kisa_de": "Dies ist das offizielle Mitgliedschaftssystem, das erforderlich ist, um Software für Apple-Geräte zu entwickeln und Apps im offiziellen Store zu veröffentlichen."
   }
 ]

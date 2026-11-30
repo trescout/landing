@@ -2,16 +2,16 @@
 
 Développé avec TypeScript, iloader est un sideloader convivial qui facilite le processus d'installation d'applications sur les appareils iOS. Il simplifie l'installation d'applications en dehors de la boutique officielle d'Apple, améliorant ainsi l'expérience des développeurs et des utilisateurs.
 
-- ★ 5 139
+- ★ 5 504
 - TypeScript
 - GitHub Trending · 2026-09-12
 
 ## Mises à jour
 
+- **30 novembre 2026:** Étoiles 5,139 → 5,504, dernière version v2.4.3 (29 novembre 2026).
 - **20 novembre 2026:** Étoiles 4,382 → 5,139, dernière version v2.4.2 (20 novembre 2026).
 - **29 octobre 2026:** Étoiles 4,180 → 4,382, dernière version v2.4.1 (28 octobre 2026).
 - **22 octobre 2026:** Étoiles 4,075 → 4,180, dernière version v2.4.0 (22 octobre 2026).
-- **18 octobre 2026:** Étoiles 4,008 → 4,075, dernière version v2.3.10 (18 octobre 2026).
 
 ## Ce que ça vous apporte
 

@@ -2,17 +2,17 @@
 
 Hermes WebUI é uma interface que permite gerenciar agentes Hermes AI via navegador da web ou dispositivos móveis. Ele permite rastrear e controlar as interações dos agentes a partir de um único centro.
 
-- ★ 19.659
+- ★ 19.677
 - Python
 - MIT
 - GitHub Trending · 1 Haziran 2026
 
 ## Atualizações
 
+- **30 de novembro de 2026:** Estrelas 19,659 → 19,677, versão mais recente v0.52.753 (29 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 19,652 → 19,659, versão mais recente v0.52.741 (28 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 19,617 → 19,652, versão mais recente v0.52.735 (26 de novembro de 2026).
 - **23 de novembro de 2026:** Estrelas 19,603 → 19,617, versão mais recente v0.52.732 (23 de novembro de 2026).
-- **22 de novembro de 2026:** Estrelas 19,602 → 19,603, versão mais recente v0.52.727 (22 de novembro de 2026).
 
 ## O que você ganha
 

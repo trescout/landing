@@ -2,16 +2,16 @@
 
 Claude Code ve çeşitli kodlama ajanları için geliştirilen bu kütüphane, mühendislikten pazarlamaya kadar farklı alanlarda 330'dan fazla yetenek paketi (skills) ve 70'in üzerinde özel komut sunuyor. Python tabanlı bu araç seti, yapay zekâ tabanlı iş akışlarını standartlaştırmak ve üretkenliği artırmak amacıyla özelleştirilebilir betikler sağlıyor.
 
-- ★ 30.574
+- ★ 30.705
 - Python
 - GitHub Trending · 2026-07-05
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 30.574 → 30.705, son sürüm v2.14.19 (30 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 30.523 → 30.574, son sürüm v2.14.18 (27 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 30.348 → 30.523, son sürüm v2.14.17 (26 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 30.212 → 30.348, son sürüm v2.14.16 (23 Kasım 2026).
-- **21 Kasım 2026:** Yıldız 30.070 → 30.212, son sürüm v2.14.15 (21 Kasım 2026).
 
 ## Ne kazandırır?
 

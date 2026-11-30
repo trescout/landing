@@ -2,7 +2,7 @@
 
 **Anthropic Skills**; Claude'un özel görevlerde daha yüksek performans göstermek için **dinamik olarak yüklediği** beceri paketlerinin resmi deposudur. Talimatlar, scriptler ve kaynaklardan oluşan bu klasörler, Claude'a belirli işleri nasıl yapacağını öğretir.
 
-- ★ 192.692
+- ★ 202.743
 - Python
 - Lisans: kontrol et
 - GitHub Trending · 29 May 2026
@@ -11,10 +11,10 @@
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 192.692 → 202.743.
 - **11 Kasım 2026:** Yıldız 183.154 → 192.692.
 - **23 Ekim 2026:** Yıldız 174.279 → 183.154.
 - **5 Eylül 2026:** Yıldız 165.785 → 174.279.
-- **2 Ağustos 2026:** Yıldız 143.307 → 165.785.
 
 - **Kimin için:** Claude / AI skill kullananlar
 - **Zorluk:** Orta · Claude'a skill olarak eklenir

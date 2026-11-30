@@ -2,12 +2,13 @@
 
 free-for-dev ist eine riesige Open-Source-Ressourcenbibliothek, die mehr als tausend SaaS-, PaaS- und IaaS-Dienste auflistet, die ein dauerhaft kostenloses Kontingent bieten, sodass Softwareentwickler, Unternehmer und Infrastrukturingenieure MVPs und Projekte ohne Kapital erstellen können.
 
-- ★ 137.565
+- ★ 144.521
 - HTML
 - GitHub Trending · 2026-06-27
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 137,565 → 144,521.
 - **16. September 2026:** Sterne 131,012 → 137,565.
 - **2. August 2026:** Sterne 123,834 → 131,012.
 

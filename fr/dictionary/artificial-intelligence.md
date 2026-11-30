@@ -45,8 +45,8 @@ L’intelligence artificielle va changer la façon dont de nombreux travaux sont
 
 - [Build Your Own X](https://trescout.com/fr/discover/build-your-own-x/)
 - [Awesome](https://trescout.com/fr/discover/awesome/)
-- [Public Apis](https://trescout.com/fr/discover/public-apis/)
 - [REA](https://trescout.com/fr/discover/rea/)
+- [Public Apis](https://trescout.com/fr/discover/public-apis/)
 - [freeCodeCamp](https://trescout.com/fr/discover/freecodecamp/)
 - [Openclaw](https://trescout.com/fr/discover/openclaw/)
 - [System Design Primer](https://trescout.com/fr/discover/system-design-primer/)

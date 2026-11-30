@@ -45,8 +45,8 @@ Künstliche Intelligenz wird die Art und Weise, wie viele Arbeiten erledigt werd
 
 - [Build Your Own X](https://trescout.com/de/discover/build-your-own-x/)
 - [Awesome](https://trescout.com/de/discover/awesome/)
-- [Public Apis](https://trescout.com/de/discover/public-apis/)
 - [REA](https://trescout.com/de/discover/rea/)
+- [Public Apis](https://trescout.com/de/discover/public-apis/)
 - [freeCodeCamp](https://trescout.com/de/discover/freecodecamp/)
 - [Openclaw](https://trescout.com/de/discover/openclaw/)
 - [System Design Primer](https://trescout.com/de/discover/system-design-primer/)

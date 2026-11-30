@@ -2,16 +2,16 @@
 
 Caveman est un package de fonctionnalités développé pour Claude Code qui réduit la consommation de jetons de 65 % en simplifiant l'utilisation du langage du modèle d'intelligence artificielle. Cet outil vise à réduire les coûts de traitement en réduisant les commandes complexes à une structure de langage primitive.
 
-- ★ 123 632
+- ★ 123 947
 - JavaScript
 - GitHub Trending · 2026-07-03
 
 ## Mises à jour
 
+- **30 novembre 2026:** Étoiles 123,632 → 123,947, dernière version v5.1.0 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 122,047 → 123,632, dernière version v5.0.0 (29 novembre 2026).
 - **22 novembre 2026:** Étoiles 118,195 → 122,047, dernière version v4.2.0 (22 novembre 2026).
 - **8 novembre 2026:** Étoiles 117,026 → 118,195, dernière version v4.1.0 (8 novembre 2026).
-- **3 novembre 2026:** Étoiles 111,432 → 117,026, dernière version v4.0.1 (13 octobre 2026).
 
 ## Ce que ça vous apporte
 
@@ -57,7 +57,6 @@ Dis-moi ce que je devrais voir à l'écran à la fin de chaque étape. Si une er
 
 ## Termes liés du glossaire
 
-- [v4.0](https://trescout.com/fr/dictionary/v4-0/)
 - [Token](https://trescout.com/fr/dictionary/token/)
 - [Artificial Intelligence](https://trescout.com/fr/dictionary/artificial-intelligence/)
 

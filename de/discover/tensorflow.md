@@ -2,12 +2,13 @@
 
 TensorFlow, entwickelt von Google, ist eine Open-Source-Bibliothek zum Erstellen und Trainieren von Modellen für maschinelles Lernen (Machine Learning). Sie ermöglicht Entwicklern, komplexe neuronale Netze (Neural Networks) zu entwerfen und diese Modelle skalierbar bereitstellen.
 
-- ★ 200.552
+- ★ 201.879
 - C++
 - GitHub Trending · 2026-09-27
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 200,552 → 201,879, neueste Version v2.22.0 (30. November 2026).
 - **27. September 2026:** Sterne 200,528 → 200,552, neueste Version v2.21.0 (6. März 2026).
 
 ## Was es bringt

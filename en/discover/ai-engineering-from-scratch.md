@@ -2,17 +2,17 @@
 
 Introduction to artificial intelligence engineering from scratch: 485 lessons, 20 phases and approximately 320 hours of content. He teaches every algorithm, from linear algebra to autonomous agents, first with mathematics and then by writing code by hand. This course, which covers Python, TypeScript, Rust and Julia languages, is completely free and open source.
 
-- ★ 80,118
+- ★ 81,261
 - Python
 - MIT
 - GitHub Trending · 26 May 2026
 
 ## Updates
 
+- **November 30, 2026:** Stars 80,118 → 81,261, latest release v2026.11.6 (November 30, 2026).
 - **November 25, 2026:** Stars 79,501 → 80,118, latest release v2026.11.5 (November 25, 2026).
 - **November 18, 2026:** Stars 78,710 → 79,501, latest release v2026.11.4 (November 18, 2026).
 - **November 14, 2026:** Stars 78,193 → 78,710, latest release v2026.11.3 (November 13, 2026).
-- **November 10, 2026:** Stars 76,728 → 78,193, latest release v2026.11.2 (November 9, 2026).
 
 ## What do you learn?
 

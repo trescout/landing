@@ -2,16 +2,16 @@
 
 Ansible ist eine Automatisierungsplattform für Informationstechnologien, die Anwendungsbereitstellungs- und Systemverwaltungsprozesse automatisiert. Es führt Konfigurationsvorgänge in einer einfachen Sprache über das SSH-Protokoll durch, ohne dass Middleware auf Remote-Systemen installiert werden muss.
 
-- ★ 71.221
+- ★ 71.633
 - Python
 - GitHub Trending · 2026-07-04
 
 ## Aktualisierungen
 
+- **30. November 2026:** Sterne 71,221 → 71,633, neueste Version v2.22.1 (30. November 2026).
 - **3. November 2026:** Sterne 70,861 → 71,221, neueste Version v2.22.0 (2. November 2026).
 - **5. Oktober 2026:** Sterne 70,621 → 70,861, neueste Version v2.21.5 (5. Oktober 2026).
 - **9. September 2026:** Sterne 70,299 → 70,621, neueste Version v2.21.4 (8. September 2026).
-- **11. August 2026:** Sterne 70,171 → 70,299, neueste Version v2.21.3 (10. August 2026).
 
 ## Was es bringt
 

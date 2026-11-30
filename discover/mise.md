@@ -2,16 +2,16 @@
 
 Mise, yazılım geliştirme araçlarını, ortam değişkenlerini (environment variables) ve görev çalıştırıcılarını (task runner) tek bir çatı altında yönetmeyi sağlayan bir araçtır. Rust diliyle geliştirilen bu yazılım, farklı projeler için gerekli olan çalışma ortamlarını standartlaştırmayı ve hızlandırmayı hedefler.
 
-- ★ 36.625
+- ★ 36.672
 - Rust
 - GitHub Trending · 2026-08-08
 
 ## Güncelleme
 
+- **30 Kasım 2026:** Yıldız 36.625 → 36.672, son sürüm v2026.11.16 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 36.466 → 36.625, son sürüm v2026.11.15 (29 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 36.438 → 36.466, son sürüm v2026.11.14 (24 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 36.373 → 36.438, son sürüm v2026.11.13 (23 Kasım 2026).
-- **21 Kasım 2026:** Yıldız 36.351 → 36.373, son sürüm v2026.11.12 (21 Kasım 2026).
 
 ## Ne kazandırır?
 

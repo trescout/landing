@@ -2,16 +2,16 @@
 
 O Codegraph é uma ferramenta local de gráfico de conhecimento (knowledge graph) que pré-indexa bases de código e as apresenta a modelos de inteligência artificial. Ao sincronizar automaticamente as alterações de código, ele permite que assistentes de codificação como o Claude Code ou o Cursor usem menos tokens e chamadas de ferramentas.
 
-- ★ 79.016
+- ★ 79.259
 - C
 - GitHub Trending · 2026-10-01
 
 ## Atualizações
 
+- **30 de novembro de 2026:** Estrelas 79,016 → 79,259, versão mais recente v1.6.7 (30 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 78,271 → 79,016, versão mais recente v1.6.5 (28 de novembro de 2026).
 - **21 de novembro de 2026:** Estrelas 77,981 → 78,271, versão mais recente v1.6.4 (20 de novembro de 2026).
 - **18 de novembro de 2026:** Estrelas 76,835 → 77,981, versão mais recente v1.6.3 (17 de novembro de 2026).
-- **6 de novembro de 2026:** Estrelas 73,076 → 76,835, versão mais recente v1.6.2 (3 de outubro de 2026).
 
 ## O que você ganha
 

@@ -2,13 +2,15 @@
 
 free-for-dev, yazılım geliştiricilerin, girişimcilerin ve altyapı mühendislerinin sıfır sermaye ile MVP ve projeler inşa edebilmesi için kalıcı ücretsiz katman (free tier) sunan binden fazla SaaS, PaaS ve IaaS servisini listeleyen açık kaynaklı devasa bir kaynak kütüphanesidir.
 
-- ★ 137.565
+- ★ 144.521
 - HTML
 - GitHub Trending · 2026-06-27
 
 ## Güncelleme
 
-- **16 Eylül 2026:** Yıldız 137.565, topluluk onaylı yeni nesil sunucusuz veritabanları (serverless DB) ve yapay zekâ çıkarım API'leri listeye eklendi.
+- **30 Kasım 2026:** Yıldız 137.565 → 144.521.
+- **16 Eylül 2026:** Yıldız 131.012 → 137.565.
+- **2 Ağustos 2026:** Yıldız 123.834 → 131.012.
 
 ## Ne kazandırır?
 
