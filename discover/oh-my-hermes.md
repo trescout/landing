@@ -2,16 +2,16 @@
 
 Hermes Agent için geliştirilen oh-my-hermes, kodlama zekâsı, uzun süreli bellek sistemi ve model odaklı iş akışı paketlerini tek bir eklentide sunuyor. Yazılım geliştirme süreçlerini optimize eden bu araç, Python tabanlı yapısıyla geliştiricilere kapsamlı bir çalışma ortamı sağlıyor.
 
-- ★ 6.055
+- ★ 6.244
 - Python
 - GitHub Trending · 2026-09-15
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 6.055 → 6.244, son sürüm v5.0.2 (1 Aralık 2026).
 - **26 Kasım 2026:** Yıldız 5.849 → 6.055, son sürüm v5.0.1 (26 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 5.829 → 5.849, son sürüm v5.0.0 (21 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 5.708 → 5.829, son sürüm v4.0.9 (20 Kasım 2026).
-- **16 Kasım 2026:** Yıldız 5.322 → 5.708, son sürüm v4.0.8 (15 Kasım 2026).
 
 ## Ne kazandırır?
 

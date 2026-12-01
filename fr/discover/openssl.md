@@ -2,12 +2,13 @@
 
 OpenSSL est une bibliothèque de sécurité à usage général utilisée pour chiffrer le trafic réseau. C'est un outil logiciel open-source prenant en charge les protocoles Transport Layer Security (TLS), Datagram TLS (DTLS) et QUIC.
 
-- ★ 31 323
+- ★ 31 594
 - C
 - GitHub Trending · 2026-11-07
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 31,323 → 31,594, dernière version openssl-4.1.1 (1 décembre 2026).
 - **7 novembre 2026:** Étoiles 31,323 → 31,323, dernière version openssl-4.1.0 (23 octobre 2026).
 
 ## Ce que ça vous apporte

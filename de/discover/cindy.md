@@ -2,16 +2,16 @@
 
 Cindy ist ein sofort einsatzbereiter Open-Source-KI-Agent (dessen Quellcode für jedermann zugänglich ist und weiterentwickelt werden kann), der darauf ausgelegt ist, echte Aufgaben in Ihren Projekten und Anwendungen zu erledigen. Er ermöglicht Benutzern die Verwaltung ihrer Arbeitsabläufe, indem er mehrere Modelle und Tools in einer einzigen Struktur zusammenführt.
 
-- ★ 10.836
+- ★ 10.884
 - TypeScript
 - GitHub Trending · 2026-10-25
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 10,836 → 10,884, neueste Version v0.1.153 (1. Dezember 2026).
 - **30. November 2026:** Sterne 10,687 → 10,836, neueste Version v0.1.150 (30. November 2026).
 - **26. November 2026:** Sterne 10,622 → 10,687, neueste Version v0.1.148 (26. November 2026).
 - **25. November 2026:** Sterne 10,544 → 10,622, neueste Version v0.1.146 (25. November 2026).
-- **24. November 2026:** Sterne 10,488 → 10,544, neueste Version v0.1.145 (24. November 2026).
 
 ## Was es bringt
 

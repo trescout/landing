@@ -2,16 +2,16 @@
 
 FreeLLMAPI proporciona enrutamiento inteligente y tolerancia a fallas al agregar 34 proveedores principales de modelos de lenguaje gratuitos diferentes en una única API REST en formato OpenAI.
 
-- ★ 60.654
+- ★ 61.038
 - TypeScript
 - GitHub Trending · 2026-08-28
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 60,654 → 61,038, última versión v0.16.57 (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 60,026 → 60,654, última versión v0.16.55 (29 de noviembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 59,561 → 60,026, última versión v0.16.54 (29 de noviembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 59,174 → 59,561, última versión v0.16.53 (28 de noviembre de 2026).
-- **27 de noviembre de 2026:** Estrellas 59,087 → 59,174, última versión v0.16.49 (27 de noviembre de 2026).
 
 ## Qué aporta
 

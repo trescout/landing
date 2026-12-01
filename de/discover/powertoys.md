@@ -2,17 +2,17 @@
 
 Microsoft PowerToys ist eine Sammlung von Dienstprogrammen, die zur Steigerung der Produktivität und Anpassung im Windows-Betriebssystem entwickelt wurden. Es bietet Benutzern erweiterte Anpassungstools und Workflow-Optimierungen im System.
 
-- ★ 140.661
+- ★ 141.639
 - GitHub Trending · 2026-06-13
 
 **Hinweis von TreScout:** Es handelt sich nicht um ein einzelnes Programm, sondern um eine Reihe kleiner Tools, die zu Windows hinzugefügt werden. Die meisten Leute installieren es für zwei Personen: ein Tool, das Fenster auf dem Bildschirm in einem Rastermuster anordnet, und Schnellwahl über die Tastatur. Für die Installation auf einem Firmencomputer ist möglicherweise eine Administratorberechtigung erforderlich.
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 140,661 → 141,639, neueste Version v0.102.3290 (1. Dezember 2026).
 - **7. November 2026:** Sterne 140,050 → 140,661, neueste Version v0.102.3101 (6. November 2026).
 - **27. Oktober 2026:** Sterne 139,524 → 140,050, neueste Version v0.102.3001 (27. Oktober 2026).
 - **21. Oktober 2026:** Sterne 138,154 → 139,524, neueste Version v0.102.2933.0 (21. Oktober 2026).
-- **27. August 2026:** Sterne 137,392 → 138,154, neueste Version v0.101.2362.0 (25. August 2026).
 
 *Kaynak: github.com/microsoft/PowerToys · MIT*
 

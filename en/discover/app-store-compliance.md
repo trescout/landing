@@ -2,16 +2,16 @@
 
 mjmirza/app-store-compliance offers an open guide containing 117 different rejection patterns and their solutions encountered during app store review processes. It aims to simplify approval processes for developers on the App Store and Google Play through tools like regulatory compliance tracking and privacy notices.
 
-- ★ 9,688
+- ★ 10,133
 - Shell
 - GitHub Trending · 2026-11-20
 
 ## Updates
 
+- **December 1, 2026:** Stars 9,688 → 10,133, latest release v2.5.6 (December 1, 2026).
 - **November 30, 2026:** Stars 8,980 → 9,688, latest release v2.5.5 (November 30, 2026).
 - **November 29, 2026:** Stars 8,281 → 8,980, latest release v2.5.4 (November 28, 2026).
 - **November 28, 2026:** Stars 6,835 → 8,281, latest release v2.5.3 (November 26, 2026).
-- **November 26, 2026:** Stars 6,355 → 6,835, latest release v2.5.3 (November 26, 2026).
 
 ## What you get
 

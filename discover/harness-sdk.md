@@ -2,15 +2,15 @@
 
 Harness SDK, yapay zekâ ajanları için uçtan uca kontrol ve yönetim sağlayan açık kaynaklı bir geliştirme kiti. Python ve TypeScript dilleriyle uyumlu olan bu araç, farklı modeller ve bulut altyapıları üzerinde çalışan üretim seviyesindeki ajanların standartlaştırılmasına olanak tanıyor.
 
-- ★ 9.303
+- ★ 9.346
 - GitHub Trending · 2026-09-24
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 9.303 → 9.346, son sürüm harness-rust/v0.1.0 (1 Aralık 2026).
 - **28 Kasım 2026:** Yıldız 9.292 → 9.303, son sürüm harness-cli/v0.6.0 (27 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 9.289 → 9.292, son sürüm harness-cli/v0.5.0 (25 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 9.279 → 9.289, son sürüm python/v1.67.0 (25 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 9.261 → 9.279, son sürüm harness-python/v0.5.0 (23 Kasım 2026).
 
 ## Ne kazandırır?
 

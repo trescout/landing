@@ -2,16 +2,16 @@
 
 PostHog, ürün geliştirme süreçleri için yapay zekâ gözlemlenebilirliği (AI observability), analiz ve oturum tekrarı (session replay) gibi araçları bir araya getiren kapsamlı bir platformdur. Yazılım geliştiricilerin hata takibi, deney yönetimi ve kullanıcı verilerini analiz ederek otonom ürünler oluşturmasını sağlar.
 
-- ★ 41.259
+- ★ 41.282
 - Python
 - GitHub Trending · 2026-07-17
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 41.259 → 41.282, son sürüm desktop-v0.61.1152 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 41.215 → 41.259, son sürüm desktop-v0.61.1150 (30 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 41.196 → 41.215, son sürüm desktop-v0.61.1144 (28 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 41.151 → 41.196, son sürüm desktop-v0.61.1137 (27 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 41.111 → 41.151, son sürüm desktop-v0.61.1121 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

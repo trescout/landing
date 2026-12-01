@@ -2,16 +2,16 @@
 
 Der Python-basierte Douyin-Downloader ist ein Tool, mit dem Videos, Fotoalben und Musik von der Social-Media-Plattform Douyin ohne Wasserzeichen auf dem Computer gespeichert werden können. Die Software automatisiert den Archivierungsprozess von Inhalten durch Unterstützung für Massen-Downloads, eine SQLite-basierte Vermeidung von Duplikaten und Browser-Backup-Funktionen.
 
-- ★ 12.721
+- ★ 12.730
 - Python
 - GitHub Trending · 2026-09-14
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 12,721 → 12,730, neueste Version desktop-v0.15.6 (1. Dezember 2026).
 - **30. November 2026:** Sterne 12,661 → 12,721, neueste Version desktop-v0.15.4 (29. November 2026).
 - **23. November 2026:** Sterne 12,644 → 12,661, neueste Version desktop-v0.15.3 (22. November 2026).
 - **21. November 2026:** Sterne 12,636 → 12,644, neueste Version desktop-v0.15.1 (21. November 2026).
-- **20. November 2026:** Sterne 12,623 → 12,636, neueste Version desktop-v0.15.0 (19. November 2026).
 
 ## Was es bringt
 

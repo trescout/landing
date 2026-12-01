@@ -2,16 +2,16 @@
 
 Alibaba tarafından geliştirilen açık kaynaklı kod inceleme aracı, deterministik işlem hatları (pipelines) ile büyük dil modeli (LLM) ajanlarını hibrit bir yapıda birleştiriyor. Yazılım güvenliği kuralları ve satır bazlı yorumlama yetenekleriyle donatılan araç, Go diliyle yazılmış olup OpenAI ve Anthropic uyumlu bir altyapı sunuyor.
 
-- ★ 57.446
+- ★ 57.678
 - Go
 - GitHub Trending · 2026-07-24
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 57.446 → 57.678, son sürüm v1.14.6 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 56.557 → 57.446, son sürüm v1.14.5 (30 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 55.983 → 56.557, son sürüm v1.14.4 (26 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 55.649 → 55.983, son sürüm v1.14.3 (24 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 55.222 → 55.649, son sürüm v1.14.2 (23 Kasım 2026).
 
 ## Ne kazandırır?
 

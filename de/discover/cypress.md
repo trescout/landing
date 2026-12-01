@@ -2,16 +2,16 @@
 
 Cypress ist ein Automatisierungsframework, das End-to-End-Testprozesse für browserbasierte Anwendungen beschleunigt und erleichtert. Dieses mit TypeScript entwickelte Tool bietet Entwicklern schnelles Debugging und Testmanagement, um die Zuverlässigkeit von Webanwendungen zu erhöhen.
 
-- ★ 51.042
+- ★ 51.062
 - TypeScript
 - GitHub Trending · 2026-06-15
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 51,042 → 51,062, neueste Version v16.5.0 (1. Dezember 2026).
 - **26. November 2026:** Sterne 51,025 → 51,042, neueste Version v16.4.0 (25. November 2026).
 - **10. November 2026:** Sterne 51,017 → 51,025, neueste Version v16.3.0 (10. November 2026).
 - **29. Oktober 2026:** Sterne 51,043 → 51,017, neueste Version v16.2.1 (28. Oktober 2026).
-- **15. Oktober 2026:** Sterne 51,042 → 51,043, neueste Version v16.2.0 (14. Oktober 2026).
 
 ## Was es bringt
 

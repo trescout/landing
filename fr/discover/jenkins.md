@@ -2,16 +2,16 @@
 
 Jenkins est un serveur d'intégration continue et de livraison continue open source qui automatise les processus de développement de logiciels. Cette plateforme basée sur Java propose un large écosystème de plugins pour gérer les phases de compilation, de test et de déploiement des projets logiciels.
 
-- ★ 26 805
+- ★ 26 837
 - Java
 - GitHub Trending · 2026-07-27
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 26,805 → 26,837, dernière version jenkins-2.593 (1 décembre 2026).
 - **24 novembre 2026:** Étoiles 26,796 → 26,805, dernière version jenkins-2.592 (24 novembre 2026).
 - **18 novembre 2026:** Étoiles 26,744 → 26,796, dernière version jenkins-2.591 (17 novembre 2026).
 - **10 novembre 2026:** Étoiles 26,703 → 26,744, dernière version jenkins-2.590 (10 novembre 2026).
-- **29 octobre 2026:** Étoiles 26,682 → 26,703, dernière version jenkins-2.580.2 (28 octobre 2026).
 
 ## Ce que ça vous apporte
 

@@ -2,17 +2,17 @@
 
 claude-mem permite a sus agentes de IA realizar recuperación de sesiones cruzadas. Capta todo lo que sucede en una sesión, lo transforma en resúmenes significativos con IA y ofrece un contexto relevante en la siguiente sesión. Compatible con Claude Code, Codex, Gemini, Copilot y OpenCode.
 
-- ★ 120.866
+- ★ 121.152
 - TypeScript
 - Apache-2.0
 - GitHub Trending · 26 May 2026
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 120,866 → 121,152, última versión v17.1.3 (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 120,126 → 120,866, última versión v17.1.1 (29 de noviembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 119,893 → 120,126, última versión v17.0.2 (26 de noviembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 119,695 → 119,893, última versión v17.0.0 (26 de noviembre de 2026).
-- **25 de noviembre de 2026:** Estrellas 119,510 → 119,695, última versión v16.1.5 (25 de noviembre de 2026).
 
 ## Qué aporta
 

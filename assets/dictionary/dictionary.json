@@ -11061,5 +11061,31 @@
     "kisa_es": "Es el sistema de membresía oficial necesario para desarrollar software para dispositivos Apple y publicar aplicaciones en la tienda oficial.",
     "kisa_pt": "É o sistema de associação oficial necessário para desenvolver software para dispositivos Apple e publicar aplicativos na loja oficial.",
     "kisa_de": "Dies ist das offizielle Mitgliedschaftssystem, das erforderlich ist, um Software für Apple-Geräte zu entwickeln und Apps im offiziellen Store zu veröffentlichen."
+  },
+  {
+    "slug": "cryptography-incident-review-group",
+    "en": "Cryptography Incident Review Group",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Anthropic şirketinin kriptografi alanındaki güvenlik olaylarını ve bulgularını incelemek için oluşturduğu uzman değerlendirme grubu.",
+    "date": "2026-12-01",
+    "kisa_en": "An expert evaluation group formed by Anthropic to examine security incidents and findings in the field of cryptography.",
+    "kisa_fr": "Groupe d'évaluation d'experts créé par Anthropic pour examiner les incidents et les résultats de sécurité dans le domaine de la cryptographie.",
+    "kisa_es": "Grupo de evaluación de expertos creado por Anthropic para examinar incidentes de seguridad y hallazgos en el campo de la criptografía.",
+    "kisa_pt": "Grupo de avaliação de especialistas criado pela Anthropic para examinar incidentes de segurança e descobertas no campo da criptografia.",
+    "kisa_de": "Eine von Anthropic gegründete Expertengutachtergruppe zur Untersuchung von Sicherheitsvorfällen und -ergebnissen im Bereich der Kryptographie."
+  },
+  {
+    "slug": "lattice-cryptography",
+    "en": "Lattice Cryptography",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Karmaşık matematiksel kafes yapılarını kullanarak verileri şifreleyen ve gelecekteki güçlü bilgisayarlara karşı dayanıklı olması hedeflenen şifreleme yöntemi.",
+    "date": "2026-12-01",
+    "kisa_en": "An encryption method that encrypts data using complex mathematical lattice structures, aiming to be resilient against future powerful computers.",
+    "kisa_fr": "Méthode de cryptage qui chiffre les données en utilisant des structures de réseaux mathématiques complexes et vise à résister aux futurs ordinateurs puissants.",
+    "kisa_es": "Método de cifrado que utiliza estructuras de red matemáticas complejas para cifrar datos y cuyo objetivo es ser resistente a las potentes computadoras del futuro.",
+    "kisa_pt": "Método de criptografia que criptografa dados usando estruturas de redes matemáticas complexas e visa ser resistente a futuros computadores potentes.",
+    "kisa_de": "Eine Verschlüsselungsmethode, die Daten mithilfe komplexer mathematischer Gitterstrukturen verschlüsselt und darauf ausgelegt ist, zukünftigen leistungsstarken Computern standzuhalten."
   }
 ]

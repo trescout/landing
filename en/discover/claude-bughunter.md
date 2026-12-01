@@ -2,16 +2,16 @@
 
 elementalsouls/Claude-BugHunter offers a skill package running on Claude Code for debugging and external red-team operations. Developed in Python, this tool provides comprehensive content including report patterns covering 24 core vulnerability classes and infrastructure attack matrices.
 
-- ★ 29,964
+- ★ 31,481
 - Python
 - GitHub Trending · 2026-11-16
 
 ## Updates
 
+- **December 1, 2026:** Stars 29,964 → 31,481, latest release v2.1 (June 5, 2026).
 - **November 30, 2026:** Stars 26,892 → 29,964, latest release v2.1 (June 5, 2026).
 - **November 28, 2026:** Stars 25,512 → 26,892, latest release v2.1 (June 5, 2026).
 - **November 27, 2026:** Stars 23,974 → 25,512, latest release v2.1 (June 5, 2026).
-- **November 26, 2026:** Stars 22,478 → 23,974, latest release v2.1 (June 5, 2026).
 
 ## What you get
 

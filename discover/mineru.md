@@ -2,16 +2,16 @@
 
 MinerU, PDF ve Office gibi karmaşık belge formatlarını büyük dil modelleri (large language models) için uygun olan işaretleme dili (markdown) veya JSON formatına dönüştürüyor. Bu araç, yapılandırılmamış verileri ajan tabanlı iş akışlarında (agentic workflows) kullanılabilir hale getirmeyi amaçlıyor.
 
-- ★ 83.772
+- ★ 84.597
 - Python
 - GitHub Trending · 2026-06-26
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 83.772 → 84.597, son sürüm mineru-4.3.0-released (1 Aralık 2026).
 - **17 Kasım 2026:** Yıldız 83.644 → 83.772, son sürüm mineru-4.2.3-released (16 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 83.540 → 83.644, son sürüm mineru-4.2.2-released (13 Kasım 2026).
 - **12 Kasım 2026:** Yıldız 83.452 → 83.540, son sürüm mineru-4.2.1-released (11 Kasım 2026).
-- **10 Kasım 2026:** Yıldız 83.147 → 83.452, son sürüm mineru-4.2.0-released (10 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -67,8 +67,8 @@ Sim. Basta executar git pull dentro da pasta. Se você tiver alterações, prime
 
 - [MoneyPrinterTurbo](https://trescout.com/pt/discover/moneyprinterturbo/)
 - [VoxCPM](https://trescout.com/pt/discover/voxcpm/)
-- [BitNet](https://trescout.com/pt/discover/bitnet/)
 - [Claude-Code-Game-Studios](https://trescout.com/pt/discover/claude-code-game-studios/)
+- [BitNet](https://trescout.com/pt/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/pt/discover/clone-wars/)
 - [Claude Seo](https://trescout.com/pt/discover/claude-seo/)
 - [Univer](https://trescout.com/pt/discover/univer/)

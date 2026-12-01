@@ -2,16 +2,16 @@
 
 Tailcat apporte la fonctionnalité netcat classique à la couche maillée VPN Tailscale, offrant un transfert de données sécurisé sans nécessiter de plan de contrôle ou de port ouvert.
 
-- ★ 10 160
+- ★ 11 331
 - Go
 - GitHub Trending · 2026-08-28
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 10,160 → 11,331, dernière version v0.8.0 (23 novembre 2026).
 - **23 novembre 2026:** Étoiles 9,861 → 10,160, dernière version v0.8.0 (23 novembre 2026).
 - **15 novembre 2026:** Étoiles 8,753 → 9,861, dernière version v0.7.0 (20 septembre 2026).
 - **6 novembre 2026:** Étoiles 7,746 → 8,753, dernière version v0.7.0 (20 septembre 2026).
-- **27 septembre 2026:** Étoiles 2,435 → 7,746, dernière version v0.7.0 (20 septembre 2026).
 
 ## Ce que ça vous apporte
 

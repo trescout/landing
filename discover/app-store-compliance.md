@@ -2,16 +2,16 @@
 
 mjmirza/app-store-compliance, uygulama mağazası inceleme süreçlerinde karşılaşılan 117 farklı ret desenini ve çözüm yollarını içeren açık bir rehber sunuyor. Yasal düzenleme takipleri ve gizlilik bildirimleri gibi araçlarla geliştiricilerin App Store ve Google Play onay süreçlerini kolaylaştırmayı hedefliyor.
 
-- ★ 9.688
+- ★ 10.133
 - Shell
 - GitHub Trending · 2026-11-20
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 9.688 → 10.133, son sürüm v2.5.6 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 8.980 → 9.688, son sürüm v2.5.5 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 8.281 → 8.980, son sürüm v2.5.4 (28 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 6.835 → 8.281, son sürüm v2.5.3 (26 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 6.355 → 6.835, son sürüm v2.5.3 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

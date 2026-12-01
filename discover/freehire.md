@@ -2,16 +2,16 @@
 
 Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir arama motorudur. Kullanıcıların iş ilanlarını taramasına ve bulmasına olanak tanıyan bir platform sunar.
 
-- ★ 3.794
+- ★ 3.820
 - Go
 - GitHub Trending · 2026-10-22
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 3.794 → 3.820, son sürüm deploy-20261201-1113 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 3.793 → 3.794, son sürüm deploy-20261129-1442 (29 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 3.782 → 3.793, son sürüm deploy-20261129-1335 (29 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 3.773 → 3.782, son sürüm deploy-20261128-0143 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 3.753 → 3.773, son sürüm deploy-20261126-1922 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

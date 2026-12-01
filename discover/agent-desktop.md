@@ -2,16 +2,16 @@
 
 Vercel Labs tarafından geliştirilen agent-desktop, yapay zekâ ajanlarının işletim sistemi erişilebilirlik ağacı üzerinden masaüstü uygulamalarını okumasını ve yönetmesini sağlayan bir komut satırı arayüzüdür (CLI). Rust diliyle yazılan bu araç, ajanların bilgisayar kullanım (computer use) yeteneklerini geliştirmeyi amaçlıyor.
 
-- ★ 27.327
+- ★ 27.662
 - Rust
 - GitHub Trending · 2026-11-03
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 27.327 → 27.662, son sürüm v1.4.0 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 25.944 → 27.327, son sürüm v1.3.1 (13 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 24.693 → 25.944, son sürüm v1.3.1 (13 Kasım 2026).
 - **17 Kasım 2026:** Yıldız 23.390 → 24.693, son sürüm v1.3.1 (13 Kasım 2026).
-- **14 Kasım 2026:** Yıldız 22.859 → 23.390, son sürüm v1.3.1 (13 Kasım 2026).
 
 ## Ne kazandırır?
 

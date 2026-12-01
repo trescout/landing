@@ -2,16 +2,16 @@
 
 Tailcat traz a funcionalidade clássica do netcat para a camada de malha Tailscale VPN, fornecendo transferência segura de dados sem a necessidade de um plano de controle ou porta aberta.
 
-- ★ 10.160
+- ★ 11.331
 - Go
 - GitHub Trending · 2026-08-28
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 10,160 → 11,331, versão mais recente v0.8.0 (23 de novembro de 2026).
 - **23 de novembro de 2026:** Estrelas 9,861 → 10,160, versão mais recente v0.8.0 (23 de novembro de 2026).
 - **15 de novembro de 2026:** Estrelas 8,753 → 9,861, versão mais recente v0.7.0 (20 de setembro de 2026).
 - **6 de novembro de 2026:** Estrelas 7,746 → 8,753, versão mais recente v0.7.0 (20 de setembro de 2026).
-- **27 de setembro de 2026:** Estrelas 2,435 → 7,746, versão mais recente v0.7.0 (20 de setembro de 2026).
 
 ## O que você ganha
 

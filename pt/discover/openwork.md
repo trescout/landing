@@ -2,16 +2,16 @@
 
 Openwork é um projeto de software desenvolvido como uma alternativa de código aberto à plataforma Claude Cowork e utiliza infraestrutura opencode. Esta ferramenta, escrita em linguagem TypeScript, oferece um ambiente de trabalho apoiado em inteligência artificial que visa automatizar os processos de desenvolvimento de software.
 
-- ★ 24.631
+- ★ 24.644
 - TypeScript
 - GitHub Trending · 2026-07-30
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 24,631 → 24,644, versão mais recente v0.18.75 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 24,592 → 24,631, versão mais recente v0.18.74 (30 de novembro de 2026).
 - **25 de novembro de 2026:** Estrelas 24,582 → 24,592, versão mais recente v0.18.73 (25 de novembro de 2026).
 - **23 de novembro de 2026:** Estrelas 24,569 → 24,582, versão mais recente v0.18.72 (23 de novembro de 2026).
-- **20 de novembro de 2026:** Estrelas 24,560 → 24,569, versão mais recente v0.18.71 (19 de novembro de 2026).
 
 ## O que você ganha
 

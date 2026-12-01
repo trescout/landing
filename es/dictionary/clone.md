@@ -67,8 +67,8 @@ Sí. Solo necesitas ejecutar git pull dentro de la carpeta. Si tienes cambios, p
 
 - [MoneyPrinterTurbo](https://trescout.com/es/discover/moneyprinterturbo/)
 - [VoxCPM](https://trescout.com/es/discover/voxcpm/)
-- [BitNet](https://trescout.com/es/discover/bitnet/)
 - [Claude-Code-Game-Studios](https://trescout.com/es/discover/claude-code-game-studios/)
+- [BitNet](https://trescout.com/es/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/es/discover/clone-wars/)
 - [Claude Seo](https://trescout.com/es/discover/claude-seo/)
 - [Univer](https://trescout.com/es/discover/univer/)

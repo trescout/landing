@@ -2,16 +2,16 @@
 
 Developed in Go, freehire is an open-source (source code accessible to everyone for development) search engine designed for job seekers. It offers a platform that allows users to browse and find job listings.
 
-- ★ 3,794
+- ★ 3,820
 - Go
 - GitHub Trending · 2026-10-22
 
 ## Updates
 
+- **December 1, 2026:** Stars 3,794 → 3,820, latest release deploy-20261201-1113 (December 1, 2026).
 - **November 29, 2026:** Stars 3,793 → 3,794, latest release deploy-20261129-1442 (November 29, 2026).
 - **November 29, 2026:** Stars 3,782 → 3,793, latest release deploy-20261129-1335 (November 29, 2026).
 - **November 28, 2026:** Stars 3,773 → 3,782, latest release deploy-20261128-0143 (November 28, 2026).
-- **November 27, 2026:** Stars 3,753 → 3,773, latest release deploy-20261126-1922 (November 26, 2026).
 
 ## What you get
 

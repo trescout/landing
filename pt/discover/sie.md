@@ -2,16 +2,16 @@
 
 O SIE, desenvolvido pela Superlinked, é um servidor de inferência de código aberto e um cluster de produção usado para executar os modelos necessários para agentes de IA. Esta estrutura baseada em Python visa gerenciar implantações complexas de modelos e oferecer uma infraestrutura escalável.
 
-- ★ 3.575
+- ★ 3.579
 - Python
 - GitHub Trending · 2026-09-03
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 3,575 → 3,579, versão mais recente v0.11.5 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 3,567 → 3,575, versão mais recente v0.11.4 (30 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 3,508 → 3,567, versão mais recente v0.11.3 (27 de novembro de 2026).
 - **12 de novembro de 2026:** Estrelas 3,476 → 3,508, versão mais recente v0.11.1 (12 de novembro de 2026).
-- **5 de novembro de 2026:** Estrelas 3,390 → 3,476, versão mais recente v0.11.0 (4 de novembro de 2026).
 
 ## O que você ganha
 

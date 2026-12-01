@@ -2,16 +2,16 @@
 
 OpenViking wurde von Volcengine entwickelt und bietet eine sich selbst verbessernde Kontextdatenbank für KI-Agenten. Dieses System vereint Agentenspeicher, Information Retrieval (RAG)-Prozesse und -Fähigkeiten unter einem Dach.
 
-- ★ 42.676
+- ★ 43.104
 - Python
 - GitHub Trending · 2026-08-18
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 42,676 → 43,104, neueste Version v0.5.7 (1. Dezember 2026).
 - **24. November 2026:** Sterne 42,215 → 42,676, neueste Version v0.5.6 (24. November 2026).
 - **14. November 2026:** Sterne 42,130 → 42,215, neueste Version v0.5.5 (13. November 2026).
 - **13. November 2026:** Sterne 41,992 → 42,130, neueste Version python-sdk@0.1.20 (12. November 2026).
-- **11. November 2026:** Sterne 41,904 → 41,992, neueste Version v0.5.4.1 (11. November 2026).
 
 ## Was es bringt
 

@@ -2,16 +2,16 @@
 
 VoiceStudio est une plateforme de traitement audio open source qui effectue des opérations telles que le clonage vocal, le doublage et la transcription sans avoir besoin d'Internet. Il offre une alternative fonctionnant localement au service de synthèse vocale ElevenLabs et prend en charge 646 langues.
 
-- ★ 115 542
+- ★ 121 376
 - Python
 - GitHub Trending · 2026-09-03
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 115,542 → 121,376, dernière version v0.5.8 (12 novembre 2026).
 - **21 novembre 2026:** Étoiles 109,362 → 115,542, dernière version v0.5.8 (12 novembre 2026).
 - **13 novembre 2026:** Étoiles 105,412 → 109,362, dernière version v0.5.8 (12 novembre 2026).
 - **9 novembre 2026:** Étoiles 100,258 → 105,412, dernière version v0.5.7 (26 octobre 2026).
-- **4 novembre 2026:** Étoiles 94,761 → 100,258, dernière version v0.5.7 (26 octobre 2026).
 
 ## Ce que ça vous apporte
 

@@ -2,16 +2,16 @@
 
 Tracer-Cloud/opensre é um agente de inteligência artificial de código aberto desenvolvido para processos (CI/CD) que permitem que atualizações de software sejam testadas e implantadas automaticamente. Esta ferramenta, que não requer privilégios de administrador durante a instalação, visa aumentar a confiabilidade do sistema.
 
-- ★ 16.976
+- ★ 17.268
 - Python
 - GitHub Trending · 2026-11-20
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 16,976 → 17,268, versão mais recente v0.1.2026.12.1 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 16,573 → 16,976, versão mais recente v0.1.2026.11.30 (30 de novembro de 2026).
 - **29 de novembro de 2026:** Estrelas 16,274 → 16,573, versão mais recente v0.1.2026.11.29 (29 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 16,011 → 16,274, versão mais recente v0.1.2026.11.28 (28 de novembro de 2026).
-- **27 de novembro de 2026:** Estrelas 15,696 → 16,011, versão mais recente v0.1.2026.11.27 (27 de novembro de 2026).
 
 ## O que você ganha
 

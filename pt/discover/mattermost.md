@@ -2,17 +2,17 @@
 
 Mattermost é uma plataforma de código aberto projetada para permitir colaboração segura durante todo o ciclo de vida de desenvolvimento de software. Permite que as equipes de software gerenciem seus processos de comunicação por meio de uma estrutura central.
 
-- ★ 39.624
+- ★ 39.763
 - GitHub Trending · 2026-06-12
 
 **Nota da TreScout:** Ferramenta de mensagens de equipe. A diferença dos serviços prontos é que ele roda em seu próprio servidor, a correspondência fica com você. O comando na página é uma instalação de teste; em uso real, é instalado com um banco de dados separado. As notificações por telefone exigem configurações adicionais, verifique antes de se comprometer com a equipe.
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 39,624 → 39,763, versão mais recente v12.1.1 (1 de dezembro de 2026).
 - **16 de novembro de 2026:** Estrelas 39,546 → 39,624, versão mais recente v12.1.0 (5 de novembro de 2026).
 - **6 de novembro de 2026:** Estrelas 39,534 → 39,546, versão mais recente v12.0.2 (4 de novembro de 2026).
 - **5 de novembro de 2026:** Estrelas 39,406 → 39,534, versão mais recente v11.10.5 (5 de novembro de 2026).
-- **22 de outubro de 2026:** Estrelas 39,404 → 39,406, versão mais recente v12.0.1 (22 de outubro de 2026).
 
 ## O que você ganha
 

@@ -2,7 +2,7 @@
 
 n8n, görsel canvas, özel kod, yapay zekâ ajanları ve iş akışlarını bir araya getiren fair-code bir otomasyon platformudur. Self-host veya cloud dağıtım seçenekleriyle çalışabilir; farklı model sağlayıcılarını iş akışlarınıza dahil etmenizi destekler.
 
-- ★ 212.609
+- ★ 212.766
 - GitHub Trending · 2026-08-23
 
 ## Kurulum
@@ -25,10 +25,10 @@ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 212.609 → 212.766, son sürüm n8n@3.4.1 (26 Kasım 2026).
 - **30 Kasım 2026:** Yıldız 212.409 → 212.609, son sürüm n8n@2.49.9 (30 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 212.226 → 212.409, son sürüm n8n@2.49.8 (27 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 212.098 → 212.226, son sürüm n8n@2.49.7 (26 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 211.975 → 212.098, son sürüm n8n@2.49.6 (25 Kasım 2026).
 
 ## Bu araç ne yapar?
 

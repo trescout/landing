@@ -2,15 +2,15 @@
 
 Harness SDK ist ein Open-Source-Entwicklungskit, das End-to-End-Steuerung und -Verwaltung für KI-Agenten bietet. Dieses mit Python und TypeScript kompatible Tool ermöglicht die Standardisierung von Agenten auf Produktionsebene, die auf verschiedenen Modellen und Cloud-Infrastrukturen laufen.
 
-- ★ 9.303
+- ★ 9.346
 - GitHub Trending · 2026-09-24
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 9,303 → 9,346, neueste Version harness-rust/v0.1.0 (1. Dezember 2026).
 - **28. November 2026:** Sterne 9,292 → 9,303, neueste Version harness-cli/v0.6.0 (27. November 2026).
 - **26. November 2026:** Sterne 9,289 → 9,292, neueste Version harness-cli/v0.5.0 (25. November 2026).
 - **25. November 2026:** Sterne 9,279 → 9,289, neueste Version python/v1.67.0 (25. November 2026).
-- **23. November 2026:** Sterne 9,261 → 9,279, neueste Version harness-python/v0.5.0 (23. November 2026).
 
 ## Was es bringt
 

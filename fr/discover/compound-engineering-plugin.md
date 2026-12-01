@@ -2,17 +2,17 @@
 
 Ingénierie composée ; Claude Code est un module complémentaire officiel pour Codex et Cursor. Sa philosophie de base est claire : chaque tâche d'ingénierie doit rendre la suivante plus facile, et non plus difficile. À cette fin, il offre des capacités et des agents d’IA qui améliorent le processus de développement.
 
-- ★ 26 266
+- ★ 26 293
 - TypeScript
 - MIT
 - GitHub Trending · 29 May 2026
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 26,266 → 26,293, dernière version compound-engineering-v3.40.0 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 26,214 → 26,266, dernière version compound-engineering-v3.39.0 (29 novembre 2026).
 - **24 novembre 2026:** Étoiles 26,146 → 26,214, dernière version compound-engineering-v3.38.3 (23 novembre 2026).
 - **18 novembre 2026:** Étoiles 26,035 → 26,146, dernière version compound-engineering-v3.38.2 (18 novembre 2026).
-- **12 novembre 2026:** Étoiles 26,007 → 26,035, dernière version compound-engineering-v3.38.1 (12 novembre 2026).
 
 ## Ce que ça vous apporte
 

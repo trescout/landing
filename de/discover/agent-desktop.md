@@ -2,16 +2,16 @@
 
 Das von Vercel Labs entwickelte agent-desktop ist eine Befehlszeilenschnittstelle (CLI), die es KI-Agenten ermöglicht, Desktop-Anwendungen über den Barrierefreiheitsbaum des Betriebssystems zu lesen und zu steuern. Das in Rust geschriebene Tool zielt darauf ab, die Computernutzungsfähigkeiten (computer use) von Agenten zu verbessern.
 
-- ★ 27.327
+- ★ 27.662
 - Rust
 - GitHub Trending · 2026-11-03
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 27,327 → 27,662, neueste Version v1.4.0 (1. Dezember 2026).
 - **29. November 2026:** Sterne 25,944 → 27,327, neueste Version v1.3.1 (13. November 2026).
 - **21. November 2026:** Sterne 24,693 → 25,944, neueste Version v1.3.1 (13. November 2026).
 - **17. November 2026:** Sterne 23,390 → 24,693, neueste Version v1.3.1 (13. November 2026).
-- **14. November 2026:** Sterne 22,859 → 23,390, neueste Version v1.3.1 (13. November 2026).
 
 ## Was es bringt
 

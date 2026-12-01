@@ -67,8 +67,8 @@ Ja. Führen Sie einfach git pull im Ordner aus. Wenn Sie Änderungen haben, müs
 
 - [MoneyPrinterTurbo](https://trescout.com/de/discover/moneyprinterturbo/)
 - [VoxCPM](https://trescout.com/de/discover/voxcpm/)
-- [BitNet](https://trescout.com/de/discover/bitnet/)
 - [Claude-Code-Game-Studios](https://trescout.com/de/discover/claude-code-game-studios/)
+- [BitNet](https://trescout.com/de/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/de/discover/clone-wars/)
 - [Claude Seo](https://trescout.com/de/discover/claude-seo/)
 - [Univer](https://trescout.com/de/discover/univer/)

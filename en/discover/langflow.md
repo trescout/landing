@@ -2,7 +2,7 @@
 
 Langflow is a Python-based development platform that offers a visual interface for building AI-powered agents and workflows. Users can design and deploy complex language model applications using drag-and-drop without writing code.
 
-- ★ 156,909
+- ★ 157,057
 - Python
 - GitHub Trending · 2026-07-03
 
@@ -10,10 +10,10 @@ Langflow is a Python-based development platform that offers a visual interface f
 
 ## Updates
 
+- **December 1, 2026:** Stars 156,909 → 157,057, latest release v1.13.5 (December 1, 2026).
 - **November 24, 2026:** Stars 156,748 → 156,909, latest release v1.13.4 (November 24, 2026).
 - **November 18, 2026:** Stars 156,519 → 156,748, latest release v1.13.3 (November 17, 2026).
 - **November 11, 2026:** Stars 156,307 → 156,519, latest release v1.13.2 (November 10, 2026).
-- **November 4, 2026:** Stars 155,949 → 156,307, latest release v1.13.1 (November 4, 2026).
 
 ## What you get
 

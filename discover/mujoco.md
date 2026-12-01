@@ -2,12 +2,13 @@
 
 Google DeepMind tarafından geliştirilen MuJoCo, robotik, biyomekanik ve makine öğrenmesi gibi alanlarda eklemli yapıların hızlı ve hassas simülasyonunu sağlayan genel amaçlı bir fizik motoru. C++ diliyle yazılan bu araç, karmaşık ortamlarla etkileşime giren sistemlerin geliştirilmesini ve araştırılmasını kolaylaştırmayı amaçlıyor.
 
-- ★ 17.680
+- ★ 18.646
 - C++
 - GitHub Trending · 2026-11-09
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 17.680 → 18.646, son sürüm 4.1.0 (1 Aralık 2026).
 - **12 Kasım 2026:** Yıldız 16.547 → 17.680, son sürüm 4.0.1 (11 Kasım 2026).
 - **9 Kasım 2026:** Yıldız 16.542 → 16.547, son sürüm 4.0.0 (6 Kasım 2026).
 

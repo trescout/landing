@@ -2,16 +2,16 @@
 
 Voicebox ist ein Open-Source-Sprachstudio mit künstlicher Intelligenz, das es Benutzern ermöglicht, Stimmen zu klonen, zu diktieren und Inhalte zu erstellen. Diese mit der TypeScript-Sprache entwickelte Plattform bietet umfassende Tools zur Verwaltung von Audioverarbeitungsprozessen in der nativen Umgebung.
 
-- ★ 61.379
+- ★ 61.646
 - TypeScript
 - GitHub Trending · 2026-06-21
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 61,379 → 61,646, neueste Version v0.7.0 (1. Dezember 2026).
 - **27. November 2026:** Sterne 61,084 → 61,379, neueste Version v0.6.1 (27. November 2026).
 - **21. November 2026:** Sterne 58,680 → 61,084, neueste Version v0.6.0 (21. November 2026).
 - **27. Oktober 2026:** Sterne 55,783 → 58,680, neueste Version v0.5.0 (25. April 2026).
-- **27. September 2026:** Sterne 53,088 → 55,783, neueste Version v0.5.0 (25. April 2026).
 
 ## Was es bringt
 

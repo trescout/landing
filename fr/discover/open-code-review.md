@@ -2,16 +2,16 @@
 
 L'outil de révision de code open source développé par Alibaba combine des pipelines déterministes et des agents LLM (Large Language Model) dans une structure hybride. Doté de règles de sécurité logicielles et de capacités d'interprétation basées sur les lignes, l'outil est écrit en langage Go et propose une infrastructure compatible OpenAI et Anthropic.
 
-- ★ 57 446
+- ★ 57 678
 - Go
 - GitHub Trending · 2026-07-24
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 57,446 → 57,678, dernière version v1.14.6 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 56,557 → 57,446, dernière version v1.14.5 (30 novembre 2026).
 - **26 novembre 2026:** Étoiles 55,983 → 56,557, dernière version v1.14.4 (26 novembre 2026).
 - **24 novembre 2026:** Étoiles 55,649 → 55,983, dernière version v1.14.3 (24 novembre 2026).
-- **23 novembre 2026:** Étoiles 55,222 → 55,649, dernière version v1.14.2 (23 novembre 2026).
 
 ## Ce que ça vous apporte
 

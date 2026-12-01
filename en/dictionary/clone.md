@@ -67,8 +67,8 @@ Yes. Just run git pull inside the folder. If you have changes, you need to commi
 
 - [MoneyPrinterTurbo](https://trescout.com/en/discover/moneyprinterturbo/)
 - [VoxCPM](https://trescout.com/en/discover/voxcpm/)
-- [BitNet](https://trescout.com/en/discover/bitnet/)
 - [Claude-Code-Game-Studios](https://trescout.com/en/discover/claude-code-game-studios/)
+- [BitNet](https://trescout.com/en/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/en/discover/clone-wars/)
 - [Claude Seo](https://trescout.com/en/discover/claude-seo/)
 - [Univer](https://trescout.com/en/discover/univer/)

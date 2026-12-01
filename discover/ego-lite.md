@@ -2,16 +2,16 @@
 
 Ego-lite, kullanıcılar ve yapay zekâ ajanları (AI agents) için eş zamanlı çalışma imkânı sunan bir tarayıcıdır. JavaScript tabanlı bu araç, insan ve makine etkileşimini aynı tarayıcı ortamında paralel şekilde yürütmeyi hedefler.
 
-- ★ 24.251
+- ★ 25.600
 - JavaScript
 - GitHub Trending · 2026-07-24
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 24.251 → 25.600, son sürüm v2.2.1 (16 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 23.060 → 24.251, son sürüm v2.2.1 (16 Kasım 2026).
 - **16 Kasım 2026:** Yıldız 22.810 → 23.060, son sürüm v2.2.1 (16 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 21.695 → 22.810, son sürüm v2.2.0 (5 Kasım 2026).
-- **5 Kasım 2026:** Yıldız 21.058 → 21.695, son sürüm v2.2.0 (5 Kasım 2026).
 
 ## Ne kazandırır?
 

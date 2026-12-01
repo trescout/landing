@@ -2,16 +2,16 @@
 
 Coder ist eine Plattform, die sichere Entwicklungsumgebungen für Softwareentwickler und KI-Agenten bereitstellt. Dank seiner cloudbasierten Infrastruktur ermöglicht es Ihnen, Codierungsprozesse zu standardisieren und Entwicklungsumgebungen zentral zu verwalten.
 
-- ★ 17.471
+- ★ 17.523
 - Go
 - GitHub Trending · 2026-09-18
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 17,471 → 17,523, neueste Version v2.39.5 (24. November 2026).
 - **25. November 2026:** Sterne 17,431 → 17,471, neueste Version v2.38.11 (25. November 2026).
 - **18. November 2026:** Sterne 17,391 → 17,431, neueste Version v2.38.10 (16. November 2026).
 - **16. November 2026:** Sterne 17,358 → 17,391, neueste Version v2.38.8 (16. November 2026).
-- **10. November 2026:** Sterne 17,263 → 17,358, neueste Version v2.38.7 (10. November 2026).
 
 ## Was es bringt
 

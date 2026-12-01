@@ -2,16 +2,16 @@
 
 Openwork, Claude Cowork platformuna açık kaynaklı bir alternatif olarak geliştirilen ve opencode altyapısını kullanan bir yazılım projesidir. TypeScript diliyle yazılan bu araç, yazılım geliştirme süreçlerini otomatize etmeyi hedefleyen yapay zekâ destekli bir çalışma ortamı sunar.
 
-- ★ 24.631
+- ★ 24.644
 - TypeScript
 - GitHub Trending · 2026-07-30
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 24.631 → 24.644, son sürüm v0.18.75 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 24.592 → 24.631, son sürüm v0.18.74 (30 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 24.582 → 24.592, son sürüm v0.18.73 (25 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 24.569 → 24.582, son sürüm v0.18.72 (23 Kasım 2026).
-- **20 Kasım 2026:** Yıldız 24.560 → 24.569, son sürüm v0.18.71 (19 Kasım 2026).
 
 ## Ne kazandırır?
 

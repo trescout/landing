@@ -2,16 +2,16 @@
 
 AG-UI, yapay zekâ ajanlarını kullanıcı arayüzlerine bağlayan açık kaynaklı ve olay tabanlı bir iletişim protokolü. Geliştiricilerin yapay zekâ ajanları ile kullanıcı arayüzleri arasında standart bir veri akışı kurmasını sağlayarak uygulama entegrasyonlarını basitleştiriyor.
 
-- ★ 22.011
+- ★ 22.373
 - TypeScript
 - GitHub Trending · 2026-11-15
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 22.011 → 22.373, son sürüm release/2026-12-01 (1 Aralık 2026).
 - **28 Kasım 2026:** Yıldız 20.988 → 22.011, son sürüm release/2026-11-27 (27 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 20.398 → 20.988, son sürüm release/2026-11-21 (21 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 19.320 → 20.398, son sürüm release/2026-11-17 (17 Kasım 2026).
-- **17 Kasım 2026:** Yıldız 17.433 → 19.320, son sürüm release/2026-11-13 (13 Kasım 2026).
 
 ## Ne kazandırır?
 

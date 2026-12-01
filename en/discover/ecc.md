@@ -2,17 +2,17 @@
 
 ECC; Claude Code is a comprehensive system that brings skills, instincts, memory optimization and security scanning to AI coding tools such as Codex, Cursor and OpenCode. Instead of individual configuration files, it offers a ready-made layer that enables the agent to work with a more consistent, secure and search-first logic.
 
-- ★ 298,752
+- ★ 314,414
 - JavaScript
 - MIT
 - GitHub Trending · 26 May 2026
 
 ## Updates
 
+- **December 1, 2026:** Stars 298,752 → 314,414, latest release v2.2.3 (October 1, 2026).
 - **November 7, 2026:** Stars 284,483 → 298,752, latest release v2.2.3 (October 1, 2026).
 - **October 20, 2026:** Stars 270,891 → 284,483, latest release v2.2.3 (October 1, 2026).
 - **October 2, 2026:** Stars 270,280 → 270,891, latest release v2.2.3 (October 1, 2026).
-- **October 1, 2026:** Stars 267,980 → 270,280, latest release v2.2.2 (September 30, 2026).
 
 ## What you get
 

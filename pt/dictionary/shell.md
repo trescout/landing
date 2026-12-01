@@ -41,8 +41,8 @@ Pode parecer um pouco estranho no início, mas depois que você aprende alguns c
 - [Agent Skills](https://trescout.com/pt/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/pt/discover/taste-skill/)
 - [NVM](https://trescout.com/pt/discover/nvm/)
-- [Nushell](https://trescout.com/pt/discover/nushell/)
 - [Claude-Code-Game-Studios](https://trescout.com/pt/discover/claude-code-game-studios/)
+- [Nushell](https://trescout.com/pt/discover/nushell/)
 - [Omarchy](https://trescout.com/pt/discover/omarchy/)
 
 Esta explicação foi escrita em linguagem simples para a TreScout com IA e **traduzida automaticamente** do original em turco · a versão turca é a que vale. Se algo parecer errado ou faltando, escreva para [hello@trescout.com](mailto:hello@trescout.com). [Ler em turco →](https://trescout.com/dictionary/shell/)

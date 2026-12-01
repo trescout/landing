@@ -2,12 +2,13 @@
 
 OpenSSL, ağ trafiğini şifrelemek için kullanılan genel amaçlı bir güvenlik kütüphanesidir. Taşıma Katmanı Güvenliği (TLS), Veri Birimi TLS (DTLS) ve QUIC protokollerini destekleyen açık kaynaklı (open source) bir yazılım aracıdır.
 
-- ★ 31.323
+- ★ 31.594
 - C
 - GitHub Trending · 2026-11-07
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 31.323 → 31.594, son sürüm openssl-4.1.1 (1 Aralık 2026).
 - **7 Kasım 2026:** Yıldız 31.323 → 31.323, son sürüm openssl-4.1.0 (23 Ekim 2026).
 
 ## Ne kazandırır?

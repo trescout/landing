@@ -2,16 +2,16 @@
 
 Magnitude est un serveur d'inférence open source qui s'intègre aux agents d'IA existants et vous permet d'exécuter des modèles locaux adaptés à votre matériel. Il facilite l'exploitation de la puissance de calcul locale en étant compatible avec des assistants de codage comme Cline et divers modèles open source.
 
-- ★ 9 310
+- ★ 9 353
 - TypeScript
 - GitHub Trending · 2026-09-04
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 9,310 → 9,353, dernière version @magnitudedev/cli@0.3.12 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 9,195 → 9,310, dernière version @magnitudedev/cli@0.3.10 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 9,044 → 9,195, dernière version @magnitudedev/cli@0.3.8 (28 novembre 2026).
 - **27 novembre 2026:** Étoiles 8,853 → 9,044, dernière version @magnitudedev/cli@0.3.7 (27 novembre 2026).
-- **26 novembre 2026:** Étoiles 8,414 → 8,853, dernière version @magnitudedev/cli@0.3.5 (26 novembre 2026).
 
 ## Ce que ça vous apporte
 

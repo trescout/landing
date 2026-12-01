@@ -2,16 +2,16 @@
 
 La herramienta de revisión de código fuente abierto desarrollada por Alibaba combina canalizaciones deterministas y agentes de modelo de lenguaje grande (LLM) en una estructura híbrida. Equipada con reglas de seguridad de software y capacidades de interpretación basada en líneas, la herramienta está escrita en lenguaje Go y ofrece una infraestructura compatible con OpenAI y Anthropic.
 
-- ★ 57.446
+- ★ 57.678
 - Go
 - GitHub Trending · 2026-07-24
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 57,446 → 57,678, última versión v1.14.6 (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 56,557 → 57,446, última versión v1.14.5 (30 de noviembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 55,983 → 56,557, última versión v1.14.4 (26 de noviembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 55,649 → 55,983, última versión v1.14.3 (24 de noviembre de 2026).
-- **23 de noviembre de 2026:** Estrellas 55,222 → 55,649, última versión v1.14.2 (23 de noviembre de 2026).
 
 ## Qué aporta
 

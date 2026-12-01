@@ -2,16 +2,16 @@
 
 elementalsouls/Claude-BugHunter ofrece un paquete de capacidades que se ejecuta en Claude Code para la depuración y los esfuerzos de equipos rojos externos (red-team). Desarrollada en Python, esta herramienta proporciona un contenido completo que incluye patrones de informes que cubren 24 clases de vulnerabilidades de seguridad básicas y matrices de ataques de infraestructura.
 
-- ★ 29.964
+- ★ 31.481
 - Python
 - GitHub Trending · 2026-11-16
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 29,964 → 31,481, última versión v2.1 (5 de junio de 2026).
 - **30 de noviembre de 2026:** Estrellas 26,892 → 29,964, última versión v2.1 (5 de junio de 2026).
 - **28 de noviembre de 2026:** Estrellas 25,512 → 26,892, última versión v2.1 (5 de junio de 2026).
 - **27 de noviembre de 2026:** Estrellas 23,974 → 25,512, última versión v2.1 (5 de junio de 2026).
-- **26 de noviembre de 2026:** Estrellas 22,478 → 23,974, última versión v2.1 (5 de junio de 2026).
 
 ## Qué aporta
 

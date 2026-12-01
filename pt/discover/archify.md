@@ -2,15 +2,15 @@
 
 O Archify é uma habilidade de IA (agent skill) que gera diagramas de arquitetura, fluxo de dados e fluxo de trabalho como arquivos HTML verificáveis e animados. Usada para visualizar designs de sistemas complexos, esta ferramenta suporta a exportação de diagramas em alta resolução.
 
-- ★ 101.753
+- ★ 102.110
 - GitHub Trending · 2026-08-26
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 101,753 → 102,110, versão mais recente v3.3.4 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 99,851 → 101,753, versão mais recente v3.3.3 (30 de novembro de 2026).
 - **25 de novembro de 2026:** Estrelas 99,428 → 99,851, versão mais recente v3.3.2 (25 de novembro de 2026).
 - **24 de novembro de 2026:** Estrelas 99,065 → 99,428, versão mais recente v3.3.1 (24 de novembro de 2026).
-- **23 de novembro de 2026:** Estrelas 94,555 → 99,065, versão mais recente v3.3.0 (22 de novembro de 2026).
 
 ## O que você ganha
 

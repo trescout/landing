@@ -2,16 +2,16 @@
 
 Pstack-claude, yazılım geliştirme aracı Cursor'ın temel işlevlerini farklı yapay zekâ modelleri ve platformlar için uyarlayan bir otomasyon kütüphanesi. Geliştiricilerin karmaşık yapay zekâ ajan iş akışlarını (agentic workflows) çeşitli çalışma ortamlarında standart bir şekilde çalıştırmasına olanak tanıyor.
 
-- ★ 5.048
+- ★ 5.094
 - JavaScript
 - GitHub Trending · 2026-10-05
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 5.048 → 5.094, son sürüm v0.9.162 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 4.999 → 5.048, son sürüm v0.9.161 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 4.976 → 4.999, son sürüm v0.9.160 (28 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 4.904 → 4.976, son sürüm v0.9.159 (27 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 4.863 → 4.904, son sürüm v0.9.158 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

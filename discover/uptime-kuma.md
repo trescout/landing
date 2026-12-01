@@ -2,12 +2,13 @@
 
 Uptime Kuma, kendi sunucunuzda barındırabileceğiniz görsel arayüzlü bir izleme aracıdır. İnternet sitelerinin ve servislerin çalışma durumunu takip etmeyi sağlayan bu JavaScript tabanlı uygulama, kullanıcı dostu bir deneyim sunar.
 
-- ★ 94.602
+- ★ 95.098
 - JavaScript
 - GitHub Trending · 2026-11-14
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 94.602 → 95.098, son sürüm 2.5.13 (1 Aralık 2026).
 - **18 Kasım 2026:** Yıldız 93.936 → 94.602, son sürüm 2.5.12 (17 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 93.934 → 93.936, son sürüm 2.5.11 (12 Kasım 2026).
 

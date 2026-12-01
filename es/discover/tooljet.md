@@ -2,16 +2,16 @@
 
 ToolJet es una plataforma de creación de aplicaciones de código abierto para desarrollar herramientas internas, paneles y agentes de inteligencia artificial. Esta infraestructura basada en JavaScript permite a las empresas digitalizar flujos de trabajo complejos al reducir la necesidad de escribir código.
 
-- ★ 41.333
+- ★ 41.337
 - JavaScript
 - GitHub Trending · 2026-08-15
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 41,333 → 41,337, última versión v4.0.7-lts (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 41,302 → 41,333, última versión v4.0.6-lts (30 de noviembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 41,289 → 41,302, última versión v3.21.99-lts (25 de noviembre de 2026).
 - **23 de noviembre de 2026:** Estrellas 41,231 → 41,289, última versión v3.21.98-lts (23 de noviembre de 2026).
-- **14 de noviembre de 2026:** Estrellas 41,227 → 41,231, última versión v3.20.257-lts (12 de noviembre de 2026).
 
 ## Qué aporta
 

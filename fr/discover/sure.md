@@ -2,16 +2,16 @@
 
 Développé avec le langage Ruby, sure est une application de gestion de finances personnelles et de patrimoine ouverte à tous. Ce projet, conçu comme une plateforme open source, offre des fonctionnalités permettant aux utilisateurs de se connecter directement avec des conseillers financiers (CFP/CFA).
 
-- ★ 18 032
+- ★ 18 697
 - Ruby
 - GitHub Trending · 2026-11-10
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 18,032 → 18,697, dernière version v2026.11.30 (1 décembre 2026).
 - **26 novembre 2026:** Étoiles 16,949 → 18,032, dernière version v0.7.6-hotfix.2 (21 novembre 2026).
 - **21 novembre 2026:** Étoiles 16,476 → 16,949, dernière version v0.7.6-hotfix.2 (21 novembre 2026).
 - **18 novembre 2026:** Étoiles 15,404 → 16,476, dernière version v0.7.6-hotfix.1 (12 novembre 2026).
-- **15 novembre 2026:** Étoiles 14,107 → 15,404, dernière version v0.7.6-hotfix.1 (12 novembre 2026).
 
 ## Ce que ça vous apporte
 

@@ -2,16 +2,16 @@
 
 PI-Desktop es un agente de codificación de inteligencia artificial desarrollado con un principio de trabajo de prioridad local (local-first). Con su arquitectura basada en Electron (marco de desarrollo de aplicaciones de escritorio) y Rust (lenguaje de programación de sistemas), ofrece un entorno de desarrollo de software personalizable donde los usuarios pueden instalar sus propios complementos.
 
-- ★ 8.094
+- ★ 8.381
 - TypeScript
 - GitHub Trending · 2026-09-10
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 8,094 → 8,381, última versión v0.24.0 (1 de diciembre de 2026).
 - **20 de noviembre de 2026:** Estrellas 7,802 → 8,094, última versión v0.23.0 (19 de noviembre de 2026).
 - **9 de noviembre de 2026:** Estrellas 7,230 → 7,802, última versión v0.22.0 (8 de noviembre de 2026).
 - **25 de octubre de 2026:** Estrellas 6,772 → 7,230, última versión v0.21.0 (24 de octubre de 2026).
-- **13 de octubre de 2026:** Estrellas 6,617 → 6,772, última versión v0.20.1 (13 de octubre de 2026).
 
 ## Qué aporta
 

@@ -2,12 +2,13 @@
 
 Uptime Kuma est un outil de surveillance auto-hébergé doté d'une interface visuelle. Permettant de suivre l'état de fonctionnement des sites Web et des services, cette application basée sur JavaScript offre une expérience conviviale.
 
-- ★ 94 602
+- ★ 95 098
 - JavaScript
 - GitHub Trending · 2026-11-14
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 94,602 → 95,098, dernière version 2.5.13 (1 décembre 2026).
 - **18 novembre 2026:** Étoiles 93,936 → 94,602, dernière version 2.5.12 (17 novembre 2026).
 - **14 novembre 2026:** Étoiles 93,934 → 93,936, dernière version 2.5.11 (12 novembre 2026).
 

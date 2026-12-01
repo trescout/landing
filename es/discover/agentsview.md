@@ -2,16 +2,16 @@
 
 Agentsview es una herramienta de monitoreo que proporciona inteligencia de sesión local y datos analíticos para agentes de codificación. Este software, que admite más de veinte agentes, incluidos Claude Code y Codex, promete un rendimiento más rápido en comparación con la herramienta ccusage.
 
-- ★ 6.510
+- ★ 6.579
 - Go
 - GitHub Trending · 2026-06-12
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 6,510 → 6,579, última versión v0.49.1 (1 de diciembre de 2026).
 - **23 de noviembre de 2026:** Estrellas 6,416 → 6,510, última versión v0.48.0 (22 de noviembre de 2026).
 - **10 de noviembre de 2026:** Estrellas 6,241 → 6,416, última versión v0.47.0 (9 de noviembre de 2026).
 - **23 de octubre de 2026:** Estrellas 6,086 → 6,241, última versión v0.46.1 (23 de octubre de 2026).
-- **9 de octubre de 2026:** Estrellas 5,999 → 6,086, última versión v0.45.0 (9 de octubre de 2026).
 
 ## Qué aporta
 

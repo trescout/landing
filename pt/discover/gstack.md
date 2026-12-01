@@ -2,16 +2,16 @@
 
 Gstack é um sistema baseado na configuração Claude Code de Garry Tan e consiste em 23 ferramentas especializadas que desempenham diferentes funções, como CEO, designer, gerente de engenharia. Esta estrutura baseada em TypeScript oferece fluxos de trabalho definidos para automatizar processos de desenvolvimento de software.
 
-- ★ 143.104
+- ★ 143.182
 - TypeScript
 - GitHub Trending · 2026-06-23
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 143,104 → 143,182, versão mais recente v1.106.1.0 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 142,980 → 143,104, versão mais recente v1.105.4.0 (30 de novembro de 2026).
 - **29 de novembro de 2026:** Estrelas 142,851 → 142,980, versão mais recente v1.104.5.0 (29 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 142,787 → 142,851, versão mais recente v1.104.2.0 (28 de novembro de 2026).
-- **27 de novembro de 2026:** Estrelas 142,717 → 142,787, versão mais recente v1.104.1.0 (27 de novembro de 2026).
 
 ## O que você ganha
 

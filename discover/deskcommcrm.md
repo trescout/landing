@@ -2,16 +2,16 @@
 
 DeskcommCRM, sohbet üzerinden satış yapan işletmeler için geliştirilmiş açık kaynaklı bir müşteri ilişkileri yönetimi (CRM) platformu. WhatsApp entegrasyonu ve yerleşik yapay zekâ ajanlarıyla, benzer işlevlere sahip ticari yazılımlara (Kommo, Octadesk, Intercom) kendi sunucunuzda barındırabileceğiniz bir alternatif sunuyor.
 
-- ★ 5.608
+- ★ 5.632
 - TypeScript
 - GitHub Trending · 2026-09-12
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 5.608 → 5.632, son sürüm v1.130.0 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 5.590 → 5.608, son sürüm v1.129.0 (28 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 5.586 → 5.590, son sürüm v1.128.0 (27 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 5.547 → 5.586, son sürüm v1.127.0 (27 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 5.544 → 5.547, son sürüm v1.126.0 (25 Kasım 2026).
 
 ## Ne kazandırır?
 

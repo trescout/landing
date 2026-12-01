@@ -2,16 +2,16 @@
 
 Ruflo is an agent orchestration layer for deploying intelligent agent swarms, coordinating autonomous workflows, and building conversational AI systems.
 
-- ★ 82,643
+- ★ 82,742
 - TypeScript
 - GitHub Trending · 2026-08-22
 
 ## Updates
 
+- **December 1, 2026:** Stars 82,643 → 82,742, latest release v3.81.0 (November 30, 2026).
 - **November 29, 2026:** Stars 82,547 → 82,643, latest release v3.80.12 (November 28, 2026).
 - **November 27, 2026:** Stars 82,540 → 82,547, latest release v3.80.11 (November 27, 2026).
 - **November 27, 2026:** Stars 82,463 → 82,540, latest release v3.80.10 (November 27, 2026).
-- **November 26, 2026:** Stars 82,407 → 82,463, latest release v3.80.9 (November 26, 2026).
 
 ## What you get
 

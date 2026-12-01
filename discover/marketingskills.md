@@ -2,16 +2,16 @@
 
 Claude Code ve yapay zekâ ajanları için geliştirilen marketingskills kütüphanesi, dönüşüm oranı optimizasyonu (CRO), metin yazarlığı, arama motoru optimizasyonu (SEO), analitik ve büyüme mühendisliği gibi alanlarda özelleşmiş yetenekler sunuyor. Bu araç seti, yapay zekâ modellerinin pazarlama odaklı görevleri daha profesyonel ve veriye dayalı şekilde yürütmesini sağlıyor.
 
-- ★ 62.970
+- ★ 63.774
 - JavaScript
 - GitHub Trending · 2026-07-06
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 62.970 → 63.774, son sürüm v2.14.30 (1 Aralık 2026).
 - **27 Kasım 2026:** Yıldız 62.236 → 62.970, son sürüm v2.14.29 (26 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 61.560 → 62.236, son sürüm v2.14.28 (23 Kasım 2026).
 - **20 Kasım 2026:** Yıldız 61.223 → 61.560, son sürüm v2.14.25 (20 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 59.817 → 61.223, son sürüm v2.14.13 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

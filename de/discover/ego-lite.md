@@ -2,16 +2,16 @@
 
 Ego-lite ist ein Browser, der es Benutzern und Agenten der künstlichen Intelligenz ermöglicht, gleichzeitig zu arbeiten. Dieses JavaScript-basierte Tool zielt darauf ab, die Interaktion von Mensch und Maschine parallel in derselben Browserumgebung durchzuführen.
 
-- ★ 24.251
+- ★ 25.600
 - JavaScript
 - GitHub Trending · 2026-07-24
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 24,251 → 25,600, neueste Version v2.2.1 (16. November 2026).
 - **24. November 2026:** Sterne 23,060 → 24,251, neueste Version v2.2.1 (16. November 2026).
 - **16. November 2026:** Sterne 22,810 → 23,060, neueste Version v2.2.1 (16. November 2026).
 - **14. November 2026:** Sterne 21,695 → 22,810, neueste Version v2.2.0 (5. November 2026).
-- **5. November 2026:** Sterne 21,058 → 21,695, neueste Version v2.2.0 (5. November 2026).
 
 ## Was es bringt
 

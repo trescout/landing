@@ -2,16 +2,16 @@
 
 Développé par Vercel Labs, agent-desktop est une interface de ligne de commande (CLI) qui permet aux agents d'intelligence artificielle de lire et de gérer des applications de bureau via l'arbre d'accessibilité du système d'exploitation. Écrit en Rust, cet outil vise à améliorer les capacités d'utilisation d'ordinateur (computer use) des agents.
 
-- ★ 27 327
+- ★ 27 662
 - Rust
 - GitHub Trending · 2026-11-03
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 27,327 → 27,662, dernière version v1.4.0 (1 décembre 2026).
 - **29 novembre 2026:** Étoiles 25,944 → 27,327, dernière version v1.3.1 (13 novembre 2026).
 - **21 novembre 2026:** Étoiles 24,693 → 25,944, dernière version v1.3.1 (13 novembre 2026).
 - **17 novembre 2026:** Étoiles 23,390 → 24,693, dernière version v1.3.1 (13 novembre 2026).
-- **14 novembre 2026:** Étoiles 22,859 → 23,390, dernière version v1.3.1 (13 novembre 2026).
 
 ## Ce que ça vous apporte
 

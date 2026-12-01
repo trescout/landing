@@ -2,16 +2,16 @@
 
 Python tabanlı Douyin indiricisi, sosyal medya platformu Douyin üzerindeki videoları, fotoğraf albümlerini ve müzikleri filigransız şekilde bilgisayara kaydetmeye yarayan bir araçtır. Yazılım, toplu indirme desteği, SQLite tabanlı mükerrer kayıt engelleme ve tarayıcı yedekleme özellikleri ile içerik arşivleme sürecini otomatikleştirir.
 
-- ★ 12.721
+- ★ 12.730
 - Python
 - GitHub Trending · 2026-09-14
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 12.721 → 12.730, son sürüm desktop-v0.15.6 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 12.661 → 12.721, son sürüm desktop-v0.15.4 (29 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 12.644 → 12.661, son sürüm desktop-v0.15.3 (22 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 12.636 → 12.644, son sürüm desktop-v0.15.1 (21 Kasım 2026).
-- **20 Kasım 2026:** Yıldız 12.623 → 12.636, son sürüm desktop-v0.15.0 (19 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,12 +2,13 @@
 
 Baileys, WhatsApp Web protokolünü temel alan ve TypeScript ile JavaScript tabanlı uygulamalar geliştirmeye olanak tanıyan soket tabanlı bir arayüz (API) sunuyor. Geliştiriciler, bu kütüphane sayesinde WhatsApp mesajlaşma işlevlerini kendi projelerine doğrudan entegre edebiliyor.
 
-- ★ 11.557
+- ★ 11.803
 - JavaScript
 - GitHub Trending · 2026-07-31
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 11.557 → 11.803, son sürüm v7.0.0 (1 Aralık 2026).
 - **7 Kasım 2026:** Yıldız 10.556 → 11.557, son sürüm v7.0.0-rc14 (29 Temmuz 2026).
 - **2 Ağustos 2026:** Yıldız 10.485 → 10.556, son sürüm v7.0.0-rc14 (29 Temmuz 2026).
 

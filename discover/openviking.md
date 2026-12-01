@@ -2,16 +2,16 @@
 
 Volcengine tarafından geliştirilen OpenViking, yapay zekâ ajanları için kendi kendini geliştiren bir bağlam veritabanı sunuyor. Bu sistem, ajan hafızasını, bilgi getirme (RAG) süreçlerini ve yetenekleri (skills) tek bir çatı altında birleştiriyor.
 
-- ★ 42.676
+- ★ 43.104
 - Python
 - GitHub Trending · 2026-08-18
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 42.676 → 43.104, son sürüm v0.5.7 (1 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 42.215 → 42.676, son sürüm v0.5.6 (24 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 42.130 → 42.215, son sürüm v0.5.5 (13 Kasım 2026).
 - **13 Kasım 2026:** Yıldız 41.992 → 42.130, son sürüm python-sdk@0.1.20 (12 Kasım 2026).
-- **11 Kasım 2026:** Yıldız 41.904 → 41.992, son sürüm v0.5.4.1 (11 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -67,8 +67,8 @@ Evet. Klasör içinde git pull çalıştırmanız yeterlidir. Değişikliğiniz 
 
 - [MoneyPrinterTurbo](https://trescout.com/discover/moneyprinterturbo/)
 - [VoxCPM](https://trescout.com/discover/voxcpm/)
-- [BitNet](https://trescout.com/discover/bitnet/)
 - [Claude-Code-Game-Studios](https://trescout.com/discover/claude-code-game-studios/)
+- [BitNet](https://trescout.com/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/discover/clone-wars/)
 - [Claude Seo](https://trescout.com/discover/claude-seo/)
 - [Univer](https://trescout.com/discover/univer/)
