@@ -1,0 +1,888 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-01",
+  "capturedAt": "2026-12-01T19:11:27.197Z",
+  "editorial": "Today, the focus is on both the cryptographic resistance and long-duration video processing capabilities of large language models. In particular, context compaction techniques and low-bit model weights (ternary weights) in reinforcement learning processes are on the agenda for developers.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "summary": "Claude-BugHunter is a Claude Code capability package developed for debugging and external red-team efforts. It contains 85 capabilities, 16 slash commands, and 681 report patterns categorized into 24 fundamental vulnerability classes.",
+          "meta": "Python · ★ 31,453 · +1,590 today",
+          "snapshot": {
+            "sourceId": "elementalsouls/Claude-BugHunter",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 31453,
+              "engagementCount": 1590,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1590
+              }
+            },
+            "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers is a capability framework and software development methodology developed for AI coding agents. It aims to standardize software processes for agents through composable skills and prompting instructions.",
+          "meta": "Shell · ★ 330,507 · +1,020 today",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 330507,
+              "engagementCount": 1020,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1020,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "summary": "CLI-Anything is a command-line tool that makes various software suitable for use by AI agents. It aims to work compatibly with different AI-powered development platforms such as Pi, OpenClaw, nanobot, Cursor, and Claude Code.",
+          "meta": "Python · ★ 69,332 · +617 today",
+          "snapshot": {
+            "sourceId": "HKUDS/CLI-Anything",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 69332,
+              "engagementCount": 617,
+              "rank": 3,
+              "extra": {
+                "starsToday": 617,
+                "baglam": "readme"
+              }
+            },
+            "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: One Command Line: Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch"
+          }
+        },
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "summary": "MiniMind is an open-source project that allows for training a large language model (LLM) with 64M parameters from scratch. This work, which enables you to create your own model in two hours, is offered for free under the Apache 2.0 license.",
+          "meta": "Python · ★ 74,222 · +696 today",
+          "snapshot": {
+            "sourceId": "jingyaogong/minimind",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 74222,
+              "engagementCount": 696,
+              "rank": 4,
+              "extra": {
+                "starsToday": 696,
+                "baglam": "readme"
+              }
+            },
+            "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。"
+          }
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor offers a repository containing the technical standards and official extensions developed for the code editor Cursor. Prepared in the TypeScript language, this resource defines the processes for developers to create platform-specific plugins.",
+          "meta": "TypeScript · ★ 20,812 · +231 today",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 20812,
+              "engagementCount": 231,
+              "rank": 5,
+              "extra": {
+                "starsToday": 231
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          }
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "summary": "Firecrawl is an information infrastructure that converts websites into data formats suitable for AI agents. It aims to expand the access capacity of agents by using data on the internet and the Alexandria library.",
+          "meta": "TypeScript · ★ 214,362 · +814 today",
+          "snapshot": {
+            "sourceId": "firecrawl/firecrawl",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 214362,
+              "engagementCount": 814,
+              "rank": 6,
+              "extra": {
+                "starsToday": 814
+              }
+            },
+            "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+          }
+        },
+        {
+          "title": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "summary": "NGINX is an open-source software used as a web server, load balancer, reverse proxy, API gateway, and content cache. This high-performance-oriented technology is among the most preferred web server solutions worldwide.",
+          "meta": "C · ★ 34,124 · +145 today",
+          "snapshot": {
+            "sourceId": "nginx/nginx",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 34124,
+              "engagementCount": 145,
+              "rank": 7,
+              "extra": {
+                "starsToday": 145,
+                "baglam": "readme"
+              }
+            },
+            "description": "The official NGINX Open Source repository. NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache."
+          }
+        },
+        {
+          "title": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "summary": "OpenVINO is an open-source toolkit used to optimize and deploy the inference processes of AI models. Developed in C++, this platform enables models to run more efficiently on different hardware.",
+          "meta": "C++ · ★ 13,444 · +165 today",
+          "snapshot": {
+            "sourceId": "openvinotoolkit/openvino",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 13444,
+              "engagementCount": 165,
+              "rank": 8,
+              "extra": {
+                "starsToday": 165,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. Check out the OpenVINO Cheat Sheet and Key Features for a quick reference."
+          }
+        },
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "summary": "cathrynlavery/diagram-design contains 52 different types of editor diagrams prepared for AI tools such as Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. The project offers an alternative visualization method to standard diagram tools with its designs in HTML and SVG formats that do not require external dependencies.",
+          "meta": "HTML · ★ 77,042 · +893 today",
+          "snapshot": {
+            "sourceId": "cathrynlavery/diagram-design",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 77042,
+              "engagementCount": 893,
+              "rank": 9,
+              "extra": {
+                "starsToday": 893
+              }
+            },
+            "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+          }
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "mvanhorn/last30days-skill offers an AI skill that conducts research on Reddit, X, YouTube, Hacker News, Polymarket, and the general web. It is a tool developed in Python to generate data-driven summaries on a specified topic.",
+          "meta": "Python · ★ 78,827 · +754 today",
+          "snapshot": {
+            "sourceId": "mvanhorn/last30days-skill",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 78827,
+              "engagementCount": 754,
+              "rank": 10,
+              "extra": {
+                "starsToday": 754
+              }
+            },
+            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+          }
+        },
+        {
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "summary": "stitch-skills, developed by Google Labs, is a library of agent skills designed to work compatibly with the Stitch MCP server. This library is based on open standards to work with software such as Antigravity, Gemini CLI, Claude Code, and the code editor Cursor.",
+          "meta": "TypeScript · ★ 15,216 · +468 today",
+          "snapshot": {
+            "sourceId": "google-labs-code/stitch-skills",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 15216,
+              "engagementCount": 468,
+              "rank": 11,
+              "extra": {
+                "starsToday": 468
+              }
+            },
+            "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+          }
+        },
+        {
+          "title": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "summary": "mjmirza/app-store-compliance is an open-source guide that offers 128 different patterns and solution suggestions to prevent app store rejection processes. The tool, which allows software developers to track legal compliance dates, also includes an integrated capability set for AI coding agents.",
+          "meta": "Shell · ★ 10,129 · +569 today",
+          "snapshot": {
+            "sourceId": "mjmirza/app-store-compliance",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 10129,
+              "engagementCount": 569,
+              "rank": 12,
+              "extra": {
+                "starsToday": 569
+              }
+            },
+            "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+          }
+        },
+        {
+          "title": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "summary": "Tracer-Cloud/opensre is an open-source AI agent designed to increase the reliability of continuous integration and continuous deployment (CI/CD) processes. Developed in Python, this tool aims to automate software deployment processes thanks to its installation structure that does not require sudo privileges.",
+          "meta": "Python · ★ 17,265 · +316 today",
+          "snapshot": {
+            "sourceId": "Tracer-Cloud/opensre",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 17265,
+              "engagementCount": 316,
+              "rank": 13,
+              "extra": {
+                "starsToday": 316,
+                "baglam": "readme"
+              }
+            },
+            "description": "The open-source agent for CI/CD reliability. The installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal."
+          }
+        },
+        {
+          "title": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "summary": "AFFiNE is a next-generation knowledge base that combines planning, editing, and content creation processes into a single platform. This privacy-focused and open-source (source code accessible and open for development by everyone) tool offers an alternative to popular collaboration applications like Notion and Miro.",
+          "meta": "TypeScript · ★ 81,216 · +489 today",
+          "snapshot": {
+            "sourceId": "toeverything/AFFiNE",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 81216,
+              "engagementCount": 489,
+              "rank": 14,
+              "extra": {
+                "starsToday": 489
+              }
+            },
+            "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+          }
+        },
+        {
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "summary": "Developed in the Python language, Ghost-Downloader-3 is a comprehensive file downloading tool that supports numerous download protocols and runs on four different platforms. The project, which began with a content creator's resource management need, now offers an extensible structure with plugin packages.",
+          "meta": "Python · ★ 22,614 · +826 today",
+          "snapshot": {
+            "sourceId": "XiaoYouChR/Ghost-Downloader-3",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 22614,
+              "engagementCount": 826,
+              "rank": 15,
+              "extra": {
+                "starsToday": 826,
+                "baglam": "readme"
+              }
+            },
+            "description": "The only downloader you need. 下载器的集大成者。. Started as a passion project to help a Bilibili creator manage resources. Now it ships on four platforms, handles virtually every download protocol, and has a growing Feature Packs plugin ecosystem."
+          }
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip is an open-source (source code accessible to everyone) desktop video editing tool that automatically converts long videos into short clips. It offers a subscription-free alternative by generating subtitles, cover images, and social media content with local-first AI technology.",
+          "meta": "Python · ★ 20,100 · +796 today",
+          "snapshot": {
+            "sourceId": "zhouxiaoka/autoclip",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20100,
+              "engagementCount": 796,
+              "rank": 16,
+              "extra": {
+                "starsToday": 796
+              }
+            },
+            "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "summary": "The Cryptography Incident Review Group has published an assessment regarding findings by Anthropic on lattice cryptography. This statement serves as an initial evaluation examining the effects of these technical findings on cryptographic security.",
+          "meta": "782 points · 423 comments",
+          "snapshot": {
+            "sourceId": "50707834",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 782,
+              "engagementCount": 423,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707834",
+                  "popularity": 782,
+                  "engagementCount": 423
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-30T22:55:32Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707834",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707834",
+              "popularity": 782,
+              "engagementCount": 423
+            }
+          ]
+        },
+        {
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/2026",
+          "summary": "Advent of Code 2026 is a series of coding competitions held every December that aims to improve the problem-solving skills of software developers. Participants progress by solving daily algorithmic puzzles released in the days leading up to Christmas.",
+          "meta": "697 points · 311 comments",
+          "snapshot": {
+            "sourceId": "50714945",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 697,
+              "engagementCount": 311,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714945",
+                  "popularity": 697,
+                  "engagementCount": 311
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T13:47:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714945"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714945",
+              "popularity": 697,
+              "engagementCount": 311
+            }
+          ]
+        },
+        {
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "summary": "Electronics retailer Best Buy is reversing its previous decision to stop selling physical media and is bringing 4K UHD discs back to store shelves. With this move, the company aims to expand its product variety by re-evaluating the demand for physical formats.",
+          "meta": "657 points · 506 comments",
+          "snapshot": {
+            "sourceId": "50707866",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 657,
+              "engagementCount": 506,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707866",
+                  "popularity": 657,
+                  "engagementCount": 506
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-30T22:58:26Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707866"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707866",
+              "popularity": 657,
+              "engagementCount": 506
+            }
+          ]
+        },
+        {
+          "title": "Bob's Company",
+          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "summary": "Artificial intelligence allows business owners to regain control over management processes. This technology reorganizes workflows and places the user at the center of decision-making mechanisms.",
+          "meta": "456 points · 253 comments",
+          "snapshot": {
+            "sourceId": "50712373",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 456,
+              "engagementCount": 253,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50712373",
+                  "popularity": 456,
+                  "engagementCount": 253
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T08:46:34Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50712373",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "AI put an owner back into the driver’s seat."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50712373",
+              "popularity": 456,
+              "engagementCount": 253
+            }
+          ]
+        },
+        {
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+          "summary": "Fake applications that pass the Apple App Store review process as harmless tools turn into the Meta Ads Manager application with a remotely triggered switch. Two of the nineteen applications detected within twelve days were listed above the real application via Apple's own advertising platform and ran ads.",
+          "meta": "348 points · 151 comments",
+          "snapshot": {
+            "sourceId": "50714812",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 348,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714812",
+                  "popularity": 348,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T13:36:15Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714812",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Fake apps pass Apple's App Review as harmless tools, then a remote switch turns them into Meta Ads Manager. 19 apps in 12 days, two paid Apple Ads above the real app."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714812",
+              "popularity": 348,
+              "engagementCount": 151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Developed by Thinkingmachines, Inkling-2-Mini is a multimodal AI model that processes text and image inputs to produce text-based outputs. Supporting various programming languages in addition to English and other languages, this model is designed for general-purpose use.",
+          "meta": "♥ 7,073 · 264,829 downloads",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 7073,
+              "engagementCount": 264829,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1003,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          }
+        },
+        {
+          "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "summary": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF is a 27-billion parameter text generation model developed for AI agents. It offers a model in a ternary structure that can run on CUDA, Metal, and CPU with the hardware acceleration library llama.cpp.",
+          "meta": "♥ 1,079 · 793,413 downloads",
+          "snapshot": {
+            "sourceId": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 1079,
+              "engagementCount": 793413,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 864,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "llama.cpp",
+                  "gguf",
+                  "ternary",
+                  "2-bit",
+                  "llama-cpp",
+                  "cuda",
+                  "metal",
+                  "on-device",
+                  "hybrid-attention",
+                  "agentic",
+                  "tool-calling",
+                  "speculative-decoding",
+                  "mtp",
+                  "prismml",
+                  "bonsai",
+                  "text-generation",
+                  "base_model:Qwen/Qwen3.8-27B",
+                  "base_model:quantized:Qwen/Qwen3.8-27B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+          }
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Unlimited-SVG, developed by Baidu, is an image-to-text model designed to generate scalable vector graphics (SVG) from complex images. Based on DeepSeek-OCR technology, this model aims to overcome performance bottlenecks by optimizing the high token usage that occurs in complex vector drawings requiring long-context.",
+          "meta": "♥ 662 · 206 downloads",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 662,
+              "engagementCount": 206,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 636,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        },
+        {
+          "title": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "summary": "Sulphur-3, developed by SulphurAI, is an uncensored video generation model built upon MiniMax H3. This model allows users to create video content without restrictions.",
+          "meta": "♥ 1,606 · 1,033,077 downloads",
+          "snapshot": {
+            "sourceId": "SulphurAI/Sulphur-3",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 1606,
+              "engagementCount": 1033077,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 510,
+                "tags": [
+                  "minimax-h3",
+                  "base_model:MiniMaxAI/MiniMax-H3",
+                  "base_model:finetune:MiniMaxAI/MiniMax-H3",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "An uncensored video generation model based on MiniMax H3."
+          }
+        },
+        {
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "summary": "Kandinsky-ImageSR-2.0, developed by Kandinskylab, is an image-to-image artificial intelligence model. This model performs image enhancement at original resolution and upscaling operations by up to two or four times via the Diffusers library.",
+          "meta": "♥ 564 · 4,002 downloads",
+          "snapshot": {
+            "sourceId": "kandinskylab/Kandinsky-ImageSR-2.0",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 564,
+              "engagementCount": 4002,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 444,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "super-resolution",
+                  "image-super-resolution",
+                  "kandinsky",
+                  "image-to-image",
+                  "license:mit",
+                  "diffusers:KandinskyImageSRPipeline",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-to-image model. A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4 upscaling. The BF16 transformer includes precomputed zero-text conditioning and visual modulation for 26 timesteps. The transformer takes 7.39 GiB on disk."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Searching Ultra-Long Videos with Decision Models",
+          "url": "https://huggingface.co/papers/2611.33368",
+          "summary": "Searching Ultra-Long Videos with Decision Models aims to address the shortcomings of traditional methods used to find relevant information in very long videos. The study focuses on performing more effective and faster searches in video content by reasoning with large language models (LLM) instead of independent encoding.",
+          "meta": "0 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.33368",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33368",
+                "publishedAt": "2026-11-24T00:00:00.000Z"
+              }
+            },
+            "description": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Generative large language models (LLMs) can perform such reasoning, but they typically generate text over multiple rounds of search, which makes each query slow and costly. In this work"
+          }
+        },
+        {
+          "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+          "url": "https://huggingface.co/papers/2611.41420",
+          "summary": "SuffiCE develops context compression techniques for the management of long-term tasks in agentic reinforcement learning processes. The method aims to distinguish between erroneous decisions and summarization deficiencies while overcoming the context window limitations of large language model (LLM) based agents.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.41420",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41420",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment le"
+          }
+        },
+        {
+          "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+          "url": "https://huggingface.co/papers/2611.35456",
+          "summary": "Memryoshka is a method that optimizes video memory management for vision-language models (VLM). Under a fixed memory budget, it aims to use video data more efficiently by maintaining a wider time range with low precision instead of a small number of high-precision observations.",
+          "meta": "10 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.35456",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.35456",
+                "publishedAt": "2026-11-26T00:00:00.000Z",
+                "githubRepo": "https://github.com/armenjeddi/memryoshka",
+                "githubStars": 4
+              }
+            },
+            "description": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off: under a fixed memory budget, preserving broader temporal coverage at lower fidelity may be preferable to retaining fewer observations at high precision. We introduce Memryoshka, "
+          }
+        },
+        {
+          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+          "url": "https://huggingface.co/papers/2611.41862",
+          "summary": "Sampler Replay addresses the training and inference mismatch issue that arises when working with verifiable rewards in reinforcement learning. Researchers suggest resolving this performance loss by training the sampler instead of focusing on correcting the trainer, as current algorithms do.",
+          "meta": "5 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.41862",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41862",
+                "publishedAt": "2026-11-30T00:00:00.000Z",
+                "githubRepo": "https://github.com/chandar-lab/Sampler-Replay",
+                "githubStars": 1
+              }
+            },
+            "description": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RL"
+          }
+        },
+        {
+          "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+          "url": "https://huggingface.co/papers/2611.03617",
+          "summary": "The article shared by Hugging Face examines the connection between the scientific discovery capabilities of large language models (LLM) and their training data. The study provides a theoretical framework for how data observed only once during training (monofacts) determines the discovery capacity of these models.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.03617",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.03617",
+                "publishedAt": "2026-11-20T00:00:00.000Z",
+                "githubRepo": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms",
+                "githubStars": 1
+              }
+            },
+            "description": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in train"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red-team",
+      "explanation": "A test study conducted by experts who approach a system like a malicious attacker in order to find the security vulnerabilities of that system."
+    },
+    {
+      "term": "slash command",
+      "explanation": "A short text command in software interfaces that starts with a forward slash and is used to quickly execute a specific command."
+    },
+    {
+      "term": "framework",
+      "explanation": "An organized working environment that includes pre-prepared basic structures, rules, and tools to facilitate the software development process."
+    },
+    {
+      "term": "composable skills",
+      "explanation": "A set of modular capabilities that can be added to or combined with each other to perform different tasks."
+    },
+    {
+      "term": "LLM",
+      "explanation": "An artificial intelligence model trained on a vast amount of data that can understand human language and generate text."
+    },
+    {
+      "term": "plugin",
+      "explanation": "A small piece of software added later to extend the features of existing software or to provide it with new functions."
+    },
+    {
+      "term": "load balancer",
+      "explanation": "Software that prevents system overload by distributing incoming internet traffic in a balanced manner across multiple servers."
+    },
+    {
+      "term": "reverse proxy",
+      "explanation": "Software that handles requests from the internet, directs them to the relevant servers, and acts as a bridge between the servers and the user."
+    },
+    {
+      "term": "open source",
+      "explanation": "A type of software whose source code is open for anyone to access, inspect, and improve."
+    },
+    {
+      "term": "inference",
+      "explanation": "The process of a trained artificial intelligence model using new data to generate predictions or results."
+    },
+    {
+      "term": "skill",
+      "explanation": "A specialized capability that artificial intelligence agents possess to perform a specific task."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "A set of capabilities provided in the form of a library that artificial intelligence agents need to perform complex tasks."
+    },
+    {
+      "term": "CI/CD",
+      "explanation": "A development process that ensures software is continuously tested and automatically updated and deployed."
+    },
+    {
+      "term": "Cryptography Incident Review Group",
+      "explanation": "An expert evaluation group created by Anthropic to examine security incidents and findings in the field of cryptography."
+    },
+    {
+      "term": "lattice cryptography",
+      "explanation": "An encryption method that uses complex mathematical lattice structures to encrypt data, aiming to be resistant to future powerful computers."
+    },
+    {
+      "term": "multimodal",
+      "explanation": "An artificial intelligence model capable of processing different types of data, such as text, images, or audio, simultaneously."
+    }
+  ]
+}

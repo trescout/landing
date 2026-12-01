@@ -1,0 +1,369 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-01",
+  "capturedAt": "2026-12-01T19:11:27.197Z",
+  "editorial": "Die in den Bericht aufgenommenen Inhalte werden 30 Tage lang nicht wiederholt. Nach Ablauf dieses Zeitraums werden Einträge, die weiterhin aktuell bleiben, erneut mit dem Label \"wieder aktuell\" aufgelistet.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "summary": "Die Cryptography Incident Review Group hat eine Bewertung der Erkenntnisse von Anthropic zur gitterbasierten Kryptographie (lattice cryptography) veröffentlicht. Diese Erklärung stellt eine erste Bewertung dar, die die Auswirkungen dieser technischen Erkenntnisse auf die kryptographische Sicherheit untersucht.",
+          "meta": "782 Punkte · 423 Kommentare",
+          "snapshot": {
+            "sourceId": "50707834",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 782,
+              "engagementCount": 423,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707834",
+                  "popularity": 782,
+                  "engagementCount": 423
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-30T22:55:32Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707834",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707834",
+              "popularity": 782,
+              "engagementCount": 423
+            }
+          ]
+        },
+        {
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/2026",
+          "summary": "Advent of Code 2026 ist eine jährlich im Dezember stattfindende Serie von Programmierwettbewerben, die darauf abzielen, die Problemlösungsfähigkeiten von Softwareentwicklern zu verbessern. Die Teilnehmer lösen täglich algorithmische Rätsel, die in den Tagen vor Weihnachten veröffentlicht werden.",
+          "meta": "697 Punkte · 311 Kommentare",
+          "snapshot": {
+            "sourceId": "50714945",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 697,
+              "engagementCount": 311,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714945",
+                  "popularity": 697,
+                  "engagementCount": 311
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T13:47:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714945"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714945",
+              "popularity": 697,
+              "engagementCount": 311
+            }
+          ]
+        },
+        {
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "summary": "Der Elektronikhändler Best Buy nimmt Abstand von seiner früheren Entscheidung, den Verkauf physischer Medien einzustellen, und bringt 4K-UHD-Discs zurück in die Ladenregale. Mit diesem Schritt zielt das Unternehmen darauf ab, die Nachfrage nach physischen Formaten neu zu bewerten und die Produktvielfalt zu erweitern.",
+          "meta": "657 Punkte · 506 Kommentare",
+          "snapshot": {
+            "sourceId": "50707866",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 657,
+              "engagementCount": 506,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707866",
+                  "popularity": 657,
+                  "engagementCount": 506
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-30T22:58:26Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707866"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707866",
+              "popularity": 657,
+              "engagementCount": 506
+            }
+          ]
+        },
+        {
+          "title": "Bob's Company",
+          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "summary": "Künstliche Intelligenz ermöglicht es Geschäftsinhabern, die Kontrolle über ihre Managementprozesse zurückzugewinnen. Diese Technologie ordnet Arbeitsabläufe neu und stellt den Benutzer in den Mittelpunkt der Entscheidungsmechanismen.",
+          "meta": "456 Punkte · 253 Kommentare",
+          "snapshot": {
+            "sourceId": "50712373",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 456,
+              "engagementCount": 253,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50712373",
+                  "popularity": 456,
+                  "engagementCount": 253
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T08:46:34Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50712373",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "AI put an owner back into the driver’s seat."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50712373",
+              "popularity": 456,
+              "engagementCount": 253
+            }
+          ]
+        },
+        {
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+          "summary": "Gefälschte Apps, die den Überprüfungsprozess des Apple App Store als harmlose Tools passieren, verwandeln sich über einen ferngesteuerten Schalter in die Meta Ads Manager-App. Von den neunzehn innerhalb von zwölf Tagen entdeckten Apps schalteten zwei Werbung über Apples eigene Werbeplattform, indem sie sich über der echten App auflisteten.",
+          "meta": "348 Punkte · 151 Kommentare",
+          "snapshot": {
+            "sourceId": "50714812",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 348,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714812",
+                  "popularity": 348,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T13:36:15Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714812",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Fake apps pass Apple's App Review as harmless tools, then a remote switch turns them into Meta Ads Manager. 19 apps in 12 days, two paid Apple Ads above the real app."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714812",
+              "popularity": 348,
+              "engagementCount": 151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Unlimited-SVG, entwickelt von Baidu, ist ein Image-to-Text-Modell, das darauf ausgelegt ist, skalierbare Vektorgrafiken (SVG) aus komplexen Bildern zu erstellen. Basierend auf der DeepSeek-OCR-Technologie zielt dieses Modell darauf ab, Leistungsengpässe zu überwinden, indem es den hohen Token-Verbrauch bei komplexen Vektorzeichnungen optimiert, die einen langen Kontext erfordern.",
+          "meta": "♥ 662 · 206 Downloads",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 662,
+              "engagementCount": 206,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 636,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Searching Ultra-Long Videos with Decision Models",
+          "url": "https://huggingface.co/papers/2611.33368",
+          "summary": "Searching Ultra-Long Videos with Decision Models zielt darauf ab, die Mängel herkömmlicher Methoden zur Suche nach relevanten Informationen in sehr langen Videos zu beheben. Die Studie konzentriert sich auf eine effektivere und schnellere Suche in Videoinhalten durch Schlussfolgerungen mit großen Sprachmodellen (LLMs) anstelle einer unabhängigen Kodierung.",
+          "meta": "0 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.33368",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33368",
+                "publishedAt": "2026-11-24T00:00:00.000Z"
+              }
+            },
+            "description": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Generative large language models (LLMs) can perform such reasoning, but they typically generate text over multiple rounds of search, which makes each query slow and costly. In this work"
+          }
+        },
+        {
+          "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+          "url": "https://huggingface.co/papers/2611.41420",
+          "summary": "SuffiCE entwickelt Kontextkomprimierungstechniken für das Management langfristiger Aufgaben in agentenbasierten Reinforcement-Learning-Prozessen. Die Methode zielt darauf ab, Fehlentscheidungen und Zusammenfassungsdefizite zu unterscheiden, während die Einschränkungen des Kontextfensters von auf großen Sprachmodellen (LLMs) basierenden Agenten überwunden werden.",
+          "meta": "1 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.41420",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41420",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment le"
+          }
+        },
+        {
+          "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+          "url": "https://huggingface.co/papers/2611.35456",
+          "summary": "Memryoshka ist eine Methode zur Optimierung des Videospeichermanagements für visuelle Sprachmodelle (VLMs). Anstatt bei einem festen Speicherbudget eine kleine Anzahl von Beobachtungen mit hoher Präzision zu speichern, zielt sie darauf ab, Videodaten effizienter zu nutzen, indem ein breiterer Zeitbereich mit geringerer Präzision beibehalten wird.",
+          "meta": "10 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.35456",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.35456",
+                "publishedAt": "2026-11-26T00:00:00.000Z",
+                "githubRepo": "https://github.com/armenjeddi/memryoshka",
+                "githubStars": 4
+              }
+            },
+            "description": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off: under a fixed memory budget, preserving broader temporal coverage at lower fidelity may be preferable to retaining fewer observations at high precision. We introduce Memryoshka, "
+          }
+        },
+        {
+          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+          "url": "https://huggingface.co/papers/2611.41862",
+          "summary": "Sampler Replay befasst sich mit dem Problem der Diskrepanz zwischen Training und Inferenz, das beim Arbeiten mit verifizierbaren Belohnungen im Reinforcement Learning auftritt. Die Forscher schlagen vor, diesen Leistungsverlust durch das Training des Samplers zu beheben, anstatt sich darauf zu konzentrieren, den Trainer der bestehenden Algorithmen zu korrigieren.",
+          "meta": "5 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.41862",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41862",
+                "publishedAt": "2026-11-30T00:00:00.000Z",
+                "githubRepo": "https://github.com/chandar-lab/Sampler-Replay",
+                "githubStars": 1
+              }
+            },
+            "description": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RL"
+          }
+        },
+        {
+          "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+          "url": "https://huggingface.co/papers/2611.03617",
+          "summary": "Der von Hugging Face veröffentlichte Artikel untersucht den Zusammenhang zwischen den wissenschaftlichen Entdeckungsfähigkeiten großer Sprachmodelle (LLMs) und deren Trainingsdaten. Die Studie bietet einen theoretischen Rahmen dafür, wie Daten, die während des Trainings nur einmal beobachtet wurden (Monofacts), die Entdeckungskapazität dieser Modelle bestimmen.",
+          "meta": "1 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2611.03617",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.03617",
+                "publishedAt": "2026-11-20T00:00:00.000Z",
+                "githubRepo": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms",
+                "githubStars": 1
+              }
+            },
+            "description": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in train"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "LLM",
+      "explanation": "Ein mit sehr großen Datenmengen trainiertes KI-Modell, das menschliche Sprache verstehen und Texte generieren kann."
+    },
+    {
+      "term": "Cryptography Incident Review Group",
+      "explanation": "Eine von Anthropic gegründete Expertengruppe zur Untersuchung von Sicherheitsvorfällen und Erkenntnissen im Bereich der Kryptografie."
+    },
+    {
+      "term": "lattice cryptography",
+      "explanation": "Eine Verschlüsselungsmethode, die komplexe mathematische Gitterstrukturen verwendet, um Daten zu verschlüsseln, und die darauf ausgelegt ist, gegen zukünftige leistungsstarke Computer resistent zu sein."
+    }
+  ]
+}

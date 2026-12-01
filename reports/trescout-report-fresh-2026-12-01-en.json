@@ -1,0 +1,369 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-01",
+  "capturedAt": "2026-12-01T19:11:27.197Z",
+  "editorial": "Content included in the report will not be repeated for 30 days. At the end of this period, records that remain on the agenda will be listed again with the \"back on the agenda\" label.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "summary": "The Cryptography Incident Review Group has published an assessment regarding findings by Anthropic on lattice cryptography. This statement serves as an initial evaluation examining the effects of these technical findings on cryptographic security.",
+          "meta": "782 points · 423 comments",
+          "snapshot": {
+            "sourceId": "50707834",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 782,
+              "engagementCount": 423,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707834",
+                  "popularity": 782,
+                  "engagementCount": 423
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-30T22:55:32Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707834",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707834",
+              "popularity": 782,
+              "engagementCount": 423
+            }
+          ]
+        },
+        {
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/2026",
+          "summary": "Advent of Code 2026 is a series of coding competitions held every December that aims to improve the problem-solving skills of software developers. Participants progress by solving daily algorithmic puzzles released in the days leading up to Christmas.",
+          "meta": "697 points · 311 comments",
+          "snapshot": {
+            "sourceId": "50714945",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 697,
+              "engagementCount": 311,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714945",
+                  "popularity": 697,
+                  "engagementCount": 311
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T13:47:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714945"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714945",
+              "popularity": 697,
+              "engagementCount": 311
+            }
+          ]
+        },
+        {
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "summary": "Electronics retailer Best Buy is reversing its previous decision to stop selling physical media and is bringing 4K UHD discs back to store shelves. With this move, the company aims to expand its product variety by re-evaluating the demand for physical formats.",
+          "meta": "657 points · 506 comments",
+          "snapshot": {
+            "sourceId": "50707866",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 657,
+              "engagementCount": 506,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707866",
+                  "popularity": 657,
+                  "engagementCount": 506
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-30T22:58:26Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707866"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707866",
+              "popularity": 657,
+              "engagementCount": 506
+            }
+          ]
+        },
+        {
+          "title": "Bob's Company",
+          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "summary": "Artificial intelligence allows business owners to regain control over management processes. This technology reorganizes workflows and places the user at the center of decision-making mechanisms.",
+          "meta": "456 points · 253 comments",
+          "snapshot": {
+            "sourceId": "50712373",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 456,
+              "engagementCount": 253,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50712373",
+                  "popularity": 456,
+                  "engagementCount": 253
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T08:46:34Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50712373",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "AI put an owner back into the driver’s seat."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50712373",
+              "popularity": 456,
+              "engagementCount": 253
+            }
+          ]
+        },
+        {
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+          "summary": "Fake applications that pass the Apple App Store review process as harmless tools turn into the Meta Ads Manager application with a remotely triggered switch. Two of the nineteen applications detected within twelve days were listed above the real application via Apple's own advertising platform and ran ads.",
+          "meta": "348 points · 151 comments",
+          "snapshot": {
+            "sourceId": "50714812",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 348,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714812",
+                  "popularity": 348,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T13:36:15Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714812",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Fake apps pass Apple's App Review as harmless tools, then a remote switch turns them into Meta Ads Manager. 19 apps in 12 days, two paid Apple Ads above the real app."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714812",
+              "popularity": 348,
+              "engagementCount": 151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Unlimited-SVG, developed by Baidu, is an image-to-text model designed to generate scalable vector graphics (SVG) from complex images. Based on DeepSeek-OCR technology, this model aims to overcome performance bottlenecks by optimizing the high token usage that occurs in complex vector drawings requiring long-context.",
+          "meta": "♥ 662 · 206 downloads",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 662,
+              "engagementCount": 206,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 636,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Searching Ultra-Long Videos with Decision Models",
+          "url": "https://huggingface.co/papers/2611.33368",
+          "summary": "Searching Ultra-Long Videos with Decision Models aims to address the shortcomings of traditional methods used to find relevant information in very long videos. The study focuses on performing more effective and faster searches in video content by reasoning with large language models (LLM) instead of independent encoding.",
+          "meta": "0 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.33368",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33368",
+                "publishedAt": "2026-11-24T00:00:00.000Z"
+              }
+            },
+            "description": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Generative large language models (LLMs) can perform such reasoning, but they typically generate text over multiple rounds of search, which makes each query slow and costly. In this work"
+          }
+        },
+        {
+          "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+          "url": "https://huggingface.co/papers/2611.41420",
+          "summary": "SuffiCE develops context compression techniques for the management of long-term tasks in agentic reinforcement learning processes. The method aims to distinguish between erroneous decisions and summarization deficiencies while overcoming the context window limitations of large language model (LLM) based agents.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.41420",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41420",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment le"
+          }
+        },
+        {
+          "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+          "url": "https://huggingface.co/papers/2611.35456",
+          "summary": "Memryoshka is a method that optimizes video memory management for vision-language models (VLM). Under a fixed memory budget, it aims to use video data more efficiently by maintaining a wider time range with low precision instead of a small number of high-precision observations.",
+          "meta": "10 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.35456",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.35456",
+                "publishedAt": "2026-11-26T00:00:00.000Z",
+                "githubRepo": "https://github.com/armenjeddi/memryoshka",
+                "githubStars": 4
+              }
+            },
+            "description": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off: under a fixed memory budget, preserving broader temporal coverage at lower fidelity may be preferable to retaining fewer observations at high precision. We introduce Memryoshka, "
+          }
+        },
+        {
+          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+          "url": "https://huggingface.co/papers/2611.41862",
+          "summary": "Sampler Replay addresses the training and inference mismatch issue that arises when working with verifiable rewards in reinforcement learning. Researchers suggest resolving this performance loss by training the sampler instead of focusing on correcting the trainer, as current algorithms do.",
+          "meta": "5 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.41862",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41862",
+                "publishedAt": "2026-11-30T00:00:00.000Z",
+                "githubRepo": "https://github.com/chandar-lab/Sampler-Replay",
+                "githubStars": 1
+              }
+            },
+            "description": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RL"
+          }
+        },
+        {
+          "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+          "url": "https://huggingface.co/papers/2611.03617",
+          "summary": "The article shared by Hugging Face examines the connection between the scientific discovery capabilities of large language models (LLM) and their training data. The study provides a theoretical framework for how data observed only once during training (monofacts) determines the discovery capacity of these models.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2611.03617",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.03617",
+                "publishedAt": "2026-11-20T00:00:00.000Z",
+                "githubRepo": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms",
+                "githubStars": 1
+              }
+            },
+            "description": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in train"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "LLM",
+      "explanation": "An artificial intelligence model trained on a vast amount of data that can understand human language and generate text."
+    },
+    {
+      "term": "Cryptography Incident Review Group",
+      "explanation": "An expert evaluation group created by Anthropic to examine security incidents and findings in the field of cryptography."
+    },
+    {
+      "term": "lattice cryptography",
+      "explanation": "An encryption method that uses complex mathematical lattice structures to encrypt data, aiming to be resistant to future powerful computers."
+    }
+  ]
+}

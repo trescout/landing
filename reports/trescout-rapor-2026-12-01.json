@@ -1,0 +1,908 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-01",
+  "capturedAt": "2026-12-01T19:11:27.197Z",
+  "editorial": "Bugün odak noktası büyük dil modellerinin (large language models) hem kriptografik direnci hem de uzun süreli video işleme yetenekleri üzerine yoğunlaşıyor. Özellikle pekiştirmeli öğrenme (reinforcement learning) süreçlerinde bağlam sıkıştırma (context compaction) teknikleri ve düşük bitli model ağırlıkları (ternary weights) geliştiricilerin gündeminde yer alıyor.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "summary": "Claude-BugHunter, hata ayıklama ve dış kırmızı ekip (red-team) çalışmaları için geliştirilmiş bir Claude Code yetenek paketidir. İçerisinde 85 yetenek, 16 eğik çizgi komutu (slash command) ve 24 temel güvenlik açığı sınıfına ayrılmış 681 rapor deseni barındırır.",
+          "meta": "Python · ★ 31.453 · +1.590 bugün",
+          "snapshot": {
+            "sourceId": "elementalsouls/Claude-BugHunter",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 31453,
+              "engagementCount": 1590,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1590
+              }
+            },
+            "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers, kodlama yapan yapay zekâ ajanları için geliştirilmiş bir yetenek çatısı (framework) ve yazılım geliştirme metodolojisidir. Birleştirilebilir yetenekler (composable skills) ve yönlendirme talimatları üzerinden ajanların yazılım süreçlerini standartlaştırmayı amaçlar.",
+          "meta": "Shell · ★ 330.507 · +1.020 bugün",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 330507,
+              "engagementCount": 1020,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1020,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          },
+          "streakDays": 14
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "summary": "CLI-Anything, çeşitli yazılımları yapay zekâ ajanlarının kullanımına uygun hale getiren bir komut satırı aracıdır. Pi, OpenClaw, nanobot, Cursor ve Claude Code gibi farklı yapay zekâ destekli geliştirme platformlarıyla uyumlu çalışmayı hedefler.",
+          "meta": "Python · ★ 69.332 · +617 bugün",
+          "snapshot": {
+            "sourceId": "HKUDS/CLI-Anything",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 69332,
+              "engagementCount": 617,
+              "rank": 3,
+              "extra": {
+                "starsToday": 617,
+                "baglam": "readme"
+              }
+            },
+            "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: One Command Line: Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch"
+          },
+          "streakDays": 14
+        },
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "summary": "MiniMind, sıfırdan 64M parametreli bir büyük dil modeli (LLM) eğitilmesine olanak tanıyan açık kaynaklı bir projedir. İki saatlik bir sürede kendi modelinizi oluşturmanızı sağlayan bu çalışma, Apache 2.0 lisansı ile ücretsiz sunulmaktadır.",
+          "meta": "Python · ★ 74.222 · +696 bugün",
+          "snapshot": {
+            "sourceId": "jingyaogong/minimind",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 74222,
+              "engagementCount": 696,
+              "rank": 4,
+              "extra": {
+                "starsToday": 696,
+                "baglam": "readme"
+              }
+            },
+            "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。"
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor, kod düzenleme aracı Cursor için geliştirilen eklentilerin teknik standartlarını ve resmi eklentileri barındıran bir depo sunuyor. TypeScript diliyle hazırlanan bu kaynak, geliştiricilerin platforma özel eklenti (plugin) oluşturma süreçlerini tanımlıyor.",
+          "meta": "TypeScript · ★ 20.812 · +231 bugün",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 20812,
+              "engagementCount": 231,
+              "rank": 5,
+              "extra": {
+                "starsToday": 231
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          },
+          "streakDays": 14
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "summary": "Firecrawl, web sitelerini yapay zekâ ajanları için uygun veri formatlarına dönüştüren bir bilgi altyapısıdır. İnternet üzerindeki verileri ve Alexandria kütüphanesini kullanarak ajanların erişim kapasitesini genişletmeyi hedefler.",
+          "meta": "TypeScript · ★ 214.362 · +814 bugün",
+          "snapshot": {
+            "sourceId": "firecrawl/firecrawl",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 214362,
+              "engagementCount": 814,
+              "rank": 6,
+              "extra": {
+                "starsToday": 814
+              }
+            },
+            "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "summary": "NGINX, web sunucusu, yük dengeleyici (load balancer), ters vekil sunucu (reverse proxy), API ağ geçidi ve içerik önbelleği olarak kullanılan açık kaynaklı (open source) bir yazılımdır. Yüksek performans odaklı bu teknoloji, dünya genelinde en çok tercih edilen web sunucusu çözümleri arasında yer alır.",
+          "meta": "C · ★ 34.124 · +145 bugün",
+          "snapshot": {
+            "sourceId": "nginx/nginx",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 34124,
+              "engagementCount": 145,
+              "rank": 7,
+              "extra": {
+                "starsToday": 145,
+                "baglam": "readme"
+              }
+            },
+            "description": "The official NGINX Open Source repository. NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "summary": "OpenVINO, yapay zekâ modellerinin çıkarım (inference) süreçlerini optimize etmek ve dağıtmak için kullanılan açık kaynaklı (open source) bir araç takımıdır. C++ diliyle geliştirilen bu platform, modellerin farklı donanımlar üzerinde daha verimli çalışmasını sağlar.",
+          "meta": "C++ · ★ 13.444 · +165 bugün",
+          "snapshot": {
+            "sourceId": "openvinotoolkit/openvino",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 13444,
+              "engagementCount": 165,
+              "rank": 8,
+              "extra": {
+                "starsToday": 165,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. Check out the OpenVINO Cheat Sheet and Key Features for a quick reference."
+          },
+          "streakDays": 14
+        },
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "summary": "cathrynlavery/diagram-design, Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder ve Pi gibi yapay zekâ araçları için hazırlanan 52 farklı düzenleyici diyagram türünü içeriyor. Proje, harici bağımlılık gerektirmeyen HTML ve SVG biçimindeki tasarımlarıyla standart diyagram araçlarına alternatif bir görselleştirme yöntemi sunuyor.",
+          "meta": "HTML · ★ 77.042 · +893 bugün",
+          "snapshot": {
+            "sourceId": "cathrynlavery/diagram-design",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 77042,
+              "engagementCount": 893,
+              "rank": 9,
+              "extra": {
+                "starsToday": 893
+              }
+            },
+            "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "mvanhorn/last30days-skill, Reddit, X, YouTube, Hacker News, Polymarket ve genel web üzerinde araştırma yapan bir yapay zekâ yeteneği (skill) sunuyor. Belirlenen konu hakkında veriye dayalı özetler oluşturmak için Python dilinde geliştirilmiş bir araçtır.",
+          "meta": "Python · ★ 78.827 · +754 bugün",
+          "snapshot": {
+            "sourceId": "mvanhorn/last30days-skill",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 78827,
+              "engagementCount": 754,
+              "rank": 10,
+              "extra": {
+                "starsToday": 754
+              }
+            },
+            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+          },
+          "streakDays": 15
+        },
+        {
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "summary": "Google Labs tarafından geliştirilen stitch-skills, Stitch MCP sunucusuyla uyumlu çalışmak üzere tasarlanmış bir ajan yetenekleri (agent skills) kütüphanesidir. Bu kütüphane, Antigravity, Gemini CLI, Claude Code ve kod düzenleme aracı Cursor gibi yazılımlarla birlikte çalışabilmesi için açık standartları temel alır.",
+          "meta": "TypeScript · ★ 15.216 · +468 bugün",
+          "snapshot": {
+            "sourceId": "google-labs-code/stitch-skills",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 15216,
+              "engagementCount": 468,
+              "rank": 11,
+              "extra": {
+                "starsToday": 468
+              }
+            },
+            "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+          },
+          "streakDays": 16
+        },
+        {
+          "title": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "summary": "mjmirza/app-store-compliance, uygulama mağazası reddedilme süreçlerini önlemek için 128 farklı desen ve çözüm önerisi sunan açık kaynaklı bir rehberdir. Yazılım geliştiricilerin yasal uyumluluk tarihlerini takip etmelerini sağlayan araç, yapay zekâ kodlama ajanları için de entegre bir yetenek seti içerir.",
+          "meta": "Shell · ★ 10.129 · +569 bugün",
+          "snapshot": {
+            "sourceId": "mjmirza/app-store-compliance",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 10129,
+              "engagementCount": 569,
+              "rank": 12,
+              "extra": {
+                "starsToday": 569
+              }
+            },
+            "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "summary": "Tracer-Cloud/opensre, sürekli entegrasyon ve sürekli dağıtım (CI/CD) süreçlerinin güvenilirliğini artırmak için tasarlanmış açık kaynaklı bir yapay zekâ ajanıdır. Python ile geliştirilen bu araç, sudo yetkisi gerektirmeyen kurulum yapısı sayesinde yazılım dağıtım süreçlerini otomatize etmeyi hedefler.",
+          "meta": "Python · ★ 17.265 · +316 bugün",
+          "snapshot": {
+            "sourceId": "Tracer-Cloud/opensre",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 17265,
+              "engagementCount": 316,
+              "rank": 13,
+              "extra": {
+                "starsToday": 316,
+                "baglam": "readme"
+              }
+            },
+            "description": "The open-source agent for CI/CD reliability. The installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "summary": "AFFiNE, planlama, düzenleme ve içerik oluşturma süreçlerini tek bir platformda birleştiren yeni nesil bir bilgi tabanıdır. Gizlilik odaklı ve açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bu araç, Notion ve Miro gibi popüler iş birliği uygulamalarına alternatif sunar.",
+          "meta": "TypeScript · ★ 81.216 · +489 bugün",
+          "snapshot": {
+            "sourceId": "toeverything/AFFiNE",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 81216,
+              "engagementCount": 489,
+              "rank": 14,
+              "extra": {
+                "starsToday": 489
+              }
+            },
+            "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "summary": "Python diliyle geliştirilen Ghost-Downloader-3, çok sayıda indirme protokolünü destekleyen ve dört farklı platformda çalışan kapsamlı bir dosya indirme aracıdır. Bir içerik üreticisinin kaynak yönetimi ihtiyacıyla başlayan proje, günümüzde eklenti paketleriyle genişletilebilir bir yapı sunmaktadır.",
+          "meta": "Python · ★ 22.614 · +826 bugün",
+          "snapshot": {
+            "sourceId": "XiaoYouChR/Ghost-Downloader-3",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 22614,
+              "engagementCount": 826,
+              "rank": 15,
+              "extra": {
+                "starsToday": 826,
+                "baglam": "readme"
+              }
+            },
+            "description": "The only downloader you need. 下载器的集大成者。. Started as a passion project to help a Bilibili creator manage resources. Now it ships on four platforms, handles virtually every download protocol, and has a growing Feature Packs plugin ecosystem."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip, uzun videoları otomatik olarak kısa kliplere dönüştüren açık kaynaklı (kaynak kodları herkesin erişimine açık) bir masaüstü video düzenleme aracıdır. Yerel öncelikli yapay zekâ teknolojisiyle altyazı, kapak görseli ve sosyal medya içerikleri üreterek abonelik gerektirmeyen bir alternatif sunar.",
+          "meta": "Python · ★ 20.100 · +796 bugün",
+          "snapshot": {
+            "sourceId": "zhouxiaoka/autoclip",
+            "capturedAt": "2026-12-01T19:26:30.871Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20100,
+              "engagementCount": 796,
+              "rank": 16,
+              "extra": {
+                "starsToday": 796
+              }
+            },
+            "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+          },
+          "streakDays": 12
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "summary": "Kriptografi Olay İnceleme Grubu (Cryptography Incident Review Group), Anthropic tarafından kafes tabanlı kriptografi (lattice cryptography) üzerine yapılan bulgulara yönelik bir değerlendirme yayımladı. Bu açıklama, söz konusu teknik bulguların kriptografik güvenlik üzerindeki etkilerini inceleyen bir ilk değerlendirme niteliği taşıyor.",
+          "meta": "782 oy · 423 yorum",
+          "snapshot": {
+            "sourceId": "50707834",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 782,
+              "engagementCount": 423,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707834",
+                  "popularity": 782,
+                  "engagementCount": 423
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-11-30T22:55:32Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707834",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707834",
+              "popularity": 782,
+              "engagementCount": 423
+            }
+          ]
+        },
+        {
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/2026",
+          "summary": "Advent of Code 2026, her yıl aralık ayında düzenlenen ve yazılımcıların problem çözme yeteneklerini geliştirmeyi amaçlayan bir kodlama yarışması serisidir. Katılımcılar, Noel öncesindeki günlerde yayınlanan günlük algoritmik bulmacaları çözerek ilerler.",
+          "meta": "697 oy · 311 yorum",
+          "snapshot": {
+            "sourceId": "50714945",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 697,
+              "engagementCount": 311,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714945",
+                  "popularity": 697,
+                  "engagementCount": 311
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T13:47:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714945"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714945",
+              "popularity": 697,
+              "engagementCount": 311
+            }
+          ]
+        },
+        {
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "summary": "Elektronik perakendecisi Best Buy, daha önce fiziksel medya satışını durdurma kararından geri dönerek 4K UHD diskleri mağaza raflarına geri getiriyor. Şirket, bu adımla fiziksel formatlara olan talebi yeniden değerlendirerek ürün çeşitliliğini genişletmeyi hedefliyor.",
+          "meta": "657 oy · 506 yorum",
+          "snapshot": {
+            "sourceId": "50707866",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 657,
+              "engagementCount": 506,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50707866",
+                  "popularity": 657,
+                  "engagementCount": 506
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-11-30T22:58:26Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50707866"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50707866",
+              "popularity": 657,
+              "engagementCount": 506
+            }
+          ]
+        },
+        {
+          "title": "Bob's Company",
+          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "summary": "Yapay zekâ, işletme sahiplerinin yönetim süreçlerinde tekrar kontrolü ele almasını sağlıyor. Bu teknoloji, iş akışlarını yeniden düzenleyerek karar alma mekanizmalarında kullanıcıyı merkeze yerleştiriyor.",
+          "meta": "456 oy · 253 yorum",
+          "snapshot": {
+            "sourceId": "50712373",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 456,
+              "engagementCount": 253,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50712373",
+                  "popularity": 456,
+                  "engagementCount": 253
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T08:46:34Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50712373",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "AI put an owner back into the driver’s seat."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50712373",
+              "popularity": 456,
+              "engagementCount": 253
+            }
+          ]
+        },
+        {
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+          "summary": "Apple App Store inceleme sürecini zararsız araçlar olarak geçen sahte uygulamalar, uzaktan tetiklenen bir anahtarla Meta Ads Manager uygulamasına dönüşüyor. On iki gün içinde tespit edilen on dokuz uygulamadan ikisi, Apple'ın kendi reklam platformu üzerinden gerçek uygulamanın üzerinde listelenerek reklam verdi.",
+          "meta": "348 oy · 151 yorum",
+          "snapshot": {
+            "sourceId": "50714812",
+            "capturedAt": "2026-12-01T19:11:27.551Z",
+            "metadata": {
+              "popularity": 348,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50714812",
+                  "popularity": 348,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T13:36:15Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50714812",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Fake apps pass Apple's App Review as harmless tools, then a remote switch turns them into Meta Ads Manager. 19 apps in 12 days, two paid Apple Ads above the real app."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50714812",
+              "popularity": 348,
+              "engagementCount": 151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Thinkingmachines tarafından geliştirilen Inkling-2-Mini, metin ve görsel girdilerini işleyerek metin tabanlı çıktılar üreten çok modlu (multimodal) bir yapay zekâ modelidir. İngilizce ve diğer dillerin yanı sıra çeşitli programlama dillerini de destekleyen bu model, genel amaçlı kullanım için tasarlanmıştır.",
+          "meta": "♥ 7.073 · 264.829 indirme",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 7073,
+              "engagementCount": 264829,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1003,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          },
+          "streakDays": 11
+        },
+        {
+          "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "summary": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF, yapay zekâ ajanları için geliştirilmiş 27 milyar parametreli bir metin üretim modeli. Donanım hızlandırma kütüphanesi llama.cpp ile CUDA, Metal ve CPU üzerinde çalışabilen üçlü (ternary) yapıda bir model sunuyor.",
+          "meta": "♥ 1.079 · 793.413 indirme",
+          "snapshot": {
+            "sourceId": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 1079,
+              "engagementCount": 793413,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 864,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "llama.cpp",
+                  "gguf",
+                  "ternary",
+                  "2-bit",
+                  "llama-cpp",
+                  "cuda",
+                  "metal",
+                  "on-device",
+                  "hybrid-attention",
+                  "agentic",
+                  "tool-calling",
+                  "speculative-decoding",
+                  "mtp",
+                  "prismml",
+                  "bonsai",
+                  "text-generation",
+                  "base_model:Qwen/Qwen3.8-27B",
+                  "base_model:quantized:Qwen/Qwen3.8-27B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+          },
+          "streakDays": 5
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Baidu tarafından geliştirilen Unlimited-SVG, karmaşık görsellerden ölçeklenebilir vektör grafikleri (SVG) oluşturmak için tasarlanmış bir görselden metne (image-to-text) modelidir. DeepSeek-OCR teknolojisini temel alan bu model, uzun bağlam (long-context) gerektiren karmaşık vektör çizimlerinde oluşan yüksek belirteç (token) kullanımını optimize ederek performans darboğazlarını aşmayı hedefler.",
+          "meta": "♥ 662 · 206 indirme",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 662,
+              "engagementCount": 206,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 636,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        },
+        {
+          "title": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "summary": "SulphurAI tarafından geliştirilen Sulphur-3, MiniMax H3 temel alınarak oluşturulmuş sansürsüz bir video üretim modeli (video generation model). Bu model, kullanıcıların kısıtlama olmaksızın video içerikleri oluşturmasına olanak tanıyor.",
+          "meta": "♥ 1.606 · 1.033.077 indirme",
+          "snapshot": {
+            "sourceId": "SulphurAI/Sulphur-3",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 1606,
+              "engagementCount": 1033077,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 510,
+                "tags": [
+                  "minimax-h3",
+                  "base_model:MiniMaxAI/MiniMax-H3",
+                  "base_model:finetune:MiniMaxAI/MiniMax-H3",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "An uncensored video generation model based on MiniMax H3."
+          },
+          "streakDays": 7
+        },
+        {
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "summary": "Kandinskylab tarafından geliştirilen Kandinsky-ImageSR-2.0, görüntüyü görüntüye dönüştüren (image-to-image) bir yapay zekâ modeli. Bu model, Diffusers kütüphanesi üzerinden görüntüleri orijinal çözünürlükte iyileştirme ve iki ya da dört katına kadar ölçeklendirme (upscaling) işlemleri gerçekleştiriyor.",
+          "meta": "♥ 564 · 4.002 indirme",
+          "snapshot": {
+            "sourceId": "kandinskylab/Kandinsky-ImageSR-2.0",
+            "capturedAt": "2026-12-01T19:11:27.328Z",
+            "metadata": {
+              "popularity": 564,
+              "engagementCount": 4002,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 444,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "super-resolution",
+                  "image-super-resolution",
+                  "kandinsky",
+                  "image-to-image",
+                  "license:mit",
+                  "diffusers:KandinskyImageSRPipeline",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-to-image model. A Diffusers bundle for native-resolution enhancement (×1) and ×2/×4 upscaling. The BF16 transformer includes precomputed zero-text conditioning and visual modulation for 26 timesteps. The transformer takes 7.39 GiB on disk."
+          },
+          "streakDays": 2
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Searching Ultra-Long Videos with Decision Models",
+          "url": "https://huggingface.co/papers/2611.33368",
+          "summary": "Searching Ultra-Long Videos with Decision Models, çok uzun videolardaki ilgili bilgileri bulmak için kullanılan geleneksel yöntemlerin eksikliklerini gidermeyi amaçlıyor. Çalışma, bağımsız kodlama yerine büyük dil modelleri (LLM) ile akıl yürütme yaparak video içeriğinde daha etkili ve hızlı arama yapılmasına odaklanıyor.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.33368",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33368",
+                "publishedAt": "2026-11-24T00:00:00.000Z"
+              }
+            },
+            "description": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Generative large language models (LLMs) can perform such reasoning, but they typically generate text over multiple rounds of search, which makes each query slow and costly. In this work"
+          }
+        },
+        {
+          "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+          "url": "https://huggingface.co/papers/2611.41420",
+          "summary": "SuffiCE, ajan tabanlı pekiştirmeli öğrenme (agentic reinforcement learning) süreçlerinde uzun süreli görevlerin yönetimi için bağlam sıkıştırma tekniklerini geliştiriyor. Yöntem, büyük dil modelleri (LLM) tabanlı ajanların bağlam penceresi (context window) sınırlamalarını aşarken hatalı kararlar ile özetleme eksikliklerini ayırt etmeyi hedefliyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.41420",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41420",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thoroughly on long-horizon tasks. However, current compaction-integrated agentic RL supervises trajectories only with sparse outcome rewards, which cannot tell whether a failed task results from errors or omissions in a summary or from incorrect decisions. This difficulty in credit assignment le"
+          }
+        },
+        {
+          "title": "Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs",
+          "url": "https://huggingface.co/papers/2611.35456",
+          "summary": "Memryoshka, görsel dil modelleri (VLM) için video belleği yönetimini optimize eden bir yöntemdir. Sabit bellek bütçesi altında yüksek hassasiyetli az sayıda gözlem yerine, düşük hassasiyetle daha geniş bir zaman aralığını koruyarak video verilerini daha verimli kullanmayı hedefler.",
+          "meta": "10 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.35456",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.35456",
+                "publishedAt": "2026-11-26T00:00:00.000Z",
+                "githubRepo": "https://github.com/armenjeddi/memryoshka",
+                "githubStars": 4
+              }
+            },
+            "description": "Existing streaming VLM memory systems manage limited storage by selecting, merging, or discarding visual evidence, often retaining representations at fixed precision. We observe that visual tokens are highly compressible along their feature dimension with little loss in downstream accuracy. This reveals a key trade-off: under a fixed memory budget, preserving broader temporal coverage at lower fidelity may be preferable to retaining fewer observations at high precision. We introduce Memryoshka, "
+          }
+        },
+        {
+          "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+          "url": "https://huggingface.co/papers/2611.41862",
+          "summary": "Sampler Replay, pekiştirmeli öğrenmede (reinforcement learning) doğrulanabilir ödüllerle (verifiable rewards) çalışırken ortaya çıkan eğitim ve çıkarım uyumsuzluğu sorununu ele alıyor. Araştırmacılar, mevcut algoritmaların eğiticiyi (trainer) düzeltmeye odaklanması yerine örnekleyiciyi (sampler) eğiterek bu performans kaybını gidermeyi öneriyor.",
+          "meta": "5 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.41862",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41862",
+                "publishedAt": "2026-11-30T00:00:00.000Z",
+                "githubRepo": "https://github.com/chandar-lab/Sampler-Replay",
+                "githubStars": 1
+              }
+            },
+            "description": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Therefore, current RLVR algorithms are designed to account for the discrepancy in the trainer's gradient due to the sampler's off-policy rollouts. In this paper, we reframe the problem: we argue that RL"
+          }
+        },
+        {
+          "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+          "url": "https://huggingface.co/papers/2611.03617",
+          "summary": "Hugging Face tarafından paylaşılan makale, büyük dil modellerinin (LLM) bilimsel keşif yeteneklerinin eğitim verileriyle olan bağlantısını inceliyor. Çalışma, eğitim sırasında yalnızca bir kez gözlemlenen verilerin (monofacts) bu modellerin keşif kapasitesini nasıl belirlediğine dair teorik bir çerçeve sunuyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.03617",
+            "capturedAt": "2026-12-01T19:11:27.333Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.03617",
+                "publishedAt": "2026-11-20T00:00:00.000Z",
+                "githubRepo": "https://github.com/ardauzunoglu/tracing-discovery-capacity-of-llms",
+                "githubStars": 1
+              }
+            },
+            "description": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts---the facts observed once during training---set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in train"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red-team",
+      "explanation": "Bir sistemin güvenlik açıklarını bulmak amacıyla, o sisteme kötü niyetli bir saldırgan gibi yaklaşan uzmanların yaptığı test çalışması."
+    },
+    {
+      "term": "slash command",
+      "explanation": "Yazılım arayüzlerinde eğik çizgi işaretiyle başlayan ve belirli bir komutu hızlıca çalıştırmaya yarayan kısa metin komutu."
+    },
+    {
+      "term": "framework",
+      "explanation": "Yazılım geliştirme sürecini kolaylaştırmak için önceden hazırlanmış temel yapıları, kuralları ve araçları içeren düzenli bir çalışma ortamı."
+    },
+    {
+      "term": "composable skills",
+      "explanation": "Farklı görevleri yerine getirmek üzere birbirine eklenebilen veya birleştirilebilen modüler yetenekler bütünü."
+    },
+    {
+      "term": "LLM",
+      "explanation": "İnsan dilini anlayıp metin üretebilen, çok büyük veriyle eğitilmiş yapay zekâ modeli."
+    },
+    {
+      "term": "plugin",
+      "explanation": "Mevcut bir yazılımın özelliklerini genişletmek veya ona yeni işlevler kazandırmak için sonradan eklenen küçük yazılım parçası."
+    },
+    {
+      "term": "load balancer",
+      "explanation": "Gelen internet trafiğini birden fazla sunucuya dengeli bir şekilde dağıtarak sistemin aşırı yüklenmesini engelleyen yazılım."
+    },
+    {
+      "term": "reverse proxy",
+      "explanation": "İnternetten gelen istekleri karşılayıp ilgili sunuculara yönlendiren ve sunucular ile kullanıcı arasında bir köprü görevi gören yazılım."
+    },
+    {
+      "term": "open source",
+      "explanation": "Kaynak kodları herkesin erişimine, incelemesine ve geliştirmesine açık olan yazılım türü."
+    },
+    {
+      "term": "inference",
+      "explanation": "Eğitilmiş bir yapay zekâ modelinin, yeni verileri kullanarak tahmin veya sonuç üretme süreci."
+    },
+    {
+      "term": "skill",
+      "explanation": "Yapay zekâ ajanlarının belirli bir görevi yerine getirebilmesi için sahip olduğu özelleşmiş yetenek."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Yapay zekâ ajanlarının karmaşık işleri yapabilmesi için ihtiyaç duyduğu ve kütüphane şeklinde sunulan yetenekler bütünü."
+    },
+    {
+      "term": "CI/CD",
+      "explanation": "Yazılımın sürekli olarak test edilmesini ve otomatik bir şekilde güncellenerek yayına alınmasını sağlayan geliştirme süreci."
+    },
+    {
+      "term": "Cryptography Incident Review Group",
+      "explanation": "Anthropic şirketinin kriptografi alanındaki güvenlik olaylarını ve bulgularını incelemek için oluşturduğu uzman değerlendirme grubu."
+    },
+    {
+      "term": "lattice cryptography",
+      "explanation": "Karmaşık matematiksel kafes yapılarını kullanarak verileri şifreleyen ve gelecekteki güçlü bilgisayarlara karşı dayanıklı olması hedeflenen bir şifreleme yöntemi."
+    },
+    {
+      "term": "multimodal",
+      "explanation": "Metin, görsel veya ses gibi farklı türdeki verileri aynı anda işleyebilen yapay zekâ modeli."
+    }
+  ]
+}
