@@ -1,0 +1,896 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-02",
+  "capturedAt": "2026-12-01T22:46:01.762Z",
+  "editorial": "Hoje observa-se um movimento técnico focado na eficiência de ferramentas de desenvolvedor e modelos de pesos abertos (open-weights). Enquanto o modelo Amazon Ergo chama a atenção pelo seu desempenho focado em custos, novos métodos de personalização de modelos de IA e projetos de depuração estão entre os recursos que se destacam para os desenvolvedores.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "summary": "Claude-BugHunter é um pacote de habilidades do Claude Code desenvolvido para depuração e trabalhos de red-team externo. Rodando sobre a ferramenta de desenvolvimento de software Claude Code, este pacote oferece uma infraestrutura abrangente para detectar vulnerabilidades de segurança com 85 habilidades diferentes e 16 comandos de barra (slash commands).",
+          "meta": "Python · ★ 31.660 · +1.590 hoje",
+          "snapshot": {
+            "sourceId": "elementalsouls/Claude-BugHunter",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 31660,
+              "engagementCount": 1590,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1590
+              }
+            },
+            "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers é um framework de habilidades e uma metodologia de desenvolvimento de software desenvolvida para agentes de IA que escrevem código. Através de habilidades combináveis e instruções definidas, visa ajudar os agentes a gerenciar os processos de desenvolvimento de software de forma mais eficiente.",
+          "meta": "Shell · ★ 330.532 · +1.020 hoje",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 330532,
+              "engagementCount": 1020,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1020,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "summary": "CLI-Anything é uma ferramenta que torna vários softwares adequados para agentes de IA e permite integrar interfaces de linha de comando (CLI) em fluxos de trabalho baseados em agentes. Foi projetada para funcionar de forma compatível com diferentes sistemas de agentes, como Pi, OpenClaw, nanobot, o editor de código Cursor e o Claude Code.",
+          "meta": "Python · ★ 69.399 · +617 hoje",
+          "snapshot": {
+            "sourceId": "HKUDS/CLI-Anything",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 69399,
+              "engagementCount": 617,
+              "rank": 3,
+              "extra": {
+                "starsToday": 617,
+                "baglam": "readme"
+              }
+            },
+            "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: One Command Line: Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch"
+          }
+        },
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "summary": "MiniMind é um projeto de código aberto que permite treinar um grande modelo de linguagem (LLM) de tamanho 64M a partir do zero em um período de duas horas. Disponibilizado sob a licença Apache 2.0, este trabalho oferece aos usuários a oportunidade de desenvolver seus próprios modelos de IA.",
+          "meta": "Python · ★ 74.260 · +696 hoje",
+          "snapshot": {
+            "sourceId": "jingyaogong/minimind",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 74260,
+              "engagementCount": 696,
+              "rank": 4,
+              "extra": {
+                "starsToday": 696,
+                "baglam": "readme"
+              }
+            },
+            "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。"
+          }
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "O cursor/plugins, publicado pelo Cursor, contém as especificações de plugins e os plugins oficiais desenvolvidos para a ferramenta de edição de código Cursor. Preparado com a linguagem TypeScript, este recurso oferece uma estrutura padrão que permite aos usuários personalizar seus ambientes de desenvolvimento.",
+          "meta": "TypeScript · ★ 20.841 · +231 hoje",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 20841,
+              "engagementCount": 231,
+              "rank": 5,
+              "extra": {
+                "starsToday": 231
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          }
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "summary": "Firecrawl oferece uma infraestrutura que facilita o acesso a dados ao conectar agentes de IA à internet e à Alexandria, uma biblioteca de conhecimento abrangente. Desenvolvida com TypeScript, esta ferramenta visa tornar os agentes mais funcionais, fornecendo as informações de que precisam em um formato estruturado.",
+          "meta": "TypeScript · ★ 214.475 · +814 hoje",
+          "snapshot": {
+            "sourceId": "firecrawl/firecrawl",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 214475,
+              "engagementCount": 814,
+              "rank": 6,
+              "extra": {
+                "starsToday": 814
+              }
+            },
+            "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+          }
+        },
+        {
+          "title": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "summary": "nginx/nginx é um software de código aberto popular usado como servidor web, balanceador de carga, proxy reverso, gateway de API e cache de conteúdo. Desenvolvido na linguagem C, este repositório hospeda o código-fonte oficial do projeto.",
+          "meta": "C · ★ 34.140 · +145 hoje",
+          "snapshot": {
+            "sourceId": "nginx/nginx",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 34140,
+              "engagementCount": 145,
+              "rank": 7,
+              "extra": {
+                "starsToday": 145,
+                "baglam": "readme"
+              }
+            },
+            "description": "The official NGINX Open Source repository. NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache."
+          }
+        },
+        {
+          "title": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "summary": "OpenVINO é um kit de ferramentas de código aberto usado para otimizar e implantar processos de inferência de modelos de IA. Desenvolvida na linguagem C++, esta plataforma permite que os modelos funcionem de forma mais eficiente em diferentes hardwares.",
+          "meta": "C++ · ★ 13.465 · +165 hoje",
+          "snapshot": {
+            "sourceId": "openvinotoolkit/openvino",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 13465,
+              "engagementCount": 165,
+              "rank": 8,
+              "extra": {
+                "starsToday": 165,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. Check out the OpenVINO Cheat Sheet and Key Features for a quick reference."
+          }
+        },
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "summary": "cathrynlavery/diagram-design oferece 54 tipos diferentes de designs de diagramas editoriais preparados para ferramentas como Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder e Pi. O projeto adota uma abordagem de visualização simples e sem sombras, em formatos HTML e SVG, sem dependências externas.",
+          "meta": "HTML · ★ 77.126 · +893 hoje",
+          "snapshot": {
+            "sourceId": "cathrynlavery/diagram-design",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 77126,
+              "engagementCount": 893,
+              "rank": 9,
+              "extra": {
+                "starsToday": 893
+              }
+            },
+            "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+          }
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "mvanhorn/last30days-skill oferece uma habilidade (skill) de IA que resume tópicos pesquisando no Reddit, X, YouTube, Hacker News, Polymarket e na rede geral. Desenvolvida com Python, esta ferramenta visa sintetizar os dados coletados de diferentes plataformas para oferecer ao usuário um resumo fundamentado.",
+          "meta": "Python · ★ 78.901 · +754 hoje",
+          "snapshot": {
+            "sourceId": "mvanhorn/last30days-skill",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 78901,
+              "engagementCount": 754,
+              "rank": 10,
+              "extra": {
+                "starsToday": 754
+              }
+            },
+            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+          }
+        },
+        {
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "summary": "stitch-skills, desenvolvido pelo Google Labs, é uma biblioteca de habilidades de agente (agent skills) projetada para funcionar de forma compatível com o servidor Stitch MCP. Preparada com a linguagem TypeScript, esta ferramenta oferece habilidades de padrão aberto que podem ser usadas com softwares como Antigravity, Gemini CLI, Claude Code e a ferramenta de edição de código Cursor.",
+          "meta": "TypeScript · ★ 15.254 · +468 hoje",
+          "snapshot": {
+            "sourceId": "google-labs-code/stitch-skills",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 15254,
+              "engagementCount": 468,
+              "rank": 11,
+              "extra": {
+                "starsToday": 468
+              }
+            },
+            "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+          }
+        },
+        {
+          "title": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "summary": "mjmirza/app-store-compliance oferece um guia com 128 padrões e soluções diferentes para evitar motivos de rejeição em lojas de aplicativos. Com foco em conformidade regulatória (Lei de IA da UE, DSA, COPPA) e controles de privacidade, o objetivo é facilitar os processos de aprovação de lojas para desenvolvedores.",
+          "meta": "Shell · ★ 10.175 · +569 hoje",
+          "snapshot": {
+            "sourceId": "mjmirza/app-store-compliance",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 10175,
+              "engagementCount": 569,
+              "rank": 12,
+              "extra": {
+                "starsToday": 569
+              }
+            },
+            "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+          }
+        },
+        {
+          "title": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "summary": "Tracer-Cloud/opensre é um agente de IA de código aberto projetado para aumentar a confiabilidade dos processos de integração contínua e entrega contínua (CI/CD). Desenvolvida em Python, esta ferramenta oferece suporte à automação em processos de software com um método de instalação que não requer privilégios de sudo.",
+          "meta": "Python · ★ 17.305 · +316 hoje",
+          "snapshot": {
+            "sourceId": "Tracer-Cloud/opensre",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 17305,
+              "engagementCount": 316,
+              "rank": 13,
+              "extra": {
+                "starsToday": 316,
+                "baglam": "readme"
+              }
+            },
+            "description": "The open-source agent for CI/CD reliability. The installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal."
+          }
+        },
+        {
+          "title": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "summary": "AFFiNE é uma base de conhecimento de nova geração que combina processos de planejamento, edição e criação de conteúdo em uma única plataforma. Focado em privacidade e de código aberto (com código-fonte acessível para visualização e desenvolvimento por qualquer pessoa), este software oferece um espaço de trabalho alternativo a ferramentas como Notion e Miro.",
+          "meta": "TypeScript · ★ 81.273 · +489 hoje",
+          "snapshot": {
+            "sourceId": "toeverything/AFFiNE",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 81273,
+              "engagementCount": 489,
+              "rank": 14,
+              "extra": {
+                "starsToday": 489
+              }
+            },
+            "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+          }
+        },
+        {
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "summary": "Ghost-Downloader-3 é uma ferramenta de download abrangente que funciona em quatro plataformas diferentes e suporta quase todos os protocolos de download. Desenvolvido em Python, este projeto oferece aos usuários uma estrutura expansível graças aos pacotes de recursos baseados em plugins.",
+          "meta": "Python · ★ 22.675 · +826 hoje",
+          "snapshot": {
+            "sourceId": "XiaoYouChR/Ghost-Downloader-3",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 22675,
+              "engagementCount": 826,
+              "rank": 15,
+              "extra": {
+                "starsToday": 826,
+                "baglam": "readme"
+              }
+            },
+            "description": "The only downloader you need. 下载器的集大成者。. Started as a passion project to help a Bilibili creator manage resources. Now it ships on four platforms, handles virtually every download protocol, and has a growing Feature Packs plugin ecosystem."
+          }
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip é uma ferramenta de edição de vídeo desktop de código aberto que converte automaticamente vídeos longos em clipes curtos. Utilizando IA para gerar legendas, imagens de capa e textos para redes sociais, este software oferece uma alternativa sem taxas de assinatura, baseada em um princípio de trabalho local (local-first).",
+          "meta": "Python · ★ 20.161 · +796 hoje",
+          "snapshot": {
+            "sourceId": "zhouxiaoka/autoclip",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20161,
+              "engagementCount": 796,
+              "rank": 16,
+              "extra": {
+                "starsToday": 796
+              }
+            },
+            "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "summary": "Amazon Ergo é um modelo de IA de pesos abertos (open-weights) que visa oferecer resultados rápidos e econômicos. Disponibilizado no Hugging Face, este modelo se destaca como um dos primeiros modelos de IA desenvolvidos pela Amazon.",
+          "meta": "687 pontos · 301 comentários",
+          "snapshot": {
+            "sourceId": "50718402",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 687,
+              "engagementCount": 301,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50718402",
+                  "popularity": 687,
+                  "engagementCount": 301
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-01T17:52:30Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50718402"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo, https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50718402",
+              "popularity": 687,
+              "engagementCount": 301
+            }
+          ]
+        },
+        {
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "summary": "Cryptopocalypse aborda a possibilidade de métodos modernos de criptografia permanecerem vulneráveis a computadores quânticos e os efeitos disso na segurança digital. Esses riscos desencadeiam discussões sobre como as infraestruturas criptográficas atuais podem ser protegidas contra ameaças futuras.",
+          "meta": "405 pontos · 235 comentários",
+          "snapshot": {
+            "sourceId": "50716305",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 405,
+              "engagementCount": 235,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50716305",
+                  "popularity": 405,
+                  "engagementCount": 235
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T15:37:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50716305"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50716305",
+              "popularity": 405,
+              "engagementCount": 235
+            }
+          ]
+        },
+        {
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "summary": "O renomado ator do mundo do cinema Michael Caine faleceu. Fontes de notícias internacionais e organizações de imprensa publicaram notícias confirmando o falecimento do ator.",
+          "meta": "382 pontos · 150 comentários",
+          "snapshot": {
+            "sourceId": "50717648",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 382,
+              "engagementCount": 150,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50717648",
+                  "popularity": 382,
+                  "engagementCount": 150
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-01T17:09:12Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50717648"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;cq99erdvv2v4thttps:&#x2F;&#x2F;www.theguardian.com&#x2F;film&#x2F;2026&#x2F;dec&#x2F;01&#x2F;michael-caine-a...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;movies&#x2F;michael-caine-dead..., https:&#x2F;&#x2F;archive.is&#x2F;"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50717648",
+              "popularity": 382,
+              "engagementCount": 150
+            }
+          ]
+        },
+        {
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "summary": "Adam Arutyunov, em seu artigo sobre produtividade pessoal, argumenta que as metas são disfuncionais e sugere focar em valores em vez delas. Ele afirma que uma abordagem focada no processo proporciona um desenvolvimento mais eficaz do que metas focadas no resultado.",
+          "meta": "378 pontos · 149 comentários",
+          "snapshot": {
+            "sourceId": "50713342",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 378,
+              "engagementCount": 149,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50713342",
+                  "popularity": 378,
+                  "engagementCount": 149
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T11:00:09Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50713342",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Adam Arutyunov’s blog on personal productivity"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50713342",
+              "popularity": 378,
+              "engagementCount": 149
+            }
+          ]
+        },
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "summary": "Ty 1.0, desenvolvido pela Astral, foi lançado como um verificador de tipos (type checker) e servidor de linguagem (language server) rápido para Python. Ao atingir a versão estável, esta ferramenta apresenta uma estrutura pronta para uso em ambientes de produção.",
+          "meta": "340 pontos · 84 comentários",
+          "snapshot": {
+            "sourceId": "50717444",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 340,
+              "engagementCount": 84,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50717444",
+                  "popularity": 340,
+                  "engagementCount": 84
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T16:55:20Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50717444",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "ty, Astral's Python type checker and language server, is now stable and ready for production use."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50717444",
+              "popularity": 340,
+              "engagementCount": 84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Inkling-2-Mini, desenvolvido pela Thinkingmachines, é um modelo de IA multimodal que processa entradas de texto e imagem para gerar saídas baseadas em texto. O modelo foi projetado para uso geral em inglês e outros idiomas, além de várias linguagens de programação.",
+          "meta": "♥ 7.144 · 264.829 downloads",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 7144,
+              "engagementCount": 264829,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1000,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          }
+        },
+        {
+          "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "summary": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF é um modelo de geração de texto com 27 bilhões de parâmetros desenvolvido para agentes de IA. O modelo oferece uma estrutura ternária que pode ser executada em ambientes CUDA, Metal e CPU via llama.cpp.",
+          "meta": "♥ 1.136 · 793.413 downloads",
+          "snapshot": {
+            "sourceId": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 1136,
+              "engagementCount": 793413,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 800,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "llama.cpp",
+                  "gguf",
+                  "ternary",
+                  "2-bit",
+                  "llama-cpp",
+                  "cuda",
+                  "metal",
+                  "on-device",
+                  "hybrid-attention",
+                  "agentic",
+                  "tool-calling",
+                  "speculative-decoding",
+                  "mtp",
+                  "prismml",
+                  "bonsai",
+                  "text-generation",
+                  "base_model:Qwen/Qwen3.8-27B",
+                  "base_model:quantized:Qwen/Qwen3.8-27B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+          }
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Unlimited-SVG, desenvolvido pela Baidu, é um modelo de imagem para texto (image-to-text) projetado para criar gráficos vetoriais escaláveis (SVG) a partir de imagens complexas. Baseado na tecnologia DeepSeek-OCR, este modelo otimiza o alto uso de tokens que ocorre em desenhos vetoriais complexos que exigem contexto longo (long-context), acelerando o processo.",
+          "meta": "♥ 751 · 206 downloads",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 751,
+              "engagementCount": 206,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 698,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        },
+        {
+          "title": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "summary": "Sulphur-3, desenvolvido pela SulphurAI, é um modelo de geração de vídeo sem censura criado com base no MiniMax H3. Este modelo permite que os usuários criem conteúdos de vídeo sem restrições.",
+          "meta": "♥ 1.640 · 1.033.077 downloads",
+          "snapshot": {
+            "sourceId": "SulphurAI/Sulphur-3",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 1640,
+              "engagementCount": 1033077,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 511,
+                "tags": [
+                  "minimax-h3",
+                  "base_model:MiniMaxAI/MiniMax-H3",
+                  "base_model:finetune:MiniMaxAI/MiniMax-H3",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "An uncensored video generation model based on MiniMax H3."
+          }
+        },
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "summary": "Amazon-FMR/Ergo é um modelo de geração de texto de pesos abertos desenvolvido para desenvolvimento de software e fluxos de trabalho baseados em agentes. Com uma arquitetura de mistura de especialistas (mixture-of-experts) de 1,1 trilhão de parâmetros, o modelo oferece velocidade e eficiência de custo em tarefas de longa duração com uma janela de contexto (context window) de 1 milhão de tokens.",
+          "meta": "♥ 542 · 41 downloads",
+          "snapshot": {
+            "sourceId": "Amazon-FMR/Ergo",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 542,
+              "engagementCount": 41,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 495,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "ergo",
+                  "text-generation",
+                  "conversational",
+                  "moe",
+                  "coding",
+                  "en",
+                  "base_model:Amazon-FMR/Ergo-bf16",
+                  "base_model:quantized:Amazon-FMR/Ergo-bf16",
+                  "license:other",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "mxfp4",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+          "url": "https://huggingface.co/papers/2611.41781",
+          "summary": "O artigo compartilhado pela Hugging Face examina o limite de eficiência encontrado no uso de arquiteturas de mistura de especialistas esparsos (sparse mixture-of-experts) em geradores de imagem. O estudo aborda as restrições semânticas que fazem com que o aumento de desempenho estagne, apesar do uso de especialistas, e os métodos de representação aprimorados desenvolvidos para superar essa situação.",
+          "meta": "1 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.41781",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41781",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau. We call this the Sparsity Ceiling. The experts remain utilized, so routing collapse does not explain this plateau; instead, we argue that it stems from the semantical"
+          }
+        },
+        {
+          "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+          "url": "https://huggingface.co/papers/2611.34785",
+          "summary": "PersonaFactory é um fluxo de trabalho de ponta a ponta que enriquece prompts de usuários sintéticos gerados por grandes modelos de linguagem (LLM) com personas de usuário detalhadas. Este método visa evitar textos irrealistas e monótonos nos processos de desenvolvimento de inteligência artificial, refletindo melhor os mecanismos de comunicação entre o usuário e a inteligência artificial.",
+          "meta": "2 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.34785",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.34785",
+                "publishedAt": "2026-11-25T00:00:00.000Z",
+                "githubRepo": "https://github.com/swiss-ai/personafactory",
+                "githubStars": 3
+              }
+            },
+            "description": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their p"
+          }
+        },
+        {
+          "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
+          "url": "https://huggingface.co/papers/2611.33414",
+          "summary": "O artigo compartilhado pela Hugging Face examina o método de geração de ataques amortizados (amortized) em vez de pontos de partida aleatórios usados em ataques a modelos de visão e linguagem (vision-language models). Esta abordagem visa fornecer valores iniciais mais eficientes para reduzir as etapas de otimização dispendiosas exigidas por ataques baseados em gradiente.",
+          "meta": "0 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.33414",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33414",
+                "publishedAt": "2026-11-24T00:00:00.000Z",
+                "githubRepo": "https://github.com/Patchwork53/SPARK",
+                "githubStars": 0
+              }
+            },
+            "description": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain no information about the source or target image. In this work, we study whether amortized adversarial generation can provide better initializations for gradient-based attacks. By "
+          }
+        },
+        {
+          "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+          "url": "https://huggingface.co/papers/2611.40161",
+          "summary": "RevGuard oferece uma camada transacional que torna seguras as alterações feitas por grandes modelos de linguagem (LLM) em documentos compartilhados. Ao converter instruções em contratos de edição com restrição de versão, este sistema visa evitar a entrada de dados incorretos durante as alterações no espaço de trabalho.",
+          "meta": "2 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.40161",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.40161",
+                "publishedAt": "2026-11-29T00:00:00.000Z"
+              }
+            },
+            "description": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and commits only the exact previewed state. Across 144 episodes on licensed, compilable LaTeX repositories, every episode terminated and no injected fault committed. An LLM compiler p"
+          }
+        },
+        {
+          "title": "Searching Ultra-Long Videos with Decision Models",
+          "url": "https://huggingface.co/papers/2611.33368",
+          "summary": "Searching Ultra-Long Videos with Decision Models utiliza modelos de decisão para encontrar evidências relacionadas a consultas em vídeos muito longos. Ao contrário dos métodos atuais baseados em similaridade, esta abordagem visa obter resultados mais precisos aproveitando a capacidade de raciocínio dos grandes modelos de linguagem (LLM).",
+          "meta": "0 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.33368",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33368",
+                "publishedAt": "2026-11-24T00:00:00.000Z",
+                "githubRepo": "https://github.com/CeeZh/DeLoVi",
+                "githubStars": 1
+              }
+            },
+            "description": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Generative large language models (LLMs) can perform such reasoning, but they typically generate text over multiple rounds of search, which makes each query slow and costly. In this work"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red-team",
+      "explanation": "Trabalho de equipe especializada que imita os métodos de atacantes mal-intencionados para testar a segurança de um sistema."
+    },
+    {
+      "term": "slash command",
+      "explanation": "Método que permite realizar operações rapidamente escrevendo comandos curtos que começam com uma barra (slash) em programas."
+    },
+    {
+      "term": "framework",
+      "explanation": "Ambiente de trabalho organizado que oferece as estruturas, regras e ferramentas básicas necessárias para o desenvolvimento de software."
+    },
+    {
+      "term": "CLI",
+      "explanation": "Interface baseada em texto que executa programas por meio de comandos escritos, em vez de usar o mouse."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligência artificial treinados com grandes volumes de dados, capazes de compreender a linguagem humana e gerar texto."
+    },
+    {
+      "term": "load balancer",
+      "explanation": "Software que evita a sobrecarga do sistema distribuindo o tráfego de internet recebido de forma igualitária entre vários servidores."
+    },
+    {
+      "term": "reverse proxy",
+      "explanation": "Software de servidor intermediário que atende às solicitações da internet, encaminha-as para os servidores apropriados e aumenta a segurança."
+    },
+    {
+      "term": "open source",
+      "explanation": "Tipo de software cujo código-fonte está aberto para que qualquer pessoa possa examinar, modificar e desenvolver."
+    },
+    {
+      "term": "inference",
+      "explanation": "Processo pelo qual um modelo de inteligência artificial treinado gera previsões ou resultados com base em novos dados fornecidos."
+    },
+    {
+      "term": "skill",
+      "explanation": "Habilidade especializada que um agente de inteligência artificial possui para realizar uma tarefa específica."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Conjunto de habilidades prontas que permitem aos agentes de inteligência artificial realizar diferentes tarefas."
+    },
+    {
+      "term": "CI/CD",
+      "explanation": "Conjunto de processos que permite que as atualizações de software sejam testadas automaticamente e implantadas rapidamente."
+    },
+    {
+      "term": "feature packs",
+      "explanation": "Pacotes de extensão usados para expandir os recursos básicos de um software ou adicionar novas funcionalidades."
+    },
+    {
+      "term": "local-first",
+      "explanation": "Princípio de funcionamento baseado no armazenamento e processamento de dados diretamente no dispositivo do usuário, sem a necessidade de internet."
+    },
+    {
+      "term": "open-weights",
+      "explanation": "Modelo de inteligência artificial cujos valores numéricos obtidos após o treinamento estão disponíveis para uso público."
+    },
+    {
+      "term": "type checker",
+      "explanation": "Ferramenta que verifica se as variáveis no código do software contêm tipos de dados incorretos."
+    }
+  ]
+}

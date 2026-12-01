@@ -1,0 +1,354 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-02",
+  "capturedAt": "2026-12-01T22:46:01.762Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "summary": "Amazon Ergo est un modèle d'IA à poids ouverts (open-weights) visant à fournir des résultats rapides et rentables. Disponible sur Hugging Face, ce modèle se distingue comme l'un des premiers modèles d'IA développés par Amazon.",
+          "meta": "687 votes · 301 commentaires",
+          "snapshot": {
+            "sourceId": "50718402",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 687,
+              "engagementCount": 301,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50718402",
+                  "popularity": 687,
+                  "engagementCount": 301
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-01T17:52:30Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50718402"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo, https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50718402",
+              "popularity": 687,
+              "engagementCount": 301
+            }
+          ]
+        },
+        {
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "summary": "Cryptopocalypse aborde la vulnérabilité potentielle des méthodes de chiffrement modernes face aux ordinateurs quantiques et l'impact de cette situation sur la sécurité numérique. Ces risques déclenchent des débats sur la manière dont les infrastructures cryptographiques actuelles peuvent être protégées contre les menaces futures.",
+          "meta": "405 votes · 235 commentaires",
+          "snapshot": {
+            "sourceId": "50716305",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 405,
+              "engagementCount": 235,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50716305",
+                  "popularity": 405,
+                  "engagementCount": 235
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T15:37:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50716305"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50716305",
+              "popularity": 405,
+              "engagementCount": 235
+            }
+          ]
+        },
+        {
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "summary": "L'acteur renommé du monde du cinéma Michael Caine est décédé. Les sources d'information internationales et les organes de presse ont publié des articles confirmant le décès de l'acteur.",
+          "meta": "382 votes · 150 commentaires",
+          "snapshot": {
+            "sourceId": "50717648",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 382,
+              "engagementCount": 150,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50717648",
+                  "popularity": 382,
+                  "engagementCount": 150
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-01T17:09:12Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50717648"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;cq99erdvv2v4thttps:&#x2F;&#x2F;www.theguardian.com&#x2F;film&#x2F;2026&#x2F;dec&#x2F;01&#x2F;michael-caine-a...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;movies&#x2F;michael-caine-dead..., https:&#x2F;&#x2F;archive.is&#x2F;"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50717648",
+              "popularity": 382,
+              "engagementCount": 150
+            }
+          ]
+        },
+        {
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "summary": "Dans son article sur la productivité personnelle, Adam Arutyunov soutient que les objectifs sont dysfonctionnels et suggère de se concentrer sur les valeurs à la place. Il précise qu'une approche axée sur le processus permet un développement plus efficace que des objectifs axés sur les résultats.",
+          "meta": "378 votes · 149 commentaires",
+          "snapshot": {
+            "sourceId": "50713342",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 378,
+              "engagementCount": 149,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50713342",
+                  "popularity": 378,
+                  "engagementCount": 149
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T11:00:09Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50713342",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Adam Arutyunov’s blog on personal productivity"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50713342",
+              "popularity": 378,
+              "engagementCount": 149
+            }
+          ]
+        },
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "summary": "Ty 1.0, développé par Astral, a été lancé en tant que vérificateur de types (type checker) et serveur de langage (language server) rapide pour Python. Atteignant sa version stable, cet outil présente une structure prête à être utilisée dans des environnements de production.",
+          "meta": "340 votes · 84 commentaires",
+          "snapshot": {
+            "sourceId": "50717444",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 340,
+              "engagementCount": 84,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50717444",
+                  "popularity": 340,
+                  "engagementCount": 84
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T16:55:20Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50717444",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "ty, Astral's Python type checker and language server, is now stable and ready for production use."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50717444",
+              "popularity": 340,
+              "engagementCount": 84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "summary": "Amazon-FMR/Ergo est un modèle de génération de texte à poids ouverts développé pour le développement logiciel et les flux de travail basés sur des agents. Doté d'une architecture de mélange d'experts (mixture-of-experts) de 1,1 billion de paramètres, le modèle offre rapidité et efficacité en termes de coûts pour les tâches de longue durée grâce à une fenêtre de contexte de 1 million de jetons.",
+          "meta": "♥ 542 · 41 téléchargements",
+          "snapshot": {
+            "sourceId": "Amazon-FMR/Ergo",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 542,
+              "engagementCount": 41,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 495,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "ergo",
+                  "text-generation",
+                  "conversational",
+                  "moe",
+                  "coding",
+                  "en",
+                  "base_model:Amazon-FMR/Ergo-bf16",
+                  "base_model:quantized:Amazon-FMR/Ergo-bf16",
+                  "license:other",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "mxfp4",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+          "url": "https://huggingface.co/papers/2611.41781",
+          "summary": "L'article partagé par Hugging Face examine la limite d'efficacité rencontrée dans l'utilisation des architectures de mélange d'experts clairsemé (sparse mixture-of-experts) dans les générateurs d'images. L'étude traite des contraintes sémantiques qui provoquent une stagnation de l'augmentation des performances malgré l'utilisation d'experts, ainsi que des méthodes de représentation améliorées développées pour surmonter cette situation.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.41781",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41781",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau. We call this the Sparsity Ceiling. The experts remain utilized, so routing collapse does not explain this plateau; instead, we argue that it stems from the semantical"
+          }
+        },
+        {
+          "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+          "url": "https://huggingface.co/papers/2611.34785",
+          "summary": "PersonaFactory est un flux de travail de bout en bout qui enrichit les invites (prompts) utilisateur synthétiques générées par les grands modèles de langage (LLM) avec des personnalités utilisateur détaillées. Cette méthode vise à prévenir les textes irréalistes et monotones dans les processus de développement de l'intelligence artificielle, afin de mieux refléter les mécanismes de communication entre l'utilisateur et l'IA.",
+          "meta": "2 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.34785",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.34785",
+                "publishedAt": "2026-11-25T00:00:00.000Z",
+                "githubRepo": "https://github.com/swiss-ai/personafactory",
+                "githubStars": 3
+              }
+            },
+            "description": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their p"
+          }
+        },
+        {
+          "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
+          "url": "https://huggingface.co/papers/2611.33414",
+          "summary": "L'article partagé par Hugging Face examine la méthode de génération d'attaques amorties (amortized) au lieu des points de départ aléatoires utilisés dans les attaques contre les modèles vision-langage (vision-language models). Cette approche vise à fournir des valeurs de départ plus efficaces pour réduire les étapes d'optimisation coûteuses requises par les attaques basées sur le gradient.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.33414",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33414",
+                "publishedAt": "2026-11-24T00:00:00.000Z",
+                "githubRepo": "https://github.com/Patchwork53/SPARK",
+                "githubStars": 0
+              }
+            },
+            "description": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain no information about the source or target image. In this work, we study whether amortized adversarial generation can provide better initializations for gradient-based attacks. By "
+          }
+        },
+        {
+          "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+          "url": "https://huggingface.co/papers/2611.40161",
+          "summary": "RevGuard propose une couche transactionnelle qui sécurise les modifications apportées par les grands modèles de langage (LLM) sur des documents partagés. En transformant les instructions en contrats d'édition à version limitée, ce système vise à empêcher la saisie de données erronées lors des modifications dans l'espace de travail.",
+          "meta": "2 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.40161",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.40161",
+                "publishedAt": "2026-11-29T00:00:00.000Z"
+              }
+            },
+            "description": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and commits only the exact previewed state. Across 144 episodes on licensed, compilable LaTeX repositories, every episode terminated and no injected fault committed. An LLM compiler p"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "open-weights",
+      "explanation": "Modèle d'intelligence artificielle dont les valeurs numériques obtenues après l'entraînement sont accessibles à tous."
+    },
+    {
+      "term": "type checker",
+      "explanation": "Outil qui vérifie si les variables dans le code logiciel contiennent des types de données erronés."
+    }
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-02",
+  "capturedAt": "2026-12-01T22:46:01.762Z",
+  "editorial": "Bugün geliştirici araçları ve açık ağırlıklı (open-weights) modellerin verimliliği üzerine yoğunlaşan teknik bir hareketlilik gözlemleniyor. Amazon Ergo modeli maliyet odaklı performansıyla dikkat çekerken, yapay zekâ modellerini kişiselleştiren yeni yöntemler ve hata ayıklama projeleri geliştiriciler için öne çıkan kaynaklar arasında yer alıyor.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "summary": "Claude-BugHunter, hata ayıklama ve dış kırmızı takım (red-team) çalışmaları için geliştirilmiş bir Claude Code yetenek paketidir. Yazılım geliştirme aracı Claude Code üzerinde çalışan bu paket, 85 farklı yetenek ve 16 eğik çizgi komutu (slash command) ile güvenlik açıklarını tespit etmeye yönelik kapsamlı bir altyapı sunar.",
+          "meta": "Python · ★ 31.660 · +1.590 bugün",
+          "snapshot": {
+            "sourceId": "elementalsouls/Claude-BugHunter",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 31660,
+              "engagementCount": 1590,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1590
+              }
+            },
+            "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers, kodlama yapan yapay zekâ ajanları için geliştirilmiş bir yetenek çerçevesi (framework) ve yazılım geliştirme metodolojisidir. Birleştirilebilir yetenekler ve tanımlı talimatlar aracılığıyla ajanların yazılım geliştirme süreçlerini daha verimli yönetmesini amaçlar.",
+          "meta": "Shell · ★ 330.532 · +1.020 bugün",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 330532,
+              "engagementCount": 1020,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1020,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          },
+          "streakDays": 15
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "summary": "CLI-Anything, çeşitli yazılımları yapay zekâ ajanları için uygun hale getiren ve komut satırı arayüzlerini (CLI) ajan tabanlı iş akışlarına entegre etmeyi sağlayan bir araçtır. Pi, OpenClaw, nanobot, kod düzenleyici Cursor ve Claude Code gibi farklı ajan sistemleriyle uyumlu çalışacak şekilde tasarlanmıştır.",
+          "meta": "Python · ★ 69.399 · +617 bugün",
+          "snapshot": {
+            "sourceId": "HKUDS/CLI-Anything",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 69399,
+              "engagementCount": 617,
+              "rank": 3,
+              "extra": {
+                "starsToday": 617,
+                "baglam": "readme"
+              }
+            },
+            "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: One Command Line: Make any software agent-ready for Pi, OpenClaw, nanobot, Cursor, Claude Code, etc. 中文文档 | 日本語ドキュメント | Deutsch"
+          },
+          "streakDays": 15
+        },
+        {
+          "title": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "summary": "MiniMind, iki saatlik bir sürede sıfırdan 64M boyutunda bir büyük dil modeli (LLM) eğitmenize olanak tanıyan açık kaynaklı bir projedir. Apache 2.0 lisansıyla sunulan bu çalışma, kullanıcılara kendi yapay zekâ modellerini geliştirme imkânı veriyor.",
+          "meta": "Python · ★ 74.260 · +696 bugün",
+          "snapshot": {
+            "sourceId": "jingyaogong/minimind",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 74260,
+              "engagementCount": 696,
+              "rank": 4,
+              "extra": {
+                "starsToday": 696,
+                "baglam": "readme"
+              }
+            },
+            "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿，不换取任何特权，也不影响项目使用。感谢每一位支持者，让这个业余时间维护的项目得以持续。"
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor tarafından yayınlanan cursor/plugins, kod düzenleme aracı Cursor için geliştirilen eklenti spesifikasyonlarını ve resmi eklentileri içeriyor. TypeScript diliyle hazırlanan bu kaynak, kullanıcıların geliştirme ortamlarını özelleştirmelerine olanak tanıyan standart bir yapı sunuyor.",
+          "meta": "TypeScript · ★ 20.841 · +231 bugün",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 20841,
+              "engagementCount": 231,
+              "rank": 5,
+              "extra": {
+                "starsToday": 231
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          },
+          "streakDays": 15
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "summary": "Firecrawl, yapay zekâ ajanlarını internete ve geniş kapsamlı bir bilgi kütüphanesi olan Alexandria'ya bağlayarak veri erişimini kolaylaştıran bir altyapı sunuyor. TypeScript ile geliştirilen bu araç, ajanların ihtiyaç duyduğu bilgileri yapılandırılmış biçimde sağlayarak onların daha işlevsel hale gelmesini hedefliyor.",
+          "meta": "TypeScript · ★ 214.475 · +814 bugün",
+          "snapshot": {
+            "sourceId": "firecrawl/firecrawl",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 214475,
+              "engagementCount": 814,
+              "rank": 6,
+              "extra": {
+                "starsToday": 814
+              }
+            },
+            "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "summary": "nginx/nginx, web sunucusu, yük dengeleyici (load balancer), ters vekil sunucu (reverse proxy), API ağ geçidi ve içerik önbelleği olarak kullanılan popüler bir açık kaynak (open source) yazılımdır. C diliyle geliştirilen bu depo, projenin resmi kaynak kodlarını barındırır.",
+          "meta": "C · ★ 34.140 · +145 bugün",
+          "snapshot": {
+            "sourceId": "nginx/nginx",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 34140,
+              "engagementCount": 145,
+              "rank": 7,
+              "extra": {
+                "starsToday": 145,
+                "baglam": "readme"
+              }
+            },
+            "description": "The official NGINX Open Source repository. NGINX (pronounced \"engine x\" or \"en-jin-eks\") is the world's most popular Web Server, high performance Load Balancer, Reverse Proxy, API Gateway and Content Cache."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "summary": "OpenVINO, yapay zekâ modellerinin çıkarım (inference) süreçlerini optimize etmek ve dağıtmak için kullanılan açık kaynaklı (open source) bir araç takımıdır. C++ diliyle geliştirilen bu platform, modellerin farklı donanımlar üzerinde daha verimli çalışmasını sağlar.",
+          "meta": "C++ · ★ 13.465 · +165 bugün",
+          "snapshot": {
+            "sourceId": "openvinotoolkit/openvino",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 13465,
+              "engagementCount": 165,
+              "rank": 8,
+              "extra": {
+                "starsToday": 165,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. Check out the OpenVINO Cheat Sheet and Key Features for a quick reference."
+          },
+          "streakDays": 15
+        },
+        {
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "summary": "cathrynlavery/diagram-design, Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder ve Pi gibi araçlar için hazırlanan 54 farklı türde editoryal diyagram tasarımı sunuyor. Proje, harici bağımlılık içermeyen HTML ve SVG formatında, gölgesiz ve sade bir görselleştirme yaklaşımı benimsiyor.",
+          "meta": "HTML · ★ 77.126 · +893 bugün",
+          "snapshot": {
+            "sourceId": "cathrynlavery/diagram-design",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 77126,
+              "engagementCount": 893,
+              "rank": 9,
+              "extra": {
+                "starsToday": 893
+              }
+            },
+            "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "summary": "mvanhorn/last30days-skill, Reddit, X, YouTube, Hacker News, Polymarket ve genel ağ üzerinde araştırma yaparak konuları özetleyen bir yapay zekâ yeteneği (skill) sunuyor. Python ile geliştirilen bu araç, farklı platformlardan topladığı verileri sentezleyerek kullanıcıya dayanaklı bir özet sunmayı amaçlıyor.",
+          "meta": "Python · ★ 78.901 · +754 bugün",
+          "snapshot": {
+            "sourceId": "mvanhorn/last30days-skill",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 78901,
+              "engagementCount": 754,
+              "rank": 10,
+              "extra": {
+                "starsToday": 754
+              }
+            },
+            "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+          },
+          "streakDays": 16
+        },
+        {
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "summary": "Google Labs tarafından geliştirilen stitch-skills, Stitch MCP sunucusuyla uyumlu çalışmak üzere tasarlanmış bir ajan yetenekleri (agent skills) kütüphanesidir. TypeScript diliyle hazırlanan bu araç, Antigravity, Gemini CLI, Claude Code ve kod düzenleme aracı Cursor gibi yazılımlarla birlikte kullanılabilen açık standartlı yetenekler sunar.",
+          "meta": "TypeScript · ★ 15.254 · +468 bugün",
+          "snapshot": {
+            "sourceId": "google-labs-code/stitch-skills",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 15254,
+              "engagementCount": 468,
+              "rank": 11,
+              "extra": {
+                "starsToday": 468
+              }
+            },
+            "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
+          },
+          "streakDays": 17
+        },
+        {
+          "title": "mjmirza/app-store-compliance",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "summary": "mjmirza/app-store-compliance, uygulama mağazası reddedilme nedenlerini önlemeye yönelik 128 farklı desen ve çözüm içeren bir rehber sunuyor. Yasal düzenleme takipleri (AB Yapay Zekâ Yasası, DSA, COPPA) ve gizlilik kontrolleriyle geliştiricilerin mağaza onay süreçlerini kolaylaştırmayı hedefliyor.",
+          "meta": "Shell · ★ 10.175 · +569 bugün",
+          "snapshot": {
+            "sourceId": "mjmirza/app-store-compliance",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 10175,
+              "engagementCount": 569,
+              "rank": 12,
+              "extra": {
+                "starsToday": 569
+              }
+            },
+            "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "summary": "Tracer-Cloud/opensre, sürekli entegrasyon ve sürekli dağıtım (CI/CD) süreçlerinin güvenilirliğini artırmak için tasarlanmış açık kaynaklı bir yapay zekâ ajanıdır. Python diliyle geliştirilen bu araç, sudo yetkisi gerektirmeyen kurulum yöntemiyle yazılım süreçlerinde otomasyon desteği sağlar.",
+          "meta": "Python · ★ 17.305 · +316 bugün",
+          "snapshot": {
+            "sourceId": "Tracer-Cloud/opensre",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 17305,
+              "engagementCount": 316,
+              "rank": 13,
+              "extra": {
+                "starsToday": 316,
+                "baglam": "readme"
+              }
+            },
+            "description": "The open-source agent for CI/CD reliability. The installer fetches the latest build from main without requiring sudo. If opensre is not found, follow the PATH instructions printed by the installer or open a new terminal."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "toeverything/AFFiNE",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "summary": "AFFiNE, planlama, düzenleme ve içerik oluşturma süreçlerini tek bir platformda birleştiren yeni nesil bir bilgi tabanıdır. Gizlilik odaklı ve açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bu yazılım, Notion ve Miro gibi araçlara alternatif bir çalışma alanı sunar.",
+          "meta": "TypeScript · ★ 81.273 · +489 bugün",
+          "snapshot": {
+            "sourceId": "toeverything/AFFiNE",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 81273,
+              "engagementCount": 489,
+              "rank": 14,
+              "extra": {
+                "starsToday": 489
+              }
+            },
+            "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "XiaoYouChR/Ghost-Downloader-3",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "summary": "Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir indirme aracıdır. Python ile geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde kullanıcılarına genişletilebilir bir yapı sunar.",
+          "meta": "Python · ★ 22.675 · +826 bugün",
+          "snapshot": {
+            "sourceId": "XiaoYouChR/Ghost-Downloader-3",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 22675,
+              "engagementCount": 826,
+              "rank": 15,
+              "extra": {
+                "starsToday": 826,
+                "baglam": "readme"
+              }
+            },
+            "description": "The only downloader you need. 下载器的集大成者。. Started as a passion project to help a Bilibili creator manage resources. Now it ships on four platforms, handles virtually every download protocol, and has a growing Feature Packs plugin ecosystem."
+          },
+          "streakDays": 13
+        },
+        {
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "summary": "AutoClip, uzun videoları otomatik olarak kısa kliplere dönüştüren açık kaynaklı bir masaüstü video düzenleme aracıdır. Yapay zekâ kullanarak altyazı, kapak görseli ve sosyal medya içerik metinleri oluşturan bu yazılım, yerel odaklı (local-first) çalışma prensibiyle abonelik ücreti gerektirmeyen bir alternatif sunar.",
+          "meta": "Python · ★ 20.161 · +796 bugün",
+          "snapshot": {
+            "sourceId": "zhouxiaoka/autoclip",
+            "capturedAt": "2026-12-01T23:01:04.889Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20161,
+              "engagementCount": 796,
+              "rank": 16,
+              "extra": {
+                "starsToday": 796
+              }
+            },
+            "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+          },
+          "streakDays": 13
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "summary": "Amazon Ergo, hızlı ve maliyet etkin sonuçlar sunmayı amaçlayan açık ağırlıklı (open-weights) bir yapay zekâ modeli. Hugging Face üzerinde erişime açılan bu model, Amazon tarafından geliştirilen ilk yapay zekâ modellerinden biri olarak öne çıkıyor.",
+          "meta": "687 oy · 301 yorum",
+          "snapshot": {
+            "sourceId": "50718402",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 687,
+              "engagementCount": 301,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50718402",
+                  "popularity": 687,
+                  "engagementCount": 301
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-01T17:52:30Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50718402"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo, https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50718402",
+              "popularity": 687,
+              "engagementCount": 301
+            }
+          ]
+        },
+        {
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "summary": "Cryptopocalypse, modern şifreleme yöntemlerinin kuantum bilgisayarlar karşısında savunmasız kalma ihtimalini ve bu durumun dijital güvenlik üzerindeki etkilerini ele alıyor. Söz konusu riskler, mevcut kriptografik altyapıların gelecekteki tehditlere karşı nasıl korunabileceği konusundaki tartışmaları tetikliyor.",
+          "meta": "405 oy · 235 yorum",
+          "snapshot": {
+            "sourceId": "50716305",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 405,
+              "engagementCount": 235,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50716305",
+                  "popularity": 405,
+                  "engagementCount": 235
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-01T15:37:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50716305"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50716305",
+              "popularity": 405,
+              "engagementCount": 235
+            }
+          ]
+        },
+        {
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "summary": "Sinema dünyasının tanınmış oyuncularından Michael Caine hayatını kaybetti. Uluslararası haber kaynakları ve basın kuruluşları, oyuncunun vefatını doğrulayan haberler yayımladı.",
+          "meta": "382 oy · 150 yorum",
+          "snapshot": {
+            "sourceId": "50717648",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 382,
+              "engagementCount": 150,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50717648",
+                  "popularity": 382,
+                  "engagementCount": 150
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-01T17:09:12Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50717648"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;cq99erdvv2v4thttps:&#x2F;&#x2F;www.theguardian.com&#x2F;film&#x2F;2026&#x2F;dec&#x2F;01&#x2F;michael-caine-a...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;movies&#x2F;michael-caine-dead..., https:&#x2F;&#x2F;archive.is&#x2F;"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50717648",
+              "popularity": 382,
+              "engagementCount": 150
+            }
+          ]
+        },
+        {
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "summary": "Adam Arutyunov, kişisel üretkenlik üzerine kaleme aldığı yazısında hedeflerin işlevsiz olduğunu savunarak bunların yerine değerlere odaklanmayı öneriyor. Süreç odaklı bir yaklaşımın, sonuç odaklı hedeflerden daha etkili bir gelişim sağladığını belirtiyor.",
+          "meta": "378 oy · 149 yorum",
+          "snapshot": {
+            "sourceId": "50713342",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 378,
+              "engagementCount": 149,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50713342",
+                  "popularity": 378,
+                  "engagementCount": 149
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-01T11:00:09Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50713342",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Adam Arutyunov’s blog on personal productivity"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50713342",
+              "popularity": 378,
+              "engagementCount": 149
+            }
+          ]
+        },
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "summary": "Astral tarafından geliştirilen Ty 1.0, Python için hızlı bir tip denetleyici (type checker) ve dil sunucusu (language server) olarak kullanıma sunuldu. Kararlı sürüme ulaşan bu araç, üretim ortamlarında kullanılmaya hazır bir yapı sergiliyor.",
+          "meta": "340 oy · 84 yorum",
+          "snapshot": {
+            "sourceId": "50717444",
+            "capturedAt": "2026-12-01T22:46:02.247Z",
+            "metadata": {
+              "popularity": 340,
+              "engagementCount": 84,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50717444",
+                  "popularity": 340,
+                  "engagementCount": 84
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-01T16:55:20Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50717444",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "ty, Astral's Python type checker and language server, is now stable and ready for production use."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50717444",
+              "popularity": 340,
+              "engagementCount": 84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Thinkingmachines tarafından geliştirilen Inkling-2-Mini, metin ve görsel girdilerini işleyerek metin tabanlı çıktılar üreten çok modlu (multimodal) bir yapay zekâ modelidir. Model, İngilizce ve diğer dillerin yanı sıra çeşitli programlama dillerinde genel amaçlı kullanım için tasarlanmıştır.",
+          "meta": "♥ 7.144 · 264.829 indirme",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 7144,
+              "engagementCount": 264829,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1000,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+          "summary": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF, yapay zekâ ajanları için geliştirilmiş 27 milyar parametreli bir metin üretim modeli (text-generation model). Model, llama.cpp üzerinden CUDA, Metal ve CPU ortamlarında çalıştırılabilen üçlü (ternary) bir yapı sunuyor.",
+          "meta": "♥ 1.136 · 793.413 indirme",
+          "snapshot": {
+            "sourceId": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 1136,
+              "engagementCount": 793413,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 800,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "llama.cpp",
+                  "gguf",
+                  "ternary",
+                  "2-bit",
+                  "llama-cpp",
+                  "cuda",
+                  "metal",
+                  "on-device",
+                  "hybrid-attention",
+                  "agentic",
+                  "tool-calling",
+                  "speculative-decoding",
+                  "mtp",
+                  "prismml",
+                  "bonsai",
+                  "text-generation",
+                  "base_model:Qwen/Qwen3.8-27B",
+                  "base_model:quantized:Qwen/Qwen3.8-27B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU)"
+          },
+          "streakDays": 6
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Baidu tarafından geliştirilen Unlimited-SVG, karmaşık görsellerden ölçeklenebilir vektör grafikleri (SVG) oluşturmak için tasarlanmış bir görselden metne (image-to-text) modelidir. DeepSeek-OCR teknolojisini temel alan bu model, uzun bağlam (long-context) gerektiren karmaşık vektör çizimlerinde oluşan yüksek belirteç (token) kullanımını optimize ederek süreci hızlandırır.",
+          "meta": "♥ 751 · 206 indirme",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 751,
+              "engagementCount": 206,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 698,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "SulphurAI/Sulphur-3",
+          "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+          "summary": "SulphurAI tarafından geliştirilen Sulphur-3, MiniMax H3 temelinde oluşturulmuş sansürsüz bir video üretim modeli (video generation model). Bu model, kullanıcıların kısıtlamalar olmadan video içerikleri oluşturmasına olanak tanıyor.",
+          "meta": "♥ 1.640 · 1.033.077 indirme",
+          "snapshot": {
+            "sourceId": "SulphurAI/Sulphur-3",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 1640,
+              "engagementCount": 1033077,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 511,
+                "tags": [
+                  "minimax-h3",
+                  "base_model:MiniMaxAI/MiniMax-H3",
+                  "base_model:finetune:MiniMaxAI/MiniMax-H3",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "An uncensored video generation model based on MiniMax H3."
+          },
+          "streakDays": 8
+        },
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "summary": "Amazon-FMR/Ergo, yazılım geliştirme ve ajan tabanlı iş akışları için geliştirilmiş, açık ağırlıklı bir metin üretme modeli. 1,1 trilyon parametreli uzman karışımı (mixture-of-experts) mimarisine sahip olan model, 1 milyon belirteçlik (token) bağlam penceresi (context window) ile uzun süreli görevlerde hız ve maliyet verimliliği sunuyor.",
+          "meta": "♥ 542 · 41 indirme",
+          "snapshot": {
+            "sourceId": "Amazon-FMR/Ergo",
+            "capturedAt": "2026-12-01T22:46:01.910Z",
+            "metadata": {
+              "popularity": 542,
+              "engagementCount": 41,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 495,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "ergo",
+                  "text-generation",
+                  "conversational",
+                  "moe",
+                  "coding",
+                  "en",
+                  "base_model:Amazon-FMR/Ergo-bf16",
+                  "base_model:quantized:Amazon-FMR/Ergo-bf16",
+                  "license:other",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "mxfp4",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+          "url": "https://huggingface.co/papers/2611.41781",
+          "summary": "Hugging Face tarafından paylaşılan makale, görsel üreteçlerde seyrek uzman karışımı (sparse mixture-of-experts) mimarilerinin kullanımında karşılaşılan verimlilik sınırını inceliyor. Çalışma, uzmanların kullanımına rağmen performans artışının duraklamasına neden olan anlamsal kısıtlamaları ve bu durumu aşmak için geliştirilen daha iyi temsil (representation) yöntemlerini ele alıyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.41781",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.41781",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau. We call this the Sparsity Ceiling. The experts remain utilized, so routing collapse does not explain this plateau; instead, we argue that it stems from the semantical"
+          }
+        },
+        {
+          "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+          "url": "https://huggingface.co/papers/2611.34785",
+          "summary": "PersonaFactory, büyük dil modellerinin (LLM) ürettiği sentetik kullanıcı istemlerini (prompt) detaylı kullanıcı kişilikleri ile zenginleştiren bir uçtan uca iş akışıdır. Bu yöntem, yapay zekâ geliştirme süreçlerinde gerçekçi olmayan ve tekdüze metinlerin önüne geçerek kullanıcı ile yapay zekâ arasındaki iletişim mekanizmalarını daha iyi yansıtmayı hedefler.",
+          "meta": "2 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.34785",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.34785",
+                "publishedAt": "2026-11-25T00:00:00.000Z",
+                "githubRepo": "https://github.com/swiss-ai/personafactory",
+                "githubStars": 3
+              }
+            },
+            "description": "Large language models increasingly replace real people in the AI development pipeline, as they are used to generate training dialogues at scale and to drive alignment and evaluation. However, out-of-the-box models produce monolingual and stylistically flat texts as synthetic user prompts, failing to replicate the real user-AI communication mechanics. We present PersonaFactory, an end-to-end pipeline that generates detailed user personas and uses them to augment existing user prompts from their p"
+          }
+        },
+        {
+          "title": "Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models",
+          "url": "https://huggingface.co/papers/2611.33414",
+          "summary": "Hugging Face tarafından paylaşılan makale, görsel-dil modellerine (vision-language models) yönelik saldırılarda kullanılan rastgele başlangıç noktaları yerine, amortize edilmiş (amortized) saldırı üretimi yöntemini inceliyor. Bu yaklaşım, gradyan tabanlı saldırıların ihtiyaç duyduğu maliyetli optimizasyon adımlarını azaltmak için daha verimli başlangıç değerleri sağlamayı hedefliyor.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.33414",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33414",
+                "publishedAt": "2026-11-24T00:00:00.000Z",
+                "githubRepo": "https://github.com/Patchwork53/SPARK",
+                "githubStars": 0
+              }
+            },
+            "description": "Gradient-based transferable adversarial attacks achieve state-of-the-art attack success rates against black-box vision-language models (VLMs). However, they require hundreds of costly optimization steps for each image pair. One possible reason is that these attacks typically start from random perturbations that contain no information about the source or target image. In this work, we study whether amortized adversarial generation can provide better initializations for gradient-based attacks. By "
+          }
+        },
+        {
+          "title": "RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing",
+          "url": "https://huggingface.co/papers/2611.40161",
+          "summary": "RevGuard, büyük dil modellerinin (LLM) paylaşılan belgeler üzerinde yaptığı değişiklikleri güvenli hale getiren işlemsel bir katman sunuyor. Talimatları sürüm kısıtlı düzenleme sözleşmelerine dönüştüren bu sistem, çalışma alanındaki değişiklikler sırasında hatalı veri girişini engellemeyi amaçlıyor.",
+          "meta": "2 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.40161",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.40161",
+                "publishedAt": "2026-11-29T00:00:00.000Z"
+              }
+            },
+            "description": "Large language model (LLM) agents increasingly modify persistent shared artifacts, but natural-language instructions do not define safe write authority when a workspace changes between read and commit. We present RevGuard, a transactional layer that compiles instructions into immutable, version-bound edit contracts and commits only the exact previewed state. Across 144 episodes on licensed, compilable LaTeX repositories, every episode terminated and no injected fault committed. An LLM compiler p"
+          }
+        },
+        {
+          "title": "Searching Ultra-Long Videos with Decision Models",
+          "url": "https://huggingface.co/papers/2611.33368",
+          "summary": "Searching Ultra-Long Videos with Decision Models, çok uzun videolarda sorguyla ilgili kanıtları bulmak için karar modellerini kullanıyor. Mevcut benzerlik tabanlı yöntemlerin aksine, bu yaklaşım büyük dil modellerinin (LLM) muhakeme yeteneğinden faydalanarak daha isabetli sonuçlar elde etmeyi amaçlıyor.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2611.33368",
+            "capturedAt": "2026-12-01T22:46:01.920Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.33368",
+                "publishedAt": "2026-11-24T00:00:00.000Z",
+                "githubRepo": "https://github.com/CeeZh/DeLoVi",
+                "githubStars": 1
+              }
+            },
+            "description": "Understanding ultra-long videos requires retrieving sparse, query-relevant evidence from extensive video histories. Existing similarity-based retrieval methods are efficient, but they encode the question and the video content independently and thus often miss evidence whose relevance requires reasoning over both. Generative large language models (LLMs) can perform such reasoning, but they typically generate text over multiple rounds of search, which makes each query slow and costly. In this work"
+          },
+          "streakDays": 2
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red-team",
+      "explanation": "Bir sistemin güvenliğini test etmek amacıyla kötü niyetli saldırganların yöntemlerini taklit eden uzman ekip çalışması."
+    },
+    {
+      "term": "slash command",
+      "explanation": "Programlara eğik çizgi işaretiyle başlayan kısa komutlar yazarak hızlıca işlem yaptırmayı sağlayan yöntem."
+    },
+    {
+      "term": "framework",
+      "explanation": "Yazılım geliştirmek için gerekli olan temel yapıları, kuralları ve araçları bir arada sunan düzenli çalışma ortamı."
+    },
+    {
+      "term": "CLI",
+      "explanation": "Programları fareyle değil, yazılı komutlarla çalıştıran metin tabanlı arayüz."
+    },
+    {
+      "term": "LLM",
+      "explanation": "İnsan dilini anlayıp metin üretebilen, çok büyük veriyle eğitilmiş yapay zekâ modelleri."
+    },
+    {
+      "term": "load balancer",
+      "explanation": "Gelen internet trafiğini birden fazla sunucuya eşit şekilde dağıtarak sistemin aşırı yüklenmesini engelleyen yazılım."
+    },
+    {
+      "term": "reverse proxy",
+      "explanation": "İnternetten gelen istekleri karşılayıp uygun sunuculara yönlendiren ve güvenliği artıran aracı sunucu yazılımı."
+    },
+    {
+      "term": "open source",
+      "explanation": "Kaynak kodları herkesin incelemesine, değiştirmesine ve geliştirmesine açık olan yazılım türü."
+    },
+    {
+      "term": "inference",
+      "explanation": "Eğitilmiş bir yapay zekâ modelinin, kendisine verilen yeni verilerle tahmin veya sonuç üretme süreci."
+    },
+    {
+      "term": "skill",
+      "explanation": "Bir yapay zekâ ajanının belirli bir görevi yerine getirebilmesi için sahip olduğu özelleşmiş yetenek."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Yapay zekâ ajanlarının farklı görevleri yerine getirmesini sağlayan hazır yetenekler bütünü."
+    },
+    {
+      "term": "CI/CD",
+      "explanation": "Yazılım güncellemelerinin otomatik olarak test edilip hızlıca yayına alınmasını sağlayan süreçler bütünü."
+    },
+    {
+      "term": "feature packs",
+      "explanation": "Bir yazılımın temel özelliklerini genişletmek veya yeni işlevler eklemek için kullanılan eklenti paketleri."
+    },
+    {
+      "term": "local-first",
+      "explanation": "Verilerin internete ihtiyaç duymadan doğrudan kullanıcının kendi cihazında saklanıp işlenmesini esas alan çalışma prensibi."
+    },
+    {
+      "term": "open-weights",
+      "explanation": "Eğitim sonrası elde edilen sayısal değerleri herkesin kullanımına açık olan yapay zekâ modeli."
+    },
+    {
+      "term": "type checker",
+      "explanation": "Yazılım kodundaki değişkenlerin hatalı veri türleri içerip içermediğini kontrol eden araç."
+    }
+  ]
+}
