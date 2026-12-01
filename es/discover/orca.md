@@ -2,16 +2,16 @@
 
 Desarrollado por Stablyai, Orca ofrece un entorno de desarrollo de agentes que permite gestionar múltiples agentes de inteligencia artificial simultáneamente. Con su suscripción, los usuarios pueden ejecutar varios agentes de codificación tanto en plataformas móviles como de escritorio.
 
-- ★ 149.227
+- ★ 149.368
 - TypeScript
 - GitHub Trending · 2026-06-25
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 149,227 → 149,368, última versión v1.4.286 (1 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 147,127 → 149,227, última versión v1.4.285 (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 144,590 → 147,127, última versión v1.4.284 (30 de noviembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 143,274 → 144,590, última versión v1.4.282 (29 de noviembre de 2026).
-- **28 de noviembre de 2026:** Estrellas 141,931 → 143,274, última versión v1.4.281 (28 de noviembre de 2026).
 
 ## Qué aporta
 

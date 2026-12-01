@@ -2,16 +2,16 @@
 
 Renhuai123/ziwei-doushu est un moteur TypeScript open source qui calcule les cartes astrologiques Ziwei Doushu, basé sur le système Tianji de Ni Haixia. Le projet propose un vaste ensemble de données d'interprétation astrologique en 13 dimensions (v4.0) couvrant les dates entre 1950 et 2026.
 
-- ★ 19 535
+- ★ 20 540
 - TypeScript
 - GitHub Trending · 2026-10-24
 
 ## Mises à jour
 
+- **1 décembre 2026:** Étoiles 19,535 → 20,540, dernière version v4.0-13d (15 octobre 2026).
 - **24 novembre 2026:** Étoiles 18,415 → 19,535, dernière version v4.0-13d (15 octobre 2026).
 - **16 novembre 2026:** Étoiles 17,389 → 18,415, dernière version v4.0-13d (15 octobre 2026).
 - **10 novembre 2026:** Étoiles 16,314 → 17,389, dernière version v4.0-13d (15 octobre 2026).
-- **6 novembre 2026:** Étoiles 15,234 → 16,314, dernière version v4.0-13d (15 octobre 2026).
 
 ## Ce que ça vous apporte
 

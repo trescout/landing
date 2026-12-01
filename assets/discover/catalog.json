@@ -2377,7 +2377,7 @@
     "tagline_pt": "Habilidades compostas e metodologia de desenvolvimento de software para agentes de codificação.",
     "tagline_es": "Habilidades compuestas y metodología de desarrollo de software para agentes de codificación.",
     "tagline_de": "Zusammengesetzte Fähigkeiten und Softwareentwicklungsmethodik für Codierungsagenten.",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "cmds": {
       "kurulum": [
         {
@@ -3164,14 +3164,14 @@
     "slug": "claude-code",
     "title": "Claude Code",
     "tagline": "Terminalde çalışan ve kod tabanınızı anlayan yapay zekâ ajan kodlama aracı (Anthropic ürünü).",
-    "meta": "★ 157.774 · Açık kaynak değil",
+    "meta": "★ 157.788 · Açık kaynak değil",
     "source": "GitHub",
     "date": "2026-05-30",
     "tags": [
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 157774,
+    "stars": 157788,
     "image": "/assets/discover/og/claude-code.webp",
     "headline": "Terminalde yapay zekâ destekli kodlama",
     "last_review": "2026-12-01",
@@ -3679,6 +3679,13 @@
         "onceki_yildiz": 157029,
         "surum": "v2.1.333",
         "surum_tarihi": "2026-11-30"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 157788,
+        "onceki_yildiz": 157774,
+        "surum": "v2.1.334",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "tagline_en": "AI agent coding tool (product from Anthropic) that runs in the terminal and understands your codebase.",
@@ -5706,7 +5713,7 @@
     "slug": "impeccable",
     "title": "Impeccable",
     "tagline": "Impeccable, yapay zekâ modellerinin tasarım çıktılarını iyileştirmek için geliştirilmiş bir tasarım dili (design language)…",
-    "meta": "★ 120.229",
+    "meta": "★ 120.295",
     "image": "/assets/discover/og/impeccable.webp",
     "source": "GitHub",
     "date": "2026-06-02",
@@ -5714,7 +5721,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 120229,
+    "stars": 120295,
     "lite": false,
     "headline": "Yapay zekâ tasarımlarınızı mükemmelleştirin",
     "last_review": "2026-12-01",
@@ -6046,6 +6053,13 @@
         "yildiz": 120229,
         "onceki_yildiz": 119492,
         "surum": "engine-v0.1.34",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 120295,
+        "onceki_yildiz": 120229,
+        "surum": "skill-v4.13.0",
         "surum_tarihi": "2026-12-01"
       }
     ],
@@ -8963,7 +8977,7 @@
     "tagline_pt": "A habilidade Last30days obtém dados atuais pesquisando em plataformas como Reddit, X, YouTube, Hacker News e Polymarket.",
     "tagline_es": "Last30days-skill obtiene datos actuales investigando en plataformas como Reddit, X, YouTube, Hacker News y Polymarket.",
     "tagline_de": "Aktuelle Daten erhält Last30days-skill durch Recherchen auf Plattformen wie Reddit, X, YouTube, Hacker News und Polymarket.",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-02"
   },
   {
     "slug": "copilotkit",
@@ -9954,7 +9968,7 @@
     "tagline_pt": "NGINX é um repositório de código-fonte aberto, um servidor web de alto desempenho e proxy reverso, baseado na linguagem C.",
     "tagline_es": "NGINX es un repositorio de código fuente abierto, un servidor web de alto rendimiento y proxy inverso, basado en el lenguaje C.",
     "tagline_de": "NGINX ist ein Open-Source-Code-Repository, ein Hochleistungs-Webserver und Reverse-Proxy, basierend auf der C-Sprache.",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "cmds": {
       "kurulum": [
         {
@@ -18655,7 +18669,7 @@
     "slug": "jcode",
     "title": "Jcode",
     "tagline": "Rust diliyle geliştirilen jcode, kodlama odaklı yapay zekâ ajanlarını test etmek ve değerlendirmek için bir çerçeve (harness)…",
-    "meta": "★ 22.180 · Rust",
+    "meta": "★ 22.212 · Rust",
     "image": "/assets/discover/og/jcode.webp",
     "source": "GitHub",
     "date": "2026-06-21",
@@ -18663,7 +18677,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 22180,
+    "stars": 22212,
     "lite": false,
     "headline": "Kodlama ajanları için yüksek performanslı çerçeve",
     "last_review": "2026-12-01",
@@ -18961,6 +18975,13 @@
         "onceki_yildiz": 22125,
         "surum": "v1.2.4",
         "surum_tarihi": "2026-11-30"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 22212,
+        "onceki_yildiz": 22180,
+        "surum": "v1.3.2",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "tagline_en": "Developed with the Rust language, jcode is a framework (harness) for testing and evaluating coding-oriented artificial intelligence agents.",
@@ -20786,7 +20807,7 @@
     "tagline_pt": "Firecrawl é uma ferramenta para rastrear e extrair dados de sites em grande escala e gerar texto limpo que modelos de inteligência artificial podem processar.",
     "tagline_es": "Firecrawl es una herramienta para rastrear y extraer datos de sitios web a escala y generar texto limpio que los modelos de inteligencia artificial puedan procesar.",
     "tagline_de": "Firecrawl ist ein Tool zum Crawlen und Extrahieren von Daten aus Websites in großem Maßstab und zum Generieren von sauberem Text, den Modelle der künstlichen Intelligenz verarbeiten können.",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "cmds": {
       "kurulum": [
         {
@@ -21084,7 +21105,7 @@
     "slug": "orca",
     "title": "Orca",
     "tagline": "Stablyai tarafından geliştirilen Orca, birden fazla yapay zekâ ajanını eş zamanlı yönetmeye olanak tanıyan bir ajan geliştirme…",
-    "meta": "★ 149.227 · TypeScript",
+    "meta": "★ 149.368 · TypeScript",
     "image": "/assets/discover/og/orca.webp",
     "source": "GitHub",
     "date": "2026-06-25",
@@ -21092,7 +21113,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 149227,
+    "stars": 149368,
     "lite": false,
     "headline": "Birden fazla yapay zekâ ajanı yönetin",
     "last_review": "2026-12-01",
@@ -21670,6 +21691,13 @@
         "onceki_yildiz": 147127,
         "surum": "v1.4.285",
         "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 149368,
+        "onceki_yildiz": 149227,
+        "surum": "v1.4.286",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "tagline_en": "Developed by Stablyai, Orca is an agent development tool that allows managing multiple artificial intelligence agents simultaneously.",
@@ -21978,14 +22006,14 @@
     "slug": "open-seo",
     "title": "Open Seo",
     "tagline": "Open SEO, Semrush ve Ahrefs gibi ücretli araçlara açık kaynaklı bir alternatif sunuyor.",
-    "meta": "★ 28.739 · TypeScript",
+    "meta": "★ 29.423 · TypeScript",
     "image": "/assets/discover/og/open-seo.webp",
     "source": "GitHub",
     "date": "2026-06-26",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 28739,
+    "stars": 29423,
     "lite": false,
     "headline": "Açık kaynaklı SEO veri ve analiz platformu",
     "last_review": "2026-12-01",
@@ -22206,6 +22234,13 @@
         "onceki_yildiz": 28386,
         "surum": "v0.1.32",
         "surum_tarihi": "2026-11-23"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 29423,
+        "onceki_yildiz": 28739,
+        "surum": "v0.1.33",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "tagline_en": "Open SEO offers an open source alternative to paid tools like Semrush and Ahrefs.",
@@ -29569,7 +29604,7 @@
     "tagline_pt": "Desenvolvido pelo Google Labs, Stitch Skills é um agente projetado para funcionar com o servidor Stitch MCP.",
     "tagline_es": "Desarrollado por Google Labs, Stitch Skills es un agente diseñado para trabajar con el servidor Stitch MCP.",
     "tagline_de": "Stitch Skills wurde von Google Labs entwickelt und ist ein Agent, der für die Zusammenarbeit mit dem Stitch MCP-Server entwickelt wurde.",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-02"
   },
   {
     "slug": "terraform",
@@ -42743,14 +42778,14 @@
     "slug": "angular",
     "title": "Angular",
     "tagline": "Google tarafından geliştirilen Angular, ölçeklenebilir web uygulamaları oluşturmak için kullanılan kapsamlı bir çerçeve…",
-    "meta": "★ 101.601 · TypeScript",
+    "meta": "★ 101.665 · TypeScript",
     "image": "/assets/discover/og/angular.webp",
     "source": "GitHub",
     "date": "2026-08-05",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 101601,
+    "stars": 101665,
     "lite": false,
     "headline": "Kapsamlı web uygulamaları için Angular",
     "last_review": "2026-12-01",
@@ -42873,6 +42908,13 @@
         "onceki_yildiz": 101442,
         "surum": "v22.3.1",
         "surum_tarihi": "2026-11-25"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 101665,
+        "onceki_yildiz": 101601,
+        "surum": "v22.3.2",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "tagline_en": "Developed by Google, Angular is a comprehensive framework used to create scalable web applications.",
@@ -46163,13 +46205,13 @@
         "onceki_yildiz": 71208
       }
     ],
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-02"
   },
   {
     "slug": "macro",
     "title": "Macro",
     "tagline": "Macro, e-posta, sohbet, dokümanlar ve görev yönetimi gibi iş araçlarını ortak bir yapay zekâ hafızasıyla birleştiren bir…",
-    "meta": "★ 6.676 · Rust",
+    "meta": "★ 6.681 · Rust",
     "image": "/assets/discover/og/macro.webp",
     "source": "GitHub",
     "date": "2026-08-13",
@@ -46177,7 +46219,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 6676,
+    "stars": 6681,
     "lite": false,
     "headline": "İş araçlarını birleştiren yapay zekâ hafızası",
     "needs_enrichment": true,
@@ -46551,6 +46593,13 @@
         "yildiz": 6676,
         "onceki_yildiz": 6491,
         "surum": "v2026.11.30.1",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 6681,
+        "onceki_yildiz": 6676,
+        "surum": "v2026.12.1.1",
         "surum_tarihi": "2026-12-01"
       }
     ],
@@ -48234,7 +48283,7 @@
         "surum_tarihi": "2026-06-25"
       }
     ],
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-02"
   },
   {
     "slug": "omarchy",
@@ -49022,14 +49071,14 @@
     "slug": "motrix",
     "title": "Motrix",
     "tagline": "Motrix, TypeScript ile geliştirilen ve tüm dosya indirme ihtiyaçlarını karşılayan kapsamlı bir indirme yöneticisi (download…",
-    "meta": "★ 58.911 · TypeScript",
+    "meta": "★ 59.052 · TypeScript",
     "image": "/assets/discover/og/motrix.webp",
     "source": "GitHub",
     "date": "2026-08-18",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 58911,
+    "stars": 59052,
     "lite": false,
     "headline": "Modern ve kapsamlı indirme yöneticisi",
     "tagline_en": "Motrix is ​​a comprehensive download manager (download manager) developed with TypeScript that meets all file download needs.",
@@ -49157,6 +49206,13 @@
         "onceki_yildiz": 58844,
         "surum": "v2.4.8",
         "surum_tarihi": "2026-11-27"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 59052,
+        "onceki_yildiz": 58911,
+        "surum": "v2.5.1",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "last_seen": "2026-08-19"
@@ -50842,14 +50898,14 @@
     "slug": "obliteratus",
     "title": "OBLITERATUS",
     "tagline": "OBLITERATUS, güvenlik bariyeri yönlerinin analizini, hizalama izlerinin tespitini, savunma dayanıklılığının değerlendirilmesini ve dil modellerinden ret ile güvenlik bariyeri sinyallerini kaldırma tekniklerini ele alır.",
-    "meta": "★ 8.803 · Python",
+    "meta": "★ 9.803 · Python",
     "image": "/assets/discover/og/obliteratus.webp",
     "source": "GitHub",
     "date": "2026-08-22",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 8803,
+    "stars": 9803,
     "lite": false,
     "headline": "Gereksiz bağımlılıkları temizleyin",
     "last_review": "2026-12-01",
@@ -50871,6 +50927,13 @@
         "tarih": "2026-10-15",
         "yildiz": 8803,
         "onceki_yildiz": 7994,
+        "surum": "v0.1.4",
+        "surum_tarihi": "2026-10-15"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 9803,
+        "onceki_yildiz": 8803,
         "surum": "v0.1.4",
         "surum_tarihi": "2026-10-15"
       }
@@ -55511,7 +55574,7 @@
     "tagline_pt": "MiniMind é um projeto Python de código aberto que permite treinar do zero um grande modelo de linguagem com 64 milhões de parâmetros em cerca de duas horas.",
     "tagline_es": "MiniMind es un proyecto Python de código abierto que permite entrenar un modelo de lenguaje grande con 64 millones de parámetros desde cero en aproximadamente dos horas.",
     "tagline_de": "MiniMind ist ein Open-Source-Python-Projekt, das das Training eines großen Sprachmodells mit 64 Millionen Parametern von Grund auf in etwa zwei Stunden ermöglicht.",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "headline": "Sıfırdan iki saatte eğitilen 64M parametreli dil modeli",
     "cmds": {
       "kurulum": [
@@ -56827,7 +56890,7 @@
     "slug": "magnitude",
     "title": "Magnitude",
     "tagline": "Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık…",
-    "meta": "★ 9.353 · TypeScript",
+    "meta": "★ 9.362 · TypeScript",
     "image": "/assets/discover/og/magnitude.webp",
     "source": "GitHub",
     "date": "2026-09-04",
@@ -56835,7 +56898,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 9353,
+    "stars": 9362,
     "summary": "Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık kaynaklı bir çıkarım sunucusu (inference server). Cline gibi kodlama asistanları ve çeşitli açık kaynaklı modellerle uyumlu çalışarak yerel bilgisayar gücünden yararlanmayı kolaylaştırıyor.",
     "lite": false,
     "headline": "Yerel yapay zekâ modellerini bilgisayarınızda çalıştırın",
@@ -57049,6 +57112,13 @@
         "yildiz": 9353,
         "onceki_yildiz": 9310,
         "surum": "@magnitudedev/cli@0.3.12",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 9362,
+        "onceki_yildiz": 9353,
+        "surum": "@magnitudedev/cli@0.3.14",
         "surum_tarihi": "2026-12-01"
       }
     ],
@@ -59417,6 +59487,13 @@
         "yildiz": 5632,
         "onceki_yildiz": 5608,
         "surum": "v1.130.0",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 5632,
+        "onceki_yildiz": 5632,
+        "surum": "v1.131.0",
         "surum_tarihi": "2026-12-01"
       }
     ],
@@ -62646,7 +62723,7 @@
     "tagline_pt": "AutoClip é uma ferramenta de edição de vídeo que detecta e corta automaticamente momentos importantes de vídeos longos usando inteligência artificial.",
     "tagline_es": "AutoClip es una herramienta de edición de video que detecta y corta automáticamente momentos importantes de videos largos utilizando inteligencia artificial.",
     "tagline_de": "AutoClip ist ein Videobearbeitungstool, das mithilfe künstlicher Intelligenz wichtige Momente aus langen Videos automatisch erkennt und ausschneidet.",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-02"
   },
   {
     "slug": "univer",
@@ -67464,7 +67541,7 @@
     "slug": "litellm",
     "title": "Litellm",
     "tagline": "LiteLLM, 100'den fazla büyük dil modeli (LLM) arayüzünü tek bir standart formatta birleştiren bir yapay zekâ ağ geçidi (AI…",
-    "meta": "★ 64.113 · Python",
+    "meta": "★ 64.273 · Python",
     "image": "/assets/discover/og/litellm.webp",
     "source": "GitHub",
     "date": "2026-10-09",
@@ -67472,7 +67549,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 64113,
+    "stars": 64273,
     "last_seen": "2026-10-10",
     "summary": "LiteLLM, 100'den fazla büyük dil modeli (LLM) arayüzünü tek bir standart formatta birleştiren bir yapay zekâ ağ geçidi (AI gateway). Yazılım geliştiricilere maliyet takibi, yük dengeleme ve güvenlik duvarı (guardrails) gibi özellikler sunarak farklı model sağlayıcıları arasında geçiş yapmayı kolaylaştırıyor.",
     "lite": false,
@@ -67646,6 +67723,13 @@
         "onceki_yildiz": 63896,
         "surum": "v1.111.1",
         "surum_tarihi": "2026-11-29"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 64273,
+        "onceki_yildiz": 64113,
+        "surum": "v1.112.0",
+        "surum_tarihi": "2026-12-01"
       }
     ],
     "tagline_en": "LiteLLM is an AI gateway (AI… that unifies more than 100 large language model (LLM) interfaces into a single standard format.",
@@ -69043,14 +69127,14 @@
     "slug": "ziwei-doushu",
     "title": "Ziwei Doushu",
     "tagline": "Renhuai123/ziwei-doushu, Ni Haixia'nın Tianji sistemini temel alan ve Ziwei Doushu astrolojik haritalarını hesaplayan açık…",
-    "meta": "★ 19.535 · TypeScript",
+    "meta": "★ 20.540 · TypeScript",
     "image": "/assets/discover/og/ziwei-doushu.webp",
     "source": "GitHub",
     "date": "2026-10-24",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 19535,
+    "stars": 20540,
     "last_seen": "2026-11-02",
     "summary": "Renhuai123/ziwei-doushu, Ni Haixia'nın Tianji sistemini temel alan ve Ziwei Doushu astrolojik haritalarını hesaplayan açık kaynaklı bir TypeScript motorudur. Proje, 1950 ile 2026 yılları arasındaki tarihleri kapsayan 13 boyutlu geniş bir astrolojik yorum veri kümesini (v4.0) kullanıma sunuyor.",
     "lite": false,
@@ -69138,6 +69222,13 @@
         "tarih": "2026-11-24",
         "yildiz": 19535,
         "onceki_yildiz": 18415,
+        "surum": "v4.0-13d",
+        "surum_tarihi": "2026-10-15"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 20540,
+        "onceki_yildiz": 19535,
         "surum": "v4.0-13d",
         "surum_tarihi": "2026-10-15"
       }
@@ -72783,7 +72874,7 @@
     "slug": "plannotator",
     "title": "Plannotator",
     "tagline": "plannotator, yapay zekâ ajanları için planlama, kod inceleme ve geri bildirim süreçlerini tek bir çalışma alanında birleştiren…",
-    "meta": "★ 16.041 · TypeScript",
+    "meta": "★ 16.054 · TypeScript",
     "image": "/assets/discover/og/plannotator.webp",
     "source": "GitHub",
     "date": "2026-11-14",
@@ -72791,7 +72882,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 16041,
+    "stars": 16054,
     "last_seen": "2026-11-17",
     "summary": "plannotator, yapay zekâ ajanları için planlama, kod inceleme ve geri bildirim süreçlerini tek bir çalışma alanında birleştiren bir platformdur. TypeScript ile geliştirilen bu araç, ekiplerin ajanlarla olan etkileşimlerini yönetmelerini ve geri bildirimleri doğrudan ajanlara aktarmalarını sağlar.",
     "lite": false,
@@ -72894,6 +72985,13 @@
         "yildiz": 16041,
         "onceki_yildiz": 15630,
         "surum": "v0.29.10",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 16054,
+        "onceki_yildiz": 16041,
+        "surum": "v0.29.11",
         "surum_tarihi": "2026-12-01"
       }
     ],
@@ -73309,7 +73407,7 @@
       "Geliştirici aracı"
     ],
     "stars": 31481,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "summary": "elementalsouls/Claude-BugHunter, hata ayıklama ve dış kırmızı takım (red-team) çalışmaları için Claude Code üzerinde çalışan bir yetenek paketi sunuyor. Python diliyle geliştirilen bu araç, 24 temel güvenlik açığı sınıfını kapsayan rapor desenleri ile altyapı saldırı matrislerini içeren kapsamlı bir içerik sağlıyor.",
     "lite": false,
     "headline": "Yapay zekâ destekli hata avcılığı yetenek paketi",
@@ -73835,14 +73933,14 @@
     "slug": "uv",
     "title": "UV",
     "tagline": "Rust programlama diliyle geliştirilen uv, Python paketlerini ve projelerini yönetmek için tasarlanmış yüksek hızlı bir araçtır.",
-    "meta": "★ 92.820 · Rust",
+    "meta": "★ 92.833 · Rust",
     "image": "/assets/discover/og/uv.webp",
     "source": "GitHub",
     "date": "2026-11-19",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 92820,
+    "stars": 92833,
     "last_seen": "2026-11-19",
     "summary": "Rust programlama diliyle geliştirilen uv, Python paketlerini ve projelerini yönetmek için tasarlanmış yüksek hızlı bir araçtır. Geleneksel paket yöneticilerine (pip, pip-tools) performans odaklı bir alternatif sunar.",
     "lite": false,
@@ -73868,6 +73966,13 @@
         "yildiz": 92820,
         "onceki_yildiz": 92643,
         "surum": "0.13.11",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-01",
+        "yildiz": 92833,
+        "onceki_yildiz": 92820,
+        "surum": "0.13.12",
         "surum_tarihi": "2026-12-01"
       }
     ],
@@ -73947,7 +74052,7 @@
       "Geliştirici aracı"
     ],
     "stars": 13279,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "summary": "OpenVINO, yapay zekâ modellerinin çıkarım (inference) süreçlerini optimize etmek ve dağıtmak için kullanılan açık kaynaklı (open source) bir araç takımıdır. C++ diliyle geliştirilen bu platform, modellerin farklı donanımlar üzerinde daha verimli çalışmasını sağlar.",
     "lite": false,
     "headline": "Yapay zekâ modellerine yüksek performans",
@@ -74071,7 +74176,7 @@
       "Geliştirici aracı"
     ],
     "stars": 10133,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "summary": "mjmirza/app-store-compliance, uygulama mağazası inceleme süreçlerinde karşılaşılan 117 farklı ret desenini ve çözüm yollarını içeren açık bir rehber sunuyor. Yasal düzenleme takipleri ve gizlilik bildirimleri gibi araçlarla geliştiricilerin App Store ve Google Play onay süreçlerini kolaylaştırmayı hedefliyor.",
     "lite": false,
     "headline": "Uygulama mağazası retlerini önleme rehberi",
@@ -74181,7 +74286,7 @@
       "Geliştirici aracı"
     ],
     "stars": 17268,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "summary": "Tracer-Cloud/opensre, yazılım güncellemelerinin otomatik olarak test edilip yayına alınmasını sağlayan süreçler (CI/CD) için geliştirilmiş açık kaynaklı (open source) bir yapay zekâ ajanıdır. Kurulumu sırasında yönetici yetkisi gerektirmeyen bu araç, sistem güvenilirliğini artırmayı amaçlar.",
     "lite": false,
     "headline": "Yapay zekâ ile test süreçlerini hızlandırma",
@@ -74290,7 +74395,7 @@
       "Geliştirici aracı"
     ],
     "stars": 79242,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "summary": "AFFiNE, planlama, düzenleme ve içerik oluşturma süreçlerini tek bir platformda birleştiren yeni nesil bir bilgi tabanıdır. Gizlilik odaklı ve açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bu yazılım, Notion ve Miro gibi araçlara alternatif bir çalışma alanı sunar.",
     "lite": false,
     "headline": "Açık kaynak not alma ve çizim alanı",
@@ -74331,7 +74436,7 @@
       "Geliştirici aracı"
     ],
     "stars": 22623,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "summary": "XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir dosya indirme aracıdır. Python diliyle geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde işlevselliğini genişletebilen bir yapı sunar.",
     "lite": false,
     "headline": "Gelişmiş dosya indirme yöneticisi",

@@ -2,16 +2,16 @@
 
 Macro is a workspace that combines business tools such as email, chat, documents and task management with a common artificial intelligence memory. Developed with the Rust language, this platform connects different workflows in a single interface.
 
-- ★ 6,676
+- ★ 6,681
 - Rust
 - GitHub Trending · 2026-08-13
 
 ## Updates
 
+- **December 1, 2026:** Stars 6,676 → 6,681, latest release v2026.12.1.1 (December 1, 2026).
 - **December 1, 2026:** Stars 6,491 → 6,676, latest release v2026.11.30.1 (December 1, 2026).
 - **November 25, 2026:** Stars 6,484 → 6,491, latest release v2026.11.25.1 (November 25, 2026).
 - **November 25, 2026:** Stars 6,456 → 6,484, latest release v2026.11.24.1 (November 25, 2026).
-- **November 24, 2026:** Stars 6,413 → 6,456, latest release v2026.11.23.0 (November 23, 2026).
 
 ## What you get
 

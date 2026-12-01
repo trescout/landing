@@ -2,15 +2,15 @@
 
 Impeccable es una biblioteca de lenguajes de diseño desarrollada para mejorar los resultados de diseño de modelos de inteligencia artificial. El software proporciona reglas estandarizadas para mejorar la consistencia visual y la calidad estética de las herramientas de IA generativa.
 
-- ★ 120.229
+- ★ 120.295
 - GitHub Trending · 2026-06-02
 
 ## Actualizaciones
 
+- **1 de diciembre de 2026:** Estrellas 120,229 → 120,295, última versión skill-v4.13.0 (1 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 119,492 → 120,229, última versión engine-v0.1.34 (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 118,800 → 119,492, última versión skill-v4.12.1 (30 de noviembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 118,325 → 118,800, última versión skill-v4.12.0 (28 de noviembre de 2026).
-- **28 de noviembre de 2026:** Estrellas 117,281 → 118,325, última versión engine-v0.1.32 (28 de noviembre de 2026).
 
 ## Qué aporta
 

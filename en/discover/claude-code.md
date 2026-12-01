@@ -2,7 +2,7 @@
 
 Claude Code; It is an agent-based coding tool that lives in your terminal and has a deep understanding of your codebase. It accelerates your development process by reading files, making changes and running tests with natural language commands. (You can use many of the tools on this page with it.)
 
-- ★ 157,774
+- ★ 157,788
 - Anthropic ürünü
 - Açık kaynak değil
 - GitHub Trending · 30 May 2026
@@ -11,10 +11,10 @@ Claude Code; It is an agent-based coding tool that lives in your terminal and ha
 
 ## Updates
 
+- **December 1, 2026:** Stars 157,774 → 157,788, latest release v2.1.334 (December 1, 2026).
 - **December 1, 2026:** Stars 157,029 → 157,774, latest release v2.1.333 (November 30, 2026).
 - **November 25, 2026:** Stars 156,860 → 157,029, latest release v2.1.332 (November 25, 2026).
 - **November 24, 2026:** Stars 156,486 → 156,860, latest release v2.1.331 (November 23, 2026).
-- **November 21, 2026:** Stars 156,357 → 156,486, latest release v2.1.330 (November 20, 2026).
 
 ## What you get
 

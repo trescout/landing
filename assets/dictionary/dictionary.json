@@ -11087,5 +11087,18 @@
     "kisa_es": "Método de cifrado que utiliza estructuras de red matemáticas complejas para cifrar datos y cuyo objetivo es ser resistente a las potentes computadoras del futuro.",
     "kisa_pt": "Método de criptografia que criptografa dados usando estruturas de redes matemáticas complexas e visa ser resistente a futuros computadores potentes.",
     "kisa_de": "Eine Verschlüsselungsmethode, die Daten mithilfe komplexer mathematischer Gitterstrukturen verschlüsselt und darauf ausgelegt ist, zukünftigen leistungsstarken Computern standzuhalten."
+  },
+  {
+    "slug": "type-checker",
+    "en": "Type Checker",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Yazılım kodlarındaki değişken ve fonksiyon türlerini analiz ederek tür uyumsuzluğu hatalarını tespit eden araç.",
+    "date": "2026-12-01",
+    "kisa_en": "A tool that detects type mismatch errors by analyzing variable and function types in software code.",
+    "kisa_fr": "Outil qui détecte les erreurs d'incompatibilité de types en analysant les types de variables et de fonctions dans le code logiciel.",
+    "kisa_es": "Herramienta que detecta errores de incompatibilidad de tipos analizando los tipos de variables y funciones en el código de software.",
+    "kisa_pt": "Ferramenta que detecta erros de incompatibilidade de tipos analisando os tipos de variáveis e funções no código de software.",
+    "kisa_de": "Ein Werkzeug, das Typeninkompatibilitätsfehler erkennt, indem es Variablen- und Funktionstypen im Softwarecode analysiert."
   }
 ]

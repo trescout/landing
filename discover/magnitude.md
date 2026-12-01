@@ -2,16 +2,16 @@
 
 Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık kaynaklı bir çıkarım sunucusu (inference server). Cline gibi kodlama asistanları ve çeşitli açık kaynaklı modellerle uyumlu çalışarak yerel bilgisayar gücünden yararlanmayı kolaylaştırıyor.
 
-- ★ 9.353
+- ★ 9.362
 - TypeScript
 - GitHub Trending · 2026-09-04
 
 ## Güncelleme
 
+- **1 Aralık 2026:** Yıldız 9.353 → 9.362, son sürüm @magnitudedev/cli@0.3.14 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 9.310 → 9.353, son sürüm @magnitudedev/cli@0.3.12 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 9.195 → 9.310, son sürüm @magnitudedev/cli@0.3.10 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 9.044 → 9.195, son sürüm @magnitudedev/cli@0.3.8 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 8.853 → 9.044, son sürüm @magnitudedev/cli@0.3.7 (27 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -8,10 +8,10 @@ DeskcommCRM ist eine Open-Source-Plattform für das Kundenbeziehungsmanagement (
 
 ## Aktualisierungen
 
+- **1. Dezember 2026:** Sterne 5,632 → 5,632, neueste Version v1.131.0 (1. Dezember 2026).
 - **1. Dezember 2026:** Sterne 5,608 → 5,632, neueste Version v1.130.0 (1. Dezember 2026).
 - **29. November 2026:** Sterne 5,590 → 5,608, neueste Version v1.129.0 (28. November 2026).
 - **27. November 2026:** Sterne 5,586 → 5,590, neueste Version v1.128.0 (27. November 2026).
-- **27. November 2026:** Sterne 5,547 → 5,586, neueste Version v1.127.0 (27. November 2026).
 
 ## Was es bringt
 

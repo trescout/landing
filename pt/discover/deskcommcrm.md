@@ -8,10 +8,10 @@ DeskcommCRM é uma plataforma de gestão de relacionamento com o cliente (CRM) d
 
 ## Atualizações
 
+- **1 de dezembro de 2026:** Estrelas 5,632 → 5,632, versão mais recente v1.131.0 (1 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 5,608 → 5,632, versão mais recente v1.130.0 (1 de dezembro de 2026).
 - **29 de novembro de 2026:** Estrelas 5,590 → 5,608, versão mais recente v1.129.0 (28 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 5,586 → 5,590, versão mais recente v1.128.0 (27 de novembro de 2026).
-- **27 de novembro de 2026:** Estrelas 5,547 → 5,586, versão mais recente v1.127.0 (27 de novembro de 2026).
 
 ## O que você ganha
 
