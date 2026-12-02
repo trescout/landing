@@ -2,16 +2,16 @@
 
 Macro, e-posta, sohbet, dokümanlar ve görev yönetimi gibi iş araçlarını ortak bir yapay zekâ hafızasıyla birleştiren bir çalışma alanı. Rust diliyle geliştirilen bu platform, farklı iş akışlarını tek bir arayüzde birbirine bağlı hale getiriyor.
 
-- ★ 6.681
+- ★ 6.693
 - Rust
 - GitHub Trending · 2026-08-13
 
 ## Güncelleme
 
+- **2 Aralık 2026:** Yıldız 6.681 → 6.693, son sürüm v2026.12.1.2 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 6.676 → 6.681, son sürüm v2026.12.1.1 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 6.491 → 6.676, son sürüm v2026.11.30.1 (1 Aralık 2026).
 - **25 Kasım 2026:** Yıldız 6.484 → 6.491, son sürüm v2026.11.25.1 (25 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 6.456 → 6.484, son sürüm v2026.11.24.1 (25 Kasım 2026).
 
 ## Ne kazandırır?
 

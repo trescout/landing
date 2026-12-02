@@ -2,16 +2,16 @@
 
 Escrita en Rust, ai-memory ofrece una solución de memoria a largo plazo para agentes de inteligencia artificial. Admite la continuidad de las interfaces de línea de comandos (CLI) utilizadas en los procesos de desarrollo de software al facilitar la transferencia de datos entre diferentes proveedores de agentes.
 
-- ★ 16.673
+- ★ 16.691
 - Rust
 - GitHub Trending · 2026-08-18
 
 ## Actualizaciones
 
+- **2 de diciembre de 2026:** Estrellas 16,673 → 16,691, última versión v3.6.7 (1 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 16,582 → 16,673, última versión v3.6.6 (1 de diciembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 16,509 → 16,582, última versión v3.6.5 (28 de noviembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 16,458 → 16,509, última versión v3.6.4 (27 de noviembre de 2026).
-- **26 de noviembre de 2026:** Estrellas 16,398 → 16,458, última versión v3.6.3 (26 de noviembre de 2026).
 
 ## Qué aporta
 

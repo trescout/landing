@@ -2,16 +2,16 @@
 
 Développé par NVIDIA, SkillSpector est un outil d'analyse qui détecte les vulnérabilités et les modèles malveillants dans les packages de compétences des agents d'intelligence artificielle. Ce logiciel basé sur Python vise à analyser les risques de sécurité rencontrés lors du processus de développement de systèmes basés sur des agents.
 
-- ★ 27 458
+- ★ 28 476
 - Python
 - GitHub Trending · 2026-06-12
 
 ## Mises à jour
 
+- **2 décembre 2026:** Étoiles 27,458 → 28,476, dernière version v2.13.8 (2 décembre 2026).
 - **24 novembre 2026:** Étoiles 26,489 → 27,458, dernière version v2.13.7 (24 novembre 2026).
 - **17 novembre 2026:** Étoiles 26,321 → 26,489, dernière version v2.13.6 (16 novembre 2026).
 - **16 novembre 2026:** Étoiles 25,734 → 26,321, dernière version v2.13.5 (16 novembre 2026).
-- **13 novembre 2026:** Étoiles 24,403 → 25,734, dernière version v2.13.4 (4 novembre 2026).
 
 ## Ce que ça vous apporte
 

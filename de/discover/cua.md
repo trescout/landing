@@ -2,16 +2,16 @@
 
 CUA bietet eine Open-Source-Infrastruktur für computerfähige Agenten der künstlichen Intelligenz. Es vereint Sandbox, Software Development Kit (SDK) und Benchmark-Tools unter einem Dach, um Agenten zu schulen und zu evaluieren, die Desktop-Betriebssysteme steuern können.
 
-- ★ 33.632
+- ★ 33.670
 - HTML
 - GitHub Trending · 2026-06-16
 
 ## Aktualisierungen
 
+- **2. Dezember 2026:** Sterne 33,632 → 33,670, neueste Version cua-spaces-v0.41.47 (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 33,406 → 33,632, neueste Version cua-spaces-v0.41.46 (1. Dezember 2026).
 - **30. November 2026:** Sterne 33,241 → 33,406, neueste Version cua-spaces-v0.41.37 (30. November 2026).
 - **29. November 2026:** Sterne 33,190 → 33,241, neueste Version cua-spaces-v0.41.30 (28. November 2026).
-- **28. November 2026:** Sterne 33,083 → 33,190, neueste Version cua-spaces-v0.41.28 (28. November 2026).
 
 ## Was es bringt
 

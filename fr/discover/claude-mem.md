@@ -2,17 +2,17 @@
 
 claude-mem permet à vos agents IA d'effectuer des rappels inter-sessions. Il capture tout ce qui se passe au cours d'une session, le transforme en résumés significatifs grâce à l'IA et fournit un contexte pertinent lors de la session suivante. Compatible avec Claude Code, Codex, Gemini, Copilot et OpenCode.
 
-- ★ 121 152
+- ★ 121 228
 - TypeScript
 - Apache-2.0
 - GitHub Trending · 26 May 2026
 
 ## Mises à jour
 
+- **2 décembre 2026:** Étoiles 121,152 → 121,228, dernière version v17.2.0 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 120,866 → 121,152, dernière version v17.1.3 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 120,126 → 120,866, dernière version v17.1.1 (29 novembre 2026).
 - **27 novembre 2026:** Étoiles 119,893 → 120,126, dernière version v17.0.2 (26 novembre 2026).
-- **26 novembre 2026:** Étoiles 119,695 → 119,893, dernière version v17.0.0 (26 novembre 2026).
 
 ## Ce que ça vous apporte
 

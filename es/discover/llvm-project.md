@@ -2,16 +2,16 @@
 
 El Proyecto LLVM es una infraestructura que ofrece tecnologías de compilador y cadena de herramientas modulares y reutilizables. Permite la optimización del código y su adaptación a diferentes arquitecturas de hardware en los procesos de desarrollo de software.
 
-- ★ 41.511
+- ★ 41.684
 - LLVM
 - GitHub Trending · 2026-09-07
 
 ## Actualizaciones
 
+- **2 de diciembre de 2026:** Estrellas 41,511 → 41,684, última versión llvmorg-23.1.7 (2 de diciembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 41,320 → 41,511, última versión llvmorg-23.1.6 (17 de noviembre de 2026).
 - **4 de noviembre de 2026:** Estrellas 41,137 → 41,320, última versión llvmorg-23.1.5 (3 de noviembre de 2026).
 - **21 de octubre de 2026:** Estrellas 40,957 → 41,137, última versión llvmorg-23.1.4 (20 de octubre de 2026).
-- **7 de octubre de 2026:** Estrellas 40,755 → 40,957, última versión llvmorg-23.1.3 (6 de octubre de 2026).
 
 ## Qué aporta
 

@@ -2,16 +2,16 @@
 
 Developed by BuilderIO, agent-native is a TypeScript framework focused on creating agent-native applications for artificial intelligence agents. It allows developers to integrate agent-based workflows directly into the application architecture.
 
-- ★ 7,817
+- ★ 7,819
 - TypeScript
 - GitHub Trending · 2026-06-20
 
 ## Updates
 
+- **December 2, 2026:** Stars 7,817 → 7,819, latest release @agent-native/agentkit@0.237.0 (December 2, 2026).
 - **December 1, 2026:** Stars 7,799 → 7,817, latest release @agent-native/recap-cli@0.5.112 (November 30, 2026).
 - **November 27, 2026:** Stars 7,792 → 7,799, latest release @agent-native/otel@0.1.46 (November 26, 2026).
 - **November 26, 2026:** Stars 7,779 → 7,792, latest release @agent-native/core@0.234.0 (November 25, 2026).
-- **November 25, 2026:** Stars 7,740 → 7,779, latest release @agent-native/skills@0.4.12 (November 24, 2026).
 
 ## What you get
 
@@ -54,10 +54,10 @@ Tell me what I should see on the screen at the end of each step. If an error occ
 
 - [Agent-native Applications](https://trescout.com/en/dictionary/agent-native-applications/)
 - [Agent-native](https://trescout.com/en/dictionary/agent-native/)
-- [AI Skills](https://trescout.com/en/dictionary/ai-skills/)
 - [Framework](https://trescout.com/en/dictionary/framework/)
 - [CLI](https://trescout.com/en/dictionary/cli/)
 - [API](https://trescout.com/en/dictionary/api/)
+- [Artificial Intelligence](https://trescout.com/en/dictionary/artificial-intelligence/)
 
 - **Who it is for:** For developers who want to take AI agents outside of the chat window and integrate them directly into the application architecture.
 

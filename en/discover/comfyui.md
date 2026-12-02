@@ -2,16 +2,16 @@
 
 ComfyUI is a modular visualization tool that provides a node-based interface for diffusion models. It allows users to design complex image processing processes with a visual flowchart and manage these processes via API.
 
-- ★ 147,558
+- ★ 149,550
 - Python
 - GitHub Trending · 2026-08-10
 
 ## Updates
 
+- **December 2, 2026:** Stars 147,558 → 149,550, latest release v0.47.0 (December 2, 2026).
 - **November 19, 2026:** Stars 146,269 → 147,558, latest release v0.46.0 (November 18, 2026).
 - **November 11, 2026:** Stars 144,909 → 146,269, latest release v0.45.0 (November 10, 2026).
 - **November 4, 2026:** Stars 143,404 → 144,909, latest release v0.44.0 (November 4, 2026).
-- **October 27, 2026:** Stars 139,075 → 143,404, latest release v0.43.0 (October 27, 2026).
 
 ## What you get
 

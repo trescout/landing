@@ -2,16 +2,16 @@
 
 The LLVM Project is an infrastructure that provides modular and reusable compiler and toolchain technologies. It enables code optimization and adaptation to different hardware architectures in software development processes.
 
-- ★ 41,511
+- ★ 41,684
 - LLVM
 - GitHub Trending · 2026-09-07
 
 ## Updates
 
+- **December 2, 2026:** Stars 41,511 → 41,684, latest release llvmorg-23.1.7 (December 2, 2026).
 - **November 18, 2026:** Stars 41,320 → 41,511, latest release llvmorg-23.1.6 (November 17, 2026).
 - **November 4, 2026:** Stars 41,137 → 41,320, latest release llvmorg-23.1.5 (November 3, 2026).
 - **October 21, 2026:** Stars 40,957 → 41,137, latest release llvmorg-23.1.4 (October 20, 2026).
-- **October 7, 2026:** Stars 40,755 → 40,957, latest release llvmorg-23.1.3 (October 6, 2026).
 
 ## What you get
 

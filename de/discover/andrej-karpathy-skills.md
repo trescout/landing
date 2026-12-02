@@ -2,11 +2,12 @@
 
 Dieses Richtlinienpaket wird als Ableitung von Andrej Karpathys Beobachtungen zu Fehlern von LLMs beim Programmieren beschrieben. Es bietet Optionen als Claude-Code-Plugin, projektbezogene CLAUDE.md und Cursor-Regel.
 
-- ★ 226.525
+- ★ 237.872
 - GitHub Trending · 2026-08-23
 
 ## Aktualisierungen
 
+- **2. Dezember 2026:** Sterne 226,525 → 237,872.
 - **30. Oktober 2026:** Sterne 215,668 → 226,525.
 - **28. September 2026:** Sterne 205,391 → 215,668.
 

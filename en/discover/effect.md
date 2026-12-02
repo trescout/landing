@@ -2,16 +2,16 @@
 
 Effect-TS is a library ecosystem that enables building scalable and highly fault-tolerant applications with TypeScript. It standardizes software development processes by leveraging functional programming principles to manage complex workflows.
 
-- ★ 17,728
+- ★ 17,803
 - TypeScript
 - GitHub Trending · 2026-10-03
 
 ## Updates
 
+- **December 2, 2026:** Stars 17,728 → 17,803, latest release @effect/ui-devtools@4.2.0 (December 2, 2026).
 - **November 27, 2026:** Stars 17,695 → 17,728, latest release @effect/openapi-generator@4.1.7 (November 27, 2026).
 - **November 26, 2026:** Stars 17,641 → 17,695, latest release @effect/openapi-generator@4.1.6 (November 26, 2026).
 - **November 21, 2026:** Stars 17,629 → 17,641, latest release @effect/openapi-generator@4.1.5 (November 20, 2026).
-- **November 20, 2026:** Stars 17,539 → 17,629, latest release @effect/platform@0.97.4 (November 19, 2026).
 
 ## What you get
 

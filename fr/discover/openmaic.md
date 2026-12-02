@@ -2,16 +2,16 @@
 
 Développé par des chercheurs de l'Université Tsinghua, OpenMAIC réunit des agents d'IA multiples dans les rôles d'enseignant, d'élève et d'observateur au sein d'un environnement de classe interactif.
 
-- ★ 44 328
+- ★ 45 437
 - TypeScript
 - GitHub Trending · 2026-08-31
 
 ## Mises à jour
 
+- **2 décembre 2026:** Étoiles 44,328 → 45,437, dernière version v1.6.0 (2 décembre 2026).
 - **24 novembre 2026:** Étoiles 43,102 → 44,328, dernière version v1.5.0 (24 novembre 2026).
 - **9 novembre 2026:** Étoiles 42,760 → 43,102, dernière version v1.4.2 (9 novembre 2026).
 - **6 novembre 2026:** Étoiles 42,699 → 42,760, dernière version v1.4.1 (6 novembre 2026).
-- **5 novembre 2026:** Étoiles 42,448 → 42,699, dernière version v1.4.0 (4 novembre 2026).
 
 ## Ce que ça vous apporte
 

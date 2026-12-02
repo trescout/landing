@@ -42,8 +42,8 @@ Yes, they can manage your files or run your applications if you give them the ne
 ## Related tools
 
 - [Hermes Agent](https://trescout.com/en/discover/hermes-agent/)
-- [Opencode](https://trescout.com/en/discover/opencode/)
 - [Andrej Karpathy Skills](https://trescout.com/en/discover/andrej-karpathy-skills/)
+- [Opencode](https://trescout.com/en/discover/opencode/)
 - [Ponytail](https://trescout.com/en/discover/ponytail/)
 - [Orca](https://trescout.com/en/discover/orca/)
 - [Awesome LLM Apps](https://trescout.com/en/discover/awesome-llm-apps/)

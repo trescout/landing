@@ -2,16 +2,16 @@
 
 LLVM Projesi, modüler ve yeniden kullanılabilir derleyici (compiler) ve araç zinciri teknolojileri sunan bir altyapıdır. Yazılım geliştirme süreçlerinde kodun optimize edilmesini ve farklı donanım mimarilerine uygun hale getirilmesini sağlar.
 
-- ★ 41.511
+- ★ 41.684
 - LLVM
 - GitHub Trending · 2026-09-07
 
 ## Güncelleme
 
+- **2 Aralık 2026:** Yıldız 41.511 → 41.684, son sürüm llvmorg-23.1.7 (2 Aralık 2026).
 - **18 Kasım 2026:** Yıldız 41.320 → 41.511, son sürüm llvmorg-23.1.6 (17 Kasım 2026).
 - **4 Kasım 2026:** Yıldız 41.137 → 41.320, son sürüm llvmorg-23.1.5 (3 Kasım 2026).
 - **21 Ekim 2026:** Yıldız 40.957 → 41.137, son sürüm llvmorg-23.1.4 (20 Ekim 2026).
-- **7 Ekim 2026:** Yıldız 40.755 → 40.957, son sürüm llvmorg-23.1.3 (6 Ekim 2026).
 
 ## Ne kazandırır?
 

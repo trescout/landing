@@ -42,8 +42,8 @@ Sí, pueden administrar sus archivos o ejecutar sus aplicaciones si les otorga l
 ## Herramientas relacionadas
 
 - [Hermes Agent](https://trescout.com/es/discover/hermes-agent/)
-- [Opencode](https://trescout.com/es/discover/opencode/)
 - [Andrej Karpathy Skills](https://trescout.com/es/discover/andrej-karpathy-skills/)
+- [Opencode](https://trescout.com/es/discover/opencode/)
 - [Ponytail](https://trescout.com/es/discover/ponytail/)
 - [Orca](https://trescout.com/es/discover/orca/)
 - [Awesome LLM Apps](https://trescout.com/es/discover/awesome-llm-apps/)

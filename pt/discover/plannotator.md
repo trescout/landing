@@ -2,16 +2,16 @@
 
 O plannotator é uma plataforma para agentes de IA que consolida os processos de planejamento, revisão de código e feedback em um único espaço de trabalho. Desenvolvido em TypeScript, esta ferramenta permite que as equipes gerenciem suas interações com os agentes e enviem feedbacks diretamente a eles.
 
-- ★ 16.054
+- ★ 16.095
 - TypeScript
 - GitHub Trending · 2026-11-14
 
 ## Atualizações
 
+- **2 de dezembro de 2026:** Estrelas 16,054 → 16,095, versão mais recente v0.29.12 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 16,041 → 16,054, versão mais recente v0.29.11 (1 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 15,630 → 16,041, versão mais recente v0.29.10 (1 de dezembro de 2026).
 - **29 de novembro de 2026:** Estrelas 15,511 → 15,630, versão mais recente v0.29.8 (29 de novembro de 2026).
-- **28 de novembro de 2026:** Estrelas 15,491 → 15,511, versão mais recente v0.29.7 (28 de novembro de 2026).
 
 ## O que você ganha
 

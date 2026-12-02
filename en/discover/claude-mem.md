@@ -2,17 +2,17 @@
 
 claude-mem enables your AI agents to perform cross-session recall. It captures everything that happens in one session, transforms it into meaningful summaries with AI, and delivers relevant context back in the next session. Compatible with Claude Code, Codex, Gemini, Copilot and OpenCode.
 
-- ★ 121,152
+- ★ 121,228
 - TypeScript
 - Apache-2.0
 - GitHub Trending · 26 May 2026
 
 ## Updates
 
+- **December 2, 2026:** Stars 121,152 → 121,228, latest release v17.2.0 (December 2, 2026).
 - **December 1, 2026:** Stars 120,866 → 121,152, latest release v17.1.3 (December 1, 2026).
 - **November 30, 2026:** Stars 120,126 → 120,866, latest release v17.1.1 (November 29, 2026).
 - **November 27, 2026:** Stars 119,893 → 120,126, latest release v17.0.2 (November 26, 2026).
-- **November 26, 2026:** Stars 119,695 → 119,893, latest release v17.0.0 (November 26, 2026).
 
 ## What you get
 

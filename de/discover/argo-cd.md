@@ -2,16 +2,16 @@
 
 Argo CD ist ein Tool, das deklarative kontinuierliche Bereitstellungsprozesse für Kubernetes-Umgebungen verwaltet. Es bietet automatische Aktualisierungen der Infrastruktur durch die Synchronisierung des Anwendungsstatus mit Git-Repositorys.
 
-- ★ 24.681
+- ★ 24.734
 - Go
 - GitHub Trending · 2026-07-09
 
 ## Aktualisierungen
 
+- **2. Dezember 2026:** Sterne 24,681 → 24,734, neueste Version v3.6.4 (2. Dezember 2026).
 - **24. November 2026:** Sterne 24,639 → 24,681, neueste Version v3.6.3 (24. November 2026).
 - **18. November 2026:** Sterne 24,545 → 24,639, neueste Version v3.6.2 (18. November 2026).
 - **5. November 2026:** Sterne 24,532 → 24,545, neueste Version v3.6.1 (4. November 2026).
-- **4. November 2026:** Sterne 24,517 → 24,532, neueste Version v3.6.0 (3. November 2026).
 
 ## Was es bringt
 

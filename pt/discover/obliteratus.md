@@ -2,12 +2,13 @@
 
 OBLITERATUS aborda a análise de aspectos de barreiras de segurança, detecção de traços de alinhamento, avaliação de robustez de defesa e técnicas para remoção de sinais de rejeição e barreira de segurança de modelos de linguagem.
 
-- ★ 9.803
+- ★ 9.815
 - Python
 - GitHub Trending · 2026-08-22
 
 ## Atualizações
 
+- **2 de dezembro de 2026:** Estrelas 9,803 → 9,815, versão mais recente v0.9.0 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 8,803 → 9,803, versão mais recente v0.1.4 (15 de outubro de 2026).
 - **15 de outubro de 2026:** Estrelas 7,994 → 8,803, versão mais recente v0.1.4 (15 de outubro de 2026).
 - **24 de agosto de 2026:** Estrelas 7,838 → 7,994, versão mais recente v0.1.3 (23 de agosto de 2026).

@@ -2,16 +2,16 @@
 
 Argo CD, Kubernetes ortamları için bildirimsel sürekli dağıtım (declarative continuous deployment) süreçlerini yöneten bir araçtır. Uygulama durumlarını Git depolarıyla senkronize ederek altyapı üzerinde otomatik güncellemeler sağlar.
 
-- ★ 24.681
+- ★ 24.734
 - Go
 - GitHub Trending · 2026-07-09
 
 ## Güncelleme
 
+- **2 Aralık 2026:** Yıldız 24.681 → 24.734, son sürüm v3.6.4 (2 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 24.639 → 24.681, son sürüm v3.6.3 (24 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 24.545 → 24.639, son sürüm v3.6.2 (18 Kasım 2026).
 - **5 Kasım 2026:** Yıldız 24.532 → 24.545, son sürüm v3.6.1 (4 Kasım 2026).
-- **4 Kasım 2026:** Yıldız 24.517 → 24.532, son sürüm v3.6.0 (3 Kasım 2026).
 
 ## Ne kazandırır?
 

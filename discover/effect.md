@@ -2,16 +2,16 @@
 
 Effect-TS, TypeScript ile ölçeklenebilir ve hata toleransı yüksek uygulamalar geliştirmeyi sağlayan bir kütüphane ekosistemi. Karmaşık iş akışlarını yönetmek için fonksiyonel programlama prensiplerini kullanarak yazılım geliştirme süreçlerini standartlaştırıyor.
 
-- ★ 17.728
+- ★ 17.803
 - TypeScript
 - GitHub Trending · 2026-10-03
 
 ## Güncelleme
 
+- **2 Aralık 2026:** Yıldız 17.728 → 17.803, son sürüm @effect/ui-devtools@4.2.0 (2 Aralık 2026).
 - **27 Kasım 2026:** Yıldız 17.695 → 17.728, son sürüm @effect/openapi-generator@4.1.7 (27 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 17.641 → 17.695, son sürüm @effect/openapi-generator@4.1.6 (26 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 17.629 → 17.641, son sürüm @effect/openapi-generator@4.1.5 (20 Kasım 2026).
-- **20 Kasım 2026:** Yıldız 17.539 → 17.629, son sürüm @effect/platform@0.97.4 (19 Kasım 2026).
 
 ## Ne kazandırır?
 
