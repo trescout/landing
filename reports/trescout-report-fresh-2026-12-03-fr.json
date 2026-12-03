@@ -1,0 +1,322 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-03",
+  "capturedAt": "2026-12-03T03:56:41.936Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "summary": "L'Agence nationale de sécurité américaine (NSA) recommande une transition urgente vers des normes de cryptographie post-quantique afin de protéger les données nationales. Cette mesure vise à renforcer les mécanismes de défense contre le risque que les futurs ordinateurs quantiques puissent briser les méthodes de chiffrement actuelles.",
+          "meta": "1 744 votes · 901 commentaires",
+          "snapshot": {
+            "sourceId": "50730738",
+            "capturedAt": "2026-12-03T03:56:42.229Z",
+            "metadata": {
+              "popularity": 1744,
+              "engagementCount": 901,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50730738",
+                  "popularity": 1744,
+                  "engagementCount": 901
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-02T15:52:27Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50730738"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50730738",
+              "popularity": 1744,
+              "engagementCount": 901
+            }
+          ]
+        },
+        {
+          "title": "Don't Trust People Who Talk Like This",
+          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+          "summary": "L'article publié sur la plateforme Honest Broker soutient que nommer les concepts avec les termes appropriés constitue le fondement de la connaissance. Il souligne que les ambiguïtés et les expressions fleuries dans le langage de communication nuisent à la crédibilité.",
+          "meta": "950 votes · 419 commentaires",
+          "snapshot": {
+            "sourceId": "50728302",
+            "capturedAt": "2026-12-03T03:56:42.229Z",
+            "metadata": {
+              "popularity": 950,
+              "engagementCount": 419,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50728302",
+                  "popularity": 950,
+                  "engagementCount": 419
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-02T12:37:23Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50728302",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The beginning of wisdom is calling things by their right names."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50728302",
+              "popularity": 950,
+              "engagementCount": 419
+            }
+          ]
+        },
+        {
+          "title": "What to Make of the NSA Advisory",
+          "url": "https://words.filippo.io/nsa-advisory/",
+          "summary": "Le texte de recommandation actuel publié par la National Security Agency (NSA) suggère que les courbes elliptiques de 256 bits sont plus faibles qu'on ne le pensait ou qu'elles pourraient avoir été compromises. Cette analyse repose sur les déductions faites entre les lignes des avertissements techniques partagés par l'agence.",
+          "meta": "638 votes · 195 commentaires",
+          "snapshot": {
+            "sourceId": "50734452",
+            "capturedAt": "2026-12-03T03:56:42.229Z",
+            "metadata": {
+              "popularity": 638,
+              "engagementCount": 195,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50734452",
+                  "popularity": 638,
+                  "engagementCount": 195
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-02T19:24:41Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50734452",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50734452",
+              "popularity": 638,
+              "engagementCount": 195
+            }
+          ]
+        },
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "summary": "Il est soutenu qu'Anthropic et OpenAI devraient publier leurs modèles internes secrets qu'ils ont développés mais n'ont pas rendus publics. Cet appel repose sur le besoin de transparence, d'alignement et de contrôle de la vitesse du progrès technologique dans les processus de développement de l'intelligence artificielle.",
+          "meta": "601 votes · 387 commentaires",
+          "snapshot": {
+            "sourceId": "50735572",
+            "capturedAt": "2026-12-03T03:56:42.229Z",
+            "metadata": {
+              "popularity": 601,
+              "engagementCount": 387,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50735572",
+                  "popularity": 601,
+                  "engagementCount": 387
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-02T20:28:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50735572",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50735572",
+              "popularity": 601,
+              "engagementCount": 387
+            }
+          ]
+        },
+        {
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "summary": "La communauté WireGuard discute de nouveaux processus de développement incluant des méthodes de cryptographie post-quantique et le protocole WireGuard v2. Ces travaux couvrent également les impacts potentiels des découvertes en cours dans le domaine de l'intelligence artificielle sur la sécurité des réseaux.",
+          "meta": "537 votes · 132 commentaires",
+          "snapshot": {
+            "sourceId": "50736464",
+            "capturedAt": "2026-12-03T03:56:42.229Z",
+            "metadata": {
+              "popularity": 537,
+              "engagementCount": 132,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50736464",
+                  "popularity": 537,
+                  "engagementCount": 132
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-02T21:26:00Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50736464"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50736464",
+              "popularity": 537,
+              "engagementCount": 132
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+          "url": "https://huggingface.co/papers/2612.03216",
+          "summary": "Beers est un modèle multimodal unifié (UMM) de bout en bout qui permet la génération d'images en conservant directement l'encodeur visuel et l'épine dorsale linguistique d'un modèle vision-langage (VLM) pré-entraîné. Cette approche vise à partager le calcul multimodal sans avoir besoin de bases de diffusion indépendantes ou de représentations d'auto-encodeur variationnel (VAE).",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.03216",
+            "capturedAt": "2026-12-03T03:56:42.079Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.03216",
+                "publishedAt": "2026-12-02T00:00:00.000Z",
+                "githubRepo": "https://github.com/ernie-research/Beers"
+              }
+            },
+            "description": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across und"
+          }
+        },
+        {
+          "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+          "url": "https://huggingface.co/papers/2612.03165",
+          "summary": "DexUnison est un outil de benchmark de simulation et un moteur de données automatisé comprenant 100 tâches de bureau pour la manipulation dextre. En capturant les interactions détaillées entre la main et l'objet, il vise à surmonter les contraintes de jeux de données à grande échelle nécessaires aux processus d'apprentissage robotique.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.03165",
+            "capturedAt": "2026-12-03T03:56:42.079Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.03165",
+                "publishedAt": "2026-12-02T00:00:00.000Z"
+              }
+            },
+            "description": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific engineering, while teleoperation incurs substantial operator effort, limiting the behaviors available for learning and evaluation. We introduce DexUnison, a simulation benchmark comprising 100 tabletop tasks"
+          }
+        },
+        {
+          "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
+          "url": "https://huggingface.co/papers/2611.40797",
+          "summary": "L'article partagé par Hugging Face présente XSP, un cadre de compression structurelle développé pour les transformateurs de diffusion. Cette méthode vise à réduire la difficulté de déploiement des modèles sans avoir besoin des processus coûteux d'entraînement supplémentaire ou de réglage fin (fine-tuning) requis par les opérations traditionnelles d'élagage structurel.",
+          "meta": "4 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.40797",
+            "capturedAt": "2026-12-03T03:56:42.079Z",
+            "metadata": {
+              "popularity": 4,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.40797",
+                "publishedAt": "2026-11-30T00:00:00.000Z"
+              }
+            },
+            "description": "Modern generative models are getting better, which is normally accompanied by parameter up-scaling that gradually increases the deployment difficulty. Structural pruning is an effective solution to mitigate this issue but it often requires costly post-pruning recovery training (distillation or even further fine-tuning). To this end, we present XSP, a very efficient diffusion transformer-based structural compression framework. In this framework, we utilize a low-rank approximation to significantl"
+          }
+        },
+        {
+          "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+          "url": "https://huggingface.co/papers/2611.36706",
+          "summary": "MemRSI propose une approche de gestion de la mémoire permettant aux agents d'intelligence artificielle de s'améliorer en utilisant leurs interactions passées. Au lieu d'un système fixe, il utilise une évolution récursive de la politique (recursive policy-harness evolution) pour adapter les politiques de mémoire aux besoins changeants.",
+          "meta": "4 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2611.36706",
+            "capturedAt": "2026-12-03T03:56:42.079Z",
+            "metadata": {
+              "popularity": 4,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.36706",
+                "publishedAt": "2026-11-26T00:00:00.000Z"
+              }
+            },
+            "description": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according t"
+          }
+        },
+        {
+          "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+          "url": "https://huggingface.co/papers/2612.03426",
+          "summary": "MemE-WAM, partagé par Hugging Face, est un modèle d'action mondiale (world action model) développé pour traiter efficacement les observations passées dans les tâches de manipulation robotique. En utilisant un contexte visuel multi-échelle et une supervision de transition latente, il vise à améliorer les opérations nécessitant une mémoire à long terme sans coût de calcul élevé.",
+          "meta": "2 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.03426",
+            "capturedAt": "2026-12-03T03:56:42.079Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.03426",
+                "publishedAt": "2026-12-02T00:00:00.000Z"
+              }
+            },
+            "description": "World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retaining extensive history incurs substantial computational costs, while aggressive compression risks discarding crucial temporal dynamics and fine-grained spatial details. To address these challenges, we propose MemE-WAM, a memory-efficient world action model that combines multiscale visual context with l"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent",
+      "explanation": "Programme d'intelligence artificielle capable de prendre des décisions de manière autonome et d'utiliser des logiciels pour accomplir des tâches spécifiques."
+    }
+  ]
+}
