@@ -2,15 +2,15 @@
 
 Music Assistant is an open-source media library manager that combines different digital streaming services and connected speakers into a single interface. This Python-based server software enables the creation of a central music management system on constantly operating devices.
 
-- ★ 3,390
+- ★ 3,416
 - GitHub Trending · 2026-06-13
 
 ## Updates
 
+- **December 3, 2026:** Stars 3,390 → 3,416, latest release 2.10.15 (December 2, 2026).
 - **November 28, 2026:** Stars 3,358 → 3,390, latest release 2.10.14 (November 27, 2026).
 - **November 21, 2026:** Stars 3,334 → 3,358, latest release 2.10.13 (November 21, 2026).
 - **November 15, 2026:** Stars 3,330 → 3,334, latest release 2.10.12 (November 14, 2026).
-- **November 14, 2026:** Stars 3,268 → 3,330, latest release 2.10.11 (November 13, 2026).
 
 ## What you get
 

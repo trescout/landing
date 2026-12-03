@@ -2,16 +2,16 @@
 
 The command-line interface (CLI) developed by Google makes coding assistants specialized in creating, evaluating and deploying artificial intelligence agents on Google Cloud (Google Cloud). This Python-based tool standardizes agent development processes and accelerates operational workflows on cloud infrastructure.
 
-- ★ 6,397
+- ★ 6,482
 - Python
 - GitHub Trending · 2026-07-01
 
 ## Updates
 
+- **December 3, 2026:** Stars 6,397 → 6,482, latest release v1.17.0 (December 2, 2026).
 - **November 24, 2026:** Stars 6,370 → 6,397, latest release v1.16.0 (November 24, 2026).
 - **November 18, 2026:** Stars 6,346 → 6,370, latest release v1.15.0 (November 17, 2026).
 - **November 13, 2026:** Stars 6,301 → 6,346, latest release v1.14.0 (November 12, 2026).
-- **November 5, 2026:** Stars 6,188 → 6,301, latest release v1.13.0 (November 4, 2026).
 
 ## What you get
 

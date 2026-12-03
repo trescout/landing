@@ -42,8 +42,8 @@ Thanks to code generation tools, a single developer can create complex code bloc
 
 ## Related tools
 
-- [Nuxt](https://trescout.com/en/discover/nuxt/)
 - [Freellmapi](https://trescout.com/en/discover/freellmapi/)
+- [Nuxt](https://trescout.com/en/discover/nuxt/)
 
 This explanation was written in plain language for TreScout with AI and **machine-translated** from the Turkish original · the Turkish version prevails. If something looks wrong or missing, write to [hello@trescout.com](mailto:hello@trescout.com). [Read in Turkish →](https://trescout.com/dictionary/full-stack/)
 

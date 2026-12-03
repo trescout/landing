@@ -2,16 +2,16 @@
 
 Tailscale facilita el establecimiento de conexiones de red seguras al combinar el protocolo WireGuard con la autenticación de dos factores. Desarrollada con el lenguaje Go, esta herramienta proporciona comunicación cifrada entre dispositivos sin necesidad de configuraciones de red complejas.
 
-- ★ 39.027
+- ★ 40.127
 - Go
 - GitHub Trending · 2026-07-11
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 39,027 → 40,127, última versión v1.106.3 (2 de diciembre de 2026).
 - **13 de noviembre de 2026:** Estrellas 38,917 → 39,027, última versión v1.104.7 (12 de noviembre de 2026).
 - **11 de noviembre de 2026:** Estrellas 38,548 → 38,917, última versión v1.104.6 (11 de noviembre de 2026).
 - **3 de noviembre de 2026:** Estrellas 38,204 → 38,548, última versión v1.104.5 (3 de noviembre de 2026).
-- **28 de octubre de 2026:** Estrellas 37,855 → 38,204, última versión v1.104.4 (28 de octubre de 2026).
 
 ## Qué aporta
 

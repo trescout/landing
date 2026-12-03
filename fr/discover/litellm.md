@@ -2,16 +2,16 @@
 
 LiteLLM est une passerelle IA (AI gateway) qui unifie plus de 100 interfaces de grands modèles de langage (LLM) dans un format standard unique. Il facilite la transition entre différents fournisseurs de modèles pour les développeurs en offrant des fonctionnalités telles que le suivi des coûts, la répartition de charge et des garde-fous (guardrails).
 
-- ★ 64 273
+- ★ 64 373
 - Python
 - GitHub Trending · 2026-10-09
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 64,273 → 64,373, dernière version v1.112.1 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 64,113 → 64,273, dernière version v1.112.0 (1 décembre 2026).
 - **29 novembre 2026:** Étoiles 63,896 → 64,113, dernière version v1.111.1 (29 novembre 2026).
 - **25 novembre 2026:** Étoiles 63,786 → 63,896, dernière version v1.111.0 (25 novembre 2026).
-- **24 novembre 2026:** Étoiles 63,580 → 63,786, dernière version v1.110.3 (24 novembre 2026).
 
 ## Ce que ça vous apporte
 

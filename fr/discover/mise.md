@@ -2,16 +2,16 @@
 
 Mise est un outil qui vous permet de gérer les outils de développement logiciel, les variables d'environnement et les exécuteurs de tâches sous un même toit. Ce logiciel, développé en langage Rust, vise à standardiser et accélérer les environnements de travail nécessaires aux différents projets.
 
-- ★ 36 708
+- ★ 36 751
 - Rust
 - GitHub Trending · 2026-08-08
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 36,708 → 36,751, dernière version v2026.12.1 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 36,672 → 36,708, dernière version v2026.12.0 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 36,625 → 36,672, dernière version v2026.11.16 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 36,466 → 36,625, dernière version v2026.11.15 (29 novembre 2026).
-- **24 novembre 2026:** Étoiles 36,438 → 36,466, dernière version v2026.11.14 (24 novembre 2026).
 
 ## Ce que ça vous apporte
 

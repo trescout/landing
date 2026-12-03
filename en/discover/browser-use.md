@@ -2,15 +2,15 @@
 
 Browser-use is a Python library that enables AI agents to interact with websites just like humans. It allows automating complex tasks on the internet through browser-based operations.
 
-- ★ 122,412
+- ★ 122,623
 - GitHub Trending · 2026-08-26
 
 ## Updates
 
+- **December 3, 2026:** Stars 122,412 → 122,623, latest release 1.0.11 (December 2, 2026).
 - **November 30, 2026:** Stars 122,206 → 122,412, latest release 1.0.10 (November 30, 2026).
 - **November 27, 2026:** Stars 121,719 → 122,206, latest release 1.0.9 (November 26, 2026).
 - **November 22, 2026:** Stars 121,634 → 121,719, latest release 1.0.8 (November 22, 2026).
-- **November 21, 2026:** Stars 121,141 → 121,634, latest release 1.0.7 (November 20, 2026).
 
 ## What you get
 

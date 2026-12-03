@@ -2,16 +2,16 @@
 
 Home Assistant é uma plataforma de automação residencial de código aberto que prioriza o controle local e a privacidade. Este sistema, desenvolvido em linguagem Python, permite aos usuários gerenciar seus dispositivos inteligentes através de uma rede central.
 
-- ★ 92.467
+- ★ 92.694
 - Python
 - GitHub Trending · 2026-07-12
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 92,467 → 92,694, versão mais recente 2026.12.0 (2 de dezembro de 2026).
 - **23 de novembro de 2026:** Estrelas 92,306 → 92,467, versão mais recente 2026.11.3 (23 de novembro de 2026).
 - **17 de novembro de 2026:** Estrelas 92,117 → 92,306, versão mais recente 2026.11.2 (16 de novembro de 2026).
 - **10 de novembro de 2026:** Estrelas 91,982 → 92,117, versão mais recente 2026.11.1 (9 de novembro de 2026).
-- **5 de novembro de 2026:** Estrelas 91,710 → 91,982, versão mais recente 2026.11.0 (4 de novembro de 2026).
 
 ## O que você ganha
 

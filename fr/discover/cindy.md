@@ -2,16 +2,16 @@
 
 Cindy est un agent d'intelligence artificielle open source (dont le code source est accessible et ouvert au développement par tous) prêt à l'emploi, conçu pour accomplir de vraies tâches dans vos projets et applications. Il permet aux utilisateurs de gérer leurs flux de travail en combinant plusieurs modèles et outils en une seule structure.
 
-- ★ 10 884
+- ★ 10 937
 - TypeScript
 - GitHub Trending · 2026-10-25
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 10,884 → 10,937, dernière version v0.1.155 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 10,836 → 10,884, dernière version v0.1.153 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 10,687 → 10,836, dernière version v0.1.150 (30 novembre 2026).
 - **26 novembre 2026:** Étoiles 10,622 → 10,687, dernière version v0.1.148 (26 novembre 2026).
-- **25 novembre 2026:** Étoiles 10,544 → 10,622, dernière version v0.1.146 (25 novembre 2026).
 
 ## Ce que ça vous apporte
 

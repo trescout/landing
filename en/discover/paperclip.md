@@ -2,16 +2,16 @@
 
 Paperclip is an open source platform that allows you to manage workplace AI agents through a single interface. Developed with TypeScript, this tool allows you to control the workflows of agents used for different tasks from a central point.
 
-- ★ 114,865
+- ★ 119,019
 - TypeScript
 - GitHub Trending · 2026-08-11
 
 ## Updates
 
+- **December 3, 2026:** Stars 114,865 → 119,019, latest release v2026.1202.0 (December 3, 2026).
 - **November 19, 2026:** Stars 111,797 → 114,865, latest release v2026.1117.0 (November 18, 2026).
 - **November 7, 2026:** Stars 106,656 → 111,797, latest release v2026.1106.0 (November 6, 2026).
 - **October 24, 2026:** Stars 101,377 → 106,656, latest release v2026.1023.0 (October 24, 2026).
-- **October 13, 2026:** Stars 98,241 → 101,377, latest release v2026.1012.0 (October 12, 2026).
 
 ## What you get
 

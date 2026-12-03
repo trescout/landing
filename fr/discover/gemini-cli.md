@@ -2,16 +2,16 @@
 
 Développé par Google, gemini-cli est un outil open source (dont le code source est accessible à tous) qui permet d'accéder au modèle d'intelligence artificielle Gemini directement via le terminal. Le logiciel permet aux utilisateurs de créer rapidement et facilement des requêtes d'intelligence artificielle dans l'environnement de la ligne de commande.
 
-- ★ 109 038
+- ★ 109 540
 - TypeScript
 - GitHub Trending · 2026-10-25
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 109,038 → 109,540, dernière version v0.72.0 (2 décembre 2026).
 - **24 novembre 2026:** Étoiles 108,949 → 109,038, dernière version v0.71.1 (24 novembre 2026).
 - **20 novembre 2026:** Étoiles 108,933 → 108,949, dernière version v0.70.0 (19 novembre 2026).
 - **19 novembre 2026:** Étoiles 108,770 → 108,933, dernière version v0.69.0 (19 novembre 2026).
-- **11 novembre 2026:** Étoiles 108,732 → 108,770, dernière version v0.68.0 (10 novembre 2026).
 
 ## Ce que ça vous apporte
 

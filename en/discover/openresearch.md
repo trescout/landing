@@ -2,16 +2,16 @@
 
 AlphaXiv is a framework that allows you to run parallel research agents using different AI models. Developed in Rust, this open-source tool aims to accelerate data collection processes in academic and technical research.
 
-- ★ 8,483
+- ★ 8,620
 - Rust
 - GitHub Trending · 2026-09-12
 
 ## Updates
 
+- **December 3, 2026:** Stars 8,483 → 8,620, latest release v0.2.31 (December 2, 2026).
 - **November 23, 2026:** Stars 8,355 → 8,483, latest release v0.2.30 (November 22, 2026).
 - **November 21, 2026:** Stars 8,213 → 8,355, latest release v0.2.29 (November 21, 2026).
 - **November 18, 2026:** Stars 8,103 → 8,213, latest release v0.2.28 (November 18, 2026).
-- **November 13, 2026:** Stars 8,063 → 8,103, latest release v0.2.27 (November 13, 2026).
 
 ## What you get
 

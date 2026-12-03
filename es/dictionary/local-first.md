@@ -40,8 +40,8 @@ Las aplicaciones locales a menudo pueden realizar copias de seguridad en la nube
 - [PI-Desktop](https://trescout.com/es/discover/pi-desktop/)
 - [Orkas](https://trescout.com/es/discover/orkas/)
 - [Agentsview](https://trescout.com/es/discover/agentsview/)
-- [Open Science](https://trescout.com/es/discover/open-science/)
 - [Wigolo](https://trescout.com/es/discover/wigolo/)
+- [Open Science](https://trescout.com/es/discover/open-science/)
 - [Openbot](https://trescout.com/es/discover/openbot/)
 - [Starnet](https://trescout.com/es/discover/starnet/)
 

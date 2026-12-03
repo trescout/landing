@@ -2,16 +2,16 @@
 
 Motrix is a comprehensive download manager developed with TypeScript that meets all file download needs. It offers users the opportunity to manage different protocols such as HTTP, FTP and BitTorrent through a single interface.
 
-- ★ 59,052
+- ★ 59,103
 - TypeScript
 - GitHub Trending · 2026-08-18
 
 ## Updates
 
+- **December 3, 2026:** Stars 59,052 → 59,103, latest release v2.5.2 (December 2, 2026).
 - **December 1, 2026:** Stars 58,911 → 59,052, latest release v2.5.1 (December 1, 2026).
 - **November 28, 2026:** Stars 58,844 → 58,911, latest release v2.4.8 (November 27, 2026).
 - **November 26, 2026:** Stars 58,552 → 58,844, latest release v2.4.7 (November 26, 2026).
-- **November 20, 2026:** Stars 58,546 → 58,552, latest release v2.4.5 (November 20, 2026).
 
 ## What you get
 

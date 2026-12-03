@@ -2,16 +2,16 @@
 
 elementalsouls/Claude-BugHunter, hata ayıklama ve dış kırmızı takım (red-team) çalışmaları için Claude Code üzerinde çalışan bir yetenek paketi sunuyor. Python diliyle geliştirilen bu araç, 24 temel güvenlik açığı sınıfını kapsayan rapor desenleri ile altyapı saldırı matrislerini içeren kapsamlı bir içerik sağlıyor.
 
-- ★ 31.481
+- ★ 33.380
 - Python
 - GitHub Trending · 2026-11-16
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 31.481 → 33.380, son sürüm v2.1 (5 Haziran 2026).
 - **1 Aralık 2026:** Yıldız 29.964 → 31.481, son sürüm v2.1 (5 Haziran 2026).
 - **30 Kasım 2026:** Yıldız 26.892 → 29.964, son sürüm v2.1 (5 Haziran 2026).
 - **28 Kasım 2026:** Yıldız 25.512 → 26.892, son sürüm v2.1 (5 Haziran 2026).
-- **27 Kasım 2026:** Yıldız 23.974 → 25.512, son sürüm v2.1 (5 Haziran 2026).
 
 ## Ne kazandırır?
 

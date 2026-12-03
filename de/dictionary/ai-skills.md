@@ -45,8 +45,8 @@ Ja, mit der entsprechenden Infrastruktur und API-Verbindungen können einem Mode
 
 - [Andrej Karpathy Skills](https://trescout.com/de/discover/andrej-karpathy-skills/)
 - [Anthropic Skills](https://trescout.com/de/discover/anthropic-skills/)
-- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/de/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 - [Awesome Claude Skills](https://trescout.com/de/discover/awesome-claude-skills/)
 - [OpenMontage](https://trescout.com/de/discover/openmontage/)
 - [Academic Research Skills](https://trescout.com/de/discover/academic-research-skills/)

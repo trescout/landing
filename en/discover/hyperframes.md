@@ -2,16 +2,16 @@
 
 Developed by Heygen, Hyperframes offers a framework that converts HTML codes directly into video. Designed to make it easier for artificial intelligence agents to produce visual content, this tool converts web-based interfaces into video format.
 
-- ★ 94,239
+- ★ 94,879
 - TypeScript
 - GitHub Trending · 2026-06-23
 
 ## Updates
 
+- **December 3, 2026:** Stars 94,239 → 94,879, latest release v0.10.10 (December 2, 2026).
 - **December 2, 2026:** Stars 94,025 → 94,239, latest release v0.10.7 (December 1, 2026).
 - **December 1, 2026:** Stars 93,297 → 94,025, latest release v0.10.6 (December 1, 2026).
 - **November 30, 2026:** Stars 92,422 → 93,297, latest release v0.10.2 (November 30, 2026).
-- **November 29, 2026:** Stars 91,820 → 92,422, latest release v0.9.106 (November 29, 2026).
 
 ## What you get
 

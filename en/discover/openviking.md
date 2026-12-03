@@ -2,16 +2,16 @@
 
 Developed by Volcengine, OpenViking offers a self-improving context database for AI agents. This system combines agent memory, information retrieval (RAG) processes and abilities under a single roof.
 
-- ★ 43,104
+- ★ 43,160
 - Python
 - GitHub Trending · 2026-08-18
 
 ## Updates
 
+- **December 3, 2026:** Stars 43,104 → 43,160, latest release python-sdk@0.1.22 (December 2, 2026).
 - **December 1, 2026:** Stars 42,676 → 43,104, latest release v0.5.7 (December 1, 2026).
 - **November 24, 2026:** Stars 42,215 → 42,676, latest release v0.5.6 (November 24, 2026).
 - **November 14, 2026:** Stars 42,130 → 42,215, latest release v0.5.5 (November 13, 2026).
-- **November 13, 2026:** Stars 41,992 → 42,130, latest release python-sdk@0.1.20 (November 12, 2026).
 
 ## What you get
 

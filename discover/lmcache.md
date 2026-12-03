@@ -2,16 +2,16 @@
 
 LMCache, büyük dil modelleri (large language models) için anahtar-değer önbelleği (KV cache) yönetimini optimize ederek çıkarım hızını artıran bir katman sunuyor. Bellek kullanımını verimli hale getiren bu sistem, aynı bağlamı kullanan sorgularda hesaplama yükünü azaltmayı hedefliyor.
 
-- ★ 12.546
+- ★ 12.561
 - Python
 - GitHub Trending · 2026-06-13
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 12.546 → 12.561, son sürüm v0.5.9 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 12.503 → 12.546, son sürüm v0.5.9rc3 (1 Aralık 2026).
 - **28 Kasım 2026:** Yıldız 12.482 → 12.503, son sürüm v0.5.9rc2 (28 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 12.452 → 12.482, son sürüm v0.5.9rc1 (26 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 12.403 → 12.452, son sürüm v0.5.8 (22 Kasım 2026).
 
 ## Ne kazandırır?
 

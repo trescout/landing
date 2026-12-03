@@ -73,8 +73,8 @@ Sie variieren je nach Nutzung. Kleine Aufgaben sind kostengünstig, während umf
 ## Verwandte Werkzeuge
 
 - [System Prompts and Models of AI Tools](https://trescout.com/de/discover/system-prompts-and-models-of-ai-tools/)
-- [Generative AI for Beginners](https://trescout.com/de/discover/generative-ai-for-beginners/)
 - [Impeccable](https://trescout.com/de/discover/impeccable/)
+- [Generative AI for Beginners](https://trescout.com/de/discover/generative-ai-for-beginners/)
 - [Docling](https://trescout.com/de/discover/docling/)
 - [Next AI Draw IO](https://trescout.com/de/discover/next-ai-draw-io/)
 - [Awesome Generative AI Guide](https://trescout.com/de/discover/awesome-generative-ai-guide/)

@@ -45,8 +45,8 @@ Sim, novos recursos podem ser adicionados a um modelo com infraestrutura apropri
 
 - [Andrej Karpathy Skills](https://trescout.com/pt/discover/andrej-karpathy-skills/)
 - [Anthropic Skills](https://trescout.com/pt/discover/anthropic-skills/)
-- [Agent Skills](https://trescout.com/pt/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/pt/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/pt/discover/agent-skills/)
 - [Awesome Claude Skills](https://trescout.com/pt/discover/awesome-claude-skills/)
 - [OpenMontage](https://trescout.com/pt/discover/openmontage/)
 - [Academic Research Skills](https://trescout.com/pt/discover/academic-research-skills/)

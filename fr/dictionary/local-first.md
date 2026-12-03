@@ -40,8 +40,8 @@ Les applications locales peuvent souvent être sauvegardées dans le cloud de ma
 - [PI-Desktop](https://trescout.com/fr/discover/pi-desktop/)
 - [Orkas](https://trescout.com/fr/discover/orkas/)
 - [Agentsview](https://trescout.com/fr/discover/agentsview/)
-- [Open Science](https://trescout.com/fr/discover/open-science/)
 - [Wigolo](https://trescout.com/fr/discover/wigolo/)
+- [Open Science](https://trescout.com/fr/discover/open-science/)
 - [Openbot](https://trescout.com/fr/discover/openbot/)
 - [Starnet](https://trescout.com/fr/discover/starnet/)
 

@@ -2,16 +2,16 @@
 
 Last30days-skill offers an artificial intelligence skill (AI agent skill) that synthesizes current data by researching on platforms such as Reddit, X, YouTube, Hacker News and Polymarket. This Python-based tool combines information from different sources to create verifiable summaries for users.
 
-- ★ 76,629
+- ★ 79,702
 - Python
 - GitHub Trending · 2026-06-05
 
 ## Updates
 
+- **December 3, 2026:** Stars 76,629 → 79,702, latest release v4.9.0 (December 2, 2026).
 - **November 28, 2026:** Stars 76,162 → 76,629, latest release v4.8.1 (November 28, 2026).
 - **November 27, 2026:** Stars 72,276 → 76,162, latest release v4.8.0 (November 27, 2026).
 - **November 22, 2026:** Stars 71,898 → 72,276, latest release v4.6.0 (November 22, 2026).
-- **November 21, 2026:** Stars 71,060 → 71,898, latest release v4.5.0 (November 21, 2026).
 
 ## What you get
 

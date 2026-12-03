@@ -67,8 +67,8 @@ Yes. Platforms package common capabilities, and you write your own for custom wo
 
 ## Related tools
 
-- [Agent Skills](https://trescout.com/en/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/en/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/en/discover/agent-skills/)
 - [OpenMontage](https://trescout.com/en/discover/openmontage/)
 - [Awesome Agent Skills](https://trescout.com/en/discover/awesome-agent-skills/)
 - [Text to Cad](https://trescout.com/en/discover/text-to-cad/)

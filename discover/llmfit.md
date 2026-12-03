@@ -2,16 +2,16 @@
 
 Rust diliyle geliştirilen llmfit, yüzlerce büyük dil modelini (large language model) ve sağlayıcıyı tarayarak donanımınızla uyumlu olanları tek bir komutla tespit etmenizi sağlıyor. Araç, yerel sistem kaynaklarına en uygun modelleri bulma sürecini otomatikleştiriyor.
 
-- ★ 39.265
+- ★ 39.553
 - Rust
 - GitHub Trending · 2026-07-22
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 39.265 → 39.553, son sürüm v1.1.22 (2 Aralık 2026).
 - **23 Kasım 2026:** Yıldız 38.631 → 39.265, son sürüm v1.1.21 (23 Kasım 2026).
 - **4 Kasım 2026:** Yıldız 38.459 → 38.631, son sürüm v1.1.20 (3 Kasım 2026).
 - **29 Ekim 2026:** Yıldız 37.724 → 38.459, son sürüm v1.1.18 (28 Ekim 2026).
-- **8 Ekim 2026:** Yıldız 37.196 → 37.724, son sürüm v1.1.17 (8 Ekim 2026).
 
 ## Ne kazandırır?
 

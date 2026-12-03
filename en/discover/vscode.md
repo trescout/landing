@@ -2,16 +2,16 @@
 
 Developed by Microsoft, Visual Studio Code is an open source code editor that accelerates software development processes. Written in TypeScript, this tool offers a customizable working environment for different programming languages ​​and platforms thanks to its extensive plug-in support.
 
-- ★ 195,774
+- ★ 195,703
 - TypeScript
 - GitHub Trending · 2026-09-27
 
 ## Updates
 
+- **December 3, 2026:** Stars 195,774 → 195,703, latest release 1.149.0 (December 2, 2026).
 - **November 25, 2026:** Stars 195,608 → 195,774, latest release 1.148.0 (November 25, 2026).
 - **November 18, 2026:** Stars 195,312 → 195,608, latest release 1.147.0 (November 18, 2026).
 - **November 12, 2026:** Stars 195,266 → 195,312, latest release 1.146.0 (November 11, 2026).
-- **November 10, 2026:** Stars 195,065 → 195,266, latest release 1.145.3 (November 10, 2026).
 
 ## What you get
 

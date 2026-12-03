@@ -42,8 +42,8 @@ Grâce aux outils de génération de code, un seul développeur est capable de c
 
 ## Outils liés
 
-- [Nuxt](https://trescout.com/fr/discover/nuxt/)
 - [Freellmapi](https://trescout.com/fr/discover/freellmapi/)
+- [Nuxt](https://trescout.com/fr/discover/nuxt/)
 
 Cette explication a été rédigée en langage clair pour TreScout avec l’IA puis **traduite automatiquement** depuis l’original turc · la version turque fait foi. Si quelque chose vous semble erroné ou manquant, écrivez à [hello@trescout.com](mailto:hello@trescout.com). [Lire en turc →](https://trescout.com/dictionary/full-stack/)
 

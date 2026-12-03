@@ -45,8 +45,8 @@ Evet, uygun altyapı ve API bağlantıları ile bir modele yeni yetenekler kazan
 
 - [Andrej Karpathy Skills](https://trescout.com/discover/andrej-karpathy-skills/)
 - [Anthropic Skills](https://trescout.com/discover/anthropic-skills/)
-- [Agent Skills](https://trescout.com/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/discover/agent-skills/)
 - [Awesome Claude Skills](https://trescout.com/discover/awesome-claude-skills/)
 - [OpenMontage](https://trescout.com/discover/openmontage/)
 - [Academic Research Skills](https://trescout.com/discover/academic-research-skills/)

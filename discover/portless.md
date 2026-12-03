@@ -2,16 +2,16 @@
 
 Vercel Labs tarafından geliştirilen Portless, yerel geliştirme ortamlarında kullanılan port numaralarını kalıcı ve isimlendirilmiş URL adreslerine dönüştürüyor. Bu araç, hem yazılımcıların hem de otonom yapay zekâ ajanlarının yerel servislerle daha kolay etkileşime girmesini sağlıyor.
 
-- ★ 12.924
+- ★ 12.983
 - TypeScript
 - GitHub Trending · 2026-09-03
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 12.924 → 12.983, son sürüm v0.19.0 (2 Aralık 2026).
 - **18 Kasım 2026:** Yıldız 12.920 → 12.924, son sürüm v0.18.1 (18 Kasım 2026).
 - **17 Kasım 2026:** Yıldız 12.871 → 12.920, son sürüm v0.18.0 (16 Kasım 2026).
 - **9 Kasım 2026:** Yıldız 12.795 → 12.871, son sürüm v0.17.0 (8 Kasım 2026).
-- **4 Kasım 2026:** Yıldız 12.778 → 12.795, son sürüm v0.16.0 (4 Kasım 2026).
 
 ## Ne kazandırır?
 

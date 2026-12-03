@@ -2,17 +2,17 @@
 
 **Hermes WebUI**, Hermes yapay zekâ ajanlarını **web tarayıcısı veya mobil cihazlar** üzerinden yönetmenizi sağlayan bir arayüzdür. Ajan etkileşimlerini tek bir merkezden takip edip kontrol etmenize olanak tanır.
 
-- ★ 19.694
+- ★ 19.711
 - Python
 - MIT
 - GitHub Trending · 1 Haziran 2026
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 19.694 → 19.711, son sürüm v0.52.763 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 19.677 → 19.694, son sürüm v0.52.757 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 19.659 → 19.677, son sürüm v0.52.753 (29 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 19.652 → 19.659, son sürüm v0.52.741 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 19.617 → 19.652, son sürüm v0.52.735 (26 Kasım 2026).
 
 - **Kimin için:** Hermes/yapay zekâ ajanı kullananlar
 - **Zorluk:** Orta

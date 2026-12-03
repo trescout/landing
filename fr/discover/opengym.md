@@ -2,16 +2,16 @@
 
 OpenGym est un outil de gestion de salle de sport open source permettant de planifier des routines d'entraînement et de suivre des exercices au poids de corps. Permettant aux utilisateurs d'héberger leurs données sur leur propre serveur, ce logiciel prend en charge l'importation de données à partir d'applications de fitness populaires (Strong, Hevy).
 
-- ★ 25 106
+- ★ 25 301
 - JavaScript
 - GitHub Trending · 2026-10-05
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 25,106 → 25,301, dernière version v1.4.6 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 23,870 → 25,106, dernière version v1.4.5 (14 novembre 2026).
 - **24 novembre 2026:** Étoiles 22,728 → 23,870, dernière version v1.4.5 (14 novembre 2026).
 - **18 novembre 2026:** Étoiles 21,397 → 22,728, dernière version v1.4.5 (14 novembre 2026).
-- **15 novembre 2026:** Étoiles 21,273 → 21,397, dernière version v1.4.5 (14 novembre 2026).
 
 ## Ce que ça vous apporte
 

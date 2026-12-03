@@ -2,17 +2,17 @@
 
 Puppeteer es una biblioteca de automatización del navegador que se utiliza para controlar los navegadores Chrome y Firefox. Desarrollada con TypeScript, esta herramienta ofrece una interfaz estándar para la automatización de pruebas y operaciones de web scraping en páginas web.
 
-- ★ 95.902
+- ★ 95.935
 - GitHub Trending · 2026-06-15
 
 **Nota de TreScout:** Le permite usar el navegador no manualmente sino con código: abre la página, hace clic, completa un formulario, toma una captura de pantalla o un PDF. Playwright, que hace el mismo trabajo, es más completo, si necesitas más de un navegador, busca allí. La instalación también descarga una copia del navegador, que ocupa espacio.
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 95,902 → 95,935, última versión browsers-v3.3.1 (2 de diciembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 95,860 → 95,902, última versión browsers-v3.3.0 (25 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 95,821 → 95,860, última versión puppeteer-core-v25.18.1 (17 de noviembre de 2026).
 - **10 de noviembre de 2026:** Estrellas 95,731 → 95,821, última versión browsers-v3.2.7 (10 de noviembre de 2026).
-- **22 de octubre de 2026:** Estrellas 95,731 → 95,731, última versión browsers-v3.2.6 (22 de octubre de 2026).
 
 ## Qué aporta
 

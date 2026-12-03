@@ -2,16 +2,16 @@
 
 Le téléchargeur Douyin basé sur Python est un outil permettant d'enregistrer des vidéos, des albums photo et de la musique depuis la plateforme de médias sociaux Douyin sur un ordinateur sans filigrane. Le logiciel automatise le processus d'archivage de contenu grâce à la prise en charge du téléchargement par lots, à la prévention des enregistrements en double basée sur SQLite et aux fonctionnalités de sauvegarde du navigateur.
 
-- ★ 12 730
+- ★ 12 743
 - Python
 - GitHub Trending · 2026-09-14
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 12,730 → 12,743, dernière version desktop-v0.15.7 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 12,721 → 12,730, dernière version desktop-v0.15.6 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 12,661 → 12,721, dernière version desktop-v0.15.4 (29 novembre 2026).
 - **23 novembre 2026:** Étoiles 12,644 → 12,661, dernière version desktop-v0.15.3 (22 novembre 2026).
-- **21 novembre 2026:** Étoiles 12,636 → 12,644, dernière version desktop-v0.15.1 (21 novembre 2026).
 
 ## Ce que ça vous apporte
 

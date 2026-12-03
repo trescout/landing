@@ -2,16 +2,16 @@
 
 AI-Infra-Guard, ajanları, becerileri, MCP'yi ve yapay zekâ altyapısını tarayan, ayrıca LLM jailbreak değerlendirmeleri yapan uçtan uca bir yapay zekâ kırmızı ekip platformudur.
 
-- ★ 7.764
+- ★ 7.842
 - Python
 - GitHub Trending · 2026-08-20
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 7.764 → 7.842, son sürüm v4.6.13 (3 Aralık 2026).
 - **26 Kasım 2026:** Yıldız 7.550 → 7.764, son sürüm v4.6.12 (26 Kasım 2026).
 - **19 Kasım 2026:** Yıldız 7.472 → 7.550, son sürüm v4.6.11 (19 Kasım 2026).
 - **12 Kasım 2026:** Yıldız 7.384 → 7.472, son sürüm v4.6.10 (12 Kasım 2026).
-- **5 Kasım 2026:** Yıldız 7.191 → 7.384, son sürüm v4.6.9 (5 Kasım 2026).
 
 ## Ne kazandırır?
 

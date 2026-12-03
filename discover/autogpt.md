@@ -2,16 +2,16 @@
 
 AutoGPT, karmaşık görevleri kendi başına planlayıp yürütebilen otonom yapay zekâ ajanları (autonomous AI agents) oluşturmayı sağlayan açık kaynaklı bir Python projesidir. Kullanıcıların belirlediği hedeflere ulaşmak için internette arama yapma ve dosya yönetimi gibi işlemleri otomatikleştirerek yapay zekâ erişimini kolaylaştırır.
 
-- ★ 188.200
+- ★ 188.252
 - Python
 - GitHub Trending · 2026-08-07
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 188.200 → 188.252, son sürüm autogpt-platform-beta-v0.12.2 (2 Aralık 2026).
 - **26 Kasım 2026:** Yıldız 188.114 → 188.200, son sürüm autogpt-platform-beta-v0.12.1 (26 Kasım 2026).
 - **20 Kasım 2026:** Yıldız 188.046 → 188.114, son sürüm autogpt-platform-beta-v0.12.0 (19 Kasım 2026).
 - **16 Kasım 2026:** Yıldız 187.999 → 188.046, son sürüm autogpt-platform-beta-v0.11.3 (15 Kasım 2026).
-- **12 Kasım 2026:** Yıldız 187.915 → 187.999, son sürüm autogpt-platform-beta-v0.11.2 (11 Kasım 2026).
 
 ## Ne kazandırır?
 

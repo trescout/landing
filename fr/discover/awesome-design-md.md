@@ -2,15 +2,15 @@
 
 Awesome-design-md est une collection de documents de conception (DESIGN.md) issus de systèmes de conception de marques populaires. À l'aide de ces documents, les agents logiciels peuvent créer des interfaces utilisateur (UI) adaptées aux projets.
 
-- ★ 124 131
+- ★ 131 519
 - GitHub Trending · 2026-07-10
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 124,131 → 131,519.
 - **28 octobre 2026:** Étoiles 118,177 → 124,131.
 - **27 septembre 2026:** Étoiles 112,020 → 118,177.
 - **31 août 2026:** Étoiles 105,953 → 112,020.
-- **2 août 2026:** Étoiles 100,194 → 105,953.
 
 ## Ce que ça vous apporte
 

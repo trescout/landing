@@ -2,15 +2,15 @@
 
 Browser-use, yapay zekâ ajanlarının web siteleriyle insanlar gibi etkileşime girmesini sağlayan bir Python kütüphanesi. İnternet üzerindeki karmaşık görevleri tarayıcı tabanlı işlemlerle otomatize etmeye imkân tanıyor.
 
-- ★ 122.412
+- ★ 122.623
 - GitHub Trending · 2026-08-26
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 122.412 → 122.623, son sürüm 1.0.11 (2 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 122.206 → 122.412, son sürüm 1.0.10 (30 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 121.719 → 122.206, son sürüm 1.0.9 (26 Kasım 2026).
 - **22 Kasım 2026:** Yıldız 121.634 → 121.719, son sürüm 1.0.8 (22 Kasım 2026).
-- **21 Kasım 2026:** Yıldız 121.141 → 121.634, son sürüm 1.0.7 (20 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,17 +2,17 @@
 
 Hermes WebUI ist eine Schnittstelle, mit der Sie Hermes-KI-Agenten über einen Webbrowser oder mobile Geräte verwalten können. Es ermöglicht Ihnen, Agenteninteraktionen von einem einzigen Zentrum aus zu verfolgen und zu steuern.
 
-- ★ 19.694
+- ★ 19.711
 - Python
 - MIT
 - GitHub Trending · 1 Haziran 2026
 
 ## Aktualisierungen
 
+- **3. Dezember 2026:** Sterne 19,694 → 19,711, neueste Version v0.52.763 (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 19,677 → 19,694, neueste Version v0.52.757 (1. Dezember 2026).
 - **30. November 2026:** Sterne 19,659 → 19,677, neueste Version v0.52.753 (29. November 2026).
 - **28. November 2026:** Sterne 19,652 → 19,659, neueste Version v0.52.741 (28. November 2026).
-- **27. November 2026:** Sterne 19,617 → 19,652, neueste Version v0.52.735 (26. November 2026).
 
 ## Was es bringt
 

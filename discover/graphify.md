@@ -2,16 +2,16 @@
 
 Graphify, kod dosyaları, veritabanı şemaları ve dokümantasyon gibi farklı veri türlerini sorgulanabilir bir bilgi çizgesi (knowledge graph) yapısına dönüştürüyor. Python tabanlı bu araç, çeşitli yapay zekâ kod yardımcıları (AI coding assistants) için merkezi bir veri katmanı oluşturmayı hedefliyor.
 
-- ★ 155.395
+- ★ 156.368
 - Python
 - GitHub Trending · 2026-07-14
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 155.395 → 156.368, son sürüm v0.9.125 (2 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 154.830 → 155.395, son sürüm v0.9.124 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 154.448 → 154.830, son sürüm v0.9.123 (28 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 154.118 → 154.448, son sürüm v0.9.122 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 153.219 → 154.118, son sürüm v0.9.121 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

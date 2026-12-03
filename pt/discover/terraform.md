@@ -2,16 +2,16 @@
 
 Desenvolvido pela HashiCorp, o Terraform define infraestrutura como código, permitindo que ela seja criada de forma segura e previsível. Escrita na linguagem Go, esta ferramenta converte interfaces de programação de aplicativos (APIs) em arquivos de configuração declarativos, permitindo que as equipes gerenciem processos de infraestrutura sob controle de versão.
 
-- ★ 50.209
+- ★ 50.469
 - Go
 - GitHub Trending · 2026-07-11
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 50,209 → 50,469, versão mais recente v1.17.3 (2 de dezembro de 2026).
 - **12 de novembro de 2026:** Estrelas 50,089 → 50,209, versão mais recente v1.17.2 (11 de novembro de 2026).
 - **29 de outubro de 2026:** Estrelas 50,014 → 50,089, versão mais recente v1.17.1 (28 de outubro de 2026).
 - **22 de outubro de 2026:** Estrelas 49,909 → 50,014, versão mais recente v1.17.0 (21 de outubro de 2026).
-- **14 de outubro de 2026:** Estrelas 49,812 → 49,909, versão mais recente v1.16.6 (14 de outubro de 2026).
 
 ## O que você ganha
 

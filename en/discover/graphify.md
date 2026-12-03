@@ -2,16 +2,16 @@
 
 Graphify transforms different types of data such as code files, database schemas and documentation into a queryable knowledge graph structure. This Python-based tool aims to create a central data layer for various AI coding assistants.
 
-- ★ 155,395
+- ★ 156,368
 - Python
 - GitHub Trending · 2026-07-14
 
 ## Updates
 
+- **December 3, 2026:** Stars 155,395 → 156,368, latest release v0.9.125 (December 2, 2026).
 - **November 30, 2026:** Stars 154,830 → 155,395, latest release v0.9.124 (November 30, 2026).
 - **November 29, 2026:** Stars 154,448 → 154,830, latest release v0.9.123 (November 28, 2026).
 - **November 28, 2026:** Stars 154,118 → 154,448, latest release v0.9.122 (November 28, 2026).
-- **November 27, 2026:** Stars 153,219 → 154,118, latest release v0.9.121 (November 26, 2026).
 
 ## What you get
 

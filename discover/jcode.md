@@ -2,16 +2,16 @@
 
 Rust diliyle geliştirilen jcode, kodlama odaklı yapay zekâ ajanlarını test etmek ve değerlendirmek için bir çerçeve (harness) sunuyor. Yazılım geliştirme süreçlerinde kullanılan ajanların performansını ölçmek amacıyla standart bir altyapı sağlıyor.
 
-- ★ 22.212
+- ★ 22.254
 - Rust
 - GitHub Trending · 2026-06-21
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 22.212 → 22.254, son sürüm v1.4.0 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 22.180 → 22.212, son sürüm v1.3.2 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 22.125 → 22.180, son sürüm v1.2.4 (30 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 22.005 → 22.125, son sürüm v1.1.7 (28 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 21.983 → 22.005, son sürüm v1.1.2 (23 Kasım 2026).
 
 ## Ne kazandırır?
 

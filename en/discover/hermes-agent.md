@@ -2,16 +2,16 @@
 
 Developed by NousResearch, Hermes Agent offers an autonomous agent infrastructure that learns from user interactions and develops over time. This Python-based system uses continuous learning to create personalized workflows.
 
-- ★ 266,673
+- ★ 267,850
 - Python
 - GitHub Trending · 2026-06-04
 
 ## Updates
 
+- **December 3, 2026:** Stars 266,673 → 267,850, latest release v0.23.6 (December 2, 2026).
 - **November 28, 2026:** Stars 265,825 → 266,673, latest release v0.23.5 (November 28, 2026).
 - **November 24, 2026:** Stars 264,808 → 265,825, latest release v0.23.4 (November 24, 2026).
 - **November 20, 2026:** Stars 263,987 → 264,808, latest release v0.23.3 (November 20, 2026).
-- **November 17, 2026:** Stars 262,187 → 263,987, latest release v0.23.2 (November 16, 2026).
 
 ## What you get
 

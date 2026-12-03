@@ -40,8 +40,8 @@ Muitas vezes, os aplicativos locais podem fazer backup na nuvem de maneira cript
 - [PI-Desktop](https://trescout.com/pt/discover/pi-desktop/)
 - [Orkas](https://trescout.com/pt/discover/orkas/)
 - [Agentsview](https://trescout.com/pt/discover/agentsview/)
-- [Open Science](https://trescout.com/pt/discover/open-science/)
 - [Wigolo](https://trescout.com/pt/discover/wigolo/)
+- [Open Science](https://trescout.com/pt/discover/open-science/)
 - [Openbot](https://trescout.com/pt/discover/openbot/)
 - [Starnet](https://trescout.com/pt/discover/starnet/)
 

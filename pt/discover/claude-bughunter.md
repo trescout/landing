@@ -2,16 +2,16 @@
 
 elementalsouls/Claude-BugHunter oferece um pacote de habilidades executado no Claude Code para depuração e trabalhos de red teaming externo. Desenvolvida em Python, esta ferramenta fornece um conteúdo abrangente contendo padrões de relatório que cobrem 24 classes principais de vulnerabilidade e matrizes de ataque de infraestrutura.
 
-- ★ 31.481
+- ★ 33.380
 - Python
 - GitHub Trending · 2026-11-16
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 31,481 → 33,380, versão mais recente v2.1 (5 de junho de 2026).
 - **1 de dezembro de 2026:** Estrelas 29,964 → 31,481, versão mais recente v2.1 (5 de junho de 2026).
 - **30 de novembro de 2026:** Estrelas 26,892 → 29,964, versão mais recente v2.1 (5 de junho de 2026).
 - **28 de novembro de 2026:** Estrelas 25,512 → 26,892, versão mais recente v2.1 (5 de junho de 2026).
-- **27 de novembro de 2026:** Estrelas 23,974 → 25,512, versão mais recente v2.1 (5 de junho de 2026).
 
 ## O que você ganha
 

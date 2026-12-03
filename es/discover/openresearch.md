@@ -2,16 +2,16 @@
 
 AlphaXiv es un marco que le permite ejecutar agentes de investigación paralelos utilizando diferentes modelos de inteligencia artificial. Desarrollada en el lenguaje Rust, esta herramienta de código abierto tiene como objetivo acelerar los procesos de recopilación de datos en investigaciones académicas y técnicas.
 
-- ★ 8.483
+- ★ 8.620
 - Rust
 - GitHub Trending · 2026-09-12
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 8,483 → 8,620, última versión v0.2.31 (2 de diciembre de 2026).
 - **23 de noviembre de 2026:** Estrellas 8,355 → 8,483, última versión v0.2.30 (22 de noviembre de 2026).
 - **21 de noviembre de 2026:** Estrellas 8,213 → 8,355, última versión v0.2.29 (21 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 8,103 → 8,213, última versión v0.2.28 (18 de noviembre de 2026).
-- **13 de noviembre de 2026:** Estrellas 8,063 → 8,103, última versión v0.2.27 (13 de noviembre de 2026).
 
 ## Qué aporta
 

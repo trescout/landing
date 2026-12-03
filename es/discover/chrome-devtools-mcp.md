@@ -2,16 +2,16 @@
 
 Desarrollado para Chrome DevTools, este servidor permite codificar agentes de inteligencia artificial para gestionar procesos de depuración basados en el navegador. Trabajando a través del Protocolo de contexto modelo, esta herramienta permite a los agentes inspeccionar directamente aplicaciones web y automatizar procesos de depuración.
 
-- ★ 59.162
+- ★ 60.242
 - TypeScript
 - GitHub Trending · 2026-07-03
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 59,162 → 60,242, última versión chrome-devtools-mcp-v1.15.0 (2 de diciembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 58,201 → 59,162, última versión chrome-devtools-mcp-v1.14.0 (24 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 55,124 → 58,201, última versión chrome-devtools-mcp-v1.13.0 (11 de noviembre de 2026).
 - **12 de noviembre de 2026:** Estrellas 54,021 → 55,124, última versión chrome-devtools-mcp-v1.13.0 (11 de noviembre de 2026).
-- **23 de octubre de 2026:** Estrellas 53,589 → 54,021, última versión chrome-devtools-mcp-v1.12.0 (22 de octubre de 2026).
 
 ## Qué aporta
 

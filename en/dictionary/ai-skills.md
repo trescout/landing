@@ -45,8 +45,8 @@ Yes, new capabilities can be added to a model with the appropriate infrastructur
 
 - [Andrej Karpathy Skills](https://trescout.com/en/discover/andrej-karpathy-skills/)
 - [Anthropic Skills](https://trescout.com/en/discover/anthropic-skills/)
-- [Agent Skills](https://trescout.com/en/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/en/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/en/discover/agent-skills/)
 - [Awesome Claude Skills](https://trescout.com/en/discover/awesome-claude-skills/)
 - [OpenMontage](https://trescout.com/en/discover/openmontage/)
 - [Academic Research Skills](https://trescout.com/en/discover/academic-research-skills/)

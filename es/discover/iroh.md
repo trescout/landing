@@ -2,15 +2,15 @@
 
 Iroh es una pila de redes modular que hace que las conexiones de red sean más flexibles mediante el uso de direccionamiento basado en claves en lugar de direcciones IP. Desarrollada con el lenguaje Rust, esta herramienta proporciona una infraestructura resistente a las interrupciones de la red y proporciona transferencia directa de datos.
 
-- ★ 13.043
+- ★ 13.171
 - GitHub Trending · 2026-06-17
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 13,043 → 13,171, última versión v1.6.0 (2 de diciembre de 2026).
 - **19 de noviembre de 2026:** Estrellas 12,792 → 13,043, última versión v1.5.0 (19 de noviembre de 2026).
 - **22 de octubre de 2026:** Estrellas 12,781 → 12,792, última versión v1.4.1 (22 de octubre de 2026).
 - **21 de octubre de 2026:** Estrellas 12,610 → 12,781, última versión v1.4.0 (20 de octubre de 2026).
-- **29 de septiembre de 2026:** Estrellas 12,490 → 12,610, última versión v1.3.0 (28 de septiembre de 2026).
 
 ## Qué aporta
 

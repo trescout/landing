@@ -2,16 +2,16 @@
 
 Snipe-IT est un système de gestion open source permettant de suivre les actifs informatiques et les licences logicielles. Cette plateforme, développée avec le langage PHP, permet aux institutions d'organiser les registres d'inventaire et les cycles d'utilisation dans un environnement numérique.
 
-- ★ 15 217
+- ★ 15 322
 - PHP
 - GitHub Trending · 2026-07-30
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 15,217 → 15,322, dernière version v8.8.5 (2 décembre 2026).
 - **21 novembre 2026:** Étoiles 15,066 → 15,217, dernière version v8.8.4 (20 novembre 2026).
 - **22 octobre 2026:** Étoiles 15,052 → 15,066, dernière version v8.8.3 (22 octobre 2026).
 - **20 octobre 2026:** Étoiles 14,989 → 15,052, dernière version v8.8.1 (20 octobre 2026).
-- **1 octobre 2026:** Étoiles 14,843 → 14,989, dernière version v8.8.0 (30 septembre 2026).
 
 ## Ce que ça vous apporte
 

@@ -73,8 +73,8 @@ Kullanıma göre değişir. Küçük işler cüzi, ağır eğitim ve milyon ça�
 ## İlgili araçlar
 
 - [System Prompts and Models of AI Tools](https://trescout.com/discover/system-prompts-and-models-of-ai-tools/)
-- [Generative AI for Beginners](https://trescout.com/discover/generative-ai-for-beginners/)
 - [Impeccable](https://trescout.com/discover/impeccable/)
+- [Generative AI for Beginners](https://trescout.com/discover/generative-ai-for-beginners/)
 - [Docling](https://trescout.com/discover/docling/)
 - [Next AI Draw IO](https://trescout.com/discover/next-ai-draw-io/)
 - [Awesome Generative AI Guide](https://trescout.com/discover/awesome-generative-ai-guide/)

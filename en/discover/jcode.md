@@ -2,16 +2,16 @@
 
 Developed with the Rust language, jcode offers a framework for testing and evaluating coding-oriented artificial intelligence agents. It provides a standard infrastructure to measure the performance of agents used in software development processes.
 
-- ★ 22,212
+- ★ 22,254
 - Rust
 - GitHub Trending · 2026-06-21
 
 ## Updates
 
+- **December 3, 2026:** Stars 22,212 → 22,254, latest release v1.4.0 (December 2, 2026).
 - **December 1, 2026:** Stars 22,180 → 22,212, latest release v1.3.2 (December 1, 2026).
 - **November 30, 2026:** Stars 22,125 → 22,180, latest release v1.2.4 (November 30, 2026).
 - **November 28, 2026:** Stars 22,005 → 22,125, latest release v1.1.7 (November 28, 2026).
-- **November 23, 2026:** Stars 21,983 → 22,005, latest release v1.1.2 (November 23, 2026).
 
 ## What you get
 

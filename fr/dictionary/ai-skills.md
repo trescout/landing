@@ -45,8 +45,8 @@ Oui, de nouvelles fonctionnalités peuvent être ajoutées à un modèle avec l�
 
 - [Andrej Karpathy Skills](https://trescout.com/fr/discover/andrej-karpathy-skills/)
 - [Anthropic Skills](https://trescout.com/fr/discover/anthropic-skills/)
-- [Agent Skills](https://trescout.com/fr/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/fr/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/fr/discover/agent-skills/)
 - [Awesome Claude Skills](https://trescout.com/fr/discover/awesome-claude-skills/)
 - [OpenMontage](https://trescout.com/fr/discover/openmontage/)
 - [Academic Research Skills](https://trescout.com/fr/discover/academic-research-skills/)

@@ -2,7 +2,7 @@
 
 **Claude Code**; terminalinizde yaşayan ve **kod tabanınızı derinlemesine anlayan** ajan tabanlı bir kodlama aracıdır. Doğal dil komutlarıyla dosyaları okur, değişiklik yapar ve testleri çalıştırarak geliştirme sürecinizi hızlandırır. (Bu sayfadaki birçok aracı onunla birlikte kullanabilirsiniz.)
 
-- ★ 157.788
+- ★ 157.941
 - Anthropic ürünü
 - Açık kaynak değil
 - GitHub Trending · 30 May 2026
@@ -11,10 +11,10 @@
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 157.788 → 157.941, son sürüm v2.1.335 (3 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 157.774 → 157.788, son sürüm v2.1.334 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 157.029 → 157.774, son sürüm v2.1.333 (30 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 156.860 → 157.029, son sürüm v2.1.332 (25 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 156.486 → 156.860, son sürüm v2.1.331 (23 Kasım 2026).
 
 - **Kimin için:** Terminalde çalışan geliştiriciler
 - **Zorluk:** Orta · terminal + Anthropic hesabı

@@ -2,16 +2,16 @@
 
 LMCache offers a layer that increases inference speed by optimizing key-value cache (KV cache) management for large language models. This system, which makes memory usage efficient, aims to reduce the computational load in queries that use the same context.
 
-- ★ 12,546
+- ★ 12,561
 - Python
 - GitHub Trending · 2026-06-13
 
 ## Updates
 
+- **December 3, 2026:** Stars 12,546 → 12,561, latest release v0.5.9 (December 2, 2026).
 - **December 1, 2026:** Stars 12,503 → 12,546, latest release v0.5.9rc3 (December 1, 2026).
 - **November 28, 2026:** Stars 12,482 → 12,503, latest release v0.5.9rc2 (November 28, 2026).
 - **November 26, 2026:** Stars 12,452 → 12,482, latest release v0.5.9rc1 (November 26, 2026).
-- **November 23, 2026:** Stars 12,403 → 12,452, latest release v0.5.8 (November 22, 2026).
 
 ## What you get
 

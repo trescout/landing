@@ -2,16 +2,16 @@
 
 Voicebox é um estúdio de voz de inteligência artificial de código aberto que permite aos usuários realizar clonagem de voz, ditado e criação de conteúdo. Desenvolvido em linguagem TypeScript, esta plataforma oferece ferramentas completas para gerenciar processos de processamento de áudio no ambiente nativo.
 
-- ★ 61.646
+- ★ 61.712
 - TypeScript
 - GitHub Trending · 2026-06-21
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 61,646 → 61,712, versão mais recente v0.7.1 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 61,379 → 61,646, versão mais recente v0.7.0 (1 de dezembro de 2026).
 - **27 de novembro de 2026:** Estrelas 61,084 → 61,379, versão mais recente v0.6.1 (27 de novembro de 2026).
 - **21 de novembro de 2026:** Estrelas 58,680 → 61,084, versão mais recente v0.6.0 (21 de novembro de 2026).
-- **27 de outubro de 2026:** Estrelas 55,783 → 58,680, versão mais recente v0.5.0 (25 de abril de 2026).
 
 ## O que você ganha
 

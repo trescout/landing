@@ -2,16 +2,16 @@
 
 Sub2API es un servicio intermediario de código abierto que proporciona acceso de punto único y costos compartidos a las suscripciones de Claude, OpenAI, Gemini y Grok.
 
-- ★ 46.731
+- ★ 46.948
 - Go
 - GitHub Trending · 2026-08-23
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 46,731 → 46,948, última versión v0.2.27 (2 de diciembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 46,538 → 46,731, última versión v0.2.26 (28 de noviembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 46,372 → 46,538, última versión v0.2.25 (24 de noviembre de 2026).
 - **21 de noviembre de 2026:** Estrellas 46,265 → 46,372, última versión v0.2.24 (20 de noviembre de 2026).
-- **18 de noviembre de 2026:** Estrellas 46,145 → 46,265, última versión v0.2.23 (18 de noviembre de 2026).
 
 ## Qué aporta
 

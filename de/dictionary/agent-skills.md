@@ -67,8 +67,8 @@ Ja. Plattformen bündeln gängige Fähigkeiten, für spezielle Aufgaben schreibe
 
 ## Verwandte Werkzeuge
 
-- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/de/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 - [OpenMontage](https://trescout.com/de/discover/openmontage/)
 - [Awesome Agent Skills](https://trescout.com/de/discover/awesome-agent-skills/)
 - [Text to Cad](https://trescout.com/de/discover/text-to-cad/)

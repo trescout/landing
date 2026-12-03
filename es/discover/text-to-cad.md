@@ -2,16 +2,16 @@
 
 Las herramientas de texto a CAD son un conjunto de habilidades de agentes desarrolladas para automatizar procesos de diseño de hardware y robótica. Esta biblioteca basada en JavaScript permite crear modelos de ingeniería complejos con comandos de lenguaje natural.
 
-- ★ 27.872
+- ★ 28.025
 - JavaScript
 - GitHub Trending · 2026-07-22
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 27,872 → 28,025, última versión v0.11.22 (2 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 27,752 → 27,872, última versión v0.11.21 (29 de noviembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 27,666 → 27,752, última versión v0.11.20 (28 de noviembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 27,595 → 27,666, última versión v0.11.19 (28 de noviembre de 2026).
-- **27 de noviembre de 2026:** Estrellas 27,221 → 27,595, última versión v0.11.18 (26 de noviembre de 2026).
 
 ## Qué aporta
 

@@ -71,8 +71,8 @@ Yes. Just run git pull inside the folder. If you have changes, you need to commi
 - [BitNet](https://trescout.com/en/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/en/discover/clone-wars/)
 - [Claude Seo](https://trescout.com/en/discover/claude-seo/)
-- [Univer](https://trescout.com/en/discover/univer/)
 - [Claude-BugHunter](https://trescout.com/en/discover/claude-bughunter/)
+- [Univer](https://trescout.com/en/discover/univer/)
 
 This explanation was written in plain language for TreScout with AI and **machine-translated** from the Turkish original · the Turkish version prevails. If something looks wrong or missing, write to [hello@trescout.com](mailto:hello@trescout.com). [Read in Turkish →](https://trescout.com/dictionary/clone/)
 

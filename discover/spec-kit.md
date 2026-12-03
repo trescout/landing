@@ -2,16 +2,16 @@
 
 GitHub tarafından yayınlanan spec-kit, şartname odaklı geliştirme (spec-driven development) süreçlerini başlatmak için gerekli araçları sunuyor. Python tabanlı bu kütüphane, yazılım geliştirme aşamasında tanımlanan teknik şartnamelerin kod süreçlerine entegrasyonunu kolaylaştırıyor.
 
-- ★ 153.319
+- ★ 153.548
 - Python
 - GitHub Trending · 2026-06-05
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 153.319 → 153.548, son sürüm v1.4.7 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 151.360 → 153.319, son sürüm v1.4.6 (1 Aralık 2026).
 - **25 Kasım 2026:** Yıldız 151.144 → 151.360, son sürüm v1.4.5 (25 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 150.728 → 151.144, son sürüm v1.4.4 (23 Kasım 2026).
-- **20 Kasım 2026:** Yıldız 150.479 → 150.728, son sürüm v1.4.3 (19 Kasım 2026).
 
 ## Ne kazandırır?
 

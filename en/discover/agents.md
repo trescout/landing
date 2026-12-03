@@ -2,16 +2,16 @@
 
 LiveKit Agents is a Python framework used to develop real-time audio and video artificial intelligence agents. It enables developers to create low-latency voice interactions, making it easier to create AI systems that respond human-like.
 
-- ★ 15,353
+- ★ 15,450
 - Python
 - GitHub Trending · 2026-08-04
 
 ## Updates
 
+- **December 3, 2026:** Stars 15,353 → 15,450, latest release livekit-agents@1.9.1 (December 2, 2026).
 - **November 26, 2026:** Stars 15,280 → 15,353, latest release livekit-agents@1.9.0 (November 25, 2026).
 - **November 19, 2026:** Stars 15,216 → 15,280, latest release livekit-agents@1.8.13 (November 18, 2026).
 - **November 14, 2026:** Stars 15,106 → 15,216, latest release livekit-agents@1.8.12 (November 13, 2026).
-- **November 6, 2026:** Stars 15,001 → 15,106, latest release livekit-agents@1.8.11 (November 5, 2026).
 
 ## What you get
 

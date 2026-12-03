@@ -2,16 +2,16 @@
 
 Publicado por GitHub, spec-kit ofrece las herramientas necesarias para iniciar procesos de desarrollo basados en especificaciones. Esta biblioteca basada en Python facilita la integración de especificaciones técnicas definidas durante la fase de desarrollo de software en los procesos de código.
 
-- ★ 153.319
+- ★ 153.548
 - Python
 - GitHub Trending · 2026-06-05
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 153,319 → 153,548, última versión v1.4.7 (2 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 151,360 → 153,319, última versión v1.4.6 (1 de diciembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 151,144 → 151,360, última versión v1.4.5 (25 de noviembre de 2026).
 - **23 de noviembre de 2026:** Estrellas 150,728 → 151,144, última versión v1.4.4 (23 de noviembre de 2026).
-- **20 de noviembre de 2026:** Estrellas 150,479 → 150,728, última versión v1.4.3 (19 de noviembre de 2026).
 
 ## Qué aporta
 

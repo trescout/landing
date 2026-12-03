@@ -2,15 +2,15 @@
 
 Awesome-design-md, popüler marka tasarım sistemlerine ait tasarım dokümanlarını (DESIGN.md) bir araya getiren bir koleksiyondur. Yazılım ajanları, bu dokümanları kullanarak projelere uygun kullanıcı arayüzleri (UI) oluşturabilir.
 
-- ★ 124.131
+- ★ 131.519
 - GitHub Trending · 2026-07-10
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 124.131 → 131.519.
 - **28 Ekim 2026:** Yıldız 118.177 → 124.131.
 - **27 Eylül 2026:** Yıldız 112.020 → 118.177.
 - **31 Ağustos 2026:** Yıldız 105.953 → 112.020.
-- **2 Ağustos 2026:** Yıldız 100.194 → 105.953.
 
 ## Ne kazandırır?
 

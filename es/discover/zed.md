@@ -2,16 +2,16 @@
 
 Zed es un editor de código de alto rendimiento y multijugador desarrollado en Rust por los creadores de Atom y Tree-sitter. Su objetivo es ofrecer una experiencia centrada en la velocidad en los procesos de desarrollo de software.
 
-- ★ 95.728
+- ★ 96.255
 - Rust
 - GitHub Trending · 2026-11-07
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 95,728 → 96,255, última versión v1.31.0 (2 de diciembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 95,440 → 95,728, última versión v1.30.2 (25 de noviembre de 2026).
 - **21 de noviembre de 2026:** Estrellas 95,298 → 95,440, última versión v1.29.3 (20 de noviembre de 2026).
 - **19 de noviembre de 2026:** Estrellas 95,284 → 95,298, última versión v1.29.2 (18 de noviembre de 2026).
-- **18 de noviembre de 2026:** Estrellas 94,743 → 95,284, última versión v1.29.1 (18 de noviembre de 2026).
 
 ## Qué aporta
 

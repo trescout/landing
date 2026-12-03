@@ -2,16 +2,16 @@
 
 FreeLLMAPI, 34 farklı ücretsiz büyük dil modeli sağlayıcısını OpenAI formatında tek bir REST API altında toplayarak akıllı yönlendirme ve arıza toleransı sunar.
 
-- ★ 61.038
+- ★ 61.563
 - TypeScript
 - GitHub Trending · 2026-08-28
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 61.038 → 61.563, son sürüm v0.16.60 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 60.654 → 61.038, son sürüm v0.16.57 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 60.026 → 60.654, son sürüm v0.16.55 (29 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 59.561 → 60.026, son sürüm v0.16.54 (29 Kasım 2026).
-- **28 Kasım 2026:** Yıldız 59.174 → 59.561, son sürüm v0.16.53 (28 Kasım 2026).
 
 ## Ne kazandırır?
 

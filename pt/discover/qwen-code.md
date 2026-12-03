@@ -2,16 +2,16 @@
 
 QwenLM/qwen-code é um agente de codificação de inteligência artificial de código aberto (open-source) que funciona no terminal, editor, desktop e navegador. Desenvolvida com a linguagem TypeScript, esta ferramenta visa apoiar os processos de desenvolvimento de software em diferentes plataformas.
 
-- ★ 31.076
+- ★ 31.101
 - TypeScript
 - GitHub Trending · 2026-11-13
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 31,076 → 31,101, versão mais recente v0.29.3 (3 de dezembro de 2026).
 - **2 de dezembro de 2026:** Estrelas 31,054 → 31,076, versão mais recente v0.29.2 (2 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 31,000 → 31,054, versão mais recente sdk-typescript-v0.1.41 (29 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 30,979 → 31,000, versão mais recente sdk-typescript-v0.1.40 (28 de novembro de 2026).
-- **27 de novembro de 2026:** Estrelas 30,955 → 30,979, versão mais recente sdk-typescript-v0.1.39 (27 de novembro de 2026).
 
 ## O que você ganha
 

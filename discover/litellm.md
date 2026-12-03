@@ -2,16 +2,16 @@
 
 LiteLLM, 100'den fazla büyük dil modeli (LLM) arayüzünü tek bir standart formatta birleştiren bir yapay zekâ ağ geçidi (AI gateway). Yazılım geliştiricilere maliyet takibi, yük dengeleme ve güvenlik duvarı (guardrails) gibi özellikler sunarak farklı model sağlayıcıları arasında geçiş yapmayı kolaylaştırıyor.
 
-- ★ 64.273
+- ★ 64.373
 - Python
 - GitHub Trending · 2026-10-09
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 64.273 → 64.373, son sürüm v1.112.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 64.113 → 64.273, son sürüm v1.112.0 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 63.896 → 64.113, son sürüm v1.111.1 (29 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 63.786 → 63.896, son sürüm v1.111.0 (25 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 63.580 → 63.786, son sürüm v1.110.3 (24 Kasım 2026).
 
 ## Ne kazandırır?
 

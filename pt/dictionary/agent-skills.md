@@ -67,8 +67,8 @@ Sim. As plataformas empacotam habilidades comuns; para trabalhos específicos, v
 
 ## Ferramentas relacionadas
 
-- [Agent Skills](https://trescout.com/pt/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/pt/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/pt/discover/agent-skills/)
 - [OpenMontage](https://trescout.com/pt/discover/openmontage/)
 - [Awesome Agent Skills](https://trescout.com/pt/discover/awesome-agent-skills/)
 - [Text to Cad](https://trescout.com/pt/discover/text-to-cad/)

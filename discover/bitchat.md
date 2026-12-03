@@ -2,16 +2,16 @@
 
 Bitchat, Bluetooth ağ (mesh) teknolojisini kullanarak internet bağlantısı gerektirmeyen, yerel bir sohbet ortamı sunuyor. Swift diliyle geliştirilen uygulama, kullanıcıların yakın mesafede doğrudan iletişim kurmasını sağlayan IRC benzeri bir deneyim vadediyor.
 
-- ★ 37.232
+- ★ 37.237
 - Swift
 - GitHub Trending · 2026-07-26
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 37.232 → 37.237, son sürüm v2.1.2 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 37.227 → 37.232, son sürüm v2.1.1 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 37.222 → 37.227, son sürüm v2.1.0 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 37.215 → 37.222, son sürüm v2.0.0 (29 Kasım 2026).
-- **28 Kasım 2026:** Yıldız 36.750 → 37.215, son sürüm v1.8.1 (27 Kasım 2026).
 
 ## Ne kazandırır?
 

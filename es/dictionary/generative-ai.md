@@ -73,8 +73,8 @@ Varía según el uso. Los trabajos pequeños son minúsculos, la formación inte
 ## Herramientas relacionadas
 
 - [System Prompts and Models of AI Tools](https://trescout.com/es/discover/system-prompts-and-models-of-ai-tools/)
-- [Generative AI for Beginners](https://trescout.com/es/discover/generative-ai-for-beginners/)
 - [Impeccable](https://trescout.com/es/discover/impeccable/)
+- [Generative AI for Beginners](https://trescout.com/es/discover/generative-ai-for-beginners/)
 - [Docling](https://trescout.com/es/discover/docling/)
 - [Next AI Draw IO](https://trescout.com/es/discover/next-ai-draw-io/)
 - [Awesome Generative AI Guide](https://trescout.com/es/discover/awesome-generative-ai-guide/)

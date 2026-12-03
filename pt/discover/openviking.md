@@ -2,16 +2,16 @@
 
 Desenvolvido pela Volcengine, o OpenViking oferece um banco de dados de contexto que se aprimora automaticamente para agentes de IA. Este sistema combina memória do agente, processos e habilidades de recuperação de informações (RAG) sob o mesmo teto.
 
-- ★ 43.104
+- ★ 43.160
 - Python
 - GitHub Trending · 2026-08-18
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 43,104 → 43,160, versão mais recente python-sdk@0.1.22 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 42,676 → 43,104, versão mais recente v0.5.7 (1 de dezembro de 2026).
 - **24 de novembro de 2026:** Estrelas 42,215 → 42,676, versão mais recente v0.5.6 (24 de novembro de 2026).
 - **14 de novembro de 2026:** Estrelas 42,130 → 42,215, versão mais recente v0.5.5 (13 de novembro de 2026).
-- **13 de novembro de 2026:** Estrelas 41,992 → 42,130, versão mais recente python-sdk@0.1.20 (12 de novembro de 2026).
 
 ## O que você ganha
 

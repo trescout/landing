@@ -2,16 +2,16 @@
 
 NousResearch tarafından geliştirilen Hermes Agent, kullanıcı etkileşimleriyle öğrenerek zaman içinde gelişen bir otonom ajan (autonomous agent) altyapısı sunuyor. Python tabanlı bu sistem, kişiselleştirilmiş iş akışları oluşturmak için sürekli öğrenen bir yapı (continuous learning) kullanıyor.
 
-- ★ 266.673
+- ★ 267.850
 - Python
 - GitHub Trending · 2026-06-04
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 266.673 → 267.850, son sürüm v0.23.6 (2 Aralık 2026).
 - **28 Kasım 2026:** Yıldız 265.825 → 266.673, son sürüm v0.23.5 (28 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 264.808 → 265.825, son sürüm v0.23.4 (24 Kasım 2026).
 - **20 Kasım 2026:** Yıldız 263.987 → 264.808, son sürüm v0.23.3 (20 Kasım 2026).
-- **17 Kasım 2026:** Yıldız 262.187 → 263.987, son sürüm v0.23.2 (16 Kasım 2026).
 
 ## Ne kazandırır?
 

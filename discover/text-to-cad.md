@@ -2,16 +2,16 @@
 
 Metinden bilgisayar destekli tasarım (text-to-cad) araçları, robotik ve donanım tasarımı süreçlerini otomatikleştirmek için geliştirilen bir yetenek paketi (agent skills) koleksiyonudur. JavaScript tabanlı bu kütüphane, karmaşık mühendislik modellerinin doğal dil komutlarıyla oluşturulmasına olanak tanır.
 
-- ★ 27.872
+- ★ 28.025
 - JavaScript
 - GitHub Trending · 2026-07-22
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 27.872 → 28.025, son sürüm v0.11.22 (2 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 27.752 → 27.872, son sürüm v0.11.21 (29 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 27.666 → 27.752, son sürüm v0.11.20 (28 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 27.595 → 27.666, son sürüm v0.11.19 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 27.221 → 27.595, son sürüm v0.11.18 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

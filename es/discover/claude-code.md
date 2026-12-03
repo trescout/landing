@@ -2,7 +2,7 @@
 
 Código Claude; Es una herramienta de codificación basada en agentes que reside en su terminal y tiene un conocimiento profundo de su código base. Acelera su proceso de desarrollo leyendo archivos, realizando cambios y ejecutando pruebas con comandos de lenguaje natural. (Puede utilizar muchas de las herramientas de esta página con él).
 
-- ★ 157.788
+- ★ 157.941
 - Anthropic ürünü
 - Açık kaynak değil
 - GitHub Trending · 30 May 2026
@@ -11,10 +11,10 @@ Código Claude; Es una herramienta de codificación basada en agentes que reside
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 157,788 → 157,941, última versión v2.1.335 (3 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 157,774 → 157,788, última versión v2.1.334 (1 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 157,029 → 157,774, última versión v2.1.333 (30 de noviembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 156,860 → 157,029, última versión v2.1.332 (25 de noviembre de 2026).
-- **24 de noviembre de 2026:** Estrellas 156,486 → 156,860, última versión v2.1.331 (23 de noviembre de 2026).
 
 ## Qué aporta
 

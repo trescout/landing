@@ -2,15 +2,15 @@
 
 Browser-use é uma biblioteca Python que permite que agentes de inteligência artificial interajam com sites da mesma forma que os humanos. Ela possibilita a automatização de tarefas complexas na internet por meio de operações baseadas no navegador.
 
-- ★ 122.412
+- ★ 122.623
 - GitHub Trending · 2026-08-26
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 122,412 → 122,623, versão mais recente 1.0.11 (2 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 122,206 → 122,412, versão mais recente 1.0.10 (30 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 121,719 → 122,206, versão mais recente 1.0.9 (26 de novembro de 2026).
 - **22 de novembro de 2026:** Estrelas 121,634 → 121,719, versão mais recente 1.0.8 (22 de novembro de 2026).
-- **21 de novembro de 2026:** Estrelas 121,141 → 121,634, versão mais recente 1.0.7 (20 de novembro de 2026).
 
 ## O que você ganha
 

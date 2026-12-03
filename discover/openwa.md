@@ -2,16 +2,16 @@
 
 OpenWA, WhatsApp mesajlaşma protokolü için ücretsiz ve açık kaynaklı bir ağ geçidi (API gateway) çözümü sunuyor. TypeScript diliyle geliştirilen bu araç, kullanıcıların kendi sunucularında (self-hosted) WhatsApp entegrasyonlarını yönetmelerine olanak tanıyor.
 
-- ★ 17.585
+- ★ 17.626
 - TypeScript
 - GitHub Trending · 2026-06-17
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 17.585 → 17.626, son sürüm v0.34.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 17.532 → 17.585, son sürüm v0.34.0 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 17.300 → 17.532, son sürüm v0.33.0 (29 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 17.285 → 17.300, son sürüm v0.32.1 (24 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 17.114 → 17.285, son sürüm v0.32.0 (24 Kasım 2026).
 
 ## Ne kazandırır?
 

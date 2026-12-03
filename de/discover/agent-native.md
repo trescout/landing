@@ -2,16 +2,16 @@
 
 Agent-native wurde von BuilderIO entwickelt und ist ein TypeScript-Framework, das sich auf die Erstellung agentennativer Anwendungen für Agenten der künstlichen Intelligenz konzentriert. Es ermöglicht Entwicklern, agentenbasierte Workflows direkt in die Anwendungsarchitektur zu integrieren.
 
-- ★ 7.819
+- ★ 7.826
 - TypeScript
 - GitHub Trending · 2026-06-20
 
 ## Aktualisierungen
 
+- **3. Dezember 2026:** Sterne 7,819 → 7,826, neueste Version v0.1.308 (2. Dezember 2026).
 - **2. Dezember 2026:** Sterne 7,817 → 7,819, neueste Version @agent-native/agentkit@0.237.0 (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 7,799 → 7,817, neueste Version @agent-native/recap-cli@0.5.112 (30. November 2026).
 - **27. November 2026:** Sterne 7,792 → 7,799, neueste Version @agent-native/otel@0.1.46 (26. November 2026).
-- **26. November 2026:** Sterne 7,779 → 7,792, neueste Version @agent-native/core@0.234.0 (25. November 2026).
 
 ## Was es bringt
 

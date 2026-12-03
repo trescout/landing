@@ -38,8 +38,8 @@ Es mag auf den ersten Blick etwas ungewohnt erscheinen, aber sobald Sie ein paar
 
 - [Superpowers](https://trescout.com/de/discover/superpowers/)
 - [Agency Agents](https://trescout.com/de/discover/agency-agents/)
-- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/de/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 - [NVM](https://trescout.com/de/discover/nvm/)
 - [Claude-Code-Game-Studios](https://trescout.com/de/discover/claude-code-game-studios/)
 - [Nushell](https://trescout.com/de/discover/nushell/)

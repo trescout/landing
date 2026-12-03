@@ -2,16 +2,16 @@
 
 Desarrollado con el lenguaje Rust, llmfit escanea cientos de grandes modelos y proveedores de lenguajes y te permite identificar aquellos compatibles con tu hardware con un solo comando. La herramienta automatiza el proceso de búsqueda de modelos que mejor se adapten a los recursos del sistema local.
 
-- ★ 39.265
+- ★ 39.553
 - Rust
 - GitHub Trending · 2026-07-22
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 39,265 → 39,553, última versión v1.1.22 (2 de diciembre de 2026).
 - **23 de noviembre de 2026:** Estrellas 38,631 → 39,265, última versión v1.1.21 (23 de noviembre de 2026).
 - **4 de noviembre de 2026:** Estrellas 38,459 → 38,631, última versión v1.1.20 (3 de noviembre de 2026).
 - **29 de octubre de 2026:** Estrellas 37,724 → 38,459, última versión v1.1.18 (28 de octubre de 2026).
-- **8 de octubre de 2026:** Estrellas 37,196 → 37,724, última versión v1.1.17 (8 de octubre de 2026).
 
 ## Qué aporta
 

@@ -2,16 +2,16 @@
 
 Developed by Vercel Labs, Portless converts port numbers used in local development environments into persistent and named URL addresses. This tool allows both developers and autonomous AI agents to interact with local services more easily.
 
-- ★ 12,924
+- ★ 12,983
 - TypeScript
 - GitHub Trending · 2026-09-03
 
 ## Updates
 
+- **December 3, 2026:** Stars 12,924 → 12,983, latest release v0.19.0 (December 2, 2026).
 - **November 18, 2026:** Stars 12,920 → 12,924, latest release v0.18.1 (November 18, 2026).
 - **November 17, 2026:** Stars 12,871 → 12,920, latest release v0.18.0 (November 16, 2026).
 - **November 9, 2026:** Stars 12,795 → 12,871, latest release v0.17.0 (November 8, 2026).
-- **November 4, 2026:** Stars 12,778 → 12,795, latest release v0.16.0 (November 4, 2026).
 
 ## What you get
 

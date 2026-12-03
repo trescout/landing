@@ -2,16 +2,16 @@
 
 Microsoft tarafından geliştirilen Visual Studio Code, yazılım geliştirme süreçlerini hızlandıran açık kaynaklı bir kod düzenleyici (code editor). TypeScript ile yazılan bu araç, geniş eklenti desteği sayesinde farklı programlama dilleri ve platformlar için özelleştirilebilir bir çalışma ortamı sunuyor.
 
-- ★ 195.774
+- ★ 195.703
 - TypeScript
 - GitHub Trending · 2026-09-27
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 195.774 → 195.703, son sürüm 1.149.0 (2 Aralık 2026).
 - **25 Kasım 2026:** Yıldız 195.608 → 195.774, son sürüm 1.148.0 (25 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 195.312 → 195.608, son sürüm 1.147.0 (18 Kasım 2026).
 - **12 Kasım 2026:** Yıldız 195.266 → 195.312, son sürüm 1.146.0 (11 Kasım 2026).
-- **10 Kasım 2026:** Yıldız 195.065 → 195.266, son sürüm 1.145.3 (10 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -67,8 +67,8 @@ Evet. Platformlar yaygın yetenekleri paketler, özel iş için kendiniz yazars�
 
 ## İlgili araçlar
 
-- [Agent Skills](https://trescout.com/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/discover/agent-skills/)
 - [OpenMontage](https://trescout.com/discover/openmontage/)
 - [Awesome Agent Skills](https://trescout.com/discover/awesome-agent-skills/)
 - [Text to Cad](https://trescout.com/discover/text-to-cad/)

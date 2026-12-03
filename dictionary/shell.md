@@ -38,8 +38,8 @@ Başlangıçta biraz yabancı gelebilir ancak temel birkaç komutu öğrendiğin
 
 - [Superpowers](https://trescout.com/discover/superpowers/)
 - [Agency Agents](https://trescout.com/discover/agency-agents/)
-- [Agent Skills](https://trescout.com/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/discover/agent-skills/)
 - [NVM](https://trescout.com/discover/nvm/)
 - [Claude-Code-Game-Studios](https://trescout.com/discover/claude-code-game-studios/)
 - [Nushell](https://trescout.com/discover/nushell/)

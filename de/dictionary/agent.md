@@ -47,8 +47,8 @@ Ja, sie können Ihre Dateien verwalten oder Ihre Anwendungen ausführen, wenn Si
 - [Ponytail](https://trescout.com/de/discover/ponytail/)
 - [Orca](https://trescout.com/de/discover/orca/)
 - [Awesome LLM Apps](https://trescout.com/de/discover/awesome-llm-apps/)
+- [Taste Skill](https://trescout.com/de/discover/taste-skill/)
 - [Browser Use](https://trescout.com/de/discover/browser-use/)
-- [Agent Skills](https://trescout.com/de/discover/agent-skills/)
 
 Diese Erklärung wurde für TreScout mit KI in einfacher Sprache verfasst und **maschinell übersetzt** aus dem türkischen Original · maßgeblich ist die türkische Fassung. Wenn etwas falsch oder unvollständig wirkt, schreiben Sie an [hello@trescout.com](mailto:hello@trescout.com). [Auf Türkisch lesen →](https://trescout.com/dictionary/agent/)
 

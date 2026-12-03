@@ -2,16 +2,16 @@
 
 Desenvolvido pela NVIDIA, o SkillEvaluator é um framework multilocal que avalia as capacidades dos agentes de inteligência artificial por meio de métodos como controle de qualidade, detecção de sobreposição semântica e geração de dados sintéticos. Esta ferramenta oferece processos de avaliação em tempo real para medir os impactos nos comportamentos dos agentes.
 
-- ★ 4.747
+- ★ 4.776
 - Python
 - GitHub Trending · 2026-11-16
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 4,747 → 4,776, versão mais recente v1.4.0 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 4,572 → 4,747, versão mais recente v1.3.1 (1 de dezembro de 2026).
 - **26 de novembro de 2026:** Estrelas 4,483 → 4,572, versão mais recente v1.2.1 (25 de novembro de 2026).
 - **24 de novembro de 2026:** Estrelas 4,449 → 4,483, versão mais recente v1.2.0 (24 de novembro de 2026).
-- **23 de novembro de 2026:** Estrelas 4,448 → 4,449, versão mais recente v1.0.1 (18 de novembro de 2026).
 
 ## O que você ganha
 

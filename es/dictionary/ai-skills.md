@@ -45,8 +45,8 @@ Sí, se pueden agregar nuevas capacidades a un modelo con la infraestructura y l
 
 - [Andrej Karpathy Skills](https://trescout.com/es/discover/andrej-karpathy-skills/)
 - [Anthropic Skills](https://trescout.com/es/discover/anthropic-skills/)
-- [Agent Skills](https://trescout.com/es/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/es/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/es/discover/agent-skills/)
 - [Awesome Claude Skills](https://trescout.com/es/discover/awesome-claude-skills/)
 - [OpenMontage](https://trescout.com/es/discover/openmontage/)
 - [Academic Research Skills](https://trescout.com/es/discover/academic-research-skills/)

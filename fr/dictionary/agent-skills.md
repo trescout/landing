@@ -67,8 +67,8 @@ Oui. Les plateformes regroupent les compétences courantes, et vous écrivez les
 
 ## Outils liés
 
-- [Agent Skills](https://trescout.com/fr/discover/agent-skills/)
 - [Taste Skill](https://trescout.com/fr/discover/taste-skill/)
+- [Agent Skills](https://trescout.com/fr/discover/agent-skills/)
 - [OpenMontage](https://trescout.com/fr/discover/openmontage/)
 - [Awesome Agent Skills](https://trescout.com/fr/discover/awesome-agent-skills/)
 - [Text to Cad](https://trescout.com/fr/discover/text-to-cad/)

@@ -42,8 +42,8 @@ Graças às ferramentas de geração de código, um único desenvolvedor pode cr
 
 ## Ferramentas relacionadas
 
-- [Nuxt](https://trescout.com/pt/discover/nuxt/)
 - [Freellmapi](https://trescout.com/pt/discover/freellmapi/)
+- [Nuxt](https://trescout.com/pt/discover/nuxt/)
 
 Esta explicação foi escrita em linguagem simples para a TreScout com IA e **traduzida automaticamente** do original em turco · a versão turca é a que vale. Se algo parecer errado ou faltando, escreva para [hello@trescout.com](mailto:hello@trescout.com). [Ler em turco →](https://trescout.com/dictionary/full-stack/)
 

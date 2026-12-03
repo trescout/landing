@@ -73,8 +73,8 @@ Varies depending on usage. Small jobs are tiny, heavy training and million calls
 ## Related tools
 
 - [System Prompts and Models of AI Tools](https://trescout.com/en/discover/system-prompts-and-models-of-ai-tools/)
-- [Generative AI for Beginners](https://trescout.com/en/discover/generative-ai-for-beginners/)
 - [Impeccable](https://trescout.com/en/discover/impeccable/)
+- [Generative AI for Beginners](https://trescout.com/en/discover/generative-ai-for-beginners/)
 - [Docling](https://trescout.com/en/discover/docling/)
 - [Next AI Draw IO](https://trescout.com/en/discover/next-ai-draw-io/)
 - [Awesome Generative AI Guide](https://trescout.com/en/discover/awesome-generative-ai-guide/)
