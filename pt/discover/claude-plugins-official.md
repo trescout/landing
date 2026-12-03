@@ -2,16 +2,16 @@
 
 A Anthropic oferece um diretório oficial que coleta plugins de alta qualidade desenvolvidos para Claude Code em um único centro. Essa estrutura baseada em Python permite que os desenvolvedores compartilhem e descubram ferramentas preparadas para assistentes de codificação em um formato padrão.
 
-- ★ 46.688
+- ★ 49.030
 - Python
 - GitHub Trending · 2026-06-24
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 46,688 → 49,030.
 - **10 de novembro de 2026:** Estrelas 44,388 → 46,688.
 - **25 de outubro de 2026:** Estrelas 42,145 → 44,388.
 - **18 de outubro de 2026:** Estrelas 39,644 → 42,145.
-- **16 de outubro de 2026:** Estrelas 37,531 → 39,644.
 
 ## O que você ganha
 

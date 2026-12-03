@@ -8,10 +8,10 @@ ToolJet, kurum içi araçlar, gösterge panelleri ve yapay zekâ ajanları geli�
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 41.349 → 41.349, son sürüm v4.0.9-lts (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 41.337 → 41.349, son sürüm v4.0.8-lts (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 41.333 → 41.337, son sürüm v4.0.7-lts (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 41.302 → 41.333, son sürüm v4.0.6-lts (30 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 41.289 → 41.302, son sürüm v3.21.99-lts (25 Kasım 2026).
 
 ## Ne kazandırır?
 

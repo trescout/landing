@@ -2550,10 +2550,10 @@
     "slug": "markitdown",
     "title": "MarkItDown",
     "tagline": "Word, PDF, Excel ve PowerPoint belgelerini yapay zekâ dostu Markdown formatına çevirir · Microsoft.",
-    "meta": "★ 191.564 · MIT",
+    "meta": "★ 199.573 · MIT",
     "source": "GitHub",
     "date": "2026-05-29",
-    "stars": 191564,
+    "stars": 199573,
     "tags": [
       "Geliştirici aracı",
       "Üretkenlik"
@@ -2589,6 +2589,13 @@
         "onceki_yildiz": 187180,
         "surum": "v0.1.9",
         "surum_tarihi": "2026-10-21"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 199573,
+        "onceki_yildiz": 191564,
+        "surum": "v0.1.10",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "Converts Word, PDF, Excel and PowerPoint documents into AI-friendly Markdown format · Microsoft.",
@@ -5741,7 +5748,7 @@
     "slug": "impeccable",
     "title": "Impeccable",
     "tagline": "Impeccable, yapay zekâ modellerinin tasarım çıktılarını iyileştirmek için geliştirilmiş bir tasarım dili (design language)…",
-    "meta": "★ 121.057",
+    "meta": "★ 121.185",
     "image": "/assets/discover/og/impeccable.webp",
     "source": "GitHub",
     "date": "2026-06-02",
@@ -5749,7 +5756,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 121057,
+    "stars": 121185,
     "lite": false,
     "headline": "Yapay zekâ tasarımlarınızı mükemmelleştirin",
     "last_review": "2026-12-03",
@@ -6096,6 +6103,13 @@
         "onceki_yildiz": 120295,
         "surum": "skill-v4.13.1",
         "surum_tarihi": "2026-12-02"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 121185,
+        "onceki_yildiz": 121057,
+        "surum": "engine-v0.1.36",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "Impeccable is a design language developed to improve the design outputs of artificial intelligence models.",
@@ -8068,7 +8082,7 @@
     "slug": "paddleocr",
     "title": "PaddleOCR",
     "tagline": "PaddlePaddle tarafından geliştirilen PaddleOCR, PDF ve görsel belgeleri büyük dil modelleri (large language models) için…",
-    "meta": "★ 91.141",
+    "meta": "★ 93.675",
     "image": "/assets/discover/og/paddleocr.webp",
     "source": "GitHub",
     "date": "2026-06-05",
@@ -8076,7 +8090,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 91141,
+    "stars": 93675,
     "lite": false,
     "headline": "Belgeleri yapay zekâya hazırlayan OCR aracı",
     "cmds": {
@@ -8104,6 +8118,13 @@
         "onceki_yildiz": 86787,
         "surum": "v3.7.0",
         "surum_tarihi": "2026-06-11"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 93675,
+        "onceki_yildiz": 91141,
+        "surum": "v3.8.0",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "Developed by PaddlePaddle, PaddleOCR is a powerful tool for processing PDF and visual documents using large language models.",
@@ -8709,14 +8730,14 @@
     "slug": "openclaw-windows-node",
     "title": "Openclaw Windows Node",
     "tagline": "OpenClaw Windows düğümü (node), sistem tepsisi uygulaması, paylaşılan kütüphane ve PowerToys komut paleti uzantısı…",
-    "meta": "★ 2.203 · C#",
+    "meta": "★ 2.228 · C#",
     "image": "/assets/discover/og/openclaw-windows-node.webp",
     "source": "GitHub",
     "date": "2026-06-05",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 2203,
+    "stars": 2228,
     "lite": false,
     "headline": "Windows için yapay zekâ düğümü",
     "last_review": "2026-12-03",
@@ -8790,6 +8811,13 @@
         "onceki_yildiz": 2190,
         "surum": "v2026.11.3",
         "surum_tarihi": "2026-11-16"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 2228,
+        "onceki_yildiz": 2203,
+        "surum": "v2026.12.1",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "OpenClaw Windows node, system tray application, shared library and PowerToys command palette extension…",
@@ -12077,7 +12105,7 @@
     "slug": "agent-skills",
     "title": "Agent Skills",
     "tagline": "Yapay zekâ kodlama ajanları için geliştirilen bu kütüphane, üretim seviyesinde mühendislik yetenekleri (engineering skills)…",
-    "meta": "★ 120.147 · Shell",
+    "meta": "★ 122.261 · Shell",
     "image": "/assets/discover/og/agent-skills.webp",
     "source": "GitHub",
     "date": "2026-06-10",
@@ -12085,7 +12113,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 120147,
+    "stars": 122261,
     "lite": false,
     "headline": "Yapay zekâ ajanlarına mühendislik yeteneği kazandırın",
     "last_review": "2026-12-03",
@@ -12201,6 +12229,13 @@
         "onceki_yildiz": 118914,
         "surum": "0.6.18",
         "surum_tarihi": "2026-11-24"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 122261,
+        "onceki_yildiz": 120147,
+        "surum": "0.6.19",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "Developed for artificial intelligence coding agents, this library provides production-level engineering skills…",
@@ -14658,7 +14693,7 @@
     "slug": "cua",
     "title": "CUA",
     "tagline": "CUA, bilgisayar kullanım yeteneğine sahip yapay zekâ ajanları için açık kaynaklı bir altyapı sunuyor.",
-    "meta": "★ 33.824 · HTML",
+    "meta": "★ 33.895 · HTML",
     "image": "/assets/discover/og/cua.webp",
     "source": "GitHub",
     "date": "2026-06-16",
@@ -14666,7 +14701,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 33824,
+    "stars": 33895,
     "lite": false,
     "headline": "Yapay zekâ ajanları için bilgisayar kontrolü",
     "last_review": "2026-12-03",
@@ -15208,6 +15243,13 @@
         "yildiz": 33824,
         "onceki_yildiz": 33670,
         "surum": "cua-spaces-v0.41.51",
+        "surum_tarihi": "2026-12-03"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 33895,
+        "onceki_yildiz": 33824,
+        "surum": "cua-spaces-v0.41.53",
         "surum_tarihi": "2026-12-03"
       }
     ],
@@ -21106,14 +21148,14 @@
     "slug": "claude-plugins-official",
     "title": "Claude Plugins Official",
     "tagline": "Anthropic, Claude Code için geliştirilen yüksek kaliteli eklentileri (plugins) tek bir merkezde toplayan resmi bir dizin sunuyor.",
-    "meta": "★ 46.688 · Python",
+    "meta": "★ 49.030 · Python",
     "image": "/assets/discover/og/claude-plugins-official.webp",
     "source": "GitHub",
     "date": "2026-06-24",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 46688,
+    "stars": 49030,
     "lite": false,
     "headline": "Claude kodlama asistanı için eklentiler",
     "last_review": "2026-12-03",
@@ -21152,6 +21194,11 @@
         "tarih": "2026-11-10",
         "yildiz": 46688,
         "onceki_yildiz": 44388
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 49030,
+        "onceki_yildiz": 46688
       }
     ],
     "tagline_en": "Anthropic offers an official directory that collects high-quality plugins developed for Claude Code in a single center.",
@@ -26923,7 +26970,7 @@
     "slug": "claude-skills",
     "title": "Claude Skills",
     "tagline": "Claude Code ve çeşitli kodlama ajanları için geliştirilen bu kütüphane, mühendislikten pazarlamaya kadar farklı alanlarda…",
-    "meta": "★ 30.705 · Python",
+    "meta": "★ 30.847 · Python",
     "image": "/assets/discover/og/claude-skills.webp",
     "source": "GitHub",
     "date": "2026-07-05",
@@ -26931,7 +26978,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 30705,
+    "stars": 30847,
     "lite": false,
     "headline": "Yapay zekâ kodlama ajanlarına uzmanlık kazandırın",
     "last_review": "2026-12-03",
@@ -27117,6 +27164,13 @@
         "onceki_yildiz": 30574,
         "surum": "v2.14.19",
         "surum_tarihi": "2026-11-30"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 30847,
+        "onceki_yildiz": 30705,
+        "surum": "v2.14.20",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "This library, developed for Claude Code and various coding agents, is used in different fields from engineering to marketing.",
@@ -29779,7 +29833,7 @@
     "slug": "stitch-skills",
     "title": "Stitch Skills",
     "tagline": "Google Labs tarafından geliştirilen Stitch Skills, Stitch MCP sunucusuyla uyumlu çalışmak üzere tasarlanmış bir ajan…",
-    "meta": "★ 14.802 · TypeScript",
+    "meta": "★ 15.900 · TypeScript",
     "image": "/assets/discover/og/stitch-skills.webp",
     "source": "GitHub",
     "date": "2026-07-11",
@@ -29787,7 +29841,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 14802,
+    "stars": 15900,
     "lite": false,
     "headline": "Yapay zekâ ajanları için tasarım yetenekleri",
     "last_review": "2026-12-03",
@@ -29838,6 +29892,13 @@
         "tarih": "2026-11-30",
         "yildiz": 14802,
         "onceki_yildiz": 13478,
+        "surum": "v1.0",
+        "surum_tarihi": "2026-05-18"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 15900,
+        "onceki_yildiz": 14802,
         "surum": "v1.0",
         "surum_tarihi": "2026-05-18"
       }
@@ -33875,7 +33936,7 @@
     "slug": "bonsai-demo",
     "title": "Bonsai-demo",
     "tagline": "Bonsai demo projesi, makine öğrenimi (machine learning) modellerinin dağıtım süreçlerini basitleştirmek için tasarlanmış bir…",
-    "meta": "★ 2.706 · Shell",
+    "meta": "★ 3.709 · Shell",
     "image": "/assets/discover/og/bonsai-demo.webp",
     "source": "GitHub",
     "date": "2026-07-17",
@@ -33883,7 +33944,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 2706,
+    "stars": 3709,
     "lite": false,
     "headline": "Yerel cihazda yapay zekâ modelleri",
     "last_review": "2026-12-03",
@@ -33898,6 +33959,11 @@
         "tarih": "2026-09-19",
         "yildiz": 2706,
         "onceki_yildiz": 1587
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 3709,
+        "onceki_yildiz": 2706
       }
     ]
   },
@@ -42262,7 +42328,7 @@
     "slug": "free-claude-code",
     "title": "Free Claude Code",
     "tagline": "Alishahryar1 tarafından geliştirilen free-claude-code, Claude Code ve Codex gibi yapay zekâ modellerine terminal, uygulama…",
-    "meta": "★ 75.988 · Python",
+    "meta": "★ 76.026 · Python",
     "image": "/assets/discover/og/free-claude-code.webp",
     "source": "GitHub",
     "date": "2026-08-04",
@@ -42270,7 +42336,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 75988,
+    "stars": 76026,
     "lite": false,
     "headline": "Yapay zekâ ajanlarına ücretsiz erişim",
     "last_review": "2026-12-03",
@@ -42715,6 +42781,13 @@
         "onceki_yildiz": 74714,
         "surum": "v6.19.67",
         "surum_tarihi": "2026-12-02"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 76026,
+        "onceki_yildiz": 75988,
+        "surum": "v6.19.69",
+        "surum_tarihi": "2026-12-03"
       }
     ]
   },
@@ -44263,14 +44336,14 @@
     "slug": "mise",
     "title": "Mise",
     "tagline": "Mise, yazılım geliştirme araçlarını, ortam değişkenlerini (environment variables) ve görev çalıştırıcılarını (task runner) tek…",
-    "meta": "★ 36.751 · Rust",
+    "meta": "★ 36.754 · Rust",
     "image": "/assets/discover/og/mise.webp",
     "source": "GitHub",
     "date": "2026-08-08",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 36751,
+    "stars": 36754,
     "lite": false,
     "headline": "Geliştirme ortamınızı tek merkezden yönetin",
     "needs_enrichment": true,
@@ -44767,6 +44840,13 @@
         "onceki_yildiz": 36708,
         "surum": "v2026.12.1",
         "surum_tarihi": "2026-12-02"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 36754,
+        "onceki_yildiz": 36751,
+        "surum": "v2026.12.2",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_fr": "Mise combine des outils de développement logiciel, des variables d'environnement et des exécuteurs de tâches en un seul…",
@@ -48358,6 +48438,13 @@
         "onceki_yildiz": 41337,
         "surum": "v4.0.8-lts",
         "surum_tarihi": "2026-12-02"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 41349,
+        "onceki_yildiz": 41349,
+        "surum": "v4.0.9-lts",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "last_seen": "2026-08-17"
@@ -52234,7 +52321,7 @@
     "slug": "n8n",
     "title": "N8n",
     "tagline": "n8n, görsel canvas, özel kod ve yapay zekâ ajanlarıyla self-host veya cloud iş akışı otomasyonu kurmanıza yardımcı olan fair-code bir platformdur.",
-    "meta": "★ 212.915",
+    "meta": "★ 212.943",
     "image": "/assets/discover/og/n8n.webp",
     "source": "GitHub",
     "date": "2026-08-23",
@@ -52242,7 +52329,7 @@
       "Self-host",
       "Geliştirici aracı"
     ],
-    "stars": 212915,
+    "stars": 212943,
     "summary": "n8n, görsel canvas, özel kod, AI ajanları ve iş akışlarını bir araya getiren fair-code bir otomasyon platformudur. Self-host veya cloud dağıtım seçenekleriyle çalışabilir; farklı model sağlayıcılarını iş akışlarınıza dahil etmenizi destekler.",
     "headline": "Görsel iş akışları ve yapay zekâ otomasyonu",
     "lite": false,
@@ -52822,6 +52909,13 @@
         "onceki_yildiz": 212766,
         "surum": "n8n@3.4.2",
         "surum_tarihi": "2026-12-02"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 212943,
+        "onceki_yildiz": 212915,
+        "surum": "n8n@3.4.3",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "last_review": "2026-12-03",
@@ -57390,7 +57484,7 @@
     "slug": "magnitude",
     "title": "Magnitude",
     "tagline": "Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık…",
-    "meta": "★ 9.362 · TypeScript",
+    "meta": "★ 9.488 · TypeScript",
     "image": "/assets/discover/og/magnitude.webp",
     "source": "GitHub",
     "date": "2026-09-04",
@@ -57398,7 +57492,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 9362,
+    "stars": 9488,
     "summary": "Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık kaynaklı bir çıkarım sunucusu (inference server). Cline gibi kodlama asistanları ve çeşitli açık kaynaklı modellerle uyumlu çalışarak yerel bilgisayar gücünden yararlanmayı kolaylaştırıyor.",
     "lite": false,
     "headline": "Yerel yapay zekâ modellerini bilgisayarınızda çalıştırın",
@@ -57620,6 +57714,13 @@
         "onceki_yildiz": 9353,
         "surum": "@magnitudedev/cli@0.3.14",
         "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 9488,
+        "onceki_yildiz": 9362,
+        "surum": "@magnitudedev/cli@0.3.15",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "Magnitude is an open-source tool that integrates with existing AI agents and allows you to run local models compatible with your hardware...",
@@ -69280,14 +69381,14 @@
     "slug": "freehire",
     "title": "Freehire",
     "tagline": "Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve…",
-    "meta": "★ 3.855 · Go",
+    "meta": "★ 3.859 · Go",
     "image": "/assets/discover/og/freehire.webp",
     "source": "GitHub",
     "date": "2026-10-22",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 3855,
+    "stars": 3859,
     "last_seen": "2026-10-22",
     "summary": "Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir arama motorudur. Kullanıcıların iş ilanlarını taramasına ve bulmasına olanak tanıyan bir platform sunar.",
     "lite": false,
@@ -69565,6 +69666,13 @@
         "yildiz": 3855,
         "onceki_yildiz": 3820,
         "surum": "deploy-20261203-0407",
+        "surum_tarihi": "2026-12-03"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 3859,
+        "onceki_yildiz": 3855,
+        "surum": "deploy-20261203-0555",
         "surum_tarihi": "2026-12-03"
       }
     ],
@@ -70740,7 +70848,7 @@
     "slug": "openmausbot",
     "title": "OpenMausBot",
     "tagline": "OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open…",
-    "meta": "★ 30.112 · TypeScript",
+    "meta": "★ 30.168 · TypeScript",
     "image": "/assets/discover/og/openmausbot.webp",
     "source": "GitHub",
     "date": "2026-10-30",
@@ -70748,7 +70856,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 30112,
+    "stars": 30168,
     "last_seen": "2026-11-09",
     "summary": "OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open source) bir Grok Bot alternatifidir. Yazılım, botların kullanabileceği sanal bir makine desteğiyle birlikte gelir.",
     "lite": false,
@@ -70992,6 +71100,13 @@
         "onceki_yildiz": 29708,
         "surum": "v0.1.192",
         "surum_tarihi": "2026-12-02"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 30168,
+        "onceki_yildiz": 30112,
+        "surum": "v0.1.193",
+        "surum_tarihi": "2026-12-03"
       }
     ],
     "tagline_en": "OpenMausBot is an open-source (open… tool that allows you to create your own AI bot team within chat applications.",
@@ -73258,14 +73373,14 @@
     "slug": "codex-security",
     "title": "Codex Security",
     "tagline": "OpenAI tarafından geliştirilen codex-security, güvenlik açıklarını bulmak, doğrulamak ve gidermek için tasarlanmış bir komut…",
-    "meta": "★ 14.543 · TypeScript",
+    "meta": "★ 14.548 · TypeScript",
     "image": "/assets/discover/og/codex-security.webp",
     "source": "GitHub",
     "date": "2026-11-11",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 14543,
+    "stars": 14548,
     "last_seen": "2026-11-14",
     "summary": "OpenAI tarafından geliştirilen codex-security, güvenlik açıklarını bulmak, doğrulamak ve gidermek için tasarlanmış bir komut satırı arayüzü (CLI) ve yazılımcıların uygulama geliştirmesini kolaylaştıran araçlar bütünü (SDK) sunuyor. TypeScript diliyle yazılan bu araç, yazılım projelerindeki güvenlik zafiyetlerini tespit etme süreçlerini otomatikleştirmeyi amaçlıyor.",
     "lite": false,
@@ -73305,6 +73420,13 @@
         "yildiz": 14543,
         "onceki_yildiz": 14329,
         "surum": "npm-v0.12.0",
+        "surum_tarihi": "2026-12-03"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 14548,
+        "onceki_yildiz": 14543,
+        "surum": "npm-v0.12.1",
         "surum_tarihi": "2026-12-03"
       }
     ],
@@ -75166,14 +75288,14 @@
     "slug": "ghost-downloader-3",
     "title": "Ghost-Downloader-3",
     "tagline": "XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir…",
-    "meta": "★ 22.623 · Python",
+    "meta": "★ 23.894 · Python",
     "image": "/assets/discover/og/ghost-downloader-3.webp",
     "source": "GitHub",
     "date": "2026-11-20",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 22623,
+    "stars": 23894,
     "last_seen": "2026-12-03",
     "summary": "XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir dosya indirme aracıdır. Python diliyle geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde işlevselliğini genişletebilen bir yapı sunar.",
     "lite": false,
@@ -75242,6 +75364,13 @@
         "tarih": "2026-12-01",
         "yildiz": 22623,
         "onceki_yildiz": 20962,
+        "surum": "v4.6.3",
+        "surum_tarihi": "2026-12-01"
+      },
+      {
+        "tarih": "2026-12-03",
+        "yildiz": 23894,
+        "onceki_yildiz": 22623,
         "surum": "v4.6.3",
         "surum_tarihi": "2026-12-01"
       }

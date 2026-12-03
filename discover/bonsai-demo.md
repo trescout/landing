@@ -2,12 +2,13 @@
 
 Bonsai demo projesi, makine öğrenimi (machine learning) modellerinin dağıtım süreçlerini basitleştirmek için tasarlanmış bir araç seti sunuyor. Yazılım, karmaşık model mimarilerini yönetilebilir iş akışlarına dönüştürerek geliştiricilerin uygulama süreçlerini optimize etmesine yardımcı oluyor.
 
-- ★ 2.706
+- ★ 3.709
 - Shell
 - GitHub Trending · 2026-07-17
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 2.706 → 3.709.
 - **19 Eylül 2026:** Yıldız 1.587 → 2.706.
 
 ## Ne kazandırır?

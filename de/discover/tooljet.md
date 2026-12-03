@@ -8,10 +8,10 @@ ToolJet ist eine Open-Source-Plattform zur Anwendungserstellung für die Entwick
 
 ## Aktualisierungen
 
+- **3. Dezember 2026:** Sterne 41,349 → 41,349, neueste Version v4.0.9-lts (3. Dezember 2026).
 - **3. Dezember 2026:** Sterne 41,337 → 41,349, neueste Version v4.0.8-lts (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 41,333 → 41,337, neueste Version v4.0.7-lts (1. Dezember 2026).
 - **30. November 2026:** Sterne 41,302 → 41,333, neueste Version v4.0.6-lts (30. November 2026).
-- **25. November 2026:** Sterne 41,289 → 41,302, neueste Version v3.21.99-lts (25. November 2026).
 
 ## Was es bringt
 

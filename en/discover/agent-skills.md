@@ -2,16 +2,16 @@
 
 This library, developed for artificial intelligence coding agents, offers production-level engineering skills. It provides standardized tools to increase the technical capacity of agents that automate software development processes.
 
-- ★ 120,147
+- ★ 122,261
 - Shell
 - GitHub Trending · 2026-06-10
 
 ## Updates
 
+- **December 3, 2026:** Stars 120,147 → 122,261, latest release 0.6.19 (December 3, 2026).
 - **November 24, 2026:** Stars 118,914 → 120,147, latest release 0.6.18 (November 24, 2026).
 - **November 18, 2026:** Stars 117,215 → 118,914, latest release 0.6.17 (November 18, 2026).
 - **November 14, 2026:** Stars 112,056 → 117,215, latest release 0.6.16 (November 14, 2026).
-- **October 31, 2026:** Stars 111,505 → 112,056, latest release 0.6.15 (October 31, 2026).
 
 ## What you get
 

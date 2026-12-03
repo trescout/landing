@@ -2,12 +2,13 @@
 
 El proyecto de demostración Bonsai proporciona un conjunto de herramientas diseñado para simplificar los procesos de implementación de modelos de aprendizaje automático. El software ayuda a los desarrolladores a optimizar los procesos de sus aplicaciones al convertir arquitecturas de modelos complejos en flujos de trabajo manejables.
 
-- ★ 2.706
+- ★ 3.709
 - Shell
 - GitHub Trending · 2026-07-17
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 2,706 → 3,709.
 - **19 de septiembre de 2026:** Estrellas 1,587 → 2,706.
 
 ## Qué aporta

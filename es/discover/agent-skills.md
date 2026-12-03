@@ -2,16 +2,16 @@
 
 Esta biblioteca, desarrollada para agentes de codificación de inteligencia artificial, ofrece habilidades de ingeniería a nivel de producción. Proporciona herramientas estandarizadas para aumentar la capacidad técnica de los agentes que automatizan los procesos de desarrollo de software.
 
-- ★ 120.147
+- ★ 122.261
 - Shell
 - GitHub Trending · 2026-06-10
 
 ## Actualizaciones
 
+- **3 de diciembre de 2026:** Estrellas 120,147 → 122,261, última versión 0.6.19 (3 de diciembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 118,914 → 120,147, última versión 0.6.18 (24 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 117,215 → 118,914, última versión 0.6.17 (18 de noviembre de 2026).
 - **14 de noviembre de 2026:** Estrellas 112,056 → 117,215, última versión 0.6.16 (14 de noviembre de 2026).
-- **31 de octubre de 2026:** Estrellas 111,505 → 112,056, última versión 0.6.15 (31 de octubre de 2026).
 
 ## Qué aporta
 

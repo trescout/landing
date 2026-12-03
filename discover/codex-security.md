@@ -2,16 +2,16 @@
 
 OpenAI tarafından geliştirilen codex-security, güvenlik açıklarını bulmak, doğrulamak ve gidermek için tasarlanmış bir komut satırı arayüzü (CLI) ve yazılımcıların uygulama geliştirmesini kolaylaştıran araçlar bütünü (SDK) sunuyor. TypeScript diliyle yazılan bu araç, yazılım projelerindeki güvenlik zafiyetlerini tespit etme süreçlerini otomatikleştirmeyi amaçlıyor.
 
-- ★ 14.543
+- ★ 14.548
 - TypeScript
 - GitHub Trending · 2026-11-11
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 14.543 → 14.548, son sürüm npm-v0.12.1 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 14.329 → 14.543, son sürüm npm-v0.12.0 (3 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 14.094 → 14.329, son sürüm npm-v0.11.0 (24 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 13.233 → 14.094, son sürüm npm-v0.10.1 (18 Kasım 2026).
-- **14 Kasım 2026:** Yıldız 11.901 → 13.233, son sürüm npm-v0.10.0 (12 Kasım 2026).
 
 ## Ne kazandırır?
 

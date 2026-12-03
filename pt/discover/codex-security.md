@@ -2,16 +2,16 @@
 
 Desenvolvido pela OpenAI, o codex-security oferece uma interface de linha de comando (CLI) e um conjunto de ferramentas para desenvolvedores (SDK) projetados para encontrar, validar e corrigir vulnerabilidades de segurança. Escrita em TypeScript, esta ferramenta visa automatizar os processos de detecção de falhas de segurança em projetos de software.
 
-- ★ 14.543
+- ★ 14.548
 - TypeScript
 - GitHub Trending · 2026-11-11
 
 ## Atualizações
 
+- **3 de dezembro de 2026:** Estrelas 14,543 → 14,548, versão mais recente npm-v0.12.1 (3 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 14,329 → 14,543, versão mais recente npm-v0.12.0 (3 de dezembro de 2026).
 - **24 de novembro de 2026:** Estrelas 14,094 → 14,329, versão mais recente npm-v0.11.0 (24 de novembro de 2026).
 - **18 de novembro de 2026:** Estrelas 13,233 → 14,094, versão mais recente npm-v0.10.1 (18 de novembro de 2026).
-- **14 de novembro de 2026:** Estrelas 11,901 → 13,233, versão mais recente npm-v0.10.0 (12 de novembro de 2026).
 
 ## O que você ganha
 

@@ -2,12 +2,13 @@
 
 Das Bonsai-Demoprojekt bietet ein Toolset, das die Bereitstellungsprozesse von Modellen für maschinelles Lernen vereinfachen soll. Die Software hilft Entwicklern, ihre Anwendungsprozesse zu optimieren, indem sie komplexe Modellarchitekturen in überschaubare Arbeitsabläufe umwandelt.
 
-- ★ 2.706
+- ★ 3.709
 - Shell
 - GitHub Trending · 2026-07-17
 
 ## Aktualisierungen
 
+- **3. Dezember 2026:** Sterne 2,706 → 3,709.
 - **19. September 2026:** Sterne 1,587 → 2,706.
 
 ## Was es bringt

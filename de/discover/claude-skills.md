@@ -2,16 +2,16 @@
 
 Diese Bibliothek wurde für Claude Code und verschiedene Programmieragenten entwickelt und bietet mehr als 330 Kompetenzpakete und über 70 Spezialbefehle in verschiedenen Bereichen von der Technik bis zum Marketing. Dieses Python-basierte Toolset bietet anpassbare Skripte, um KI-basierte Arbeitsabläufe zu standardisieren und die Produktivität zu steigern.
 
-- ★ 30.705
+- ★ 30.847
 - Python
 - GitHub Trending · 2026-07-05
 
 ## Aktualisierungen
 
+- **3. Dezember 2026:** Sterne 30,705 → 30,847, neueste Version v2.14.20 (3. Dezember 2026).
 - **30. November 2026:** Sterne 30,574 → 30,705, neueste Version v2.14.19 (30. November 2026).
 - **27. November 2026:** Sterne 30,523 → 30,574, neueste Version v2.14.18 (27. November 2026).
 - **26. November 2026:** Sterne 30,348 → 30,523, neueste Version v2.14.17 (26. November 2026).
-- **23. November 2026:** Sterne 30,212 → 30,348, neueste Version v2.14.16 (23. November 2026).
 
 ## Was es bringt
 

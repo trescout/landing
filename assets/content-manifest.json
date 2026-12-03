@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-03T05:21:28.019980+00:00",
-  "source_git_commit": "7e6709030fd7018c0f6dafc4708317aed2a98050",
+  "generated_at": "2026-12-03T09:33:27.191646+00:00",
+  "source_git_commit": "e6131ee5172db5845ac46c7e065250951baf79b1",
   "content_version": "2026-12-03",
   "locales": [
     "tr",
@@ -59,12 +59,12 @@
     }
   },
   "integrity_checksums": {
-    "assets/discover/catalog.json": "7c796e96abb77f5ad652a73945f43ae93cf3de0279e9c69f0dbabc53cfdd3dff",
+    "assets/discover/catalog.json": "eb67a4933569889e74ee4152a35151d0b85503dcc4537d3a61da43b6e925829a",
     "assets/dictionary/dictionary.json": "4dda6c937ebf48fcc3e617ecf0ab73b40ec487f6e8a0ffbebcf259366d07eddc",
-    "sitemap.xml": "d7ff3a928486d5607d75ac50c30547e012462a9e78efd553fd030b91d6f7a892",
-    "llms.txt": "1055733a7bc5c6a77b25e65635610562b4a2779960db9558946639349f33cc6f",
-    "llms-full.txt": "2c8bd1301776b43f584684c2e13ae2229c933b36b88c86bff5a1ad1351a6ed3e",
-    "llms-en.txt": "f010a3b443fa6a03d1293b448333fb4c92928bfcd3b37f9fe4fb656d13118ede",
+    "sitemap.xml": "0b083a5ce37deca34808c0292eb2dc634c92540724c7c2016b2a0cbd5f7877ef",
+    "llms.txt": "8f4b8875dc0f50ad3e7eae572401f6a0ef12e7fb9f7d2f5605a3a407d12ef04e",
+    "llms-full.txt": "f1f08575b72396c26624b5627b3ce15edbd7dc3fad90a6680be4d336cc9954ed",
+    "llms-en.txt": "441102a6bf3ed6e556f20fdaca2327420374196ab1ca67bee13f1852992310d3",
     "vercel.json": "2e428a5fc9f9c63f6757a18902c0d67fc549f568d507e3ae682972e245e9b532"
   }
 }

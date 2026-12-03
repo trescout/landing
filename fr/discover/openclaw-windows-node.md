@@ -2,16 +2,16 @@
 
 OpenClaw propose une suite de gestion intégrée sur le système d'exploitation Windows via le nœud Windows, l'application de la barre d'état système, la bibliothèque partagée et l'extension de palette de commandes PowerToys. Développé en langage C#, cet outil vise à standardiser l’accès aux ressources système et aux workflows des utilisateurs.
 
-- ★ 2 203
+- ★ 2 228
 - C#
 - GitHub Trending · 2026-06-05
 
 ## Mises à jour
 
+- **3 décembre 2026:** Étoiles 2,203 → 2,228, dernière version v2026.12.1 (3 décembre 2026).
 - **17 novembre 2026:** Étoiles 2,190 → 2,203, dernière version v2026.11.3 (16 novembre 2026).
 - **8 novembre 2026:** Étoiles 2,139 → 2,190, dernière version v2026.11.1 (7 novembre 2026).
 - **8 octobre 2026:** Étoiles 2,114 → 2,139, dernière version v2026.9.8-1 (7 octobre 2026).
-- **15 septembre 2026:** Étoiles 2,106 → 2,114, dernière version v2026.9.4 (15 septembre 2026).
 
 ## Ce que ça vous apporte
 
