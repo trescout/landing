@@ -266,8 +266,6 @@ function buildVariant(V) {
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/report-cover.css">
 <script src="/assets/report.js" defer></script>
-<script defer src="/_vercel/insights/script.js"></script>
-<script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">${D.atla}</a>
@@ -299,6 +297,10 @@ ${cekim ? `      ${snapshotNote(cekim, D.rapor_snapshot_notu, esc)}` : ''}
   </main>
 
   ${footer}
+  <script type="text/plain" data-consent-src="/_vercel/insights/script.js"></script>
+  <script type="text/plain" data-consent-src="/_vercel/speed-insights/script.js"></script>
+  <script src="/assets/provider-consent.js" defer></script>
+  <script src="/assets/telemetry.js" defer></script>
 </body>
 </html>`;
 
