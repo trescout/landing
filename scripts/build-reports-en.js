@@ -299,6 +299,10 @@ ${cekim ? `      ${snapshotNote(cekim, D.rapor_snapshot_notu, esc)}` : ''}
   </main>
 
   ${footer}
+  <script type="text/plain" data-consent-src="/_vercel/insights/script.js"></script>
+  <script type="text/plain" data-consent-src="/_vercel/speed-insights/script.js"></script>
+  <script src="/assets/provider-consent.js" defer></script>
+  <script src="/assets/telemetry.js" defer></script>
 </body>
 </html>`;
 
