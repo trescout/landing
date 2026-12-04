@@ -1,0 +1,611 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-04",
+  "capturedAt": "2026-12-04T17:55:31.622Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "Mattpocock/skills propose une bibliothèque de ressources contenant les capacités d'agents d'IA (agent skills) utilisées par les ingénieurs logiciels dans leurs flux de travail quotidiens. Le projet rassemble des outils pratiques et des scripts développés pour automatiser les tâches d'ingénierie réelles.",
+          "meta": "Shell · ★ 339 305 · +743 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "mattpocock/skills",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 339305,
+              "engagementCount": 743,
+              "rank": 1,
+              "extra": {
+                "starsToday": 743,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for Real Engineers. Straight from my .agents directory. My agent skills that I use every day to do real engineering - not vibe coding."
+          }
+        },
+        {
+          "title": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "summary": "Bitcoin Core est le logiciel fondamental qui applique les règles du protocole du réseau Bitcoin et assure la validation des transactions. Développé en C++, ce projet est le dépôt de code source principal contenant les processus d'intégration et de développement nécessaires au fonctionnement du réseau Bitcoin.",
+          "meta": "C++ · ★ 90 955 · +47 aujourd'hui",
+          "snapshot": {
+            "sourceId": "bitcoin/bitcoin",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 90955,
+              "engagementCount": 47,
+              "rank": 2,
+              "extra": {
+                "starsToday": 47,
+                "baglam": "readme"
+              }
+            },
+            "description": "Bitcoin Core integration/staging tree. Bitcoin Core integration/staging tree ====================================="
+          }
+        },
+        {
+          "title": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "summary": "OpenUI est un framework full-stack agnostique (framework-agnostic) développé pour créer des interfaces utilisateur génératives (generative UI). Utilisant un langage spécial qui consomme jusqu'à 67 % de jetons (tokens) en moins par rapport au format JSON, cette structure offre un support d'exécution pour des outils de développement web populaires tels que React, Vue, Svelte et Angular.",
+          "meta": "TypeScript · ★ 16 973 · +222 aujourd'hui",
+          "snapshot": {
+            "sourceId": "thesysdev/openui",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 16973,
+              "engagementCount": 222,
+              "rank": 3,
+              "extra": {
+                "starsToday": 222,
+                "baglam": "readme"
+              }
+            },
+            "description": "The Open Standard for Generative UI. OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON."
+          }
+        },
+        {
+          "title": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "summary": "openworker, développé par Andrew Ng, permet aux utilisateurs de créer des agents d'IA en utilisant leurs propres modèles basés sur le cloud ou locaux. Les utilisateurs peuvent configurer les autorisations pour ces agents et déterminer quelles actions nécessitent une approbation.",
+          "meta": "Python · ★ 20 305 · +291 aujourd'hui",
+          "snapshot": {
+            "sourceId": "andrewyng/openworker",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20305,
+              "engagementCount": 291,
+              "rank": 4,
+              "extra": {
+                "starsToday": 291,
+                "baglam": "readme"
+              }
+            },
+            "description": "Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval."
+          }
+        },
+        {
+          "title": "Universidade-Livre/ciencia-da-computacao",
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "summary": "Universidade-Livre/ciencia-da-computacao propose un programme éducatif complet préparé pour ceux qui souhaitent apprendre l'informatique en autodidacte en utilisant des ressources en ligne. Ne se concentrant pas sur des technologies spécifiques ou des compétences axées sur le marché, cette étude vise à fournir une formation en informatique basée sur des fondements académiques.",
+          "meta": "★ 21 260 · +58 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Universidade-Livre/ciencia-da-computacao",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "popularity": 21260,
+              "engagementCount": 58,
+              "rank": 5,
+              "extra": {
+                "starsToday": 58,
+                "baglam": "readme"
+              }
+            },
+            "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!. O Curso de Ciência da Computação oferecido pela Universidade Livre Brasileira é uma educação completa em Ciência da Computação usando materiais on-line e em Português do Brasil. Este Curso não é pensado para treinamento em tecnologias específicas ou focado em habilidades profissionais direcionadas ao mercado, e sim para aqueles que desejam uma educação própria, com qualidade, fundada nos…"
+          }
+        },
+        {
+          "title": "ravindu644/Droidspaces-OSS",
+          "url": "https://github.com/ravindu644/Droidspaces-OSS",
+          "summary": "Droidspaces-OSS propose un runtime de conteneur léger qui permet d'exécuter des distributions Linux complètes sur Android et Linux sans perte de performance. Utilisant une structure similaire à LXC, cet outil open source est développé en langage Kotlin.",
+          "meta": "Kotlin · ★ 2 991 · +134 aujourd'hui",
+          "snapshot": {
+            "sourceId": "ravindu644/Droidspaces-OSS",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "Kotlin",
+              "popularity": 2991,
+              "engagementCount": 134,
+              "rank": 6,
+              "extra": {
+                "starsToday": 134
+              }
+            },
+            "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+          }
+        },
+        {
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "summary": "Infisical est une plateforme open source qui fournit une infrastructure de sécurité pour les mots de passe, les certificats, les autorisations d'accès et les agents d'IA. Elle permet aux équipes de gérer de manière centralisée leurs données sensibles et leurs accès aux systèmes.",
+          "meta": "TypeScript · ★ 31 226 · +102 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Infisical/infisical",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 31226,
+              "engagementCount": 102,
+              "rank": 7,
+              "extra": {
+                "starsToday": 102,
+                "baglam": "readme"
+              }
+            },
+            "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access."
+          }
+        },
+        {
+          "title": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "summary": "TauricResearch/TradingAgents est une infrastructure d'agent d'IA développée pour soutenir la recherche sur les marchés financiers. Écrit en langage TypeScript, cet outil peut être utilisé dans les processus d'analyse financière en tant que bibliothèque installable via le gestionnaire de paquets npm.",
+          "meta": "TypeScript · ★ 124 932 · +212 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "TauricResearch/TradingAgents",
+            "capturedAt": "2026-12-04T17:55:32.799Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 124932,
+              "engagementCount": 212,
+              "rank": 10,
+              "extra": {
+                "starsToday": 212,
+                "baglam": "readme"
+              }
+            },
+            "description": "TradingAgents: Towards Agentic Finance Research. Or with npm: npm i -g @tauric/tradingagents"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "summary": "Rex est désormais ouvert à tous sans liste d'attente. Les utilisateurs peuvent utiliser le service sans avoir à créer de compte ou à recevoir d'invitation.",
+          "meta": "1 021 votes · 356 commentaires",
+          "snapshot": {
+            "sourceId": "50749139",
+            "capturedAt": "2026-12-04T17:55:31.874Z",
+            "metadata": {
+              "popularity": 1021,
+              "engagementCount": 356,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50749139",
+                  "popularity": 1021,
+                  "engagementCount": 356
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-03T17:20:53Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50749139",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "We're opening Rex up to everyone and removing the waitlist. No invite or account needed."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50749139",
+              "popularity": 1021,
+              "engagementCount": 356
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "summary": "Le fournisseur d'infrastructure Internet Cloudflare a avancé son objectif de transition vers les normes de cryptographie post-quantique de 2029 à 2027. La recherche assistée par intelligence artificielle ayant accéléré les travaux dans ce domaine, l'entreprise a été amenée à avancer son calendrier de mise à jour des protocoles de sécurité.",
+          "meta": "903 votes · 446 commentaires",
+          "snapshot": {
+            "sourceId": "50744609",
+            "capturedAt": "2026-12-04T17:55:31.874Z",
+            "metadata": {
+              "popularity": 903,
+              "engagementCount": 446,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50744609",
+                  "popularity": 903,
+                  "engagementCount": 446
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-03T12:26:38Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50744609",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50744609",
+              "popularity": 903,
+              "engagementCount": 446
+            }
+          ]
+        },
+        {
+          "title": "I quit big tech to build with AI",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "summary": "Un ingénieur ayant quitté de grandes entreprises technologiques développe seul un moteur physique en utilisant des modèles d'intelligence artificielle (LLM) capables de coder. Fort d'une expérience en conception de matériel et de produits, le développeur utilise des grands modèles de langage (LLM) pour formuler les équations physiques au cours de ce processus.",
+          "meta": "797 votes · 417 commentaires",
+          "snapshot": {
+            "sourceId": "50754860",
+            "capturedAt": "2026-12-04T17:55:31.874Z",
+            "metadata": {
+              "popularity": 797,
+              "engagementCount": 417,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50754860",
+                  "popularity": 797,
+                  "engagementCount": 417
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-04T00:55:48Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50754860"
+              }
+            },
+            "description": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent dete"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50754860",
+              "popularity": 797,
+              "engagementCount": 417
+            }
+          ]
+        },
+        {
+          "title": "How far behind are open-weight models?",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "summary": "L'étude préparée par Sebastian Raschka examine, jour par jour, l'écart de performance entre les modèles à poids ouverts (open-weight) et les grands modèles de langage (LLM) propriétaires entre 2024 et 2026. Elle démontre, données à l'appui, le temps nécessaire aux modèles à poids ouverts pour atteindre les scores des modèles pionniers de la génération précédente.",
+          "meta": "773 votes · 602 commentaires",
+          "snapshot": {
+            "sourceId": "50748168",
+            "capturedAt": "2026-12-04T17:55:31.874Z",
+            "metadata": {
+              "popularity": 773,
+              "engagementCount": 602,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50748168",
+                  "popularity": 773,
+                  "engagementCount": 602
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-03T16:22:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50748168",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50748168",
+              "popularity": 773,
+              "engagementCount": 602
+            }
+          ]
+        },
+        {
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "summary": "La version 1.106 de Tailscale, un logiciel qui sécurise les connexions réseau, a ajouté la prise en charge de l'échange de clés post-quantique. Cette mise à jour vise à protéger contre les attaques de type \"collecter maintenant, déchiffrer plus tard\" (harvest now, decrypt later), qui cherchent à déchiffrer les données à l'avenir.",
+          "meta": "492 votes · 95 commentaires",
+          "snapshot": {
+            "sourceId": "50750276",
+            "capturedAt": "2026-12-04T17:55:31.874Z",
+            "metadata": {
+              "popularity": 492,
+              "engagementCount": 95,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50750276",
+                  "popularity": 492,
+                  "engagementCount": 95
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-03T18:29:02Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50750276",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50750276",
+              "popularity": 492,
+              "engagementCount": 95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Partagé sur Hugging Face, Qwen/Qwen4-35B-A3B est un modèle d'intelligence artificielle qui traite des entrées visuelles et textuelles pour produire une sortie textuelle. Conçue pour une inférence efficace, l'architecture Qwen4 trouve un large champ d'application, notamment dans les installations locales et auto-hébergées (self-hosted).",
+          "meta": "♥ 3 747 · 12 téléchargements",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-04T17:55:31.770Z",
+            "metadata": {
+              "popularity": 3747,
+              "engagementCount": 12,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 3455,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "Partagé sur Hugging Face, unsloth/Qwen4-35B-A3B-GGUF est un modèle de conversion image-texte-vers-texte capable de traiter des données visuelles et textuelles. Conçue pour une inférence efficace, l'architecture Qwen4 est particulièrement privilégiée par la communauté pour les installations locales et auto-hébergées (self-hosted).",
+          "meta": "♥ 1 193 · 0 téléchargements",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-04T17:55:31.770Z",
+            "metadata": {
+              "popularity": 1193,
+              "engagementCount": 0,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 1126,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "A possible path towards intelligence",
+          "url": "https://huggingface.co/papers/2612.02533",
+          "summary": "L'article publié sur Hugging Face examine les architectures de réseaux neuronaux qui soutiennent la capacité des systèmes d'intelligence artificielle à effectuer des calculs cohérents et à établir des relations entre des concepts éloignés. L'étude suggère qu'à la base de l'intelligence pourrait se trouver un modèle de réseau neuronal critique situé à un point de transition de phase entre des structures hautement répétitives et totalement aléatoires.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.02533",
+            "capturedAt": "2026-12-04T17:55:31.779Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02533",
+                "publishedAt": "2026-12-01T00:00:00.000Z"
+              }
+            },
+            "description": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical network and a biologically motivated information processing algorithm on it. We show that, in the c"
+          }
+        },
+        {
+          "title": "Variable-size Discovery and Representation of Atomic Propositions",
+          "url": "https://huggingface.co/papers/2612.04123",
+          "summary": "L'article \"Variable-size Discovery and Representation of Atomic Propositions\", partagé par Hugging Face, aborde la perte d'information causée par l'expression du sens des phrases par des vecteurs de taille fixe (embedding). Les chercheurs proposent l'approche Atomic Proposition Embeddings (APE), qui code les propositions atomiques au sein d'une phrase sous forme d'ensembles de vecteurs de taille variable, en s'inspirant des méthodes de détection d'objets en vision par ordinateur.",
+          "meta": "6 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.04123",
+            "capturedAt": "2026-12-04T17:55:31.779Z",
+            "metadata": {
+              "popularity": 6,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04123",
+                "publishedAt": "2026-12-02T00:00:00.000Z",
+                "githubRepo": "https://github.com/SapienzaNLP/APE",
+                "githubStars": 6
+              }
+            },
+            "description": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process. To address this, we introduce Atomic Proposition Embeddings (APE) to dynamically discover and encode atomic propositions in sentences as variable-size bags of vectors. We use a slot mechanism, inspired by object detection in computer vis"
+          }
+        },
+        {
+          "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+          "url": "https://huggingface.co/papers/2612.03699",
+          "summary": "L'article \"Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω\" présente une mesure de cohérence indépendante du point de vue et des conditions d'imagerie pour les tâches de manipulation robotique. Cette méthode vise à surmonter le problème de perte de détails causé par les cartes de profondeur traditionnelles en analysant précisément les détails géométriques tels que la position de l'objet et l'état de contact.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.03699",
+            "capturedAt": "2026-12-04T17:55:31.779Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.03699",
+                "publishedAt": "2026-12-02T00:00:00.000Z",
+                "githubRepo": "https://github.com/shamangary/lpegs",
+                "githubStars": 2
+              }
+            },
+            "description": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state. A straightforward strategy is to compute consistency from learned depth or dense correspondence maps. However, because these are aggregated over the whole image without isolating an object of interest, fine foreground detail is diluted and st"
+          }
+        },
+        {
+          "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+          "url": "https://huggingface.co/papers/2612.05100",
+          "summary": "L'article partagé par Hugging Face présente la méthode Intervention-to-Skill (I2S), qui améliore la collaboration entre les petits et les grands modèles de langage (LLM). Cette approche vise à augmenter l'efficacité de l'inférence en transformant les interventions passées des grands modèles en capacités permanentes.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.05100",
+            "capturedAt": "2026-12-04T17:55:31.779Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.05100",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/ModalityDance/I2S",
+                "githubStars": 0
+              }
+            },
+            "description": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient. We study whether past interventions can instead enable collaboration to evolve. We introduce Intervention-to-Skill (I2S), which converts execution-supported la"
+          }
+        },
+        {
+          "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+          "url": "https://huggingface.co/papers/2612.06318",
+          "summary": "LiteCa est un cadre de mise en cache des caractéristiques (feature caching) qui permet d'accélérer les modèles de type Diffusion Transformer (DiT) grâce à la réutilisation des caractéristiques intermédiaires. Cette méthode, qui ne nécessite aucun entraînement, vise à gérer efficacement la consommation élevée de mémoire lors des processus de prédiction des caractéristiques.",
+          "meta": "7 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.06318",
+            "capturedAt": "2026-12-04T17:55:31.779Z",
+            "metadata": {
+              "popularity": 7,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06318",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/samynhn/LiteCa",
+                "githubStars": 1
+              }
+            },
+            "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framewo"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent skills",
+      "explanation": "L'ensemble des capacités et fonctions spécialisées dont disposent les agents d'intelligence artificielle pour accomplir des tâches spécifiques."
+    },
+    {
+      "term": "generative UI",
+      "explanation": "Technologie permettant la création ou la conception automatique d'interfaces utilisateur par l'intelligence artificielle au moment où le besoin s'en fait sentir."
+    },
+    {
+      "term": "framework-agnostic",
+      "explanation": "Structure capable de fonctionner dans tout type d'environnement de développement sans dépendre d'un cadre logiciel spécifique."
+    },
+    {
+      "term": "token",
+      "explanation": "La plus petite unité de données, correspondant à des fragments de mots ou de caractères, utilisée par les modèles d'intelligence artificielle lors du traitement des textes."
+    },
+    {
+      "term": "container runtime",
+      "explanation": "Couche logicielle fondamentale permettant d'exécuter des applications logicielles avec toutes leurs dépendances dans un environnement isolé."
+    },
+    {
+      "term": "open source",
+      "explanation": "Type de logiciel dont le code source est ouvert à l'examen, à la modification et à l'amélioration par tous."
+    },
+    {
+      "term": "post-quantum cryptography",
+      "explanation": "Normes de sécurité de nouvelle génération développées pour contrer les méthodes de chiffrement que les futurs ordinateurs quantiques puissants pourraient briser."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "open-weight",
+      "explanation": "Modèles d'intelligence artificielle dont les fichiers de modèles entraînés sont accessibles à tous, mais dont les données ou les processus d'entraînement restent confidentiels."
+    },
+    {
+      "term": "post-quantum key exchange",
+      "explanation": "Méthode d'échange de clés utilisée pour une transmission sécurisée des données, conçue pour résister aux attaques des ordinateurs quantiques."
+    },
+    {
+      "term": "inference",
+      "explanation": "Processus par lequel un modèle d'intelligence artificielle entraîné effectue des prédictions ou génère des résultats sur de nouvelles données."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Hébergement d'un logiciel ou d'un service sur les propres serveurs de l'utilisateur sans avoir besoin d'un fournisseur de services externe."
+    }
+  ]
+}
