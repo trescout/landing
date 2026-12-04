@@ -3,7 +3,9 @@
 
 Hak sahibi bildirimiyle kaldırılan bir kaydın sayfası, kartı, sitemap girdisi ya da
 deposuna/terimine bağlantı hiçbir yayın dosyasında (HTML, MD, JSON, JS, PDF vb.) kalmamalı.
-Rapor arşivindeki (reports/) ve PDF'lerdeki eşleşmeler de artık KESİN HATADIR (fail-closed).
+Rapor arşivindeki eşleşmeler hatadır. Ancak tarihsel PDF çıktıları yeniden yazılamadığı
+kayıtlarda `pdf_arsivinde_tarihsel_iz: true` açıkça belirtilirse yalnız PDF eşleşmesi korunur;
+HTML/MD/JSON/sitemap izleri yine kesin hatadır.
 
 Bulgu varsa: python3 scripts/kaldirilan.py --uygula && python3 scripts/llms-txt.py
 """
@@ -98,6 +100,11 @@ def main():
     else:
         pdf_parcalar = []
         for k in kayit:
+            # Tarihsel rapor PDF'leri, keşif kaldırıldıktan sonra geriye dönük
+            # değiştirilmez. Bu istisna yalnız kaldırma günlüğünde açıkça
+            # işaretlenen kayıtlar için geçerlidir; diğer kayıtlar fail-closed.
+            if k.get("pdf_arsivinde_tarihsel_iz"):
+                continue
             pdf_parcalar.append(re.escape(k["slug"]))
             for r in k.get("repolar", []):
                 r_clean = r.split("github.com/", 1)[1] if "github.com/" in r else r

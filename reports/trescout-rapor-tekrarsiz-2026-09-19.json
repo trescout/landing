@@ -67,26 +67,6 @@
           "returning": true
         },
         {
-          "title": "tradesdontlie/tradingview-mcp",
-          "url": "https://github.com/tradesdontlie/tradingview-mcp",
-          "summary": "TradingView-mcp, finansal grafik platformu TradingView ile yapay zekâ asistanı Claude Code arasında bağlantı kurarak teknik analiz süreçlerini otomatize ediyor. Bu entegrasyon, kullanıcıların piyasa verilerini analiz etme ve işlem iş akışlarını yönetme biçimini standartlaştırıyor.",
-          "meta": "JavaScript · ★ 6.538 · +79 bugün",
-          "snapshot": {
-            "sourceId": "tradesdontlie/tradingview-mcp",
-            "capturedAt": "2026-09-19T08:33:23.931Z",
-            "metadata": {
-              "language": "JavaScript",
-              "popularity": 6538,
-              "engagementCount": 79,
-              "rank": 12,
-              "extra": {
-                "starsToday": 79
-              }
-            }
-          },
-          "returning": true
-        },
-        {
           "title": "rustfs/rustfs",
           "url": "https://github.com/rustfs/rustfs",
           "summary": "RustFS, S3 uyumlu yüksek performanslı bir nesne depolama sistemi (object storage system) olarak geliştirildi. MinIO ve Ceph gibi diğer S3 uyumlu platformlarla birlikte çalışabilme ve veri taşıma desteği sunuyor.",

@@ -60,12 +60,6 @@
           "meta": "TypeScript · ★ 6.705 · +849 heute"
         },
         {
-          "title": "tradesdontlie/tradingview-mcp",
-          "url": "https://github.com/tradesdontlie/tradingview-mcp",
-          "summary": "TradingView-mcp verbindet Claude Code mit der TradingView-Desktopanwendung und ermöglicht Ihnen so die Automatisierung von Diagrammanalyseprozessen. Diese Integration ermöglicht es Benutzern, technische Analyse-Workflows durch KI-gestützten Modellkontext (Model Context Protocol) zu personalisieren.",
-          "meta": "JavaScript · ★ 4.930 · +114 heute"
-        },
-        {
           "title": "AlexsJones/llmfit",
           "url": "https://github.com/AlexsJones/llmfit",
           "summary": "Llmfit wurde mit der Rust-Sprache entwickelt und scannt Hunderte großer Sprachmodelle und Anbieter und ermöglicht es Ihnen, mit einem einzigen Befehl diejenigen zu identifizieren, die mit Ihrer Hardware kompatibel sind. Das Tool automatisiert den Prozess der Suche nach Modellen, die am besten zu den lokalen Systemressourcen passen.",

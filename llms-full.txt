@@ -2,7 +2,7 @@
 
 > TreScout; GitHub, Hacker News ve Hugging Face gibi kaynakları her gün tarar, yapay zekâ ile Türkçe özetler hazırlar ve web ile PDF rapor olarak yayımlar. Raporlar herkese açıktır; okumak için kayıt olmanız gerekmez.
 
-Son güncelleme: 2026-12-03 · 713 araç · 855 terim
+Son güncelleme: 2026-12-04 · 712 araç · 855 terim
 
 ---
 
@@ -38349,7 +38349,6 @@ Kaynağı belli betikler evet. İnternetten alınan betik okunmadan çalıştır
 - [Omarchy](https://trescout.com/discover/omarchy/)
 - [Cmux](https://trescout.com/discover/cmux/)
 - [Meshery](https://trescout.com/discover/meshery/)
-- [Tradingview MCP](https://trescout.com/discover/tradingview-mcp/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
@@ -50679,7 +50678,7 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 n8n, görsel canvas, özel kod, yapay zekâ ajanları ve iş akışlarını bir araya getiren fair-code bir otomasyon platformudur. Self-host veya cloud dağıtım seçenekleriyle çalışabilir; farklı model sağlayıcılarını iş akışlarınıza dahil etmenizi destekler.
 
-- ★ 212.915
+- ★ 212.943
 - GitHub Trending · 2026-08-23
 
 ## Kurulum
@@ -50702,10 +50701,10 @@ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 212.915 → 212.943, son sürüm n8n@3.4.3 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 212.766 → 212.915, son sürüm n8n@3.4.2 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 212.609 → 212.766, son sürüm n8n@3.4.1 (26 Kasım 2026).
 - **30 Kasım 2026:** Yıldız 212.409 → 212.609, son sürüm n8n@2.49.9 (30 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 212.226 → 212.409, son sürüm n8n@2.49.8 (27 Kasım 2026).
 
 ## Bu araç ne yapar?
 
@@ -51042,7 +51041,7 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 **MarkItDown** (Microsoft); Word, PDF, PowerPoint, Excel ve daha fazlasını büyük dil modellerinin kolayca okuyabileceği **temiz Markdown** metnine çeviren hafif bir Python aracıdır. Belge içindeki başlıkları, listeleri ve tabloları koruyarak dönüştürür.
 
-- ★ 191.564
+- ★ 199.573
 - Python
 - MIT
 - GitHub Trending · 29 May 2026
@@ -51051,10 +51050,10 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 191.564 → 199.573, son sürüm v0.1.10 (3 Aralık 2026).
 - **22 Ekim 2026:** Yıldız 187.180 → 191.564, son sürüm v0.1.9 (21 Ekim 2026).
 - **27 Eylül 2026:** Yıldız 181.042 → 187.180, son sürüm v0.1.8 (21 Eylül 2026).
 - **8 Eylül 2026:** Yıldız 170.726 → 181.042, son sürüm v0.1.7 (29 Temmuz 2026).
-- **2 Ağustos 2026:** Yıldız 128.420 → 170.726, son sürüm v0.1.7 (29 Temmuz 2026).
 
 - **Kimin için:** Belgelerini AI'a verecek herkes
 - **Zorluk:** Başlangıç–orta · Python 3.10+
@@ -53646,16 +53645,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Yapay zekâ kodlama ajanları için geliştirilen bu kütüphane, üretim seviyesinde mühendislik yetenekleri (engineering skills) sunuyor. Yazılım geliştirme süreçlerini otomatize eden ajanların teknik kapasitesini artırmak için standartlaştırılmış araçlar sağlıyor.
 
-- ★ 120.147
+- ★ 122.261
 - Shell
 - GitHub Trending · 2026-06-10
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 120.147 → 122.261, son sürüm 0.6.19 (3 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 118.914 → 120.147, son sürüm 0.6.18 (24 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 117.215 → 118.914, son sürüm 0.6.17 (18 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 112.056 → 117.215, son sürüm 0.6.16 (14 Kasım 2026).
-- **31 Ekim 2026:** Yıldız 111.505 → 112.056, son sürüm 0.6.15 (31 Ekim 2026).
 
 ## Ne kazandırır?
 
@@ -53868,15 +53867,15 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Impeccable, yapay zekâ modellerinin tasarım çıktılarını iyileştirmek için geliştirilmiş bir tasarım dili (design language) kütüphanesidir. Yazılım, üretken yapay zekâ (generative AI) araçlarının görsel tutarlılığını ve estetik kalitesini artırmak amacıyla standartlaştırılmış kurallar sunar.
 
-- ★ 121.057
+- ★ 121.185
 - GitHub Trending · 2026-06-02
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 121.057 → 121.185, son sürüm engine-v0.1.36 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 120.295 → 121.057, son sürüm skill-v4.13.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 120.229 → 120.295, son sürüm skill-v4.13.0 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 119.492 → 120.229, son sürüm engine-v0.1.34 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 118.800 → 119.492, son sürüm skill-v4.12.1 (30 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -56474,13 +56473,14 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 PaddlePaddle tarafından geliştirilen PaddleOCR, PDF ve görsel belgeleri büyük dil modelleri (large language models) için yapılandırılmış veriye dönüştüren hafif bir optik karakter tanıma (optical character recognition) aracıdır. 100'den fazla dili destekleyen bu kütüphane, görsel içerikler ile yapay zekâ modelleri arasındaki veri akışını standartlaştırmaktadır.
 
-- ★ 91.141
+- ★ 93.675
 - GitHub Trending · 2026-06-05
 
 **TreScout notu:** Taranmış belgedeki ve görseldeki yazıyı düzenlenebilir metne çevirir, tabloları da tanır. Ücretsiz seçenekler arasında en yetkinlerinden, ama kurulumun ağır tarafı altındaki hesaplama kütüphanesidir · ayrı bir çalışma alanında kurun, ekran kartı olmadan da çalışır ama yavaşlar. Türkçe belgelerde iş görür, yine de kendi örneklerinizle deneyin: Sonuç belgenin tarama kalitesine çok bağlı.
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 91.141 → 93.675, son sürüm v3.8.0 (3 Aralık 2026).
 - **15 Ekim 2026:** Yıldız 86.787 → 91.141, son sürüm v3.7.0 (11 Haziran 2026).
 - **2 Ağustos 2026:** Yıldız 80.160 → 86.787, son sürüm v3.7.0 (11 Haziran 2026).
 
@@ -58894,16 +58894,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Alishahryar1 tarafından geliştirilen free-claude-code, Claude Code ve Codex gibi yapay zekâ modellerine terminal, uygulama veya geliştirme ortamı (IDE) üzerinden ücretsiz erişim sağlıyor. Bu açık kaynaklı araç, OpenClaw gibi sesli komut desteği sunan platformlarla entegre çalışarak kullanıcıların yapay zekâ yeteneklerini farklı cihazlarda kullanmasına imkân tanıyor.
 
-- ★ 75.988
+- ★ 76.026
 - Python
 - GitHub Trending · 2026-08-04
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 75.988 → 76.026, son sürüm v6.19.69 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 74.714 → 75.988, son sürüm v6.19.67 (2 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 73.457 → 74.714, son sürüm v6.19.65 (30 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 73.300 → 73.457, son sürüm v6.19.58 (27 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 73.144 → 73.300, son sürüm v6.19.56 (26 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -64305,16 +64305,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Anthropic, Claude Code için geliştirilen yüksek kaliteli eklentileri (plugins) tek bir merkezde toplayan resmi bir dizin sunuyor. Bu Python tabanlı yapı, geliştiricilerin kodlama asistanları için hazırlanan araçları (tools) standart bir formatta paylaşmasını ve keşfetmesini sağlıyor.
 
-- ★ 46.688
+- ★ 49.030
 - Python
 - GitHub Trending · 2026-06-24
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 46.688 → 49.030.
 - **10 Kasım 2026:** Yıldız 44.388 → 46.688.
 - **25 Ekim 2026:** Yıldız 42.145 → 44.388.
 - **18 Ekim 2026:** Yıldız 39.644 → 42.145.
-- **16 Ekim 2026:** Yıldız 37.531 → 39.644.
 
 ## Ne kazandırır?
 
@@ -66240,10 +66240,10 @@ ToolJet, kurum içi araçlar, gösterge panelleri ve yapay zekâ ajanları geli�
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 41.349 → 41.349, son sürüm v4.0.9-lts (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 41.337 → 41.349, son sürüm v4.0.8-lts (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 41.333 → 41.337, son sürüm v4.0.7-lts (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 41.302 → 41.333, son sürüm v4.0.6-lts (30 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 41.289 → 41.302, son sürüm v3.21.99-lts (25 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -69184,16 +69184,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Mise, yazılım geliştirme araçlarını, ortam değişkenlerini (environment variables) ve görev çalıştırıcılarını (task runner) tek bir çatı altında yönetmeyi sağlayan bir araçtır. Rust diliyle geliştirilen bu yazılım, farklı projeler için gerekli olan çalışma ortamlarını standartlaştırmayı ve hızlandırmayı hedefler.
 
-- ★ 36.751
+- ★ 36.754
 - Rust
 - GitHub Trending · 2026-08-08
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 36.751 → 36.754, son sürüm v2026.12.2 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 36.708 → 36.751, son sürüm v2026.12.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 36.672 → 36.708, son sürüm v2026.12.0 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 36.625 → 36.672, son sürüm v2026.11.16 (30 Kasım 2026).
-- **29 Kasım 2026:** Yıldız 36.466 → 36.625, son sürüm v2026.11.15 (29 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -70362,16 +70362,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 CUA, bilgisayar kullanım yeteneğine sahip yapay zekâ ajanları için açık kaynaklı bir altyapı sunuyor. Masaüstü işletim sistemlerini kontrol edebilen ajanların eğitimi ve değerlendirilmesi amacıyla kum havuzu (sandbox), yazılım geliştirme kiti (SDK) ve kıyaslama (benchmark) araçlarını tek bir çatı altında topluyor.
 
-- ★ 33.824
+- ★ 33.895
 - HTML
 - GitHub Trending · 2026-06-16
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 33.824 → 33.895, son sürüm cua-spaces-v0.41.53 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 33.670 → 33.824, son sürüm cua-spaces-v0.41.51 (3 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 33.632 → 33.670, son sürüm cua-spaces-v0.41.47 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 33.406 → 33.632, son sürüm cua-spaces-v0.41.46 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 33.241 → 33.406, son sürüm cua-spaces-v0.41.37 (30 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -71896,16 +71896,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Claude Code ve çeşitli kodlama ajanları için geliştirilen bu kütüphane, mühendislikten pazarlamaya kadar farklı alanlarda 330'dan fazla yetenek paketi (skills) ve 70'in üzerinde özel komut sunuyor. Python tabanlı bu araç seti, yapay zekâ tabanlı iş akışlarını standartlaştırmak ve üretkenliği artırmak amacıyla özelleştirilebilir betikler sağlıyor.
 
-- ★ 30.705
+- ★ 30.847
 - Python
 - GitHub Trending · 2026-07-05
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 30.705 → 30.847, son sürüm v2.14.20 (3 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 30.574 → 30.705, son sürüm v2.14.19 (30 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 30.523 → 30.574, son sürüm v2.14.18 (27 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 30.348 → 30.523, son sürüm v2.14.17 (26 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 30.212 → 30.348, son sürüm v2.14.16 (23 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -72186,16 +72186,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open source) bir Grok Bot alternatifidir. Yazılım, botların kullanabileceği sanal bir makine desteğiyle birlikte gelir.
 
-- ★ 30.112
+- ★ 30.168
 - TypeScript
 - GitHub Trending · 2026-10-30
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 30.112 → 30.168, son sürüm v0.1.193 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 29.708 → 30.112, son sürüm v0.1.192 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 28.972 → 29.708, son sürüm v0.1.190 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 28.698 → 28.972, son sürüm v0.1.187 (29 Kasım 2026).
-- **28 Kasım 2026:** Yıldız 28.448 → 28.698, son sürüm v0.1.186 (27 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -75092,16 +75092,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir dosya indirme aracıdır. Python diliyle geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde işlevselliğini genişletebilen bir yapı sunar.
 
-- ★ 22.623
+- ★ 23.894
 - Python
 - GitHub Trending · 2026-11-20
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 22.623 → 23.894, son sürüm v4.6.3 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 20.962 → 22.623, son sürüm v4.6.3 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 20.279 → 20.962, son sürüm v4.6.2 (29 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 18.855 → 20.279, son sürüm v4.6.1 (26 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 17.990 → 18.855, son sürüm v4.6.1 (26 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -79585,16 +79585,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Google Labs tarafından geliştirilen Stitch Skills, Stitch MCP sunucusuyla uyumlu çalışmak üzere tasarlanmış bir ajan yetenekleri (agent skills) kütüphanesidir. Açık standartları takip eden bu kütüphane, Gemini CLI ve Cursor gibi kodlama ajanları (coding agents) için iş akışlarını standartlaştırmayı amaçlar.
 
-- ★ 14.802
+- ★ 15.900
 - TypeScript
 - GitHub Trending · 2026-07-11
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 14.802 → 15.900, son sürüm v1.0 (18 Mayıs 2026).
 - **30 Kasım 2026:** Yıldız 13.478 → 14.802, son sürüm v1.0 (18 Mayıs 2026).
 - **27 Kasım 2026:** Yıldız 12.424 → 13.478, son sürüm v1.0 (18 Mayıs 2026).
 - **24 Kasım 2026:** Yıldız 11.369 → 12.424, son sürüm v1.0 (18 Mayıs 2026).
-- **21 Kasım 2026:** Yıldız 10.369 → 11.369, son sürüm v1.0 (18 Mayıs 2026).
 
 ## Ne kazandırır?
 
@@ -80862,16 +80862,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 OpenAI tarafından geliştirilen codex-security, güvenlik açıklarını bulmak, doğrulamak ve gidermek için tasarlanmış bir komut satırı arayüzü (CLI) ve yazılımcıların uygulama geliştirmesini kolaylaştıran araçlar bütünü (SDK) sunuyor. TypeScript diliyle yazılan bu araç, yazılım projelerindeki güvenlik zafiyetlerini tespit etme süreçlerini otomatikleştirmeyi amaçlıyor.
 
-- ★ 14.543
+- ★ 14.548
 - TypeScript
 - GitHub Trending · 2026-11-11
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 14.543 → 14.548, son sürüm npm-v0.12.1 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 14.329 → 14.543, son sürüm npm-v0.12.0 (3 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 14.094 → 14.329, son sürüm npm-v0.11.0 (24 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 13.233 → 14.094, son sürüm npm-v0.10.1 (18 Kasım 2026).
-- **14 Kasım 2026:** Yıldız 11.901 → 13.233, son sürüm npm-v0.10.0 (12 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -86864,16 +86864,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık kaynaklı bir çıkarım sunucusu (inference server). Cline gibi kodlama asistanları ve çeşitli açık kaynaklı modellerle uyumlu çalışarak yerel bilgisayar gücünden yararlanmayı kolaylaştırıyor.
 
-- ★ 9.362
+- ★ 9.488
 - TypeScript
 - GitHub Trending · 2026-09-04
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 9.362 → 9.488, son sürüm @magnitudedev/cli@0.3.15 (3 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 9.353 → 9.362, son sürüm @magnitudedev/cli@0.3.14 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 9.310 → 9.353, son sürüm @magnitudedev/cli@0.3.12 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 9.195 → 9.310, son sürüm @magnitudedev/cli@0.3.10 (30 Kasım 2026).
-- **29 Kasım 2026:** Yıldız 9.044 → 9.195, son sürüm @magnitudedev/cli@0.3.8 (28 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -90525,90 +90525,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/firebase-ios-sdk/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# TradingView için yapay zekâ entegrasyonu
-
-TradingView-mcp, Claude Code ile TradingView masaüstü uygulamasını birbirine bağlayarak grafik analiz süreçlerini otomatize etmeyi sağlıyor. Bu entegrasyon, kullanıcıların yapay zekâ destekli model bağlamı (Model Context Protocol) üzerinden teknik analiz iş akışlarını kişiselleştirmesine olanak tanıyor.
-
-- ★ 6.935
-- JavaScript
-- GitHub Trending · 2026-07-22
-
-## Güncelleme
-
-- **25 Ekim 2026:** Yıldız 5.932 → 6.935.
-- **31 Ağustos 2026:** Yıldız 4.930 → 5.932.
-
-## Ne kazandırır?
-
-- Yapay zekâ ile Pine Script kodlama ve hata ayıklama
-- Grafik üzerinde otomatik çizim ve analiz yönetimi
-- Fiyat alarmlarını ve sembolleri komutla kontrol etme
-
-## Kurulum
-
-**Dosyaları indirme ve kurulum**
-
-```
-git clone https://github.com/tradesdontlie/tradingview-mcp.git
-cd tradingview-mcp
-npm install
-```
-
-**macOS üzerinde başlatma**
-
-```
-./scripts/launch_tv_debug_mac.sh
-```
-
-## Çalıştırma
-
-**CLI üzerinden doğrudan kullanım**
-
-```
-# Install globally (optional)
-npm link
-
-# Or run directly
-node src/cli/index.js <command>
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-TradingView masaüstü uygulamam ile bağlantı kurdun. Şimdi grafik üzerinde teknik analiz yapmanı, Pine Script kodlarını incelemeni veya grafik ayarlarını değiştirmemi istediğimde bu aracı kullanarak TradingView arayüzüne müdahale etmeni istiyorum. Lütfen grafik verilerini okumak, gösterge değerlerini analiz etmek veya yeni çizimler eklemek için gerekli komutları çalıştır.
-
-Depo: https://github.com/tradesdontlie/tradingview-mcp. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** TradingView masaüstü uygulamasını kullanan ve grafik analiz süreçlerini yapay zekâ desteğiyle otomatize etmek isteyen profesyonel kullanıcılar içindir.
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/tradesdontlie/tradingview-mcp)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-22 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Script](https://trescout.com/dictionary/script/)
-- [Context](https://trescout.com/dictionary/context/)
-- [MCP](https://trescout.com/dictionary/mcp/)
-- [CLI](https://trescout.com/dictionary/cli/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/tradingview-mcp/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -94960,16 +94876,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir arama motorudur. Kullanıcıların iş ilanlarını taramasına ve bulmasına olanak tanıyan bir platform sunar.
 
-- ★ 3.855
+- ★ 3.859
 - Go
 - GitHub Trending · 2026-10-22
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 3.855 → 3.859, son sürüm deploy-20261203-0555 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 3.820 → 3.855, son sürüm deploy-20261203-0407 (3 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 3.794 → 3.820, son sürüm deploy-20261201-1113 (1 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 3.793 → 3.794, son sürüm deploy-20261129-1442 (29 Kasım 2026).
-- **29 Kasım 2026:** Yıldız 3.782 → 3.793, son sürüm deploy-20261129-1335 (29 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -95039,12 +94955,13 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Bonsai demo projesi, makine öğrenimi (machine learning) modellerinin dağıtım süreçlerini basitleştirmek için tasarlanmış bir araç seti sunuyor. Yazılım, karmaşık model mimarilerini yönetilebilir iş akışlarına dönüştürerek geliştiricilerin uygulama süreçlerini optimize etmesine yardımcı oluyor.
 
-- ★ 2.706
+- ★ 3.709
 - Shell
 - GitHub Trending · 2026-07-17
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 2.706 → 3.709.
 - **19 Eylül 2026:** Yıldız 1.587 → 2.706.
 
 ## Ne kazandırır?
@@ -97084,16 +97001,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 OpenClaw Windows düğümü (node), sistem tepsisi uygulaması, paylaşılan kütüphane ve PowerToys komut paleti uzantısı aracılığıyla Windows işletim sistemi üzerinde bütünleşik bir yönetim paketi sunuyor. C# diliyle geliştirilen bu araç, sistem kaynaklarına erişimi ve kullanıcı iş akışlarını standartlaştırmayı hedefliyor.
 
-- ★ 2.203
+- ★ 2.228
 - C#
 - GitHub Trending · 2026-06-05
 
 ## Güncelleme
 
+- **3 Aralık 2026:** Yıldız 2.203 → 2.228, son sürüm v2026.12.1 (3 Aralık 2026).
 - **17 Kasım 2026:** Yıldız 2.190 → 2.203, son sürüm v2026.11.3 (16 Kasım 2026).
 - **8 Kasım 2026:** Yıldız 2.139 → 2.190, son sürüm v2026.11.1 (7 Kasım 2026).
 - **8 Ekim 2026:** Yıldız 2.114 → 2.139, son sürüm v2026.9.8-1 (7 Ekim 2026).
-- **15 Eylül 2026:** Yıldız 2.106 → 2.114, son sürüm v2026.9.4 (15 Eylül 2026).
 
 ## Ne kazandırır?
 

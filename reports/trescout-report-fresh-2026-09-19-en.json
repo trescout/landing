@@ -67,26 +67,6 @@
           }
         },
         {
-          "title": "tradesdontlie/tradingview-mcp",
-          "url": "https://github.com/tradesdontlie/tradingview-mcp",
-          "summary": "TradingView-mcp automates technical analysis processes by connecting the financial charting platform TradingView with the AI assistant Claude Code. This integration standardizes how users analyze market data and manage trading workflows.",
-          "meta": "JavaScript · ★ 6,538 · +79 today",
-          "returning": true,
-          "snapshot": {
-            "sourceId": "tradesdontlie/tradingview-mcp",
-            "capturedAt": "2026-09-19T08:33:23.931Z",
-            "metadata": {
-              "language": "JavaScript",
-              "popularity": 6538,
-              "engagementCount": 79,
-              "rank": 12,
-              "extra": {
-                "starsToday": 79
-              }
-            }
-          }
-        },
-        {
           "title": "rustfs/rustfs",
           "url": "https://github.com/rustfs/rustfs",
           "summary": "RustFS has been developed as a high-performance S3-compatible object storage system. It offers interoperability and data migration support with other S3-compatible platforms such as MinIO and Ceph.",

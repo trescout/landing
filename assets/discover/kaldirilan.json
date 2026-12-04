@@ -138,6 +138,16 @@
       "sozluk_terimleri": [],
       "tarih": "2026-11-28",
       "gerekce": "Yayın kararı · Apple/Hermès entitlement ve platform kısıtlarını aşma amacı, MobileGestalt değişikliği ve cihaz bütünlüğü riski; insan incelemesi sonrası TreScout kataloğundan kalıcı olarak çıkarıldı."
+    },
+    {
+      "slug": "tradingview-mcp",
+      "repolar": [
+        "https://github.com/tradesdontlie/tradingview-mcp"
+      ],
+      "sozluk_terimleri": [],
+      "tarih": "2026-12-04",
+      "gerekce": "Kaynak doğrulama kararı · katalogdaki GitHub deposu 404 dönüyor; güncel resmî kaynak doğrulanana kadar stale/yanlış keşif kaydı olarak yayından alındı.",
+      "pdf_arsivinde_tarihsel_iz": true
     }
   ]
 }

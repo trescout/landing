@@ -75,7 +75,6 @@ Kaynağı belli betikler evet. İnternetten alınan betik okunmadan çalıştır
 - [Omarchy](https://trescout.com/discover/omarchy/)
 - [Cmux](https://trescout.com/discover/cmux/)
 - [Meshery](https://trescout.com/discover/meshery/)
-- [Tradingview MCP](https://trescout.com/discover/tradingview-mcp/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 

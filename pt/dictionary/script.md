@@ -75,7 +75,6 @@ Scripts de fontes confiáveis, sim. Um script obtido da internet não deve ser e
 - [Omarchy](https://trescout.com/pt/discover/omarchy/)
 - [Cmux](https://trescout.com/pt/discover/cmux/)
 - [Meshery](https://trescout.com/pt/discover/meshery/)
-- [Tradingview MCP](https://trescout.com/pt/discover/tradingview-mcp/)
 
 Esta explicação foi escrita em linguagem simples para a TreScout com IA e **traduzida automaticamente** do original em turco · a versão turca é a que vale. Se algo parecer errado ou faltando, escreva para [hello@trescout.com](mailto:hello@trescout.com). [Ler em turco →](https://trescout.com/dictionary/script/)
 

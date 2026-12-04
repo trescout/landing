@@ -36562,41 +36562,6 @@
     "last_seen": "2026-10-06"
   },
   {
-    "slug": "tradingview-mcp",
-    "title": "Tradingview MCP",
-    "tagline": "TradingView-mcp, Claude Code ile TradingView masaüstü uygulamasını birbirine bağlayarak grafik analiz süreçlerini otomatize…",
-    "meta": "★ 6.935 · JavaScript",
-    "image": "/assets/discover/og/tradingview-mcp.webp",
-    "source": "GitHub",
-    "date": "2026-07-22",
-    "tags": [
-      "Yapay zekâ araçları",
-      "Geliştirici aracı"
-    ],
-    "stars": 6935,
-    "lite": false,
-    "headline": "TradingView için yapay zekâ entegrasyonu",
-    "last_review": "2026-12-03",
-    "tagline_en": "TradingView-mcp automates chart analysis processes by connecting Claude Code with the TradingView desktop application.",
-    "tagline_fr": "TradingView-mcp automatise les processus d'analyse graphique en connectant Claude Code à l'application de bureau TradingView.",
-    "tagline_pt": "TradingView-mcp automatiza processos de análise de gráficos conectando Claude Code com o aplicativo de desktop TradingView.",
-    "tagline_es": "TradingView-mcp automatiza los procesos de análisis de gráficos conectando Claude Code con la aplicación de escritorio TradingView.",
-    "tagline_de": "TradingView-mcp automatisiert Diagrammanalyseprozesse durch die Verbindung von Claude Code mit der TradingView-Desktopanwendung.",
-    "last_seen": "2026-09-19",
-    "guncellemeler": [
-      {
-        "tarih": "2026-08-31",
-        "yildiz": 5932,
-        "onceki_yildiz": 4930
-      },
-      {
-        "tarih": "2026-10-25",
-        "yildiz": 6935,
-        "onceki_yildiz": 5932
-      }
-    ]
-  },
-  {
     "slug": "llmfit",
     "title": "Llmfit",
     "tagline": "Rust diliyle geliştirilen llmfit, yüzlerce büyük dil modelini (large language model) ve sağlayıcıyı tarayarak donanımınızla…",
