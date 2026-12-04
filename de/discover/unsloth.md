@@ -2,16 +2,16 @@
 
 Unsloth ist eine Bibliothek, die das Training und die Ausführung großer Sprachmodelle (LLM) und Diffusionsmodelle in einer nativen Umgebung beschleunigt. Es macht die Feinabstimmung von Prozessen beliebter Modelle durch die Optimierung der Speichernutzung leichter zugänglich.
 
-- ★ 80.553
+- ★ 80.835
 - Python
 - GitHub Trending · 2026-08-14
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 80,553 → 80,835, neueste Version v0.1.929-beta (4. Dezember 2026).
 - **30. November 2026:** Sterne 80,228 → 80,553, neueste Version v0.1.926-beta (30. November 2026).
 - **25. November 2026:** Sterne 80,154 → 80,228, neueste Version v0.1.925-beta (25. November 2026).
 - **24. November 2026:** Sterne 80,078 → 80,154, neueste Version v0.1.924-beta (24. November 2026).
-- **23. November 2026:** Sterne 79,863 → 80,078, neueste Version v0.1.923-beta (23. November 2026).
 
 ## Was es bringt
 

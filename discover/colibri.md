@@ -2,16 +2,16 @@
 
 Colibri, büyük ölçekli uzmanlar karışımı (Mixture of Experts) modellerini düşük donanım gereksinimleriyle yerel bilgisayarlarda çalıştırmayı sağlayan C dili tabanlı bir motor. Uzman katmanlarını disk üzerinden akış yöntemiyle işleyerek, yüksek kapasiteli yapay zekâ modellerini kısıtlı donanımlarda çalıştırmayı mümkün kılıyor.
 
-- ★ 53.120
+- ★ 54.689
 - C
 - GitHub Trending · 2026-09-11
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 53.120 → 54.689, son sürüm v2.3.0 (3 Aralık 2026).
 - **23 Kasım 2026:** Yıldız 50.530 → 53.120, son sürüm v2.2.0 (22 Kasım 2026).
 - **13 Kasım 2026:** Yıldız 47.825 → 50.530, son sürüm v2.1.0 (31 Ekim 2026).
 - **5 Kasım 2026:** Yıldız 45.437 → 47.825, son sürüm v2.1.0 (31 Ekim 2026).
-- **1 Kasım 2026:** Yıldız 44.464 → 45.437, son sürüm v2.1.0 (31 Ekim 2026).
 
 ## Ne kazandırır?
 

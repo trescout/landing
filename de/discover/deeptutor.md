@@ -2,16 +2,16 @@
 
 DeepTutor ist ein auf lebenslangem Lernen basierendes privates Nachhilfesystem, das personalisierte Bildungsprozesse mithilfe von Schülerdaten bietet. Das Projekt zielt darauf ab, das Lernerlebnis mit künstlicher Intelligenz unterstützten individualisierten Nachhilfemethoden zu optimieren.
 
-- ★ 64.233
+- ★ 65.598
 - Python
 - GitHub Trending · 2026-07-16
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 64,233 → 65,598, neueste Version v1.7.5 (3. Dezember 2026).
 - **29. November 2026:** Sterne 61,163 → 64,233, neueste Version v1.7.4 (20. November 2026).
 - **21. November 2026:** Sterne 59,553 → 61,163, neueste Version v1.7.4 (20. November 2026).
 - **16. November 2026:** Sterne 58,993 → 59,553, neueste Version v1.7.3 (15. November 2026).
-- **14. November 2026:** Sterne 56,036 → 58,993, neueste Version v1.7.2 (6. November 2026).
 
 ## Was es bringt
 

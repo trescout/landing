@@ -2,16 +2,16 @@
 
 Book-to-skill projesi, teknik kitapların taşınabilir belge biçimlerini (PDF) Claude Code için kullanılabilir yetenek paketlerine (skills) dönüştürüyor. Bu araç, teknik kaynakların çalışma süreçlerinde doğrudan referans alınmasını ve uygulanmasını sağlıyor.
 
-- ★ 38.507
+- ★ 39.691
 - Python
 - GitHub Trending · 2026-07-29
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 38.507 → 39.691, son sürüm v2.1.0 (3 Aralık 2026).
 - **20 Kasım 2026:** Yıldız 37.805 → 38.507, son sürüm v2.0.1 (19 Kasım 2026).
 - **14 Kasım 2026:** Yıldız 35.999 → 37.805, son sürüm v1.4.0 (10 Ağustos 2026).
 - **25 Ekim 2026:** Yıldız 34.270 → 35.999, son sürüm v1.4.0 (10 Ağustos 2026).
-- **9 Ekim 2026:** Yıldız 32.588 → 34.270, son sürüm v1.4.0 (10 Ağustos 2026).
 
 ## Ne kazandırır?
 

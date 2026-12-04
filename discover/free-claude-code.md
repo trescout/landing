@@ -2,16 +2,16 @@
 
 Alishahryar1 tarafından geliştirilen free-claude-code, Claude Code ve Codex gibi yapay zekâ modellerine terminal, uygulama veya geliştirme ortamı (IDE) üzerinden ücretsiz erişim sağlıyor. Bu açık kaynaklı araç, OpenClaw gibi sesli komut desteği sunan platformlarla entegre çalışarak kullanıcıların yapay zekâ yeteneklerini farklı cihazlarda kullanmasına imkân tanıyor.
 
-- ★ 76.026
+- ★ 76.620
 - Python
 - GitHub Trending · 2026-08-04
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 76.026 → 76.620, son sürüm v6.19.71 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 75.988 → 76.026, son sürüm v6.19.69 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 74.714 → 75.988, son sürüm v6.19.67 (2 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 73.457 → 74.714, son sürüm v6.19.65 (30 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 73.300 → 73.457, son sürüm v6.19.58 (27 Kasım 2026).
 
 ## Ne kazandırır?
 

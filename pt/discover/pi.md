@@ -2,16 +2,16 @@
 
 Pi é um conjunto de ferramentas de agente de IA que oferece uma interface unificada para grandes modelos de linguagem (large language models) e automatiza processos de desenvolvimento de software. Ele facilita tarefas de codificação gerenciando ciclos de agentes por meio de uma interface de usuário baseada em terminal (TUI) e uma ferramenta de linha de comando (CLI).
 
-- ★ 124.284
+- ★ 125.610
 - TypeScript
 - GitHub Trending · 2026-09-16
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 124,284 → 125,610, versão mais recente v1.8.0 (3 de dezembro de 2026).
 - **27 de novembro de 2026:** Estrelas 123,842 → 124,284, versão mais recente v1.7.0 (27 de novembro de 2026).
 - **25 de novembro de 2026:** Estrelas 123,096 → 123,842, versão mais recente v1.6.1 (25 de novembro de 2026).
 - **21 de novembro de 2026:** Estrelas 121,239 → 123,096, versão mais recente v1.6.0 (20 de novembro de 2026).
-- **10 de novembro de 2026:** Estrelas 121,159 → 121,239, versão mais recente v1.5.2 (10 de novembro de 2026).
 
 ## O que você ganha
 

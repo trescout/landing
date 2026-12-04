@@ -2,16 +2,16 @@
 
 CopilotKit oferece uma pilha de front-end baseada em React e Angular para o desenvolvimento de agentes de inteligência artificial e UIs generativas. Ele fornece uma infraestrutura que permite que recursos inteligentes sejam integrados aos aplicativos por meio do protocolo AG-UI.
 
-- ★ 39.081
+- ★ 39.135
 - TypeScript
 - GitHub Trending · 2026-06-06
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 39,081 → 39,135, versão mais recente svelte/v0.1.1 (3 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 38,923 → 39,081, versão mais recente v1.91.0 (1 de dezembro de 2026).
 - **24 de novembro de 2026:** Estrelas 38,915 → 38,923, versão mais recente v1.90.2 (23 de novembro de 2026).
 - **23 de novembro de 2026:** Estrelas 38,854 → 38,915, versão mais recente v1.90.1 (23 de novembro de 2026).
-- **21 de novembro de 2026:** Estrelas 38,799 → 38,854, versão mais recente v1.90.0 (20 de novembro de 2026).
 
 ## O que você ganha
 

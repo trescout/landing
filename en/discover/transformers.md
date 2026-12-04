@@ -2,16 +2,16 @@
 
 Developed by Hugging Face, Transformers is a library used to train and run state-of-the-art machine learning models on different data types such as text, images, and audio. It provides developers with access to popular artificial intelligence models and the opportunity to fine-tune them.
 
-- ★ 169,555
+- ★ 169,622
 - Python
 - GitHub Trending · 2026-08-12
 
 ## Updates
 
+- **December 4, 2026:** Stars 169,555 → 169,622, latest release v5.26.0 (December 4, 2026).
 - **December 3, 2026:** Stars 169,486 → 169,555, latest release v5.25.1 (December 2, 2026).
 - **December 1, 2026:** Stars 169,249 → 169,486, latest release v5.25.0 (December 1, 2026).
 - **November 24, 2026:** Stars 169,355 → 169,249, latest release v5.24.1 (November 24, 2026).
-- **November 21, 2026:** Stars 168,954 → 169,355, latest release v5.24.0 (November 21, 2026).
 
 ## What you get
 

@@ -2,16 +2,16 @@
 
 Open Science, développé par AIPOCH, propose un environnement de travail IA local et indépendant du modèle pour la recherche scientifique. Le logiciel combine des notebooks Python et R avec des connexions de données pour permettre la réalisation de processus scientifiques reproductibles.
 
-- ★ 5 526
+- ★ 5 532
 - TypeScript
 - GitHub Trending · 2026-09-07
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 5,526 → 5,532, dernière version v1.4.2 (4 décembre 2026).
 - **3 décembre 2026:** Étoiles 5,600 → 5,526, dernière version v1.4.1 (2 décembre 2026).
 - **30 novembre 2026:** Étoiles 5,578 → 5,600, dernière version v1.4.0 (29 novembre 2026).
 - **26 novembre 2026:** Étoiles 5,570 → 5,578, dernière version v1.3.5 (26 novembre 2026).
-- **23 novembre 2026:** Étoiles 5,560 → 5,570, dernière version v1.3.4 (23 novembre 2026).
 
 ## Ce que ça vous apporte
 

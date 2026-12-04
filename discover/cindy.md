@@ -2,16 +2,16 @@
 
 Cindy, projelerinizde ve uygulamalarınızda gerçek işleri tamamlamak üzere tasarlanmış, kutudan çıktığı gibi çalışabilen açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir yapay zekâ ajanıdır. Birden fazla model ve aracı tek bir yapıda birleştirerek kullanıcıların iş akışlarını yönetmelerine olanak tanır.
 
-- ★ 10.937
+- ★ 10.992
 - TypeScript
 - GitHub Trending · 2026-10-25
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 10.937 → 10.992, son sürüm v0.1.160 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 10.884 → 10.937, son sürüm v0.1.155 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 10.836 → 10.884, son sürüm v0.1.153 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 10.687 → 10.836, son sürüm v0.1.150 (30 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 10.622 → 10.687, son sürüm v0.1.148 (26 Kasım 2026).
 
 ## Ne kazandırır?
 

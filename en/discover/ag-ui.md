@@ -2,16 +2,16 @@
 
 AG-UI is an open-source and event-driven communication protocol that connects AI agents to user interfaces. It simplifies application integrations by enabling developers to establish a standard data flow between AI agents and user interfaces.
 
-- ★ 22,373
+- ★ 22,611
 - TypeScript
 - GitHub Trending · 2026-11-15
 
 ## Updates
 
+- **December 4, 2026:** Stars 22,373 → 22,611, latest release release/2026-12-03 (December 3, 2026).
 - **December 1, 2026:** Stars 22,011 → 22,373, latest release release/2026-12-01 (December 1, 2026).
 - **November 28, 2026:** Stars 20,988 → 22,011, latest release release/2026-11-27 (November 27, 2026).
 - **November 21, 2026:** Stars 20,398 → 20,988, latest release release/2026-11-21 (November 21, 2026).
-- **November 18, 2026:** Stars 19,320 → 20,398, latest release release/2026-11-17 (November 17, 2026).
 
 ## What you get
 

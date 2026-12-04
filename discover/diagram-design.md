@@ -2,16 +2,16 @@
 
 Cathryn Lavery tarafından geliştirilen diagram-design, yapay zekâ destekli kodlama aracı Claude Code için hazırlanan 29 farklı editoryal diyagram türünü içeriyor. Bu kütüphane, karmaşık diyagramları standart şema araçları yerine doğrudan HTML ve ölçeklenebilir vektör grafikleri (SVG) kullanarak temiz bir şekilde sunuyor.
 
-- ★ 74.785
+- ★ 79.108
 - HTML
 - GitHub Trending · 2026-08-13
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 74.785 → 79.108.
 - **28 Kasım 2026:** Yıldız 71.208 → 74.785.
 - **24 Kasım 2026:** Yıldız 67.690 → 71.208.
 - **17 Kasım 2026:** Yıldız 64.430 → 67.690.
-- **3 Kasım 2026:** Yıldız 61.113 → 64.430.
 
 ## Ne kazandırır?
 

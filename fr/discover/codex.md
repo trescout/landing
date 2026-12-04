@@ -2,15 +2,15 @@
 
 Codex CLI est un agent de codage qui s’exécute dans le terminal de votre ordinateur local. Il peut examiner du code, modifier des fichiers et exécuter des commandes.
 
-- ★ 137 035
+- ★ 137 328
 - GitHub Trending · 2026-08-23
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 137,035 → 137,328, dernière version rust-v0.174.0 (4 décembre 2026).
 - **2 décembre 2026:** Étoiles 136,278 → 137,035, dernière version rust-v0.173.0 (2 décembre 2026).
 - **24 novembre 2026:** Étoiles 135,918 → 136,278, dernière version rust-v0.172.0 (24 novembre 2026).
 - **20 novembre 2026:** Étoiles 135,788 → 135,918, dernière version rust-v0.171.0 (20 novembre 2026).
-- **18 novembre 2026:** Étoiles 135,207 → 135,788, dernière version rust-v0.170.0 (18 novembre 2026).
 
 ## Installation
 

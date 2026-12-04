@@ -2,16 +2,16 @@
 
 Goose es un agente de inteligencia artificial de código abierto que va más allá de las sugerencias de código y automatiza la instalación, ejecución, edición y prueba de software. Desarrollada con el lenguaje Rust, esta herramienta tiene como objetivo gestionar los flujos de trabajo de desarrollo de software de un extremo a otro mediante la integración con diferentes modelos de lenguajes principales (LLM).
 
-- ★ 57.030
+- ★ 57.306
 - Rust
 - GitHub Trending · 2026-06-08
 
 ## Actualizaciones
 
+- **4 de diciembre de 2026:** Estrellas 57,030 → 57,306, última versión v1.62.0 (4 de diciembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 56,980 → 57,030, última versión v1.61.1 (26 de noviembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 56,807 → 56,980, última versión v1.61.0 (25 de noviembre de 2026).
 - **20 de noviembre de 2026:** Estrellas 56,758 → 56,807, última versión v1.60.2 (20 de noviembre de 2026).
-- **18 de noviembre de 2026:** Estrellas 56,675 → 56,758, última versión v1.60.1 (18 de noviembre de 2026).
 
 ## Qué aporta
 

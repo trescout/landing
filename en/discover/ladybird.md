@@ -2,15 +2,15 @@
 
 Ladybird is an independent web browser and browser-engine project based on web standards. The official README describes it as pre-alpha and intended only for developers; its multi-process design keeps network connections and image decoding in separate processes.
 
-- ★ 70,067
+- ★ 70,413
 - GitHub Trending · 2026-08-09
 
 ## Updates
 
+- **December 4, 2026:** Stars 70,067 → 70,413, latest release 2026.49.1 (December 4, 2026).
 - **November 30, 2026:** Stars 69,889 → 70,067, latest release 2026.48.2 (November 30, 2026).
 - **November 29, 2026:** Stars 69,377 → 69,889, latest release 2026.48.1 (November 28, 2026).
 - **November 26, 2026:** Stars 69,073 → 69,377, latest release 2026.48.0 (November 26, 2026).
-- **November 25, 2026:** Stars 67,482 → 69,073, latest release 2026.47.8 (November 25, 2026).
 
 ## Installation
 

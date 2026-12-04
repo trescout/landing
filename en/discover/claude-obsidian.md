@@ -2,16 +2,16 @@
 
 A local-first knowledge system for Claude Code and compatible Agent Skills servers. It converts source materials into citation-backed, linked Obsidian pages.
 
-- ★ 16,714
+- ★ 16,944
 - Python
 - GitHub Trending · 2026-08-25
 
 ## Updates
 
+- **December 4, 2026:** Stars 16,714 → 16,944, latest release v3.1.0 (December 3, 2026).
 - **November 23, 2026:** Stars 15,713 → 16,714, latest release v3.0.1 (October 21, 2026).
 - **October 22, 2026:** Stars 14,822 → 15,713, latest release v3.0.1 (October 21, 2026).
 - **September 11, 2026:** Stars 14,727 → 14,822, latest release v2.2.0 (September 10, 2026).
-- **September 8, 2026:** Stars 13,706 → 14,727, latest release v2.1.1 (August 25, 2026).
 
 ## Installation
 

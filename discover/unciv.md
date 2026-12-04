@@ -2,16 +2,16 @@
 
 Unciv, Civilization V oyununun açık kaynak kodlu, minimalist ve çapraz platformlu bir masaüstü ve Android uyarlamasıdır. Kotlin ve LibGDX altyapısıyla geliştirilen proje, orijinal 4X strateji mekaniklerini sıfır donanım yükü ve yüksek mod desteğiyle sunar.
 
-- ★ 11.683
+- ★ 11.697
 - Kotlin
 - GitHub Trending · 2026-06-18
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 11.683 → 11.697, son sürüm 5.0.5 (4 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 11.634 → 11.683, son sürüm 5.0.4 (30 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 11.626 → 11.634, son sürüm 5.0.3 (24 Kasım 2026).
 - **22 Kasım 2026:** Yıldız 11.605 → 11.626, son sürüm 5.0.2 (22 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 11.567 → 11.605, son sürüm 5.0.1 (17 Kasım 2026).
 
 ## Ne kazandırır?
 

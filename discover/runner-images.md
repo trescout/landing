@@ -2,16 +2,16 @@
 
 GitHub Actions runner görüntüleri (runner images), yazılım geliştirme süreçlerini otomatize eden GitHub Actions platformunun kullandığı sanal makine ortamlarını barındırıyor. Bu görüntüler, yazılım test ve dağıtım süreçlerinde ihtiyaç duyulan önceden yapılandırılmış işletim sistemi ve araç setlerini sağlıyor.
 
-- ★ 13.631
+- ★ 13.635
 - PowerShell
 - GitHub Trending · 2026-09-27
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 13.631 → 13.635, son sürüm win25/20261129.346 (30 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 13.631 → 13.631, son sürüm win25/20261124.341 (25 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 13.618 → 13.631, son sürüm ubuntu24/20261122.23 (23 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 13.594 → 13.618, son sürüm macos-26-arm64/20261117.0516 (18 Kasım 2026).
-- **16 Kasım 2026:** Yıldız 13.591 → 13.594, son sürüm win11-vs2026-arm64/20261112.217 (13 Kasım 2026).
 
 ## Ne kazandırır?
 

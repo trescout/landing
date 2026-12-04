@@ -2,16 +2,16 @@
 
 Hallmark est un fichier de style développé pour réduire l'impact du contenu standard produit par l'intelligence artificielle (AI slop) sur la conception. Claude Code veille à ce que les interfaces utilisées dans des outils tels que Cursor et Codex acquièrent une esthétique unique et humaine.
 
-- ★ 63 538
+- ★ 66 818
 - CSS
 - GitHub Trending · 2026-07-13
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 63,538 → 66,818.
 - **30 novembre 2026:** Étoiles 60,419 → 63,538.
 - **24 novembre 2026:** Étoiles 57,474 → 60,419.
 - **18 novembre 2026:** Étoiles 54,122 → 57,474.
-- **13 novembre 2026:** Étoiles 51,123 → 54,122.
 
 ## Ce que ça vous apporte
 

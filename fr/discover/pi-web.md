@@ -2,16 +2,16 @@
 
 Pi-web offre une interface utilisateur Web améliorée (interface utilisateur Web) pour l'agent de codage Pi. Cet outil, écrit en langage TypeScript, permet de gérer les processus de codage via une interface visuelle.
 
-- ★ 8 465
+- ★ 8 553
 - TypeScript
 - GitHub Trending · 2026-07-22
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 8,465 → 8,553, dernière version v0.21.0 (4 décembre 2026).
 - **28 novembre 2026:** Étoiles 8,424 → 8,465, dernière version v0.20.0 (28 novembre 2026).
 - **26 novembre 2026:** Étoiles 8,343 → 8,424, dernière version v0.19.0 (26 novembre 2026).
 - **21 novembre 2026:** Étoiles 8,238 → 8,343, dernière version v0.18.0 (20 novembre 2026).
-- **15 novembre 2026:** Étoiles 8,196 → 8,238, dernière version v0.17.0 (14 novembre 2026).
 
 ## Ce que ça vous apporte
 

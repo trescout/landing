@@ -2,17 +2,17 @@
 
 **claude-mem**, yapay zekâ ajanlarınızın **oturumlar arası hatırlama** yapabilmesini sağlar. Bir oturumda gerçekleşen her şeyi yakalar, yapay zekâ ile anlamlı özetlere dönüştürür ve sonraki oturumda ilgili bağlamı geri sunar. Claude Code, Codex, Gemini, Copilot ve OpenCode ile uyumludur.
 
-- ★ 121.228
+- ★ 121.746
 - TypeScript
 - Apache-2.0
 - GitHub Trending · 26 May 2026
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 121.228 → 121.746, son sürüm v17.2.3 (4 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 121.152 → 121.228, son sürüm v17.2.0 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 120.866 → 121.152, son sürüm v17.1.3 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 120.126 → 120.866, son sürüm v17.1.1 (29 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 119.893 → 120.126, son sürüm v17.0.2 (26 Kasım 2026).
 
 - **Kimin için:** AI kodlama ajanı kullananlar
 - **Zorluk:** Kolay · tek komutla kurulum

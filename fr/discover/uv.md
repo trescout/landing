@@ -2,16 +2,16 @@
 
 Développé avec le langage de programmation Rust, uv est un outil ultra-rapide conçu pour gérer les projets et paquets Python. Il offre une alternative axée sur les performances aux gestionnaires de paquets traditionnels (pip, pip-tools).
 
-- ★ 92 833
+- ★ 92 996
 - Rust
 - GitHub Trending · 2026-11-19
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 92,833 → 92,996, dernière version 0.13.13 (4 décembre 2026).
 - **1 décembre 2026:** Étoiles 92,820 → 92,833, dernière version 0.13.12 (1 décembre 2026).
 - **1 décembre 2026:** Étoiles 92,643 → 92,820, dernière version 0.13.11 (1 décembre 2026).
 - **25 novembre 2026:** Étoiles 92,294 → 92,643, dernière version 0.13.10 (24 novembre 2026).
-- **19 novembre 2026:** Étoiles 92,286 → 92,294, dernière version 0.13.9 (17 novembre 2026).
 
 ## Ce que ça vous apporte
 

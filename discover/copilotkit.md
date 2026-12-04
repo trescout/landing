@@ -2,16 +2,16 @@
 
 CopilotKit, yapay zekâ ajanları ve üretken arayüzler (generative UI) geliştirmek için React ve Angular tabanlı bir ön yüz yığını (frontend stack) sunuyor. AG-UI protokolü üzerinden uygulamalara akıllı yetenekler entegre edilmesini sağlayan bir altyapı sağlıyor.
 
-- ★ 39.081
+- ★ 39.135
 - TypeScript
 - GitHub Trending · 2026-06-06
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 39.081 → 39.135, son sürüm svelte/v0.1.1 (3 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 38.923 → 39.081, son sürüm v1.91.0 (1 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 38.915 → 38.923, son sürüm v1.90.2 (23 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 38.854 → 38.915, son sürüm v1.90.1 (23 Kasım 2026).
-- **21 Kasım 2026:** Yıldız 38.799 → 38.854, son sürüm v1.90.0 (20 Kasım 2026).
 
 ## Ne kazandırır?
 

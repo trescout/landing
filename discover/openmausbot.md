@@ -2,16 +2,16 @@
 
 OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open source) bir Grok Bot alternatifidir. Yazılım, botların kullanabileceği sanal bir makine desteğiyle birlikte gelir.
 
-- ★ 30.168
+- ★ 30.559
 - TypeScript
 - GitHub Trending · 2026-10-30
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 30.168 → 30.559, son sürüm v0.1.194 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 30.112 → 30.168, son sürüm v0.1.193 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 29.708 → 30.112, son sürüm v0.1.192 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 28.972 → 29.708, son sürüm v0.1.190 (1 Aralık 2026).
-- **29 Kasım 2026:** Yıldız 28.698 → 28.972, son sürüm v0.1.187 (29 Kasım 2026).
 
 ## Ne kazandırır?
 

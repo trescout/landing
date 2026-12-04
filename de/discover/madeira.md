@@ -15,7 +15,7 @@ Madeira ist ein Kompatibilitätsschicht-Projekt, das es ermöglicht, Windows-Spi
 
 ## Was es bringt
 
-- Ermöglicht es Ihnen, Windows-PC-Spiele auf iPhones ohne Jailbreak zu spielen.
+- Damit können Sie Windows-Computerspiele auf iPhone-Geräten ohne Jailbreak spielen.
 - Für die Prozessorübersetzung wird das Prozessor-Emulationstool FEX-Emu verwendet.
 - Für die Grafikkonvertierung nutzt es das Grafikkonverter-Tool DXMT.
 
@@ -31,7 +31,7 @@ git clone --recurse-submodules <this repo>
 
 Fügen Sie dies in Ihren Agenten ein (Claude Code · Codex · Antigravity)
 
-Ich möchte das Madeira-Projekt installieren und ausführen. Können Sie mir als jemandem ohne Programmierkenntnisse Schritt für Schritt erklären, wie ich diese Kompatibilitätsschicht auf meinem iPhone ohne Jailbreak einrichte? Erklären Sie, wie man den erforderlichen Debugger bekommt und die Sideloading-Schritte durchführt.
+Ich möchte das Madeira-Projekt einrichten und ausführen. Können Sie mir als Nicht-Programmierer Schritt für Schritt erklären, wie ich diese Kompatibilitätsebene auf meinem iPhone ohne Jailbreak konfiguriere? Sagen Sie mir, wie ich die notwendigen Debugger- und Sideloading-Schritte durchführe.
 
 Repository: https://github.com/willfaust/Madeira. Richte dich bei der Installation und Ausführung nach den offiziellen Anweisungen in der README-Datei dieses Repositorys.
 

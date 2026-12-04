@@ -2,16 +2,16 @@
 
 Rocket.Chat offers a secure communications operating system designed for mission-critical operations. The platform, developed with the TypeScript language, aims to centralize internal messaging and collaboration processes.
 
-- ★ 46,386
+- ★ 46,603
 - TypeScript
 - GitHub Trending · 2026-06-18
 
 ## Updates
 
+- **December 4, 2026:** Stars 46,386 → 46,603, latest release 9.1.0 (December 3, 2026).
 - **November 10, 2026:** Stars 46,375 → 46,386, latest release 9.0.0 (November 10, 2026).
 - **November 6, 2026:** Stars 46,215 → 46,375, latest release 8.9.1 (November 6, 2026).
 - **October 6, 2026:** Stars 46,098 → 46,215, latest release 8.9.0 (October 5, 2026).
-- **September 10, 2026:** Stars 46,064 → 46,098, latest release 8.8.1 (September 9, 2026).
 
 ## What you get
 

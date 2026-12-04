@@ -2,16 +2,16 @@
 
 Rust diliyle yazılan ai-memory, yapay zekâ ajanları için uzun süreli bellek (long term memory) çözümü sunuyor. Farklı ajan sağlayıcıları arasında veri aktarımını kolaylaştırarak yazılım geliştirme süreçlerinde kullanılan komut satırı arayüzlerinin (CLI) sürekliliğini destekliyor.
 
-- ★ 16.725
+- ★ 16.769
 - Rust
 - GitHub Trending · 2026-08-18
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 16.725 → 16.769, son sürüm v3.7.2 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 16.691 → 16.725, son sürüm v3.7.0 (3 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 16.673 → 16.691, son sürüm v3.6.7 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 16.582 → 16.673, son sürüm v3.6.6 (1 Aralık 2026).
-- **29 Kasım 2026:** Yıldız 16.509 → 16.582, son sürüm v3.6.5 (28 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,16 +2,16 @@
 
 O oh-my-hermes, desenvolvido para o Hermes Agent, oferece pacotes de inteligência de codificação, sistema de memória de longo prazo e fluxo de trabalho orientado a modelos em um único plugin. Esta ferramenta, que otimiza os processos de desenvolvimento de software, proporciona aos desenvolvedores um ambiente de trabalho abrangente com sua estrutura baseada em Python.
 
-- ★ 6.244
+- ★ 6.376
 - Python
 - GitHub Trending · 2026-09-15
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 6,244 → 6,376, versão mais recente v5.0.3 (4 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 6,055 → 6,244, versão mais recente v5.0.2 (1 de dezembro de 2026).
 - **26 de novembro de 2026:** Estrelas 5,849 → 6,055, versão mais recente v5.0.1 (26 de novembro de 2026).
 - **21 de novembro de 2026:** Estrelas 5,829 → 5,849, versão mais recente v5.0.0 (21 de novembro de 2026).
-- **21 de novembro de 2026:** Estrelas 5,708 → 5,829, versão mais recente v4.0.9 (20 de novembro de 2026).
 
 ## O que você ganha
 
@@ -58,7 +58,6 @@ Diga-me o que devo ver na tela ao final de cada etapa. Se ocorrer um erro, colar
 ## Termos relacionados do glossário
 
 - [Hermes Agent](https://trescout.com/pt/dictionary/hermes-agent/)
-- [v4.0](https://trescout.com/pt/dictionary/v4-0/)
 - [Agent](https://trescout.com/pt/dictionary/agent/)
 - [Artificial Intelligence](https://trescout.com/pt/dictionary/artificial-intelligence/)
 

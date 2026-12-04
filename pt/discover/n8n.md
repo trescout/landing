@@ -2,15 +2,15 @@
 
 O n8n combina canvas visual, código personalizado, agentes de IA e workflows em uma plataforma de automação fair-code. Ele oferece implantação self-hosted ou cloud e pode incluir diferentes provedores de modelos nos workflows.
 
-- ★ 212.943
+- ★ 213.122
 - GitHub Trending · 2026-08-23
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 212,943 → 213,122, versão mais recente n8n@3.4.4 (4 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 212,915 → 212,943, versão mais recente n8n@3.4.3 (3 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 212,766 → 212,915, versão mais recente n8n@3.4.2 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 212,609 → 212,766, versão mais recente n8n@3.4.1 (26 de novembro de 2026).
-- **30 de novembro de 2026:** Estrelas 212,409 → 212,609, versão mais recente n8n@2.49.9 (30 de novembro de 2026).
 
 ## Instalação
 

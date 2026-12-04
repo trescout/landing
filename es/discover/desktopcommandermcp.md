@@ -2,16 +2,16 @@
 
 DesktopCommanderMCP es un servidor de protocolo de contexto modelo desarrollado para Claude que proporciona control de terminal, búsqueda de sistemas de archivos y capacidades de edición de archivos basadas en diferencias al modelo de inteligencia artificial. Escrita en TypeScript, esta herramienta permite que la inteligencia artificial realice operaciones directas en sistemas de archivos locales.
 
-- ★ 10.354
+- ★ 10.524
 - TypeScript
 - GitHub Trending · 2026-07-09
 
 ## Actualizaciones
 
+- **4 de diciembre de 2026:** Estrellas 10,354 → 10,524, última versión v0.3.5 (3 de diciembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 10,299 → 10,354, última versión v0.3.4 (18 de noviembre de 2026).
 - **13 de noviembre de 2026:** Estrellas 10,280 → 10,299, última versión v0.3.3 (12 de noviembre de 2026).
 - **10 de noviembre de 2026:** Estrellas 10,088 → 10,280, última versión v0.3.2 (10 de noviembre de 2026).
-- **22 de octubre de 2026:** Estrellas 10,028 → 10,088, última versión v0.3.1 (22 de octubre de 2026).
 
 ## Qué aporta
 

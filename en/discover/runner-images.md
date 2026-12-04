@@ -2,16 +2,16 @@
 
 GitHub Actions runner images contain the virtual machine environments used by the GitHub Actions platform, which automates software development processes. These images provide the pre-configured operating system and toolsets needed in software testing and deployment processes.
 
-- ★ 13,631
+- ★ 13,635
 - PowerShell
 - GitHub Trending · 2026-09-27
 
 ## Updates
 
+- **December 4, 2026:** Stars 13,631 → 13,635, latest release win25/20261129.346 (November 30, 2026).
 - **November 27, 2026:** Stars 13,631 → 13,631, latest release win25/20261124.341 (November 25, 2026).
 - **November 27, 2026:** Stars 13,618 → 13,631, latest release ubuntu24/20261122.23 (November 23, 2026).
 - **November 21, 2026:** Stars 13,594 → 13,618, latest release macos-26-arm64/20261117.0516 (November 18, 2026).
-- **November 16, 2026:** Stars 13,591 → 13,594, latest release win11-vs2026-arm64/20261112.217 (November 13, 2026).
 
 ## What you get
 

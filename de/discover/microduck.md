@@ -2,16 +2,16 @@
 
 Der von Pollen Robotics entwickelte microduck ist ein 25 Zentimeter großer zweibeiniger Entenroboter, der von einem Rockchip RK3566-Prozessor angetrieben wird. Die in der Programmiersprache Rust geschriebene Software steuert fünfzehn Servos über neuronale Richtlinien (neural policies), um die Bewegungs- und Steuerungsprozesse des Roboters auszuführen.
 
-- ★ 14.002
+- ★ 14.287
 - Rust
 - GitHub Trending · 2026-10-25
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 14,002 → 14,287, neueste Version daemon-v0.23.2 (3. Dezember 2026).
 - **23. November 2026:** Sterne 13,903 → 14,002, neueste Version daemon-v0.23.1 (23. November 2026).
 - **18. November 2026:** Sterne 13,862 → 13,903, neueste Version daemon-v0.23.0 (18. November 2026).
 - **17. November 2026:** Sterne 13,779 → 13,862, neueste Version daemon-v0.22.0 (17. November 2026).
-- **14. November 2026:** Sterne 13,761 → 13,779, neueste Version daemon-v0.21.1 (13. November 2026).
 
 ## Was es bringt
 

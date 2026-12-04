@@ -2,16 +2,16 @@
 
 Cognee é uma plataforma de código aberto que fornece memória de longo prazo entre sessões para agentes de inteligência artificial. Ele permite que os agentes armazenem e recuperem dados de forma estruturada, usando um mecanismo de gráfico de conhecimento auto-hospedado.
 
-- ★ 33.648
+- ★ 33.837
 - Python
 - GitHub Trending · 2026-06-22
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 33,648 → 33,837, versão mais recente v1.6.12 (4 de dezembro de 2026).
 - **26 de novembro de 2026:** Estrelas 33,396 → 33,648, versão mais recente v1.6.11 (26 de novembro de 2026).
 - **19 de novembro de 2026:** Estrelas 33,392 → 33,396, versão mais recente v1.6.10 (18 de novembro de 2026).
 - **18 de novembro de 2026:** Estrelas 33,286 → 33,392, versão mais recente v1.6.9 (18 de novembro de 2026).
-- **13 de novembro de 2026:** Estrelas 33,116 → 33,286, versão mais recente v1.6.8 (12 de novembro de 2026).
 
 ## O que você ganha
 

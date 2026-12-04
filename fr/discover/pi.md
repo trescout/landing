@@ -2,16 +2,16 @@
 
 Pi est une boîte à outils d'agents d'intelligence artificielle qui offre une interface unifiée pour les grands modèles de langage (LLM) et automatise les processus de développement logiciel. Il facilite les tâches de codage en gérant les boucles d'agents via une interface utilisateur basée sur le terminal (TUI) et un outil de ligne de commande (CLI).
 
-- ★ 124 284
+- ★ 125 610
 - TypeScript
 - GitHub Trending · 2026-09-16
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 124,284 → 125,610, dernière version v1.8.0 (3 décembre 2026).
 - **27 novembre 2026:** Étoiles 123,842 → 124,284, dernière version v1.7.0 (27 novembre 2026).
 - **25 novembre 2026:** Étoiles 123,096 → 123,842, dernière version v1.6.1 (25 novembre 2026).
 - **21 novembre 2026:** Étoiles 121,239 → 123,096, dernière version v1.6.0 (20 novembre 2026).
-- **10 novembre 2026:** Étoiles 121,159 → 121,239, dernière version v1.5.2 (10 novembre 2026).
 
 ## Ce que ça vous apporte
 

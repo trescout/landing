@@ -2,16 +2,16 @@
 
 elementalsouls/Claude-BugHunter propose un kit de compétences fonctionnant sur Claude Code pour le débogage et les exercices de red-teaming externe. Développé en Python, cet outil offre un contenu complet comprenant des modèles de rapports couvrant 24 classes de vulnérabilités fondamentales et des matrices d'attaques d'infrastructure.
 
-- ★ 33 380
+- ★ 35 191
 - Python
 - GitHub Trending · 2026-11-16
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 33,380 → 35,191, dernière version v2.1 (5 juin 2026).
 - **3 décembre 2026:** Étoiles 31,481 → 33,380, dernière version v2.1 (5 juin 2026).
 - **1 décembre 2026:** Étoiles 29,964 → 31,481, dernière version v2.1 (5 juin 2026).
 - **30 novembre 2026:** Étoiles 26,892 → 29,964, dernière version v2.1 (5 juin 2026).
-- **28 novembre 2026:** Étoiles 25,512 → 26,892, dernière version v2.1 (5 juin 2026).
 
 ## Ce que ça vous apporte
 

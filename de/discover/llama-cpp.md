@@ -2,7 +2,7 @@
 
 Llama.cpp ist eine C- und C++-basierte Inferenzbibliothek, die die effiziente Ausführung großer Sprachmodelle auf Standardhardware ermöglicht. Die Software erleichtert durch ihren geringen Speicherverbrauch und ihre hochleistungsorientierte Struktur die Ausführung von Modellen der künstlichen Intelligenz auf lokalen Geräten.
 
-- ★ 136.347
+- ★ 137.286
 - C++
 - GitHub Trending · 2026-06-08
 
@@ -10,10 +10,10 @@ Llama.cpp ist eine C- und C++-basierte Inferenzbibliothek, die die effiziente Au
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 136,347 → 137,286, neueste Version v1.1.1 (4. Dezember 2026).
 - **26. November 2026:** Sterne 134,909 → 136,347, neueste Version v1.1.0 (26. November 2026).
 - **14. November 2026:** Sterne 133,399 → 134,909, neueste Version v1.0.0 (13. November 2026).
 - **5. November 2026:** Sterne 132,691 → 133,399, neueste Version v0.9.0 (4. November 2026).
-- **29. Oktober 2026:** Sterne 131,352 → 132,691, neueste Version v0.8.0 (28. Oktober 2026).
 
 ## Was es bringt
 

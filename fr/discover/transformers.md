@@ -2,16 +2,16 @@
 
 Développé par Hugging Face, Transformers est une bibliothèque utilisée pour former et exécuter des modèles d'apprentissage automatique de pointe sur différents types de données tels que le texte, les images et l'audio. Il permet aux développeurs d'accéder à des modèles d'intelligence artificielle populaires et de les affiner.
 
-- ★ 169 555
+- ★ 169 622
 - Python
 - GitHub Trending · 2026-08-12
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 169,555 → 169,622, dernière version v5.26.0 (4 décembre 2026).
 - **3 décembre 2026:** Étoiles 169,486 → 169,555, dernière version v5.25.1 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 169,249 → 169,486, dernière version v5.25.0 (1 décembre 2026).
 - **24 novembre 2026:** Étoiles 169,355 → 169,249, dernière version v5.24.1 (24 novembre 2026).
-- **21 novembre 2026:** Étoiles 168,954 → 169,355, dernière version v5.24.0 (21 novembre 2026).
 
 ## Ce que ça vous apporte
 

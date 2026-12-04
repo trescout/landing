@@ -2,16 +2,16 @@
 
 Developed for Hermes Agent, oh-my-hermes offers coding intelligence, a long-term memory system, and model-driven workflow packages in a single plugin. This tool, which optimizes software development processes, provides developers with a comprehensive working environment through its Python-based structure.
 
-- ★ 6,244
+- ★ 6,376
 - Python
 - GitHub Trending · 2026-09-15
 
 ## Updates
 
+- **December 4, 2026:** Stars 6,244 → 6,376, latest release v5.0.3 (December 4, 2026).
 - **December 1, 2026:** Stars 6,055 → 6,244, latest release v5.0.2 (December 1, 2026).
 - **November 26, 2026:** Stars 5,849 → 6,055, latest release v5.0.1 (November 26, 2026).
 - **November 21, 2026:** Stars 5,829 → 5,849, latest release v5.0.0 (November 21, 2026).
-- **November 21, 2026:** Stars 5,708 → 5,829, latest release v4.0.9 (November 20, 2026).
 
 ## What you get
 
@@ -58,7 +58,6 @@ Tell me what I should see on the screen at the end of each step. If an error occ
 ## Related dictionary terms
 
 - [Hermes Agent](https://trescout.com/en/dictionary/hermes-agent/)
-- [v4.0](https://trescout.com/en/dictionary/v4-0/)
 - [Agent](https://trescout.com/en/dictionary/agent/)
 - [Artificial Intelligence](https://trescout.com/en/dictionary/artificial-intelligence/)
 

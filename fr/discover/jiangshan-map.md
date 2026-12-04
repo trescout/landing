@@ -2,16 +2,16 @@
 
 DeanChensj/jiangshan-map est un atlas historique interactif et une application de chronologie qui explore l'histoire chinoise à travers 18 dynasties. Développé en JavaScript, ce projet présente le développement des colonies et des itinéraires de poésie classique de l'Antiquité à nos jours sur une carte, avec 198 images de régions différentes.
 
-- ★ 9 446
+- ★ 9 984
 - JavaScript
 - GitHub Trending · 2026-11-17
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 9,446 → 9,984, dernière version v1.6.0 (4 décembre 2026).
 - **27 novembre 2026:** Étoiles 8,484 → 9,446, dernière version v1.5.0 (27 novembre 2026).
 - **20 novembre 2026:** Étoiles 8,157 → 8,484, dernière version v1.4.0 (20 novembre 2026).
 - **19 novembre 2026:** Étoiles 7,126 → 8,157, dernière version v1.3.0 (13 novembre 2026).
-- **17 novembre 2026:** Étoiles 7,113 → 7,126, dernière version v1.3.0 (13 novembre 2026).
 
 ## Ce que ça vous apporte
 

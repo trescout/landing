@@ -2,16 +2,16 @@
 
 CopilotKit bietet einen auf React und Angular basierenden Frontend-Stack für die Entwicklung von Agenten für künstliche Intelligenz und generativen Benutzeroberflächen. Es stellt eine Infrastruktur bereit, die die Integration intelligenter Funktionen in Anwendungen über das AG-UI-Protokoll ermöglicht.
 
-- ★ 39.081
+- ★ 39.135
 - TypeScript
 - GitHub Trending · 2026-06-06
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 39,081 → 39,135, neueste Version svelte/v0.1.1 (3. Dezember 2026).
 - **1. Dezember 2026:** Sterne 38,923 → 39,081, neueste Version v1.91.0 (1. Dezember 2026).
 - **24. November 2026:** Sterne 38,915 → 38,923, neueste Version v1.90.2 (23. November 2026).
 - **23. November 2026:** Sterne 38,854 → 38,915, neueste Version v1.90.1 (23. November 2026).
-- **21. November 2026:** Sterne 38,799 → 38,854, neueste Version v1.90.0 (20. November 2026).
 
 ## Was es bringt
 

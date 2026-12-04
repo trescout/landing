@@ -2,16 +2,16 @@
 
 Desarrollado en Rust, xerj ofrece una capacidad de autoindexación que permite a los sistemas de inteligencia artificial buscar en los datos. Al procesar código, documentos y archivos de registro con un menor consumo de tokens, admite procesos de búsqueda, auditorías de seguridad y métodos (RAG) que permiten a la inteligencia artificial generar respuestas a partir de datos actualizados.
 
-- ★ 22.463
+- ★ 23.714
 - Rust
 - GitHub Trending · 2026-10-16
 
 ## Actualizaciones
 
+- **4 de diciembre de 2026:** Estrellas 22,463 → 23,714, última versión v1.0.0-rc.105 (23 de noviembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 21,314 → 22,463, última versión v1.0.0-rc.105 (23 de noviembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 20,283 → 21,314, última versión v1.0.0-rc.105 (23 de noviembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 20,226 → 20,283, última versión v1.0.0-rc.105 (23 de noviembre de 2026).
-- **23 de noviembre de 2026:** Estrellas 18,976 → 20,226, última versión v1.0.0-rc.104 (19 de noviembre de 2026).
 
 ## Qué aporta
 

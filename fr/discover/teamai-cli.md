@@ -2,16 +2,16 @@
 
 Développé par Tencent, teamai-cli est un outil de développement logiciel qui permet aux équipes d'interagir avec des outils d'intelligence artificielle via une interface de ligne de commande (CLI). Cet outil vise à numériser les processus de travail des équipes en intégrant des fonctionnalités d'intelligence artificielle générative (generative AI) dans leurs flux de travail.
 
-- ★ 5 828
+- ★ 6 017
 - TypeScript
 - GitHub Trending · 2026-09-10
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 5,828 → 6,017, dernière version v0.31.0 (4 décembre 2026).
 - **12 novembre 2026:** Étoiles 5,765 → 5,828, dernière version v0.30.0 (11 novembre 2026).
 - **4 novembre 2026:** Étoiles 5,690 → 5,765, dernière version v0.29.0 (4 novembre 2026).
 - **28 octobre 2026:** Étoiles 5,674 → 5,690, dernière version v0.28.1 (28 octobre 2026).
-- **27 octobre 2026:** Étoiles 5,165 → 5,674, dernière version v0.28.0 (26 octobre 2026).
 
 ## Ce que ça vous apporte
 

@@ -2,16 +2,16 @@
 
 Authentik es una plataforma de seguridad de código abierto que proporciona autenticación centralizada y gestión de acceso para aplicaciones. Al combinar procesos de autenticación complejos en un único punto, ofrece una transición segura entre diferentes servicios.
 
-- ★ 26.476
+- ★ 26.576
 - Python
 - GitHub Trending · 2026-08-07
 
 ## Actualizaciones
 
+- **4 de diciembre de 2026:** Estrellas 26,476 → 26,576, última versión version/2026.11.0 (3 de diciembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 26,389 → 26,476, última versión version/2026.8.7 (25 de noviembre de 2026).
 - **20 de noviembre de 2026:** Estrellas 26,026 → 26,389, última versión version/2026.8.6 (20 de noviembre de 2026).
 - **21 de octubre de 2026:** Estrellas 25,965 → 26,026, última versión version/2026.8.5 (21 de octubre de 2026).
-- **15 de octubre de 2026:** Estrellas 25,612 → 25,965, última versión version/2026.8.4 (14 de octubre de 2026).
 
 ## Qué aporta
 

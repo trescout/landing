@@ -2,16 +2,16 @@
 
 Ruflo ist eine Agenten-Orchestrierungsschicht für den Einsatz intelligenter Agentenschwärme, die Koordinierung autonomer Arbeitsabläufe und den Aufbau von Konversations-KI-Systemen.
 
-- ★ 82.759
+- ★ 82.849
 - TypeScript
 - GitHub Trending · 2026-08-22
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 82,759 → 82,849, neueste Version v3.82.1 (4. Dezember 2026).
 - **2. Dezember 2026:** Sterne 82,742 → 82,759, neueste Version v3.82.0 (1. Dezember 2026).
 - **1. Dezember 2026:** Sterne 82,643 → 82,742, neueste Version v3.81.0 (30. November 2026).
 - **29. November 2026:** Sterne 82,547 → 82,643, neueste Version v3.80.12 (28. November 2026).
-- **27. November 2026:** Sterne 82,540 → 82,547, neueste Version v3.80.11 (27. November 2026).
 
 ## Was es bringt
 

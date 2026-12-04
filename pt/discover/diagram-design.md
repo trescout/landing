@@ -2,16 +2,16 @@
 
 O design de diagramas, desenvolvido por Cathryn Lavery, inclui 29 tipos diferentes de diagramas editoriais preparados para a ferramenta de codificação apoiada por inteligência artificial Claude Code. Esta biblioteca apresenta diagramas complexos diretamente usando HTML e gráficos vetoriais escaláveis ​​(SVG) em vez de ferramentas de diagramação padrão.
 
-- ★ 74.785
+- ★ 79.108
 - HTML
 - GitHub Trending · 2026-08-13
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 74,785 → 79,108.
 - **28 de novembro de 2026:** Estrelas 71,208 → 74,785.
 - **24 de novembro de 2026:** Estrelas 67,690 → 71,208.
 - **17 de novembro de 2026:** Estrelas 64,430 → 67,690.
-- **3 de novembro de 2026:** Estrelas 61,113 → 64,430.
 
 ## O que você ganha
 

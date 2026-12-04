@@ -42,6 +42,7 @@ Nein, die Benutzeroberfläche kann sich für jeden Benutzer und jede Aufgabe vol
 
 - [CopilotKit](https://trescout.com/de/discover/copilotkit/)
 - [JSON Render](https://trescout.com/de/discover/json-render/)
+- [Openui](https://trescout.com/de/discover/openui/)
 
 Diese Erklärung wurde für TreScout mit KI in einfacher Sprache verfasst und **maschinell übersetzt** aus dem türkischen Original · maßgeblich ist die türkische Fassung. Wenn etwas falsch oder unvollständig wirkt, schreiben Sie an [hello@trescout.com](mailto:hello@trescout.com). [Auf Türkisch lesen →](https://trescout.com/dictionary/generative-ui/)
 

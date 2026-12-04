@@ -2,16 +2,16 @@
 
 Rust programlama diliyle geliştirilen uv, Python paketlerini ve projelerini yönetmek için tasarlanmış yüksek hızlı bir araçtır. Geleneksel paket yöneticilerine (pip, pip-tools) performans odaklı bir alternatif sunar.
 
-- ★ 92.833
+- ★ 92.996
 - Rust
 - GitHub Trending · 2026-11-19
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 92.833 → 92.996, son sürüm 0.13.13 (4 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 92.820 → 92.833, son sürüm 0.13.12 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 92.643 → 92.820, son sürüm 0.13.11 (1 Aralık 2026).
 - **25 Kasım 2026:** Yıldız 92.294 → 92.643, son sürüm 0.13.10 (24 Kasım 2026).
-- **19 Kasım 2026:** Yıldız 92.286 → 92.294, son sürüm 0.13.9 (17 Kasım 2026).
 
 ## Ne kazandırır?
 

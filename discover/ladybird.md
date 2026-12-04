@@ -2,7 +2,7 @@
 
 Ladybird, web standartlarını temel alan bağımsız bir web tarayıcısı ve tarayıcı motoru geliştirme projesidir. Resmî README’ye göre pre-alpha aşamasındadır ve yalnızca geliştiricilere yöneliktir. Çok süreçli mimarisinde ağ bağlantıları ve görüntü çözme ayrı süreçlerde yürütülür; sekme renderer süreçleri sandbox içinde çalışır.
 
-- ★ 70.067
+- ★ 70.413
 - GitHub Trending · 2026-08-09
 
 ## Kurulum
@@ -31,10 +31,10 @@ cd ladybird
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 70.067 → 70.413, son sürüm 2026.49.1 (4 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 69.889 → 70.067, son sürüm 2026.48.2 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 69.377 → 69.889, son sürüm 2026.48.1 (28 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 69.073 → 69.377, son sürüm 2026.48.0 (26 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 67.482 → 69.073, son sürüm 2026.47.8 (25 Kasım 2026).
 
 ## Bu araç ne yapar?
 

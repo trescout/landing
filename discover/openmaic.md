@@ -2,16 +2,16 @@
 
 Tsinghua Üniversitesi araştırmacıları tarafından geliştirilen OpenMAIC, öğretmen, öğrenci ve gözlemci rollerindeki çoklu yapay zekâ ajanlarını etkileşimli bir sınıf ortamında buluşturur.
 
-- ★ 45.437
+- ★ 45.742
 - TypeScript
 - GitHub Trending · 2026-08-31
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 45.437 → 45.742, son sürüm v1.6.1 (4 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 44.328 → 45.437, son sürüm v1.6.0 (2 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 43.102 → 44.328, son sürüm v1.5.0 (24 Kasım 2026).
 - **9 Kasım 2026:** Yıldız 42.760 → 43.102, son sürüm v1.4.2 (9 Kasım 2026).
-- **6 Kasım 2026:** Yıldız 42.699 → 42.760, son sürüm v1.4.1 (6 Kasım 2026).
 
 ## Ne kazandırır?
 

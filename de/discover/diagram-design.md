@@ -2,16 +2,16 @@
 
 Diagram-design, entwickelt von Cathryn Lavery, umfasst 29 verschiedene redaktionelle Diagrammtypen, die für das durch künstliche Intelligenz unterstützte Codierungstool Claude Code vorbereitet wurden. Diese Bibliothek stellt komplexe Diagramme sauber direkt mithilfe von HTML und skalierbaren Vektorgrafiken (SVG) anstelle von Standard-Diagrammtools dar.
 
-- ★ 74.785
+- ★ 79.108
 - HTML
 - GitHub Trending · 2026-08-13
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 74,785 → 79,108.
 - **28. November 2026:** Sterne 71,208 → 74,785.
 - **24. November 2026:** Sterne 67,690 → 71,208.
 - **17. November 2026:** Sterne 64,430 → 67,690.
-- **3. November 2026:** Sterne 61,113 → 64,430.
 
 ## Was es bringt
 

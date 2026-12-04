@@ -2,16 +2,16 @@
 
 LobeHub enables creating an AI team operations that works 24 hours a day, 7 days a week, by managing artificial intelligence agents through recruitment, scheduling and reporting processes. The platform offers an administrative interface that automates workflows by organizing different agents from a single center.
 
-- ★ 86,095
+- ★ 86,435
 - TypeScript
 - GitHub Trending · 2026-07-17
 
 ## Updates
 
+- **December 4, 2026:** Stars 86,095 → 86,435, latest release v2.3.7 (December 3, 2026).
 - **November 24, 2026:** Stars 85,975 → 86,095, latest release v2.3.6 (November 24, 2026).
 - **November 22, 2026:** Stars 85,793 → 85,975, latest release v2.3.5 (November 22, 2026).
 - **November 18, 2026:** Stars 85,202 → 85,793, latest release v2.3.4 (November 18, 2026).
-- **November 13, 2026:** Stars 84,267 → 85,202, latest release v2.3.3 (November 12, 2026).
 
 ## What you get
 

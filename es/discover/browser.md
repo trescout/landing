@@ -2,16 +2,16 @@
 
 Lightpanda es un navegador sin interfaz gráfica (headless browser) escrito en el lenguaje Zig, desarrollado específicamente para procesos de IA y automatización. Su objetivo es acelerar el web scraping y las operaciones de automatización web consumiendo menos recursos en comparación con los navegadores tradicionales.
 
-- ★ 42.653
+- ★ 42.886
 - Zig
 - GitHub Trending · 2026-09-08
 
 ## Actualizaciones
 
+- **4 de diciembre de 2026:** Estrellas 42,653 → 42,886, última versión 1.0.7 (4 de diciembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 42,281 → 42,653, última versión 1.0.6 (27 de noviembre de 2026).
 - **21 de noviembre de 2026:** Estrellas 42,026 → 42,281, última versión 1.0.5 (20 de noviembre de 2026).
 - **14 de noviembre de 2026:** Estrellas 41,426 → 42,026, última versión 1.0.4 (13 de noviembre de 2026).
-- **6 de noviembre de 2026:** Estrellas 39,461 → 41,426, última versión 1.0.3 (5 de noviembre de 2026).
 
 ## Qué aporta
 

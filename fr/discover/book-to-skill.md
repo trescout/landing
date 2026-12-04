@@ -2,16 +2,16 @@
 
 Le projet book-to-skill convertit les formats de documents portables (PDF) de livres techniques en packs de compétences (compétences) utilisables pour Claude Code. Cet outil permet de référencer directement les ressources techniques et de les appliquer dans les processus de travail.
 
-- ★ 38 507
+- ★ 39 691
 - Python
 - GitHub Trending · 2026-07-29
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 38,507 → 39,691, dernière version v2.1.0 (3 décembre 2026).
 - **20 novembre 2026:** Étoiles 37,805 → 38,507, dernière version v2.0.1 (19 novembre 2026).
 - **14 novembre 2026:** Étoiles 35,999 → 37,805, dernière version v1.4.0 (10 août 2026).
 - **25 octobre 2026:** Étoiles 34,270 → 35,999, dernière version v1.4.0 (10 août 2026).
-- **9 octobre 2026:** Étoiles 32,588 → 34,270, dernière version v1.4.0 (10 août 2026).
 
 ## Ce que ça vous apporte
 

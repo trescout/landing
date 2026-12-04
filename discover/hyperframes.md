@@ -2,16 +2,16 @@
 
 Heygen tarafından geliştirilen Hyperframes, HTML kodlarını doğrudan videoya dönüştüren bir çerçeve (framework) sunuyor. Yapay zekâ ajanlarının görsel içerik üretmesini kolaylaştırmak amacıyla tasarlanan bu araç, web tabanlı arayüzleri video formatına çeviriyor.
 
-- ★ 94.879
+- ★ 95.784
 - TypeScript
 - GitHub Trending · 2026-06-23
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 94.879 → 95.784, son sürüm v0.10.15 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 94.239 → 94.879, son sürüm v0.10.10 (2 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 94.025 → 94.239, son sürüm v0.10.7 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 93.297 → 94.025, son sürüm v0.10.6 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 92.422 → 93.297, son sürüm v0.10.2 (30 Kasım 2026).
 
 ## Ne kazandırır?
 

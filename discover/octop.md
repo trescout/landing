@@ -2,16 +2,16 @@
 
 TencentCloud tarafından geliştirilen Octop, kendi sunucunuzda barındırabileceğiniz çok kullanıcılı ve çok ajanlı bir yapay zekâ asistanı. Python tabanlı bu sistem, farklı kullanıcıların aynı anda birden fazla yapay zekâ ajanıyla etkileşime girmesine olanak tanıyor.
 
-- ★ 12.582
+- ★ 12.777
 - Python
 - GitHub Trending · 2026-09-18
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 12.582 → 12.777, son sürüm v1.0.3b9 (3 Aralık 2026).
 - **27 Kasım 2026:** Yıldız 12.214 → 12.582, son sürüm v1.0.3b8 (27 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 12.072 → 12.214, son sürüm v1.0.3b7 (18 Kasım 2026).
 - **16 Kasım 2026:** Yıldız 11.895 → 12.072, son sürüm v1.0.3b6 (15 Kasım 2026).
-- **11 Kasım 2026:** Yıldız 11.717 → 11.895, son sürüm v1.0.3b5 (11 Kasım 2026).
 
 ## Ne kazandırır?
 

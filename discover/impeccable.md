@@ -2,15 +2,15 @@
 
 Impeccable, yapay zekâ modellerinin tasarım çıktılarını iyileştirmek için geliştirilmiş bir tasarım dili (design language) kütüphanesidir. Yazılım, üretken yapay zekâ (generative AI) araçlarının görsel tutarlılığını ve estetik kalitesini artırmak amacıyla standartlaştırılmış kurallar sunar.
 
-- ★ 121.185
+- ★ 121.981
 - GitHub Trending · 2026-06-02
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 121.185 → 121.981, son sürüm engine-v0.1.37 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 121.057 → 121.185, son sürüm engine-v0.1.36 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 120.295 → 121.057, son sürüm skill-v4.13.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 120.229 → 120.295, son sürüm skill-v4.13.0 (1 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 119.492 → 120.229, son sürüm engine-v0.1.34 (1 Aralık 2026).
 
 ## Ne kazandırır?
 

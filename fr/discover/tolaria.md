@@ -2,16 +2,16 @@
 
 Tolaria est une application de bureau développée pour gérer les bases de connaissances basées sur Markdown. Écrit en TypeScript, cet outil facilite l'organisation des systèmes de documentation personnelle et de notes.
 
-- ★ 20 637
+- ★ 20 665
 - TypeScript
 - GitHub Trending · 2026-06-08
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 20,637 → 20,665, dernière version v2026-12-04 (4 décembre 2026).
 - **29 novembre 2026:** Étoiles 20,583 → 20,637, dernière version v2026-11-29 (29 novembre 2026).
 - **19 novembre 2026:** Étoiles 20,495 → 20,583, dernière version v2026-11-18 (18 novembre 2026).
 - **10 novembre 2026:** Étoiles 20,468 → 20,495, dernière version v2026-11-10 (10 novembre 2026).
-- **7 novembre 2026:** Étoiles 20,434 → 20,468, dernière version v2026-11-06 (6 novembre 2026).
 
 ## Ce que ça vous apporte
 

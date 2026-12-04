@@ -2,16 +2,16 @@
 
 Ruflo é uma camada de orquestração de agentes para implantação de enxames de agentes inteligentes, coordenação de fluxos de trabalho autônomos e construção de sistemas de IA conversacionais.
 
-- ★ 82.759
+- ★ 82.849
 - TypeScript
 - GitHub Trending · 2026-08-22
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 82,759 → 82,849, versão mais recente v3.82.1 (4 de dezembro de 2026).
 - **2 de dezembro de 2026:** Estrelas 82,742 → 82,759, versão mais recente v3.82.0 (1 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 82,643 → 82,742, versão mais recente v3.81.0 (30 de novembro de 2026).
 - **29 de novembro de 2026:** Estrelas 82,547 → 82,643, versão mais recente v3.80.12 (28 de novembro de 2026).
-- **27 de novembro de 2026:** Estrelas 82,540 → 82,547, versão mais recente v3.80.11 (27 de novembro de 2026).
 
 ## O que você ganha
 

@@ -2,16 +2,16 @@
 
 OpenSpec é uma biblioteca TypeScript que oferece suporte a processos de desenvolvimento orientados por especificações para assistentes de código de inteligência artificial. Garante a padronização dos requisitos técnicos durante as etapas de desenvolvimento de software e um andamento mais controlado dos processos de produção de código.
 
-- ★ 76.297
+- ★ 76.416
 - TypeScript
 - GitHub Trending · 2026-06-28
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 76,297 → 76,416, versão mais recente v2.3.0 (2 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 75,708 → 76,297, versão mais recente @fission-ai/openspec@2.3.0 (2 de dezembro de 2026).
 - **25 de novembro de 2026:** Estrelas 75,295 → 75,708, versão mais recente v2.2.0 (24 de novembro de 2026).
 - **20 de novembro de 2026:** Estrelas 75,024 → 75,295, versão mais recente v2.1.1 (19 de novembro de 2026).
-- **17 de novembro de 2026:** Estrelas 74,659 → 75,024, versão mais recente v2.1.0 (17 de novembro de 2026).
 
 ## O que você ganha
 

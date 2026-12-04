@@ -2,16 +2,16 @@
 
 MediaCrawler, popüler Çin sosyal medya platformlarındaki gönderileri ve kullanıcı yorumlarını otomatik olarak veri madenciliği (web scraping) yöntemiyle topluyor. Python tabanlı bu araç, içerik analizi ve veri toplama süreçleri için geniş kapsamlı bir veri çekme (crawling) altyapısı sunuyor.
 
-- ★ 69.437
+- ★ 72.186
 - Python
 - GitHub Trending · 2026-06-26
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 69.437 → 72.186, depo arşivlendi, geliştirme durdu.
 - **1 Kasım 2026:** Yıldız 65.953 → 69.437.
 - **29 Eylül 2026:** Yıldız 62.789 → 65.953.
 - **18 Ağustos 2026:** Yıldız 59.631 → 62.789.
-- **2 Ağustos 2026:** Yıldız 53.062 → 59.631.
 
 ## Ne kazandırır?
 

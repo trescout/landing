@@ -2,16 +2,16 @@
 
 SIE, entwickelt von Superlinked, ist ein Open-Source-Inferenzserver und Produktionscluster, der zum Ausführen von Modellen verwendet wird, die von KI-Agenten benötigt werden. Diese Python-basierte Struktur zielt darauf ab, komplexe Modellbereitstellungen zu verwalten und eine skalierbare Infrastruktur bereitzustellen.
 
-- ★ 3.579
+- ★ 3.583
 - Python
 - GitHub Trending · 2026-09-03
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 3,579 → 3,583, neueste Version v0.11.6 (4. Dezember 2026).
 - **1. Dezember 2026:** Sterne 3,575 → 3,579, neueste Version v0.11.5 (1. Dezember 2026).
 - **30. November 2026:** Sterne 3,567 → 3,575, neueste Version v0.11.4 (30. November 2026).
 - **27. November 2026:** Sterne 3,508 → 3,567, neueste Version v0.11.3 (27. November 2026).
-- **12. November 2026:** Sterne 3,476 → 3,508, neueste Version v0.11.1 (12. November 2026).
 
 ## Was es bringt
 

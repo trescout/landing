@@ -2,16 +2,16 @@
 
 Colibri é um motor baseado na linguagem C que permite executar modelos de mistura de especialistas (Mixture of Experts) de grande escala em computadores locais com baixos requisitos de hardware. Ao processar camadas de especialistas via streaming a partir do disco, torna possível executar modelos de IA de alta capacidade em hardware limitado.
 
-- ★ 53.120
+- ★ 54.689
 - C
 - GitHub Trending · 2026-09-11
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 53,120 → 54,689, versão mais recente v2.3.0 (3 de dezembro de 2026).
 - **23 de novembro de 2026:** Estrelas 50,530 → 53,120, versão mais recente v2.2.0 (22 de novembro de 2026).
 - **13 de novembro de 2026:** Estrelas 47,825 → 50,530, versão mais recente v2.1.0 (31 de outubro de 2026).
 - **5 de novembro de 2026:** Estrelas 45,437 → 47,825, versão mais recente v2.1.0 (31 de outubro de 2026).
-- **1 de novembro de 2026:** Estrelas 44,464 → 45,437, versão mais recente v2.1.0 (31 de outubro de 2026).
 
 ## O que você ganha
 

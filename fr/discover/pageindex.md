@@ -2,16 +2,16 @@
 
 PageIndex est un outil d'indexation de documents qui fonctionne grâce à des capacités de raisonnement sans avoir besoin de méthodes de recherche basées sur des vecteurs. Au lieu de bases de données vectorielles traditionnelles (Vector Databases), il optimise les processus RAG (Génération Augmentée par Récupération) en utilisant une inférence logique textuelle.
 
-- ★ 40 847
+- ★ 40 883
 - Python
 - GitHub Trending · 2026-09-29
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 40,847 → 40,883, dernière version v0.8.4 (3 décembre 2026).
 - **30 novembre 2026:** Étoiles 40,840 → 40,847, dernière version v0.8.3 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 40,830 → 40,840, dernière version v0.8.1 (28 novembre 2026).
 - **28 novembre 2026:** Étoiles 40,784 → 40,830, dernière version v0.8.0 (28 novembre 2026).
-- **25 novembre 2026:** Étoiles 40,494 → 40,784, dernière version v0.7.5 (24 novembre 2026).
 
 ## Ce que ça vous apporte
 

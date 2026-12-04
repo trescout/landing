@@ -2,16 +2,16 @@
 
 mjmirza/app-store-compliance propose un guide ouvert comprenant 117 motifs de rejet différents rencontrés lors des processus de révision des boutiques d'applications ainsi que leurs solutions. Il vise à faciliter les processus d'approbation sur l'App Store et Google Play pour les développeurs grâce à des outils tels que le suivi de la conformité réglementaire et les avis de confidentialité.
 
-- ★ 10 133
+- ★ 11 131
 - Shell
 - GitHub Trending · 2026-11-20
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 10,133 → 11,131, dernière version v2.5.7 (3 décembre 2026).
 - **1 décembre 2026:** Étoiles 9,688 → 10,133, dernière version v2.5.6 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 8,980 → 9,688, dernière version v2.5.5 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 8,281 → 8,980, dernière version v2.5.4 (28 novembre 2026).
-- **28 novembre 2026:** Étoiles 6,835 → 8,281, dernière version v2.5.3 (26 novembre 2026).
 
 ## Ce que ça vous apporte
 

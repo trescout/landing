@@ -2,12 +2,13 @@
 
 NVIDIA Kubernetes Engine (NVKE), çıplak metal (bare metal) sunucular üzerinde GPU destekli Kubernetes kümeleri yönetimi sağlayan bir kontrol düzlemi (management plane) sunuyor. Go diliyle geliştirilen bu araç, Docker altyapısı üzerinde sanal TPM desteğiyle çalışarak küme kurulumu ve iş yükü oluşturma süreçlerini kolaylaştırıyor.
 
-- ★ 603
+- ★ 1.263
 - Go
 - GitHub Trending · 2026-11-08
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 603 → 1.263, son sürüm v0.24.0 (4 Aralık 2026).
 - **8 Kasım 2026:** Yıldız 600 → 603, son sürüm v0.23.1 (3 Kasım 2026).
 
 ## Ne kazandırır?

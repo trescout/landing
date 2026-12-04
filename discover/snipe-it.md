@@ -2,16 +2,16 @@
 
 Snipe-IT, bilişim teknolojileri varlıklarını ve yazılım lisanslarını takip etmeye yarayan açık kaynaklı bir yönetim sistemidir. PHP diliyle geliştirilen bu platform, kurumların envanter kayıtlarını ve kullanım döngülerini dijital ortamda düzenlemesine olanak tanır.
 
-- ★ 15.322
+- ★ 15.331
 - PHP
 - GitHub Trending · 2026-07-30
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 15.322 → 15.331, son sürüm v8.8.6 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 15.217 → 15.322, son sürüm v8.8.5 (2 Aralık 2026).
 - **21 Kasım 2026:** Yıldız 15.066 → 15.217, son sürüm v8.8.4 (20 Kasım 2026).
 - **22 Ekim 2026:** Yıldız 15.052 → 15.066, son sürüm v8.8.3 (22 Ekim 2026).
-- **20 Ekim 2026:** Yıldız 14.989 → 15.052, son sürüm v8.8.1 (20 Ekim 2026).
 
 ## Ne kazandırır?
 

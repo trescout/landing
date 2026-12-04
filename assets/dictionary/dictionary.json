@@ -11113,5 +11113,57 @@
     "kisa_es": "Es la regulación legal creada por la Unión Europea para garantizar que las tecnologías de inteligencia artificial se desarrollen de manera segura y ética.",
     "kisa_pt": "É a regulamentação jurídica criada pela União Europeia para garantir o desenvolvimento seguro e ético das tecnologias de inteligência artificial.",
     "kisa_de": "Es handelt sich um eine von der Europäischen Union geschaffene rechtliche Regelung, um die sichere und ethische Entwicklung von Technologien der künstlichen Intelligenz zu gewährleisten."
+  },
+  {
+    "slug": "framework-agnostic",
+    "en": "Framework Agnostic",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Belirli bir yazılım çatısına bağlı kalmadan her türlü geliştirme ortamında çalışabilen yapı.",
+    "date": "2026-12-04",
+    "kisa_en": "A structure that can operate in any development environment without being tied to a specific software framework.",
+    "kisa_fr": "Une structure capable de fonctionner dans tout type d'environnement de développement sans dépendre d'un cadre logiciel spécifique.",
+    "kisa_es": "Estructura capaz de funcionar en cualquier entorno de desarrollo sin depender de un marco de software específico.",
+    "kisa_pt": "Uma estrutura capaz de operar em qualquer ambiente de desenvolvimento sem estar vinculada a um framework de software específico.",
+    "kisa_de": "Eine Struktur, die in jeder Entwicklungsumgebung funktionieren kann, ohne an ein bestimmtes Software-Framework gebunden zu sein."
+  },
+  {
+    "slug": "container-runtime",
+    "en": "Container Runtime",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Yazılım uygulamalarını tüm bağımlılıklarıyla birlikte yalıtılmış bir ortamda çalıştırmayı sağlayan temel yazılım katmanı.",
+    "date": "2026-12-04",
+    "kisa_en": "A fundamental software layer that enables software applications to run in an isolated environment along with all their dependencies.",
+    "kisa_fr": "Une couche logicielle fondamentale permettant d'exécuter des applications logicielles avec toutes leurs dépendances dans un environnement isolé.",
+    "kisa_es": "Capa de software fundamental que permite ejecutar aplicaciones de software junto con todas sus dependencias en un entorno aislado.",
+    "kisa_pt": "Camada de software fundamental que permite executar aplicações de software com todas as suas dependências em um ambiente isolado.",
+    "kisa_de": "Eine grundlegende Softwareschicht, die es ermöglicht, Softwareanwendungen zusammen mit all ihren Abhängigkeiten in einer isolierten Umgebung auszuführen."
+  },
+  {
+    "slug": "post-quantum-cryptography",
+    "en": "Post-Quantum Cryptography",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Gelecekteki güçlü kuantum bilgisayarların kırabileceği şifreleme yöntemlerine karşı geliştirilen yeni nesil güvenlik standartları.",
+    "date": "2026-12-04",
+    "kisa_en": "Next-generation security standards developed against encryption methods that could be broken by powerful future quantum computers.",
+    "kisa_fr": "Des normes de sécurité de nouvelle génération développées contre les méthodes de chiffrement que les futurs ordinateurs quantiques puissants pourraient briser.",
+    "kisa_es": "Estándares de seguridad de nueva generación desarrollados contra métodos de cifrado que podrían ser vulnerados por potentes computadoras cuánticas en el futuro.",
+    "kisa_pt": "Padrões de segurança de nova geração desenvolvidos contra métodos de criptografia que podem ser quebrados por futuros computadores quânticos poderosos.",
+    "kisa_de": "Sicherheitsstandards der nächsten Generation, die gegen Verschlüsselungsmethoden entwickelt wurden, welche von zukünftigen leistungsstarken Quantencomputern geknackt werden könnten."
+  },
+  {
+    "slug": "post-quantum-key-exchange",
+    "en": "Post-Quantum Key Exchange",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Kuantum bilgisayarların saldırılarına karşı dayanıklı olacak şekilde tasarlanmış, güvenli veri iletimi için kullanılan anahtar paylaşım yöntemi.",
+    "date": "2026-12-04",
+    "kisa_en": "A key exchange method used for secure data transmission, designed to be resistant to attacks from quantum computers.",
+    "kisa_fr": "Une méthode d'échange de clés utilisée pour une transmission de données sécurisée, conçue pour résister aux attaques des ordinateurs quantiques.",
+    "kisa_es": "Método de intercambio de claves diseñado para ser resistente a los ataques de computadoras cuánticas, utilizado para la transmisión segura de datos.",
+    "kisa_pt": "Método de troca de chaves usado para transmissão segura de dados, projetado para ser resistente a ataques de computadores quânticos.",
+    "kisa_de": "Ein Schlüsselaustauschverfahren für die sichere Datenübertragung, das so konzipiert ist, dass es gegen Angriffe von Quantencomputern resistent ist."
   }
 ]

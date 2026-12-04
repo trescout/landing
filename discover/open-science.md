@@ -2,16 +2,16 @@
 
 AIPOCH tarafından geliştirilen Open Science, bilimsel araştırmalar için yerel tabanlı (local-first) ve modelden bağımsız bir yapay zekâ çalışma ortamı sunuyor. Yazılım, Python ve R not defterleri ile veri bağlantılarını birleştirerek bilimsel süreçlerin tekrarlanabilir şekilde yürütülmesine olanak tanıyor.
 
-- ★ 5.526
+- ★ 5.532
 - TypeScript
 - GitHub Trending · 2026-09-07
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 5.526 → 5.532, son sürüm v1.4.2 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 5.600 → 5.526, son sürüm v1.4.1 (2 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 5.578 → 5.600, son sürüm v1.4.0 (29 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 5.570 → 5.578, son sürüm v1.3.5 (26 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 5.560 → 5.570, son sürüm v1.3.4 (23 Kasım 2026).
 
 ## Ne kazandırır?
 

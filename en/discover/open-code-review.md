@@ -2,16 +2,16 @@
 
 The open source code review tool developed by Alibaba combines deterministic pipelines and large language model (LLM) agents in a hybrid structure. Equipped with software security rules and line-based interpretation capabilities, the tool is written in Go language and offers an OpenAI and Anthropic compatible infrastructure.
 
-- ★ 57,931
+- ★ 58,228
 - Go
 - GitHub Trending · 2026-07-24
 
 ## Updates
 
+- **December 4, 2026:** Stars 57,931 → 58,228, latest release v1.14.9 (December 4, 2026).
 - **December 3, 2026:** Stars 57,678 → 57,931, latest release v1.14.8 (December 3, 2026).
 - **December 1, 2026:** Stars 57,446 → 57,678, latest release v1.14.6 (December 1, 2026).
 - **November 30, 2026:** Stars 56,557 → 57,446, latest release v1.14.5 (November 30, 2026).
-- **November 26, 2026:** Stars 55,983 → 56,557, latest release v1.14.4 (November 26, 2026).
 
 ## What you get
 

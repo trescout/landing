@@ -2,7 +2,7 @@
 
 Claude Code ve uyumlu Agent Skills sunucuları için yerel öncelikli bir bilgi sistemidir. Kaynak materyallerini kaynak gösteren, bağlantılı Obsidian sayfalarına dönüştürür.
 
-- ★ 16.714
+- ★ 16.944
 - Python
 - GitHub Trending · 2026-08-25
 
@@ -44,10 +44,10 @@ claude plugin list
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 16.714 → 16.944, son sürüm v3.1.0 (3 Aralık 2026).
 - **23 Kasım 2026:** Yıldız 15.713 → 16.714, son sürüm v3.0.1 (21 Ekim 2026).
 - **22 Ekim 2026:** Yıldız 14.822 → 15.713, son sürüm v3.0.1 (21 Ekim 2026).
 - **11 Eylül 2026:** Yıldız 14.727 → 14.822, son sürüm v2.2.0 (10 Eylül 2026).
-- **8 Eylül 2026:** Yıldız 13.706 → 14.727, son sürüm v2.1.1 (25 Ağustos 2026).
 
 ## Bu araç ne yapar?
 

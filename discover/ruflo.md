@@ -2,16 +2,16 @@
 
 Ruflo, akıllı ajan sürülerini devreye almak, otonom iş akışlarını koordine etmek ve diyalogsal yapay zekâ sistemleri oluşturmak için bir ajan orkestrasyon katmanıdır.
 
-- ★ 82.759
+- ★ 82.849
 - TypeScript
 - GitHub Trending · 2026-08-22
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 82.759 → 82.849, son sürüm v3.82.1 (4 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 82.742 → 82.759, son sürüm v3.82.0 (1 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 82.643 → 82.742, son sürüm v3.81.0 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 82.547 → 82.643, son sürüm v3.80.12 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 82.540 → 82.547, son sürüm v3.80.11 (27 Kasım 2026).
 
 ## Ne kazandırır?
 

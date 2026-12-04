@@ -2,15 +2,15 @@
 
 n8n verbindet eine visuelle Arbeitsfläche, eigenen Code, KI-Agenten und Workflows in einer Fair-Code-Automatisierungsplattform. Die Plattform unterstützt selbst betriebene oder Cloud-Bereitstellungen und kann verschiedene Modellanbieter in Workflows einbinden.
 
-- ★ 212.943
+- ★ 213.122
 - GitHub Trending · 2026-08-23
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 212,943 → 213,122, neueste Version n8n@3.4.4 (4. Dezember 2026).
 - **3. Dezember 2026:** Sterne 212,915 → 212,943, neueste Version n8n@3.4.3 (3. Dezember 2026).
 - **3. Dezember 2026:** Sterne 212,766 → 212,915, neueste Version n8n@3.4.2 (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 212,609 → 212,766, neueste Version n8n@3.4.1 (26. November 2026).
-- **30. November 2026:** Sterne 212,409 → 212,609, neueste Version n8n@2.49.9 (30. November 2026).
 
 ## Installation
 

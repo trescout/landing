@@ -2,16 +2,16 @@
 
 Octop, desarrollado por TencentCloud, es un asistente de IA multiusuario y multiagente que puedes alojar en tu propio servidor. Este sistema basado en Python permite que diferentes usuarios interactúen simultáneamente con múltiples agentes de IA.
 
-- ★ 12.582
+- ★ 12.777
 - Python
 - GitHub Trending · 2026-09-18
 
 ## Actualizaciones
 
+- **4 de diciembre de 2026:** Estrellas 12,582 → 12,777, última versión v1.0.3b9 (3 de diciembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 12,214 → 12,582, última versión v1.0.3b8 (27 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 12,072 → 12,214, última versión v1.0.3b7 (18 de noviembre de 2026).
 - **16 de noviembre de 2026:** Estrellas 11,895 → 12,072, última versión v1.0.3b6 (15 de noviembre de 2026).
-- **11 de noviembre de 2026:** Estrellas 11,717 → 11,895, última versión v1.0.3b5 (11 de noviembre de 2026).
 
 ## Qué aporta
 

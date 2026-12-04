@@ -2,16 +2,16 @@
 
 kajisho5/ffmpeg-skill ist ein Python-Projekt, das lokale Videobearbeitungstools für Coding-Agenten bereitstellt. Diese Struktur, die sich in Softwareentwicklungstools wie Claude Code, Cursor und Codex integrieren lässt, stellt 42 verschiedene FFmpeg-Tools über einen maschinenlesbaren Vertrag und einen MCP-Server zur Verfügung, ohne dass eine Cloud-basierte API (eine digitale Brücke, die es zwei verschiedenen Programmen ermöglicht, miteinander zu kommunizieren) erforderlich ist.
 
-- ★ 13.335
+- ★ 14.227
 - Python
 - GitHub Trending · 2026-11-17
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 13,335 → 14,227, neueste Version v4.40.6 (4. Dezember 2026).
 - **1. Dezember 2026:** Sterne 12,982 → 13,335, neueste Version v4.39.0 (1. Dezember 2026).
 - **30. November 2026:** Sterne 12,500 → 12,982, neueste Version v4.37.2 (30. November 2026).
 - **29. November 2026:** Sterne 12,190 → 12,500, neueste Version v4.34.0 (29. November 2026).
-- **28. November 2026:** Sterne 12,139 → 12,190, neueste Version v4.26.1 (28. November 2026).
 
 ## Was es bringt
 

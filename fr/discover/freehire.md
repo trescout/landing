@@ -2,16 +2,16 @@
 
 Développé en Go, freehire est un moteur de recherche open source (dont le code source est accessible et modifiable par tous) conçu pour les chercheurs d'emploi. Il offre une plateforme permettant aux utilisateurs de parcourir et de trouver des offres d'emploi.
 
-- ★ 3 859
+- ★ 3 858
 - Go
 - GitHub Trending · 2026-10-22
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 3,859 → 3,858, dernière version deploy-20261204-0417 (4 décembre 2026).
 - **3 décembre 2026:** Étoiles 3,855 → 3,859, dernière version deploy-20261203-0555 (3 décembre 2026).
 - **3 décembre 2026:** Étoiles 3,820 → 3,855, dernière version deploy-20261203-0407 (3 décembre 2026).
 - **1 décembre 2026:** Étoiles 3,794 → 3,820, dernière version deploy-20261201-1113 (1 décembre 2026).
-- **29 novembre 2026:** Étoiles 3,793 → 3,794, dernière version deploy-20261129-1442 (29 novembre 2026).
 
 ## Ce que ça vous apporte
 

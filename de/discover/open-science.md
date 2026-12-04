@@ -2,16 +2,16 @@
 
 Open Science, entwickelt von AIPOCH, bietet eine Local-First- und modellunabhängige KI-Arbeitsumgebung für wissenschaftliche Forschung. Die Software kombiniert Python- und R-Notebooks mit Datenverbindungen, um die Durchführung wissenschaftlicher Prozesse auf reproduzierbare Weise zu ermöglichen.
 
-- ★ 5.526
+- ★ 5.532
 - TypeScript
 - GitHub Trending · 2026-09-07
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 5,526 → 5,532, neueste Version v1.4.2 (4. Dezember 2026).
 - **3. Dezember 2026:** Sterne 5,600 → 5,526, neueste Version v1.4.1 (2. Dezember 2026).
 - **30. November 2026:** Sterne 5,578 → 5,600, neueste Version v1.4.0 (29. November 2026).
 - **26. November 2026:** Sterne 5,570 → 5,578, neueste Version v1.3.5 (26. November 2026).
-- **23. November 2026:** Sterne 5,560 → 5,570, neueste Version v1.3.4 (23. November 2026).
 
 ## Was es bringt
 

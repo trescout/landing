@@ -2,16 +2,16 @@
 
 Wigolo est un outil qui fournit des capacités de recherche, d'extraction de données et d'exploration locales pour les agents de codage d'intelligence artificielle. Ce système, qui fonctionne sur le protocole de contexte de modèle (MCP), permet une recherche gratuite sans dépendance au cloud et sans nécessiter de clé API.
 
-- ★ 5 567
+- ★ 5 574
 - TypeScript
 - GitHub Trending · 2026-07-19
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 5,567 → 5,574, dernière version v0.3.6 (3 décembre 2026).
 - **30 novembre 2026:** Étoiles 5,565 → 5,567, dernière version v0.3.5 (30 novembre 2026).
 - **25 novembre 2026:** Étoiles 5,563 → 5,565, dernière version v0.3.4 (25 novembre 2026).
 - **24 novembre 2026:** Étoiles 5,561 → 5,563, dernière version v0.3.3 (24 novembre 2026).
-- **23 novembre 2026:** Étoiles 5,507 → 5,561, dernière version v0.3.2 (23 novembre 2026).
 
 ## Ce que ça vous apporte
 

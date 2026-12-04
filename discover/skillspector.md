@@ -2,16 +2,16 @@
 
 NVIDIA tarafından geliştirilen SkillSpector, yapay zekâ ajanlarına ait yetenek paketlerindeki (skills) güvenlik açıklarını ve kötü niyetli kalıpları tespit eden bir tarama aracıdır. Python tabanlı bu yazılım, ajan tabanlı sistemlerin geliştirilme sürecinde karşılaşılan güvenlik risklerini analiz etmeyi hedefler.
 
-- ★ 28.476
+- ★ 28.779
 - Python
 - GitHub Trending · 2026-06-12
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 28.476 → 28.779, son sürüm v2.13.9 (4 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 27.458 → 28.476, son sürüm v2.13.8 (2 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 26.489 → 27.458, son sürüm v2.13.7 (24 Kasım 2026).
 - **17 Kasım 2026:** Yıldız 26.321 → 26.489, son sürüm v2.13.6 (16 Kasım 2026).
-- **16 Kasım 2026:** Yıldız 25.734 → 26.321, son sürüm v2.13.5 (16 Kasım 2026).
 
 ## Ne kazandırır?
 

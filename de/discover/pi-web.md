@@ -2,16 +2,16 @@
 
 Pi-web bietet eine verbesserte webbasierte Benutzeroberfläche (Web-UI) für den Pi-Coding-Agent. Dieses in der TypeScript-Sprache geschriebene Tool ermöglicht die Verwaltung von Codierungsprozessen über eine visuelle Schnittstelle.
 
-- ★ 8.465
+- ★ 8.553
 - TypeScript
 - GitHub Trending · 2026-07-22
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 8,465 → 8,553, neueste Version v0.21.0 (4. Dezember 2026).
 - **28. November 2026:** Sterne 8,424 → 8,465, neueste Version v0.20.0 (28. November 2026).
 - **26. November 2026:** Sterne 8,343 → 8,424, neueste Version v0.19.0 (26. November 2026).
 - **21. November 2026:** Sterne 8,238 → 8,343, neueste Version v0.18.0 (20. November 2026).
-- **15. November 2026:** Sterne 8,196 → 8,238, neueste Version v0.17.0 (14. November 2026).
 
 ## Was es bringt
 

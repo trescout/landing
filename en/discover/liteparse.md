@@ -2,17 +2,17 @@
 
 Liteparse (run-llama); is an open source document parser written in Rust to parse documents quickly and efficiently. It facilitates AI and RAG processes by making complex document structures processable.
 
-- ★ 13,558
+- ★ 13,607
 - Rust
 - Apache-2.0
 - GitHub Trending · 30 May 2026
 
 ## Updates
 
+- **December 4, 2026:** Stars 13,558 → 13,607, latest release node-v2.22.0 (December 4, 2026).
 - **December 1, 2026:** Stars 13,485 → 13,558, latest release node-v2.21.5 (December 1, 2026).
 - **November 28, 2026:** Stars 13,421 → 13,485, latest release node-v2.21.4 (November 27, 2026).
 - **November 27, 2026:** Stars 13,405 → 13,421, latest release node-v2.21.3 (November 26, 2026).
-- **November 26, 2026:** Stars 13,361 → 13,405, latest release python-v2.21.3 (November 26, 2026).
 
 ## What you get
 

@@ -2,16 +2,16 @@
 
 Desenvolvido pela Cloudflare, Computer é uma biblioteca TypeScript que dá aos agentes de inteligência artificial a capacidade de controlar um computador local ou remoto. Esta ferramenta permite que os agentes executem comandos no sistema operacional e automatizem tarefas complexas acessando o sistema de arquivos.
 
-- ★ 9.936
+- ★ 9.997
 - TypeScript
 - GitHub Trending · 2026-08-06
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 9,936 → 9,997, versão mais recente @cloudflare/computer@0.11.5 (3 de dezembro de 2026).
 - **20 de novembro de 2026:** Estrelas 9,936 → 9,936, versão mais recente @cloudflare/computer@0.11.4 (19 de novembro de 2026).
 - **18 de novembro de 2026:** Estrelas 9,907 → 9,936, versão mais recente @cloudflare/computer@0.11.3 (17 de novembro de 2026).
 - **13 de novembro de 2026:** Estrelas 9,900 → 9,907, versão mais recente @cloudflare/computer@0.11.2 (12 de novembro de 2026).
-- **12 de novembro de 2026:** Estrelas 9,844 → 9,900, versão mais recente @cloudflare/computer@0.11.1 (11 de novembro de 2026).
 
 ## O que você ganha
 

@@ -2,16 +2,16 @@
 
 Diagram-design, développé par Cathryn Lavery, comprend 29 types de diagrammes éditoriaux différents préparés pour l'outil de codage basé sur l'intelligence artificielle Claude Code. Cette bibliothèque présente clairement des diagrammes complexes directement en utilisant HTML et des graphiques vectoriels évolutifs (SVG) au lieu des outils de création de diagrammes standard.
 
-- ★ 74 785
+- ★ 79 108
 - HTML
 - GitHub Trending · 2026-08-13
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 74,785 → 79,108.
 - **28 novembre 2026:** Étoiles 71,208 → 74,785.
 - **24 novembre 2026:** Étoiles 67,690 → 71,208.
 - **17 novembre 2026:** Étoiles 64,430 → 67,690.
-- **3 novembre 2026:** Étoiles 61,113 → 64,430.
 
 ## Ce que ça vous apporte
 

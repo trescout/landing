@@ -2,16 +2,16 @@
 
 FastMCP is a Python-based framework that makes it easy to develop Model Context Protocol (MCP) servers and clients. It enables developers to quickly integrate between AI models and native tools.
 
-- ★ 28,752
+- ★ 28,875
 - Python
 - GitHub Trending · 2026-07-21
 
 ## Updates
 
+- **December 4, 2026:** Stars 28,752 → 28,875, latest release v4.2.7 (December 4, 2026).
 - **November 25, 2026:** Stars 28,720 → 28,752, latest release v4.2.6 (November 25, 2026).
 - **November 23, 2026:** Stars 28,696 → 28,720, latest release v4.2.5 (November 23, 2026).
 - **November 21, 2026:** Stars 28,678 → 28,696, latest release v4.2.4 (November 21, 2026).
-- **November 20, 2026:** Stars 28,653 → 28,678, latest release v4.2.3 (November 20, 2026).
 
 ## What you get
 

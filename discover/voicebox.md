@@ -2,16 +2,16 @@
 
 Voicebox, kullanıcıların ses kopyalama (voice cloning), dikte ve içerik oluşturma işlemlerini gerçekleştirmesine olanak tanıyan açık kaynaklı bir yapay zekâ ses stüdyosudur. TypeScript diliyle geliştirilen bu platform, ses işleme süreçlerini yerel ortamda yönetmek için kapsamlı araçlar sunar.
 
-- ★ 61.712
+- ★ 61.796
 - TypeScript
 - GitHub Trending · 2026-06-21
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 61.712 → 61.796, son sürüm v0.7.2 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 61.646 → 61.712, son sürüm v0.7.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 61.379 → 61.646, son sürüm v0.7.0 (1 Aralık 2026).
 - **27 Kasım 2026:** Yıldız 61.084 → 61.379, son sürüm v0.6.1 (27 Kasım 2026).
-- **21 Kasım 2026:** Yıldız 58.680 → 61.084, son sürüm v0.6.0 (21 Kasım 2026).
 
 ## Ne kazandırır?
 

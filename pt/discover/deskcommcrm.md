@@ -2,16 +2,16 @@
 
 DeskcommCRM é uma plataforma de gestão de relacionamento com o cliente (CRM) de código aberto desenvolvida para empresas que realizam vendas via chat. Com integração ao WhatsApp e agentes de IA integrados, oferece uma alternativa auto-hospedável a softwares comerciais com funcionalidades semelhantes (Kommo, Octadesk, Intercom).
 
-- ★ 5.647
+- ★ 5.661
 - TypeScript
 - GitHub Trending · 2026-09-12
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 5,647 → 5,661, versão mais recente v1.134.0 (4 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 5,632 → 5,647, versão mais recente v1.132.0 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 5,632 → 5,632, versão mais recente v1.131.0 (1 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 5,608 → 5,632, versão mais recente v1.130.0 (1 de dezembro de 2026).
-- **29 de novembro de 2026:** Estrelas 5,590 → 5,608, versão mais recente v1.129.0 (28 de novembro de 2026).
 
 ## O que você ganha
 

@@ -2,17 +2,17 @@
 
 Svelte, geleneksel çerçevelerin aksine tarayıcıda çalışma zamanı (runtime) yükünü azaltan bir derleme zamanı (compile-time) yaklaşımı kullanıyor. Bu JavaScript kütüphanesi, uygulama kodunu küçük ve hızlı çalışan saf JavaScript modüllerine dönüştürerek web geliştirme süreçlerini basitleştiriyor.
 
-- ★ 90.170
+- ★ 90.229
 - GitHub Trending · 2026-06-07
 
 **TreScout notu:** Web arayüzü yazarken kullanılan çerçevelerden biri. İşin çoğunu siz kodu yazarken hallettiği için ziyaretçinin tarayıcısına daha az kod iner, sayfa hızlı açılır. Bedeli topluluk büyüklüğü: En yaygın seçenek olan React'e göre hazır parça, örnek ve iş ilanı azdır.
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 90.170 → 90.229, son sürüm svelte@5.60.2 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 89.907 → 90.170, son sürüm svelte@5.60.0 (2 Aralık 2026).
 - **25 Kasım 2026:** Yıldız 89.840 → 89.907, son sürüm svelte@5.59.2 (25 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 89.739 → 89.840, son sürüm svelte@5.59.1 (20 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 88.492 → 89.739, son sürüm svelte@5.58.0 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

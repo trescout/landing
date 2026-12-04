@@ -2,17 +2,17 @@
 
 Liteparse (run-lhama); é um analisador de documentos de código aberto escrito em Rust para analisar documentos de forma rápida e eficiente. Ele facilita os processos de IA e RAG, tornando processáveis ​​estruturas complexas de documentos.
 
-- ★ 13.558
+- ★ 13.607
 - Rust
 - Apache-2.0
 - GitHub Trending · 30 May 2026
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 13,558 → 13,607, versão mais recente node-v2.22.0 (4 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 13,485 → 13,558, versão mais recente node-v2.21.5 (1 de dezembro de 2026).
 - **28 de novembro de 2026:** Estrelas 13,421 → 13,485, versão mais recente node-v2.21.4 (27 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 13,405 → 13,421, versão mais recente node-v2.21.3 (26 de novembro de 2026).
-- **26 de novembro de 2026:** Estrelas 13,361 → 13,405, versão mais recente python-v2.21.3 (26 de novembro de 2026).
 
 ## O que você ganha
 

@@ -2,15 +2,15 @@
 
 Ladybird est un projet indépendant de navigateur web et de moteur de navigateur fondé sur les standards du Web. Le README officiel le décrit comme pré-alpha et destiné uniquement aux développeurs ; son architecture multiprocessus sépare notamment les connexions réseau et le décodage des images.
 
-- ★ 70 067
+- ★ 70 413
 - GitHub Trending · 2026-08-09
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 70,067 → 70,413, dernière version 2026.49.1 (4 décembre 2026).
 - **30 novembre 2026:** Étoiles 69,889 → 70,067, dernière version 2026.48.2 (30 novembre 2026).
 - **29 novembre 2026:** Étoiles 69,377 → 69,889, dernière version 2026.48.1 (28 novembre 2026).
 - **26 novembre 2026:** Étoiles 69,073 → 69,377, dernière version 2026.48.0 (26 novembre 2026).
-- **25 novembre 2026:** Étoiles 67,482 → 69,073, dernière version 2026.47.8 (25 novembre 2026).
 
 ## Installation
 

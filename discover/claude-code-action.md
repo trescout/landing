@@ -2,12 +2,13 @@
 
 Anthropics tarafından geliştirilen Claude Code Action, geliştiricilerin kod tabanları üzerinde doğrudan yapay zekâ destekli işlemler gerçekleştirmesini sağlayan bir araçtır. Bu TypeScript tabanlı çözüm, kod düzenleme ve analiz süreçlerini otomatize ederek yazılım geliştirme iş akışlarını hızlandırmayı hedefler.
 
-- ★ 9.201
+- ★ 10.201
 - TypeScript
 - GitHub Trending · 2026-09-27
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 9.201 → 10.201, son sürüm v1 (26 Ağustos 2025).
 - **27 Eylül 2026:** Yıldız 9.171 → 9.201, son sürüm v1 (26 Ağustos 2025).
 
 ## Ne kazandırır?

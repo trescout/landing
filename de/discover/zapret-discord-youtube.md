@@ -2,16 +2,16 @@
 
 Zapret-discord-youtube ist ein Tool, das darauf abzielt, den Zugriff auf eingeschränkte Plattformen durch die Verschlüsselung des Netzwerkverkehrs oder die Verwendung von Paketfragmentierungsmethoden zu ermöglichen. Es wurde speziell entwickelt, um Zugangsbarrieren zu Diensten wie Discord und YouTube zu überwinden.
 
-- ★ 36.691
+- ★ 37.319
 - Batchfile
 - GitHub Trending · 2026-06-25
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 36,691 → 37,319, neueste Version 2.0.0 (3. Dezember 2026).
 - **24. November 2026:** Sterne 34,939 → 36,691, neueste Version 1.10.4 (20. Oktober 2026).
 - **20. Oktober 2026:** Sterne 33,758 → 34,939, neueste Version 1.10.4 (20. Oktober 2026).
 - **27. September 2026:** Sterne 32,574 → 33,758, neueste Version 1.10.3 (20. September 2026).
-- **27. August 2026:** Sterne 31,940 → 32,574, neueste Version 1.10.2 (24. August 2026).
 
 ## Was es bringt
 

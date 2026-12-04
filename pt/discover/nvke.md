@@ -2,12 +2,13 @@
 
 O NVIDIA Kubernetes Engine (NVKE) oferece um plano de controle (management plane) que fornece o gerenciamento de clusters do Kubernetes acelerados por GPU em servidores bare metal. Desenvolvido em Go, esta ferramenta opera sobre a infraestrutura Docker com suporte a TPM virtual, simplificando os processos de instalação de clusters e criação de cargas de trabalho.
 
-- ★ 603
+- ★ 1.263
 - Go
 - GitHub Trending · 2026-11-08
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 603 → 1,263, versão mais recente v0.24.0 (4 de dezembro de 2026).
 - **8 de novembro de 2026:** Estrelas 600 → 603, versão mais recente v0.23.1 (3 de novembro de 2026).
 
 ## O que você ganha

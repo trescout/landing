@@ -2,16 +2,16 @@
 
 AlphaXiv, farklı yapay zekâ modelleri kullanarak paralel araştırma ajanları (research agents) çalıştırmanıza olanak tanıyan bir çerçeve. Rust diliyle geliştirilen bu açık kaynaklı araç, akademik ve teknik araştırmalarda veri toplama süreçlerini hızlandırmayı amaçlıyor.
 
-- ★ 8.620
+- ★ 8.640
 - Rust
 - GitHub Trending · 2026-09-12
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 8.620 → 8.640, son sürüm v0.2.32 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 8.483 → 8.620, son sürüm v0.2.31 (2 Aralık 2026).
 - **23 Kasım 2026:** Yıldız 8.355 → 8.483, son sürüm v0.2.30 (22 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 8.213 → 8.355, son sürüm v0.2.29 (21 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 8.103 → 8.213, son sürüm v0.2.28 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

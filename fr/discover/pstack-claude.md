@@ -2,16 +2,16 @@
 
 Pstack-claude est une bibliothèque d'automatisation qui adapte les fonctionnalités de base de l'outil de développement logiciel Cursor pour différents modèles et plates-formes d'intelligence artificielle. Elle permet aux développeurs d'exécuter des flux de travail d'agents d'IA complexes de manière standardisée dans divers environnements de travail.
 
-- ★ 5 111
+- ★ 5 235
 - JavaScript
 - GitHub Trending · 2026-10-05
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 5,111 → 5,235, dernière version v0.9.176 (4 décembre 2026).
 - **2 décembre 2026:** Étoiles 5,094 → 5,111, dernière version v0.9.163 (2 décembre 2026).
 - **1 décembre 2026:** Étoiles 5,048 → 5,094, dernière version v0.9.162 (1 décembre 2026).
 - **30 novembre 2026:** Étoiles 4,999 → 5,048, dernière version v0.9.161 (30 novembre 2026).
-- **29 novembre 2026:** Étoiles 4,976 → 4,999, dernière version v0.9.160 (28 novembre 2026).
 
 ## Ce que ça vous apporte
 

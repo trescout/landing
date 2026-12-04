@@ -2,16 +2,16 @@
 
 MediaCrawler collecte automatiquement les publications et les commentaires des utilisateurs sur les plateformes de médias sociaux chinoises populaires grâce au web scraping. Cet outil basé sur Python offre une infrastructure complète d'exploration de données pour les processus d'analyse de contenu et de collecte de données.
 
-- ★ 69 437
+- ★ 72 186
 - Python
 - GitHub Trending · 2026-06-26
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 69,437 → 72,186, dépôt archivé, développement arrêté.
 - **1 novembre 2026:** Étoiles 65,953 → 69,437.
 - **29 septembre 2026:** Étoiles 62,789 → 65,953.
 - **18 août 2026:** Étoiles 59,631 → 62,789.
-- **2 août 2026:** Étoiles 53,062 → 59,631.
 
 ## Ce que ça vous apporte
 

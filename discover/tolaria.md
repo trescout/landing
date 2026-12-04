@@ -2,16 +2,16 @@
 
 Tolaria, Markdown tabanlı bilgi tabanlarını yönetmek için geliştirilen bir masaüstü uygulamasıdır. TypeScript ile yazılan bu araç, kişisel dokümantasyon ve not sistemlerini düzenli bir yapıda tutmayı kolaylaştırır.
 
-- ★ 20.637
+- ★ 20.665
 - TypeScript
 - GitHub Trending · 2026-06-08
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 20.637 → 20.665, son sürüm v2026-12-04 (4 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 20.583 → 20.637, son sürüm v2026-11-29 (29 Kasım 2026).
 - **19 Kasım 2026:** Yıldız 20.495 → 20.583, son sürüm v2026-11-18 (18 Kasım 2026).
 - **10 Kasım 2026:** Yıldız 20.468 → 20.495, son sürüm v2026-11-10 (10 Kasım 2026).
-- **7 Kasım 2026:** Yıldız 20.434 → 20.468, son sürüm v2026-11-06 (6 Kasım 2026).
 
 ## Ne kazandırır?
 

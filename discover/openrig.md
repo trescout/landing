@@ -2,16 +2,16 @@
 
 Openrig, Anthropic'in kodlama aracı Claude Code ve OpenAI'ın kodlama modeli Codex'i tek bir sistemde birleştiren çoklu ajan (multi-agent) altyapısıdır. Geliştiricilerin farklı yapay zekâ modellerini aynı iş akışında eş zamanlı kullanmasına olanak tanır.
 
-- ★ 9.027
+- ★ 9.035
 - TypeScript
 - GitHub Trending · 2026-09-28
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 9.027 → 9.035, son sürüm v0.7.28 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 9.013 → 9.027, son sürüm v0.7.27 (2 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 9.005 → 9.013, son sürüm v0.7.26 (29 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 9.000 → 9.005, son sürüm v0.7.25 (28 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 8.977 → 9.000, son sürüm v0.7.24 (27 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,16 +2,16 @@
 
 AstrBot, çeşitli anlık mesajlaşma platformları, büyük dil modelleri (large language models) ve eklentilerle entegre çalışan bir yapay zekâ ajanı geliştirme çerçevesidir (development framework). Python tabanlı bu araç, açık kaynaklı bir alternatif olarak özelleştirilebilir yapay zekâ asistanları oluşturulmasına olanak tanır.
 
-- ★ 47.878
+- ★ 47.950
 - Python
 - GitHub Trending · 2026-07-20
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 47.878 → 47.950, son sürüm v4.30.3 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 47.820 → 47.878, son sürüm v4.30.2 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 47.568 → 47.820, son sürüm v4.30.0 (1 Aralık 2026).
 - **26 Kasım 2026:** Yıldız 47.158 → 47.568, son sürüm v4.30.0-beta.2 (26 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 47.007 → 47.158, son sürüm v4.30.0-beta.1 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

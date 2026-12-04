@@ -2,16 +2,16 @@
 
 OpenWA bietet eine kostenlose und Open-Source-API-Gateway-Lösung für das WhatsApp-Messaging-Protokoll. Dieses mit der TypeScript-Sprache entwickelte Tool ermöglicht es Benutzern, WhatsApp-Integrationen auf ihren eigenen Servern (selbst gehostet) zu verwalten.
 
-- ★ 17.626
+- ★ 17.664
 - TypeScript
 - GitHub Trending · 2026-06-17
 
 ## Aktualisierungen
 
+- **4. Dezember 2026:** Sterne 17,626 → 17,664, neueste Version v0.35.0 (3. Dezember 2026).
 - **3. Dezember 2026:** Sterne 17,585 → 17,626, neueste Version v0.34.1 (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 17,532 → 17,585, neueste Version v0.34.0 (1. Dezember 2026).
 - **29. November 2026:** Sterne 17,300 → 17,532, neueste Version v0.33.0 (29. November 2026).
-- **24. November 2026:** Sterne 17,285 → 17,300, neueste Version v0.32.1 (24. November 2026).
 
 ## Was es bringt
 

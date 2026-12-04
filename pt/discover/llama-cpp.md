@@ -2,7 +2,7 @@
 
 Llama.cpp é uma biblioteca de inferência baseada em C e C++ que permite que grandes modelos de linguagem sejam executados com eficiência em hardware padrão. O software facilita a execução de modelos de inteligência artificial em dispositivos locais com baixo uso de memória e estrutura orientada para alto desempenho.
 
-- ★ 136.347
+- ★ 137.286
 - C++
 - GitHub Trending · 2026-06-08
 
@@ -10,10 +10,10 @@ Llama.cpp é uma biblioteca de inferência baseada em C e C++ que permite que gr
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 136,347 → 137,286, versão mais recente v1.1.1 (4 de dezembro de 2026).
 - **26 de novembro de 2026:** Estrelas 134,909 → 136,347, versão mais recente v1.1.0 (26 de novembro de 2026).
 - **14 de novembro de 2026:** Estrelas 133,399 → 134,909, versão mais recente v1.0.0 (13 de novembro de 2026).
 - **5 de novembro de 2026:** Estrelas 132,691 → 133,399, versão mais recente v0.9.0 (4 de novembro de 2026).
-- **29 de outubro de 2026:** Estrelas 131,352 → 132,691, versão mais recente v0.8.0 (28 de outubro de 2026).
 
 ## O que você ganha
 

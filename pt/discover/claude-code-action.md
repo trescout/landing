@@ -2,12 +2,13 @@
 
 Desenvolvido pela Anthropic, o Claude Code Action é uma ferramenta que permite aos desenvolvedores realizar operações assistidas por IA diretamente em suas bases de código. Esta solução baseada em TypeScript visa acelerar os fluxos de trabalho de desenvolvimento de software, automatizando os processos de edição e análise de código.
 
-- ★ 9.201
+- ★ 10.201
 - TypeScript
 - GitHub Trending · 2026-09-27
 
 ## Atualizações
 
+- **4 de dezembro de 2026:** Estrelas 9,201 → 10,201, versão mais recente v1 (26 de agosto de 2025).
 - **27 de setembro de 2026:** Estrelas 9,171 → 9,201, versão mais recente v1 (26 de agosto de 2025).
 
 ## O que você ganha

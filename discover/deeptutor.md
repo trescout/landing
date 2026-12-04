@@ -2,16 +2,16 @@
 
 DeepTutor, öğrenci verilerini kullanarak kişiselleştirilmiş eğitim süreçleri sunan yaşam boyu öğrenme (lifelong learning) tabanlı bir özel ders sistemidir. Proje, yapay zekâ destekli bireyselleştirilmiş öğretim (personalized tutoring) yöntemleriyle öğrenme deneyimini optimize etmeyi amaçlamaktadır.
 
-- ★ 64.233
+- ★ 65.598
 - Python
 - GitHub Trending · 2026-07-16
 
 ## Güncelleme
 
+- **4 Aralık 2026:** Yıldız 64.233 → 65.598, son sürüm v1.7.5 (3 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 61.163 → 64.233, son sürüm v1.7.4 (20 Kasım 2026).
 - **21 Kasım 2026:** Yıldız 59.553 → 61.163, son sürüm v1.7.4 (20 Kasım 2026).
 - **16 Kasım 2026:** Yıldız 58.993 → 59.553, son sürüm v1.7.3 (15 Kasım 2026).
-- **14 Kasım 2026:** Yıldız 56.036 → 58.993, son sürüm v1.7.2 (6 Kasım 2026).
 
 ## Ne kazandırır?
 

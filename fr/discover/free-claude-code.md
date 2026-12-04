@@ -2,16 +2,16 @@
 
 Développé par Alishahryar1, free-claude-code offre un accès gratuit aux modèles d'intelligence artificielle tels que Claude Code et Codex via un terminal, une application ou un environnement de développement (IDE). Cet outil open source s'intègre aux plates-formes offrant une prise en charge des commandes vocales, telles qu'OpenClaw, permettant aux utilisateurs d'utiliser les capacités d'intelligence artificielle sur différents appareils.
 
-- ★ 76 026
+- ★ 76 620
 - Python
 - GitHub Trending · 2026-08-04
 
 ## Mises à jour
 
+- **4 décembre 2026:** Étoiles 76,026 → 76,620, dernière version v6.19.71 (3 décembre 2026).
 - **3 décembre 2026:** Étoiles 75,988 → 76,026, dernière version v6.19.69 (3 décembre 2026).
 - **3 décembre 2026:** Étoiles 74,714 → 75,988, dernière version v6.19.67 (2 décembre 2026).
 - **30 novembre 2026:** Étoiles 73,457 → 74,714, dernière version v6.19.65 (30 novembre 2026).
-- **27 novembre 2026:** Étoiles 73,300 → 73,457, dernière version v6.19.58 (27 novembre 2026).
 
 ## Ce que ça vous apporte
 

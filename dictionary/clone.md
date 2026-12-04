@@ -70,8 +70,8 @@ Evet. Klasör içinde git pull çalıştırmanız yeterlidir. Değişikliğiniz 
 - [Claude-Code-Game-Studios](https://trescout.com/discover/claude-code-game-studios/)
 - [BitNet](https://trescout.com/discover/bitnet/)
 - [Clone-Wars](https://trescout.com/discover/clone-wars/)
-- [Claude Seo](https://trescout.com/discover/claude-seo/)
 - [Claude-BugHunter](https://trescout.com/discover/claude-bughunter/)
+- [Claude Seo](https://trescout.com/discover/claude-seo/)
 - [Univer](https://trescout.com/discover/univer/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
