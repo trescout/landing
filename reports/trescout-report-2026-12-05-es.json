@@ -1,0 +1,852 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-05",
+  "capturedAt": "2026-12-05T13:27:11.560Z",
+  "editorial": "Hoy en día, la gestión de claves secretas y los agentes de investigación autónomos (autonomous research agents) destacan en las herramientas de desarrollo, mientras se debaten las capacidades de descubrimiento inesperadas de los modelos de inteligencia artificial. El análisis de ataques criptográficos en la plataforma Hacker News plantea serias dudas sobre la capacidad de la IA para detectar vulnerabilidades de seguridad.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "summary": "Infisical es una plataforma de infraestructura de código abierto que garantiza la seguridad de contraseñas, certificados, gestión de acceso privilegiado y el acceso de agentes de inteligencia artificial. Desarrollada con el lenguaje TypeScript, esta plataforma permite a los equipos proteger sus datos confidenciales desde un punto centralizado.",
+          "meta": "TypeScript · ★ 31.646 · +513 hoy",
+          "snapshot": {
+            "sourceId": "Infisical/infisical",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 31646,
+              "engagementCount": 513,
+              "rank": 1,
+              "extra": {
+                "starsToday": 513,
+                "baglam": "readme"
+              }
+            },
+            "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access."
+          }
+        },
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "summary": "jundot/omlx es un software de servidor que permite realizar inferencia de modelos de lenguaje grandes (LLM) en dispositivos con procesadores Apple Silicon, utilizando procesamiento por lotes continuo (continuous batching) y almacenamiento en caché SSD. Esta herramienta, que se puede gestionar a través de la barra de menús de macOS, funciona en sistemas operativos macOS 15.0 y superiores.",
+          "meta": "Python · ★ 24.329 · +75 hoy",
+          "snapshot": {
+            "sourceId": "jundot/omlx",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 24329,
+              "engagementCount": 75,
+              "rank": 2,
+              "extra": {
+                "starsToday": 75,
+                "baglam": "readme"
+              }
+            },
+            "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar. Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5)."
+          }
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Unsloth es una interfaz que permite ejecutar y entrenar localmente modelos de lenguaje grandes (LLM) y modelos de difusión. Admite diversos formatos y arquitecturas de modelos como GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 y FLUX.",
+          "meta": "Python · ★ 80.991 · +175 hoy",
+          "snapshot": {
+            "sourceId": "unslothai/unsloth",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 80991,
+              "engagementCount": 175,
+              "rank": 3,
+              "extra": {
+                "starsToday": 175
+              }
+            },
+            "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          }
+        },
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "Mattpocock/skills reúne habilidades de agentes de inteligencia artificial (agent skills) utilizadas en procesos de ingeniería reales y que apoyan los flujos de trabajo diarios. Esta colección tiene como objetivo ofrecer soluciones prácticas que se pueden aplicar directamente en tareas de desarrollo de software.",
+          "meta": "Shell · ★ 340.050 · +1.117 hoy",
+          "snapshot": {
+            "sourceId": "mattpocock/skills",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 340050,
+              "engagementCount": 1117,
+              "rank": 4,
+              "extra": {
+                "starsToday": 1117,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for Real Engineers. Straight from my .agents directory. My agent skills that I use every day to do real engineering - not vibe coding."
+          }
+        },
+        {
+          "title": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "summary": "Bitcoin Core es el repositorio de integración y desarrollo del software fundamental que permite el funcionamiento de la red Bitcoin. Escrito en C++, este proyecto es la implementación de referencia de la red Bitcoin, que incluye el protocolo de red y la gestión de billeteras.",
+          "meta": "C++ · ★ 91.184 · +309 hoy",
+          "snapshot": {
+            "sourceId": "bitcoin/bitcoin",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 91184,
+              "engagementCount": 309,
+              "rank": 5,
+              "extra": {
+                "starsToday": 309,
+                "baglam": "readme"
+              }
+            },
+            "description": "Bitcoin Core integration/staging tree. Bitcoin Core integration/staging tree ====================================="
+          }
+        },
+        {
+          "title": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "summary": "Niko1221/Strata es un motor de inferencia (inference engine) que permite ejecutar grandes modelos de inteligencia artificial en hardware de consumo estándar. Este software basado en C++, que ofrece una instalación con un solo clic en Windows, Linux y macOS, es compatible con procesadores Intel, AMD, Nvidia y Apple.",
+          "meta": "C++ · ★ 51.518 · +787 hoy",
+          "snapshot": {
+            "sourceId": "Niko1221/Strata",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 51518,
+              "engagementCount": 787,
+              "rank": 6,
+              "extra": {
+                "starsToday": 787
+              }
+            },
+            "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+          }
+        },
+        {
+          "title": "ggml-org/llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "summary": "ggml-org/llama.cpp es un software que permite realizar el proceso de inferencia de modelos de lenguaje grandes (LLM) en diferentes tipos de hardware utilizando los lenguajes C/C++. El proyecto tiene como objetivo lograr el máximo rendimiento con una configuración mínima en entornos locales o en la nube.",
+          "meta": "C++ · ★ 137.428 · +169 hoy",
+          "snapshot": {
+            "sourceId": "ggml-org/llama.cpp",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 137428,
+              "engagementCount": 169,
+              "rank": 7,
+              "extra": {
+                "starsToday": 169,
+                "baglam": "readme"
+              }
+            },
+            "description": "LLM inference in C/C++. The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud."
+          }
+        },
+        {
+          "title": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "summary": "Cursor ofrece un repositorio que contiene los estándares técnicos y los complementos oficiales desarrollados para la herramienta de edición de código Cursor. Este recurso, preparado con el lenguaje TypeScript, define los procesos para que los desarrolladores creen complementos para la plataforma.",
+          "meta": "TypeScript · ★ 21.782 · +276 hoy",
+          "snapshot": {
+            "sourceId": "cursor/plugins",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 21782,
+              "engagementCount": 276,
+              "rank": 8,
+              "extra": {
+                "starsToday": 276
+              }
+            },
+            "description": "Cursor plugin specification and official plugins"
+          }
+        },
+        {
+          "title": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "summary": "OpenUI es un marco de trabajo (framework) de pila completa (full-stack) independiente del marco (framework-agnostic) desarrollado para crear interfaces de usuario generativas (generative UI). Utiliza una estructura de lenguaje especial que consume hasta un 67% menos de tokens según los datos JSON, y funciona de manera compatible con bibliotecas de interfaz populares como React, Vue, Svelte y Angular.",
+          "meta": "TypeScript · ★ 17.749 · +969 hoy",
+          "snapshot": {
+            "sourceId": "thesysdev/openui",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 17749,
+              "engagementCount": 969,
+              "rank": 9,
+              "extra": {
+                "starsToday": 969,
+                "baglam": "readme"
+              }
+            },
+            "description": "The Open Standard for Generative UI. OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON."
+          }
+        },
+        {
+          "title": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "summary": "Alishahryar1/free-claude-code es una herramienta que proporciona acceso gratuito a varios modelos de inteligencia artificial como Claude Code, Codex y OpenClaw a través de terminal, aplicación, IDE o navegador. Ofrece a los usuarios un amplio campo de uso con funciones como soporte para múltiples modelos y comandos de voz.",
+          "meta": "Python · ★ 76.909 · +388 hoy",
+          "snapshot": {
+            "sourceId": "Alishahryar1/free-claude-code",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 76909,
+              "engagementCount": 388,
+              "rank": 10,
+              "extra": {
+                "starsToday": 388
+              }
+            },
+            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+          }
+        },
+        {
+          "title": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "summary": "mcp-server-guide, ofrecido por la herramienta de diseño Figma, es una guía que facilita los procesos de generación de código al transferir datos de archivos de diseño a agentes de inteligencia artificial. Esta guía funciona como un manual para los desarrolladores que desean integrar el contexto del diseño directamente en sus flujos de trabajo.",
+          "meta": "Python · ★ 2.300 · +7 hoy",
+          "snapshot": {
+            "sourceId": "figma/mcp-server-guide",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 2300,
+              "engagementCount": 7,
+              "rank": 11,
+              "extra": {
+                "starsToday": 7,
+                "baglam": "readme"
+              }
+            },
+            "description": "A guide on how to use the Figma MCP server. The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files."
+          }
+        },
+        {
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "summary": "ChromeDevTools/chrome-devtools-mcp permite que los asistentes de IA que escriben código (como Claude, Cursor o Copilot) inspeccionen y controlen un navegador en vivo. Presentada como un servidor del Protocolo de Contexto de Modelo (MCP) y una interfaz de línea de comandos (CLI), esta herramienta hace que los procesos de automatización del navegador, depuración y análisis de rendimiento sean accesibles para los modelos de IA.",
+          "meta": "TypeScript · ★ 60.803 · +346 hoy",
+          "snapshot": {
+            "sourceId": "ChromeDevTools/chrome-devtools-mcp",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 60803,
+              "engagementCount": 346,
+              "rank": 12,
+              "extra": {
+                "starsToday": 346,
+                "baglam": "readme"
+              }
+            },
+            "description": "Chrome DevTools for coding agents. Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis."
+          }
+        },
+        {
+          "title": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "summary": "VoltAgent/awesome-design-md ofrece una recopilación de archivos DESIGN.md de sistemas de diseño de marcas populares. Permite que los agentes de desarrollo de software (coding agents) utilicen estos archivos para crear interfaces de usuario (UI) coherentes con los proyectos.",
+          "meta": "★ 134.101 · +687 hoy",
+          "snapshot": {
+            "sourceId": "VoltAgent/awesome-design-md",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "popularity": 134101,
+              "engagementCount": 687,
+              "rank": 13,
+              "extra": {
+                "starsToday": 687
+              }
+            },
+            "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+          }
+        },
+        {
+          "title": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "summary": "ArnasDon/wacrm es una plantilla que puede alojar usted mismo (self-hostable), desarrollada para gestionar procesos de gestión de relaciones con el cliente (CRM) a través de WhatsApp. Ofrece a las empresas una infraestructura de comunicación personalizable con funciones como bandeja de entrada compartida, embudos de ventas y creación de automatizaciones sin código.",
+          "meta": "TypeScript · ★ 3.090 · +156 hoy",
+          "snapshot": {
+            "sourceId": "ArnasDon/wacrm",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3090,
+              "engagementCount": 156,
+              "rank": 14,
+              "extra": {
+                "starsToday": 156
+              }
+            },
+            "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "summary": "Se debate si la inteligencia artificial podría haber redescubierto un ataque contra la criptografía de curva elíptica que la Agencia de Seguridad Nacional (NSA) conoce desde 2015. Esta situación se relaciona con nuevos hallazgos que afectan la seguridad de los sistemas de cifrado actuales.",
+          "meta": "929 puntos · 632 comentarios",
+          "snapshot": {
+            "sourceId": "50762585",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 929,
+              "engagementCount": 632,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50762585",
+                  "popularity": 929,
+                  "engagementCount": 632
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-04T16:00:11Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50762585",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. ↩ ↩ ↩ ↩ ↩"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50762585",
+              "popularity": 929,
+              "engagementCount": 632
+            }
+          ]
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "summary": "OpenAI Dot realizó un descubrimiento por sí mismo sin una solicitud directa del usuario. Esto ha iniciado un nuevo debate sobre las capacidades autónomas (autonomous capabilities) del asistente de IA Dot.",
+          "meta": "672 puntos · 330 comentarios",
+          "snapshot": {
+            "sourceId": "50768834",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 672,
+              "engagementCount": 330,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50768834",
+                  "popularity": 672,
+                  "engagementCount": 330
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-05T00:32:42Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50768834"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50768834",
+              "popularity": 672,
+              "engagementCount": 330
+            }
+          ]
+        },
+        {
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "summary": "Con la proliferación de herramientas de inteligencia artificial generativa, se discute el concepto de deuda intelectual creado por el abandono de los procesos reales de desarrollo de experiencia por parte de individuos e instituciones. Se cuestiona quién asumirá el costo a largo plazo de esto sobre el conocimiento acumulado.",
+          "meta": "612 puntos · 410 comentarios",
+          "snapshot": {
+            "sourceId": "50757517",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 612,
+              "engagementCount": 410,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50757517",
+                  "popularity": 612,
+                  "engagementCount": 410
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-04T07:24:44Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50757517",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Who bears the cost when people and institutions stop cultivating real expertise?"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50757517",
+              "popularity": 612,
+              "engagementCount": 410
+            }
+          ]
+        },
+        {
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv/",
+          "summary": "CleanYourTV es una herramienta que le permite eliminar anuncios y aplicaciones innecesarias (bloatware) en televisores con sistemas operativos Android TV y Google TV. Esta solución, que funciona a través de Wi-Fi, reemplaza la pantalla de inicio con una interfaz sencilla similar a Apple TV sin requerir acceso root.",
+          "meta": "548 puntos · 184 comentarios",
+          "snapshot": {
+            "sourceId": "50762368",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 548,
+              "engagementCount": 184,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50762368",
+                  "popularity": 548,
+                  "engagementCount": 184
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-04T15:44:29Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50762368",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50762368",
+              "popularity": 548,
+              "engagementCount": 184
+            }
+          ]
+        },
+        {
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "url": "https://blesswrong.com/",
+          "summary": "Blesswrong.com es un cuestionario preparado en formato de manuscrito ilustrado que permite a los usuarios poner a prueba sus conocimientos teológicos y cristológicos. Los participantes pueden evaluar sus posturas sobre temas de fe a través de esta plataforma digital que cuestiona diversas opiniones en la historia del cristianismo.",
+          "meta": "520 puntos · 377 comentarios",
+          "snapshot": {
+            "sourceId": "50764235",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 520,
+              "engagementCount": 377,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50764235",
+                  "popularity": 520,
+                  "engagementCount": 377
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-04T17:48:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50764235",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A quiz in the form of an illuminated manuscript. Test your theological and Christological firmness, if you dare!"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50764235",
+              "popularity": 520,
+              "engagementCount": 377
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Qwen/Qwen4-35B-A3B, compartido en Hugging Face, es un modelo de IA capaz de convertir entradas visuales y de texto en texto. La arquitectura Qwen4, diseñada para procesos de inferencia eficientes, es preferida especialmente en instalaciones locales y alojadas en su propio servidor (self-hosted).",
+          "meta": "♥ 4.800 · 63.617 descargas",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-05T13:27:11.700Z",
+            "metadata": {
+              "popularity": 4800,
+              "engagementCount": 63617,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 4316,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "summary": "Amazon-FMR/Ergo es un modelo de generación de texto de pesos abiertos desarrollado para la ingeniería de software y flujos de trabajo basados en agentes. Con una estructura de mezcla de expertos (mixture-of-experts) de 1,1 billones de parámetros, el modelo tiene como objetivo realizar tareas complejas y de larga duración de manera rápida y rentable con una ventana de contexto de 1 millón de tokens.",
+          "meta": "♥ 2.303 · 20.274 descargas",
+          "snapshot": {
+            "sourceId": "Amazon-FMR/Ergo",
+            "capturedAt": "2026-12-05T13:27:11.700Z",
+            "metadata": {
+              "popularity": 2303,
+              "engagementCount": 20274,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1892,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "ergo",
+                  "text-generation",
+                  "conversational",
+                  "moe",
+                  "coding",
+                  "en",
+                  "base_model:Amazon-FMR/Ergo-bf16",
+                  "base_model:quantized:Amazon-FMR/Ergo-bf16",
+                  "license:other",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "mxfp4",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+          }
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Unlimited-SVG, desarrollado por Baidu, es un modelo de imagen a texto (image-to-text) que crea gráficos vectoriales escalables (SVG) a partir de imágenes complejas. Basado en la tecnología DeepSeek-OCR, este modelo tiene como objetivo resolver el problema del alto consumo de tokens experimentado en procesos complejos de procesamiento de imágenes que requieren un contexto largo (long-context).",
+          "meta": "♥ 1.869 · 24.016 descargas",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-05T13:27:11.700Z",
+            "metadata": {
+              "popularity": 1869,
+              "engagementCount": 24016,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1555,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "unsloth/Qwen4-35B-A3B-GGUF, compartido en Hugging Face, es un modelo de IA capaz de procesar datos visuales y de texto. Diseñado para operaciones de inferencia eficientes, este modelo ha sido desarrollado para ser utilizado en instalaciones locales y alojadas en su propio servidor (self-hosted).",
+          "meta": "♥ 1.627 · 7.423.061 descargas",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-05T13:27:11.700Z",
+            "metadata": {
+              "popularity": 1627,
+              "engagementCount": 7423061,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 1482,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Inkling-2-Mini, desarrollado por Thinking Machines, es un modelo de inteligencia artificial multimodal que procesa entradas de texto e imagen para generar salidas basadas en texto. El modelo, que admite varios lenguajes de programación además del inglés y otros idiomas, está diseñado para usos de propósito general.",
+          "meta": "♥ 3.968 · 335.645 descargas",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-12-05T13:27:11.700Z",
+            "metadata": {
+              "popularity": 3968,
+              "engagementCount": 335645,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 753,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+          "url": "https://huggingface.co/papers/2612.04936",
+          "summary": "Copanion ofrece un marco desarrollado para aumentar la fiabilidad de los agentes de investigación autónomos que tienen como objetivo acelerar los procesos de descubrimiento científico. El sistema define un proceso de investigación seguro basado en tres principios fundamentales para resolver problemas como los hallazgos erróneos y el descubrimiento limitado que experimentan los modelos actuales.",
+          "meta": "1 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.04936",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04936",
+                "publishedAt": "2026-12-03T00:00:00.000Z"
+              }
+            },
+            "description": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-"
+          }
+        },
+        {
+          "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+          "url": "https://huggingface.co/papers/2610.10703",
+          "summary": "El artículo 'Seeing Through the Glare' presenta un nuevo conjunto de referencia (benchmark) y un método de flujo de píxeles adaptativo a la mirada desarrollado para eliminar los reflejos de las gafas. Este estudio tiene como objetivo corregir las distorsiones visuales causadas por los reflejos en aplicaciones centradas en el rostro, como la fotografía con teléfonos inteligentes y la videoconferencia, preservando la identidad y la apariencia natural.",
+          "meta": "0 me gusta · 2 comentarios",
+          "snapshot": {
+            "sourceId": "2610.10703",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 2,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2610.10703",
+                "publishedAt": "2026-11-21T00:00:00.000Z",
+                "githubRepo": "https://github.com/NTU-AI4X/OcuFlow",
+                "githubStars": 8
+              }
+            },
+            "description": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We int"
+          }
+        },
+        {
+          "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+          "url": "https://huggingface.co/papers/2612.02599",
+          "summary": "ARC3D es un método que convierte escenas de conducción al aire libre en modelos tridimensionales completos y descomponibles utilizando video multiángulo y datos LiDAR. Utilizando un agente basado en un modelo de lenguaje grande (LLM), este sistema sigue un proceso iterativo para crear, inspeccionar y corregir escenas.",
+          "meta": "1 me gusta · 2 comentarios",
+          "snapshot": {
+            "sourceId": "2612.02599",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02599",
+                "publishedAt": "2026-12-01T00:00:00.000Z",
+                "githubRepo": "https://github.com/nicolasugrinovic/ARC3D",
+                "githubStars": 20
+              }
+            },
+            "description": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a "
+          }
+        },
+        {
+          "title": "IPE: Inverse Physics Engine for Video",
+          "url": "https://huggingface.co/papers/2612.06280",
+          "summary": "IPE (Inverse Physics Engine), compartido por Hugging Face, es una estructura de red de alimentación directa que estima las propiedades físicas de los objetos a través de videos. Este modelo analiza la dinámica de los objetos sin necesidad de utilizar simuladores, mapeando las cualidades físicas a nivel de píxel.",
+          "meta": "2 me gusta · 2 comentarios",
+          "snapshot": {
+            "sourceId": "2612.06280",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06280",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/IPE",
+                "githubStars": 3
+              }
+            },
+            "description": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-c"
+          }
+        },
+        {
+          "title": "Diffusion-Based View Synthesis Revisited",
+          "url": "https://huggingface.co/papers/2612.06207",
+          "summary": "El artículo 'Diffusion-Based View Synthesis Revisited' propone congelar la estructura base al adaptar modelos de difusión de video preentrenados para la síntesis de nuevas vistas (novel view synthesis), entrenando solo las capacidades faltantes. Este enfoque tiene como objetivo reducir la dependencia de la geometría 3D preservando las capacidades de representación natural de los modelos existentes.",
+          "meta": "5 me gusta · 2 comentarios",
+          "snapshot": {
+            "sourceId": "2612.06207",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 2,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06207",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/ViewNext",
+                "githubStars": 75
+              }
+            },
+            "description": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a referen"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "continuous batching",
+      "explanation": "Un método que agrupa las solicitudes de múltiples usuarios y las procesa simultáneamente en lugar de esperar una por una, aumentando así la velocidad del sistema."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligencia artificial entrenados con datos masivos capaces de comprender el lenguaje humano y generar texto."
+    },
+    {
+      "term": "inference",
+      "explanation": "El proceso mediante el cual un modelo de inteligencia artificial entrenado realiza predicciones o genera resultados con los nuevos datos que se le proporcionan."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Capacidades o funciones especializadas que utilizan los agentes de inteligencia artificial para realizar tareas específicas."
+    },
+    {
+      "term": "inference engine",
+      "explanation": "Componente de software que ejecuta de manera eficiente las operaciones de predicción de los modelos de inteligencia artificial en el hardware."
+    },
+    {
+      "term": "generative UI",
+      "explanation": "Interfaces de software diseñadas y creadas instantáneamente por inteligencia artificial según la solicitud del usuario."
+    },
+    {
+      "term": "framework-agnostic",
+      "explanation": "Estructura capaz de trabajar con diferentes tecnologías sin depender de una infraestructura de software específica."
+    },
+    {
+      "term": "full-stack",
+      "explanation": "Estructura que incluye todas las capas de un software, abarcando tanto la interfaz visible como los procesos de datos en segundo plano."
+    },
+    {
+      "term": "token",
+      "explanation": "La unidad de datos más pequeña, correspondiente a fragmentos de palabras o caracteres, que utilizan los modelos de inteligencia artificial al procesar texto."
+    },
+    {
+      "term": "MCP",
+      "explanation": "Un protocolo abierto que permite a los modelos de inteligencia artificial comunicarse de forma estandarizada con diferentes fuentes de datos y herramientas."
+    },
+    {
+      "term": "CLI",
+      "explanation": "Interfaz basada en texto que ejecuta programas mediante comandos escritos en lugar de usar el ratón."
+    },
+    {
+      "term": "coding agents",
+      "explanation": "Software basado en inteligencia artificial diseñado para automatizar procesos de desarrollo de software, escribir código o depurar errores."
+    },
+    {
+      "term": "UI",
+      "explanation": "El conjunto de elementos visuales, como botones, menús y diseños de pantalla, con los que el usuario interactúa en un software."
+    },
+    {
+      "term": "CRM",
+      "explanation": "Sistema de gestión que permite a las empresas realizar un seguimiento organizado de sus interacciones y datos con los clientes."
+    },
+    {
+      "term": "self-hostable",
+      "explanation": "La capacidad de un software para ejecutarse en la propia computadora o servidor del usuario sin necesidad de servidores de terceros."
+    },
+    {
+      "term": "NSA",
+      "explanation": "La Agencia de Seguridad Nacional, responsable de las actividades globales de vigilancia e inteligencia de los Estados Unidos."
+    }
+  ]
+}

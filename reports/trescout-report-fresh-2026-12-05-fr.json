@@ -1,0 +1,493 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-05",
+  "capturedAt": "2026-12-05T13:27:11.560Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "summary": "jundot/omlx est un logiciel serveur permettant d'effectuer des inférences de grands modèles de langage (LLM) sur des appareils équipés de puces Apple Silicon, en utilisant le traitement par lots continu (continuous batching) et la mise en cache SSD. Géré via la barre de menus de macOS, cet outil fonctionne sur macOS 15.0 et versions ultérieures.",
+          "meta": "Python · ★ 24 329 · +75 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "jundot/omlx",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 24329,
+              "engagementCount": 75,
+              "rank": 2,
+              "extra": {
+                "starsToday": 75,
+                "baglam": "readme"
+              }
+            },
+            "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar. Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5)."
+          }
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Unsloth est une interface permettant d'exécuter et d'entraîner localement des grands modèles de langage (LLM) et des modèles de diffusion. Il prend en charge divers formats et architectures de modèles tels que GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 et FLUX.",
+          "meta": "Python · ★ 80 991 · +175 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "unslothai/unsloth",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 80991,
+              "engagementCount": 175,
+              "rank": 3,
+              "extra": {
+                "starsToday": 175
+              }
+            },
+            "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          }
+        },
+        {
+          "title": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "summary": "Niko1221/Strata est un moteur d'inférence permettant d'exécuter de grands modèles d'IA sur du matériel grand public standard. Proposant une installation en un clic sur Windows, Linux et macOS, ce logiciel basé sur C++ est compatible avec les processeurs Intel, AMD, Nvidia et Apple.",
+          "meta": "C++ · ★ 51 518 · +787 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "Niko1221/Strata",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 51518,
+              "engagementCount": 787,
+              "rank": 6,
+              "extra": {
+                "starsToday": 787
+              }
+            },
+            "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+          }
+        },
+        {
+          "title": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "summary": "mcp-server-guide, proposé par l'outil de conception Figma, est un guide qui facilite les processus de génération de code en transférant les données des fichiers de conception vers les agents d'IA. Ce guide sert de manuel aux développeurs souhaitant intégrer directement le contexte de conception dans leurs flux de travail.",
+          "meta": "Python · ★ 2 300 · +7 aujourd'hui",
+          "snapshot": {
+            "sourceId": "figma/mcp-server-guide",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 2300,
+              "engagementCount": 7,
+              "rank": 11,
+              "extra": {
+                "starsToday": 7,
+                "baglam": "readme"
+              }
+            },
+            "description": "A guide on how to use the Figma MCP server. The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files."
+          }
+        },
+        {
+          "title": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "summary": "VoltAgent/awesome-design-md propose une compilation de fichiers DESIGN.md issus de systèmes de design de marques populaires. Il permet aux agents de développement logiciel (coding agents) d'utiliser ces fichiers pour créer des interfaces utilisateur (UI) cohérentes avec les projets.",
+          "meta": "★ 134 101 · +687 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "VoltAgent/awesome-design-md",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "popularity": 134101,
+              "engagementCount": 687,
+              "rank": 13,
+              "extra": {
+                "starsToday": 687
+              }
+            },
+            "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+          }
+        },
+        {
+          "title": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "summary": "ArnasDon/wacrm est un modèle auto-hébergeable (self-hostable) développé pour gérer les processus de gestion de la relation client (CRM) via WhatsApp. Avec des fonctionnalités telles qu'une boîte de réception partagée, des tunnels de vente et la création d'automatisation sans code, il offre aux entreprises une infrastructure de communication personnalisable.",
+          "meta": "TypeScript · ★ 3 090 · +156 aujourd'hui",
+          "snapshot": {
+            "sourceId": "ArnasDon/wacrm",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3090,
+              "engagementCount": 156,
+              "rank": 14,
+              "extra": {
+                "starsToday": 156
+              }
+            },
+            "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "summary": "Il est débattu que l'IA pourrait avoir redécouvert une attaque sur la cryptographie sur les courbes elliptiques (elliptic curve cryptography) que la National Security Agency (NSA) connaît depuis 2015. Cette situation est associée à de nouvelles découvertes affectant la sécurité des systèmes de chiffrement actuels.",
+          "meta": "929 votes · 632 commentaires",
+          "snapshot": {
+            "sourceId": "50762585",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 929,
+              "engagementCount": 632,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50762585",
+                  "popularity": 929,
+                  "engagementCount": 632
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-04T16:00:11Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50762585",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. ↩ ↩ ↩ ↩ ↩"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50762585",
+              "popularity": 929,
+              "engagementCount": 632
+            }
+          ]
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "summary": "OpenAI Dot a fait une découverte par lui-même sans demande directe de l'utilisateur. Cela a déclenché un nouveau débat sur les capacités de travail autonomes (autonomous capabilities) de l'assistant IA Dot.",
+          "meta": "672 votes · 330 commentaires",
+          "snapshot": {
+            "sourceId": "50768834",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 672,
+              "engagementCount": 330,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50768834",
+                  "popularity": 672,
+                  "engagementCount": 330
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-05T00:32:42Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50768834"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50768834",
+              "popularity": 672,
+              "engagementCount": 330
+            }
+          ]
+        },
+        {
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "summary": "Avec la généralisation des outils d'IA générative (generative AI), le concept de dette intellectuelle, créé par l'abandon des processus de développement d'expertise réelle par les individus et les institutions, est discuté. On s'interroge sur qui supportera le coût à long terme de cette perte de savoir-faire.",
+          "meta": "612 votes · 410 commentaires",
+          "snapshot": {
+            "sourceId": "50757517",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 612,
+              "engagementCount": 410,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50757517",
+                  "popularity": 612,
+                  "engagementCount": 410
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-04T07:24:44Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50757517",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Who bears the cost when people and institutions stop cultivating real expertise?"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50757517",
+              "popularity": 612,
+              "engagementCount": 410
+            }
+          ]
+        },
+        {
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv/",
+          "summary": "CleanYourTV est un outil qui vous permet de supprimer les publicités et les applications inutiles (bloatware) sur les téléviseurs équipés des systèmes d'exploitation Android TV et Google TV. Fonctionnant via Wi-Fi, cette solution remplace l'écran d'accueil par une interface épurée similaire à celle de l'Apple TV, sans nécessiter d'accès root.",
+          "meta": "548 votes · 184 commentaires",
+          "snapshot": {
+            "sourceId": "50762368",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 548,
+              "engagementCount": 184,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50762368",
+                  "popularity": 548,
+                  "engagementCount": 184
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-04T15:44:29Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50762368",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50762368",
+              "popularity": 548,
+              "engagementCount": 184
+            }
+          ]
+        },
+        {
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "url": "https://blesswrong.com/",
+          "summary": "Blesswrong.com est un quiz préparé sous forme de manuscrit illustré qui permet aux utilisateurs de tester leurs connaissances théologiques et christologiques. Les participants peuvent évaluer leurs positions sur des questions de foi via cette plateforme numérique qui interroge divers points de vue de l'histoire du christianisme.",
+          "meta": "520 votes · 377 commentaires",
+          "snapshot": {
+            "sourceId": "50764235",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 520,
+              "engagementCount": 377,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50764235",
+                  "popularity": 520,
+                  "engagementCount": 377
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-04T17:48:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50764235",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A quiz in the form of an illuminated manuscript. Test your theological and Christological firmness, if you dare!"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50764235",
+              "popularity": 520,
+              "engagementCount": 377
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+          "url": "https://huggingface.co/papers/2612.04936",
+          "summary": "Copanion propose un cadre développé pour accroître la fiabilité des agents de recherche autonomes visant à accélérer les processus de découverte scientifique. Le système définit un processus de recherche sécurisé basé sur trois principes fondamentaux afin de résoudre des problèmes tels que les résultats erronés et la découverte limitée rencontrés par les modèles actuels.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.04936",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04936",
+                "publishedAt": "2026-12-03T00:00:00.000Z"
+              }
+            },
+            "description": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-"
+          }
+        },
+        {
+          "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+          "url": "https://huggingface.co/papers/2610.10703",
+          "summary": "L'article « Seeing Through the Glare » présente un nouvel ensemble de référence (benchmark) et une méthode de flux de pixels adaptative à l'œil pour éliminer les reflets sur les lunettes. Cette étude vise à corriger les distorsions visuelles causées par les reflets dans les applications centrées sur le visage, telles que l'imagerie sur smartphone et la visioconférence, tout en préservant l'identité et l'apparence naturelle.",
+          "meta": "0 j'aime · 2 commentaires",
+          "snapshot": {
+            "sourceId": "2610.10703",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 2,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2610.10703",
+                "publishedAt": "2026-11-21T00:00:00.000Z",
+                "githubRepo": "https://github.com/NTU-AI4X/OcuFlow",
+                "githubStars": 8
+              }
+            },
+            "description": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We int"
+          }
+        },
+        {
+          "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+          "url": "https://huggingface.co/papers/2612.02599",
+          "summary": "ARC3D est une méthode qui transforme des scènes de conduite en extérieur en modèles 3D complets et décomposables à l'aide de vidéos multi-angles et de données LiDAR. Utilisant un agent basé sur un grand modèle de langage (LLM), ce système suit un processus itératif pour créer, inspecter et corriger les scènes.",
+          "meta": "1 j'aime · 2 commentaires",
+          "snapshot": {
+            "sourceId": "2612.02599",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02599",
+                "publishedAt": "2026-12-01T00:00:00.000Z",
+                "githubRepo": "https://github.com/nicolasugrinovic/ARC3D",
+                "githubStars": 20
+              }
+            },
+            "description": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a "
+          }
+        },
+        {
+          "title": "IPE: Inverse Physics Engine for Video",
+          "url": "https://huggingface.co/papers/2612.06280",
+          "summary": "L'IPE (Inverse Physics Engine), partagé par Hugging Face, est une structure de réseau à propagation avant qui estime les propriétés physiques des objets à partir de vidéos. Ce modèle analyse la dynamique des objets sans nécessiter l'utilisation de simulateurs, cartographiant ainsi les attributs physiques au niveau du pixel.",
+          "meta": "2 j'aime · 2 commentaires",
+          "snapshot": {
+            "sourceId": "2612.06280",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06280",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/IPE",
+                "githubStars": 3
+              }
+            },
+            "description": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-c"
+          }
+        },
+        {
+          "title": "Diffusion-Based View Synthesis Revisited",
+          "url": "https://huggingface.co/papers/2612.06207",
+          "summary": "L'article « Diffusion-Based View Synthesis Revisited » suggère d'adapter les modèles de diffusion vidéo pré-entraînés pour la synthèse de nouvelles vues (novel view synthesis) en gelant la structure de base et en n'entraînant que les capacités manquantes. Cette approche vise à réduire la dépendance à la géométrie 3D tout en préservant les capacités de représentation naturelle des modèles existants.",
+          "meta": "5 j'aime · 2 commentaires",
+          "snapshot": {
+            "sourceId": "2612.06207",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 2,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06207",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/ViewNext",
+                "githubStars": 75
+              }
+            },
+            "description": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a referen"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "continuous batching",
+      "explanation": "Une méthode qui, au lieu d'attendre les requêtes de plusieurs utilisateurs une par une, les regroupe pour les traiter simultanément, augmentant ainsi la vitesse du système."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "inference",
+      "explanation": "Processus par lequel un modèle d'intelligence artificielle entraîné effectue des prédictions ou génère des résultats à partir de nouvelles données qui lui sont fournies."
+    },
+    {
+      "term": "inference engine",
+      "explanation": "Composant logiciel qui exécute efficacement les opérations de prédiction des modèles d'intelligence artificielle sur le matériel."
+    },
+    {
+      "term": "MCP",
+      "explanation": "Un protocole ouvert permettant aux modèles d'intelligence artificielle de communiquer de manière standardisée avec différentes sources de données et outils."
+    },
+    {
+      "term": "coding agents",
+      "explanation": "Logiciels basés sur l'intelligence artificielle conçus pour automatiser les processus de développement logiciel, écrire du code ou déboguer."
+    },
+    {
+      "term": "UI",
+      "explanation": "L'ensemble des éléments visuels, tels que les boutons, les menus et les conceptions d'écran, avec lesquels l'utilisateur interagit dans un logiciel."
+    },
+    {
+      "term": "CRM",
+      "explanation": "Un système de gestion permettant aux entreprises de suivre de manière organisée leurs interactions et leurs données avec les clients."
+    },
+    {
+      "term": "self-hostable",
+      "explanation": "La capacité d'un logiciel à être exécuté sur l'ordinateur ou le serveur de l'utilisateur sans avoir besoin de serveurs tiers."
+    },
+    {
+      "term": "NSA",
+      "explanation": "La National Security Agency (NSA), responsable des activités mondiales de surveillance et de renseignement des États-Unis."
+    }
+  ]
+}

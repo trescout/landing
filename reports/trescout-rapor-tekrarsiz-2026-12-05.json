@@ -1,0 +1,493 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-05",
+  "capturedAt": "2026-12-05T13:27:11.560Z",
+  "editorial": "Rapora dahil edilen içerikler 30 gün boyunca tekrarlanmaz. Bu sürenin sonunda gündemde kalmaya devam eden kayıtlar, \"yeniden gündemde\" etiketiyle tekrar listelenir.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "summary": "jundot/omlx, Apple Silicon işlemcili cihazlarda sürekli yığın işleme (continuous batching) ve SSD önbellekleme özelliklerini kullanarak büyük dil modeli (LLM) çıkarımı (inference) yapmayı sağlayan bir sunucu yazılımıdır. macOS menü çubuğu üzerinden yönetilebilen bu araç, macOS 15.0 ve üzeri işletim sistemlerinde çalışır.",
+          "meta": "Python · ★ 24.329 · +75 bugün",
+          "snapshot": {
+            "sourceId": "jundot/omlx",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 24329,
+              "engagementCount": 75,
+              "rank": 2,
+              "extra": {
+                "starsToday": 75,
+                "baglam": "readme"
+              }
+            },
+            "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar. Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5)."
+          },
+          "returning": true
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Unsloth, büyük dil modellerini (LLM) ve difüzyon modellerini yerel olarak çalıştırmayı ve eğitmeyi sağlayan bir arayüzdür. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 ve FLUX gibi çeşitli model formatlarını ve mimarilerini destekler.",
+          "meta": "Python · ★ 80.991 · +175 bugün",
+          "snapshot": {
+            "sourceId": "unslothai/unsloth",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 80991,
+              "engagementCount": 175,
+              "rank": 3,
+              "extra": {
+                "starsToday": 175
+              }
+            },
+            "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          },
+          "returning": true
+        },
+        {
+          "title": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "summary": "Niko1221/Strata, büyük yapay zekâ modellerini standart tüketici donanımlarında çalıştırmayı sağlayan bir çıkarım motoru (inference engine). Windows, Linux ve macOS üzerinde tek tıkla kurulum sunan bu C++ tabanlı yazılım, Intel, AMD, Nvidia ve Apple işlemcileriyle uyumlu çalışıyor.",
+          "meta": "C++ · ★ 51.518 · +787 bugün",
+          "snapshot": {
+            "sourceId": "Niko1221/Strata",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 51518,
+              "engagementCount": 787,
+              "rank": 6,
+              "extra": {
+                "starsToday": 787
+              }
+            },
+            "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+          },
+          "returning": true
+        },
+        {
+          "title": "figma/mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "summary": "Tasarım aracı Figma tarafından sunulan mcp-server-guide, tasarım dosyalarındaki verileri yapay zekâ ajanlarına aktararak kod üretimi süreçlerini kolaylaştıran bir rehberdir. Bu rehber, tasarım bağlamını doğrudan iş akışlarına entegre etmek isteyen geliştiricilere yönelik bir kılavuz işlevi görür.",
+          "meta": "Python · ★ 2.300 · +7 bugün",
+          "snapshot": {
+            "sourceId": "figma/mcp-server-guide",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 2300,
+              "engagementCount": 7,
+              "rank": 11,
+              "extra": {
+                "starsToday": 7,
+                "baglam": "readme"
+              }
+            },
+            "description": "A guide on how to use the Figma MCP server. The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files."
+          }
+        },
+        {
+          "title": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "summary": "VoltAgent/awesome-design-md, popüler marka tasarım sistemlerinin DESIGN.md dosyalarından oluşan bir derleme sunuyor. Yazılım geliştirme ajanlarının (coding agents) bu dosyaları kullanarak projelerle uyumlu kullanıcı arayüzleri (UI) oluşturmasına olanak tanıyor.",
+          "meta": "★ 134.101 · +687 bugün",
+          "snapshot": {
+            "sourceId": "VoltAgent/awesome-design-md",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "popularity": 134101,
+              "engagementCount": 687,
+              "rank": 13,
+              "extra": {
+                "starsToday": 687
+              }
+            },
+            "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+          },
+          "returning": true
+        },
+        {
+          "title": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "summary": "ArnasDon/wacrm, WhatsApp üzerinden müşteri ilişkileri yönetimi (CRM) süreçlerini yürütmek için geliştirilmiş kendi sunucunuzda barındırabileceğiniz (self-hostable) bir şablondur. Paylaşımlı gelen kutusu, satış hunileri ve kod yazmadan otomasyon oluşturma gibi özellikleriyle işletmelere özelleştirilebilir bir iletişim altyapısı sunar.",
+          "meta": "TypeScript · ★ 3.090 · +156 bugün",
+          "snapshot": {
+            "sourceId": "ArnasDon/wacrm",
+            "capturedAt": "2026-12-05T13:27:12.862Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3090,
+              "engagementCount": 156,
+              "rank": 14,
+              "extra": {
+                "starsToday": 156
+              }
+            },
+            "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "summary": "Yapay zekânın, Ulusal Güvenlik Ajansı'nın (NSA) 2015 yılından beri bildiği eliptik eğri şifrelemesi (elliptic curve cryptography) üzerindeki bir saldırıyı yeniden keşfetmiş olabileceği tartışılıyor. Söz konusu durum, mevcut şifreleme sistemlerinin güvenliğini etkileyen yeni bulgularla ilişkilendiriliyor.",
+          "meta": "929 oy · 632 yorum",
+          "snapshot": {
+            "sourceId": "50762585",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 929,
+              "engagementCount": 632,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50762585",
+                  "popularity": 929,
+                  "engagementCount": 632
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-04T16:00:11Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50762585",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. ↩ ↩ ↩ ↩ ↩"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50762585",
+              "popularity": 929,
+              "engagementCount": 632
+            }
+          ]
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "summary": "OpenAI Dot, kullanıcının doğrudan bir talebi olmaksızın kendi başına bir keşifte bulundu. Bu durum, yapay zekâ asistanı Dot'un özerk çalışma yetenekleri (autonomous capabilities) üzerine yeni bir tartışma başlattı.",
+          "meta": "672 oy · 330 yorum",
+          "snapshot": {
+            "sourceId": "50768834",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 672,
+              "engagementCount": 330,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50768834",
+                  "popularity": 672,
+                  "engagementCount": 330
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-05T00:32:42Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50768834"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50768834",
+              "popularity": 672,
+              "engagementCount": 330
+            }
+          ]
+        },
+        {
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "summary": "Üretken yapay zekâ (generative AI) araçlarının yaygınlaşmasıyla birlikte bireylerin ve kurumların gerçek uzmanlık geliştirme süreçlerini bırakmasının yarattığı entelektüel borç kavramı tartışılıyor. Bu durumun bilgi birikimi üzerindeki uzun vadeli maliyetini kimin üstleneceği sorgulanıyor.",
+          "meta": "612 oy · 410 yorum",
+          "snapshot": {
+            "sourceId": "50757517",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 612,
+              "engagementCount": 410,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50757517",
+                  "popularity": 612,
+                  "engagementCount": 410
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-04T07:24:44Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50757517",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Who bears the cost when people and institutions stop cultivating real expertise?"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50757517",
+              "popularity": 612,
+              "engagementCount": 410
+            }
+          ]
+        },
+        {
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv/",
+          "summary": "CleanYourTV, Android TV ve Google TV işletim sistemli televizyonlardaki reklamları ve gereksiz uygulamaları (bloatware) kaldırmanıza olanak tanıyan bir araçtır. Wi-Fi üzerinden çalışan bu çözüm, kök erişimi (root) gerektirmeden ana ekranı Apple TV benzeri sade bir arayüzle değiştirir.",
+          "meta": "548 oy · 184 yorum",
+          "snapshot": {
+            "sourceId": "50762368",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 548,
+              "engagementCount": 184,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50762368",
+                  "popularity": 548,
+                  "engagementCount": 184
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-04T15:44:29Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50762368",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50762368",
+              "popularity": 548,
+              "engagementCount": 184
+            }
+          ]
+        },
+        {
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "url": "https://blesswrong.com/",
+          "summary": "Blesswrong.com, kullanıcıların teolojik ve kristolojik bilgilerini test etmelerini sağlayan, resimli el yazması formatında hazırlanmış bir bilgi yarışmasıdır. Katılımcılar, Hristiyanlık tarihindeki çeşitli görüşleri sorgulayan bu dijital platform üzerinden inanç konularındaki duruşlarını değerlendirebilirler.",
+          "meta": "520 oy · 377 yorum",
+          "snapshot": {
+            "sourceId": "50764235",
+            "capturedAt": "2026-12-05T13:27:11.820Z",
+            "metadata": {
+              "popularity": 520,
+              "engagementCount": 377,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50764235",
+                  "popularity": 520,
+                  "engagementCount": 377
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-04T17:48:54Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50764235",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A quiz in the form of an illuminated manuscript. Test your theological and Christological firmness, if you dare!"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50764235",
+              "popularity": 520,
+              "engagementCount": 377
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+          "url": "https://huggingface.co/papers/2612.04936",
+          "summary": "Copanion, bilimsel keşif süreçlerini hızlandırmayı amaçlayan otonom araştırma ajanlarının güvenilirliğini artırmak için geliştirilen bir çerçeve sunuyor. Sistem, mevcut modellerin yaşadığı hatalı bulgular ve sınırlı keşif gibi sorunları çözmek adına üç temel ilke üzerinden güvenli bir araştırma süreci tanımlıyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.04936",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04936",
+                "publishedAt": "2026-12-03T00:00:00.000Z"
+              }
+            },
+            "description": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-"
+          }
+        },
+        {
+          "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+          "url": "https://huggingface.co/papers/2610.10703",
+          "summary": "Seeing Through the Glare makalesi, gözlük yansımalarını gidermek için geliştirilen yeni bir kıyaslama (benchmark) seti ve göz adaptasyonlu piksel akış yöntemi sunuyor. Bu çalışma, akıllı telefon görüntüleme ve video konferans gibi yüz odaklı uygulamalarda yansımaların neden olduğu görsel bozulmaları, kimlik ve doğal görünümü koruyarak düzeltmeyi hedefliyor.",
+          "meta": "0 beğeni · 2 yorum",
+          "snapshot": {
+            "sourceId": "2610.10703",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 2,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2610.10703",
+                "publishedAt": "2026-11-21T00:00:00.000Z",
+                "githubRepo": "https://github.com/NTU-AI4X/OcuFlow",
+                "githubStars": 8
+              }
+            },
+            "description": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We int"
+          }
+        },
+        {
+          "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+          "url": "https://huggingface.co/papers/2612.02599",
+          "summary": "ARC3D, dış mekan sürüş sahnelerini çok açılı video ve LiDAR verileriyle eksiksiz ve ayrıştırılabilir üç boyutlu modellere dönüştüren bir yöntemdir. Büyük dil modeli (LLM) tabanlı bir ajan kullanan bu sistem, sahneleri oluşturmak, denetlemek ve düzeltmek için yinelemeli bir süreç izler.",
+          "meta": "1 beğeni · 2 yorum",
+          "snapshot": {
+            "sourceId": "2612.02599",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02599",
+                "publishedAt": "2026-12-01T00:00:00.000Z",
+                "githubRepo": "https://github.com/nicolasugrinovic/ARC3D",
+                "githubStars": 20
+              }
+            },
+            "description": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a "
+          }
+        },
+        {
+          "title": "IPE: Inverse Physics Engine for Video",
+          "url": "https://huggingface.co/papers/2612.06280",
+          "summary": "Hugging Face tarafından paylaşılan IPE (Inverse Physics Engine), videolar üzerinden nesnelerin fiziksel özelliklerini tahmin eden ileri beslemeli bir ağ yapısıdır. Bu model, simülatör kullanımı gerektirmeden nesne dinamiklerini analiz ederek fiziksel nitelikleri piksel düzeyinde haritalandırır.",
+          "meta": "2 beğeni · 2 yorum",
+          "snapshot": {
+            "sourceId": "2612.06280",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06280",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/IPE",
+                "githubStars": 3
+              }
+            },
+            "description": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-c"
+          }
+        },
+        {
+          "title": "Diffusion-Based View Synthesis Revisited",
+          "url": "https://huggingface.co/papers/2612.06207",
+          "summary": "Diffusion-Based View Synthesis Revisited makalesi, önceden eğitilmiş video difüzyon modellerini yeni bakış açısı sentezi (novel view synthesis) için uyarlarken temel yapıyı dondurarak sadece eksik olan yeteneklerin eğitilmesini öneriyor. Bu yaklaşım, mevcut modellerin doğal temsil yeteneklerini koruyarak 3D geometri bağımlılığını azaltmayı hedefliyor.",
+          "meta": "5 beğeni · 2 yorum",
+          "snapshot": {
+            "sourceId": "2612.06207",
+            "capturedAt": "2026-12-05T13:27:11.703Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 2,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06207",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/ViewNext",
+                "githubStars": 75
+              }
+            },
+            "description": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a referen"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "continuous batching",
+      "explanation": "Birden fazla kullanıcıdan gelen istekleri tek tek bekletmek yerine gruplayarak aynı anda işleyen ve böylece sistemin hızını artıran bir yöntem."
+    },
+    {
+      "term": "LLM",
+      "explanation": "İnsan dilini anlayıp metin üretebilen, çok büyük veriyle eğitilmiş yapay zekâ modelleri."
+    },
+    {
+      "term": "inference",
+      "explanation": "Eğitilmiş bir yapay zekâ modelinin, kendisine verilen yeni verilerle tahmin yürütmesi veya sonuç üretmesi süreci."
+    },
+    {
+      "term": "inference engine",
+      "explanation": "Yapay zekâ modellerinin tahmin yürütme işlemlerini donanım üzerinde verimli bir şekilde çalıştıran yazılım bileşeni."
+    },
+    {
+      "term": "MCP",
+      "explanation": "Yapay zekâ modellerinin farklı veri kaynakları ve araçlarla standart bir şekilde iletişim kurmasını sağlayan açık bir protokol."
+    },
+    {
+      "term": "coding agents",
+      "explanation": "Yazılım geliştirme süreçlerini otomatize etmek, kod yazmak veya hata ayıklamak için tasarlanmış yapay zekâ tabanlı yazılımlar."
+    },
+    {
+      "term": "UI",
+      "explanation": "Kullanıcının bir yazılımla etkileşime girdiği düğmeler, menüler ve ekran tasarımları gibi görsel öğelerin bütünü."
+    },
+    {
+      "term": "CRM",
+      "explanation": "İşletmelerin müşterileriyle olan etkileşimlerini ve verilerini düzenli bir şekilde takip etmesini sağlayan yönetim sistemi."
+    },
+    {
+      "term": "self-hostable",
+      "explanation": "Bir yazılımın üçüncü taraf sunuculara ihtiyaç duymadan, kullanıcının kendi bilgisayarında veya sunucusunda çalıştırılabilmesi."
+    },
+    {
+      "term": "NSA",
+      "explanation": "Amerika Birleşik Devletleri'nin küresel izleme ve istihbarat faaliyetlerinden sorumlu olan Ulusal Güvenlik Ajansı."
+    }
+  ]
+}
