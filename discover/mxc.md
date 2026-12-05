@@ -2,16 +2,16 @@
 
 Microsoft tarafından geliştirilen MXC, Rust diliyle yazılmış politika tabanlı, katmanlı bir yalıtım ve kapsayıcılık (isolation and containment) çözümüdür. Sistem kaynaklarını güvenli bir şekilde sınırlandırmak ve uygulama güvenliğini artırmak amacıyla tasarlanmıştır.
 
-- ★ 3.142
+- ★ 3.237
 - Rust
 - GitHub Trending · 2026-06-07
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 3.142 → 3.237, son sürüm v1.2.0 (5 Aralık 2026).
 - **15 Kasım 2026:** Yıldız 2.882 → 3.142, son sürüm v1.1.0 (15 Kasım 2026).
 - **17 Ekim 2026:** Yıldız 2.506 → 2.882, son sürüm v1.0.1 (17 Ekim 2026).
 - **10 Ekim 2026:** Yıldız 1.398 → 2.506, son sürüm v1.0.0 (7 Ekim 2026).
-- **7 Ekim 2026:** Yıldız 641 → 1.398, son sürüm v1.0.0 (7 Ekim 2026).
 
 ## Ne kazandırır?
 

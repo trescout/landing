@@ -2,16 +2,16 @@
 
 Croc ist ein Tool, das mittels Ende-zu-Ende-Verschlüsselung eine sichere Datei- und Datenübertragung zwischen zwei Computern ermöglicht. Diese mit der Programmiersprache Go entwickelte Software nutzt einen temporären Relay-Mechanismus, um den Übertragungsprozess zu erleichtern.
 
-- ★ 41.103
+- ★ 41.110
 - Go
 - GitHub Trending · 2026-07-22
 
 ## Aktualisierungen
 
+- **5. Dezember 2026:** Sterne 41,103 → 41,110, neueste Version v11.6.9 (5. Dezember 2026).
 - **3. Dezember 2026:** Sterne 41,061 → 41,103, neueste Version v11.6.8 (2. Dezember 2026).
 - **27. November 2026:** Sterne 40,992 → 41,061, neueste Version v11.6.7 (26. November 2026).
 - **21. November 2026:** Sterne 40,881 → 40,992, neueste Version v11.6.6 (21. November 2026).
-- **8. November 2026:** Sterne 40,868 → 40,881, neueste Version v11.6.5 (7. November 2026).
 
 ## Was es bringt
 

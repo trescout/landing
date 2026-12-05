@@ -2,16 +2,16 @@
 
 Meshery, bulut yerlisi (cloud native) altyapıların yönetimi için tasarlanmış bir hizmet ağı (service mesh) yönetim platformudur. Platform, karmaşık bulut ortamlarında yapılandırma, yaşam döngüsü yönetimi ve performans analizi süreçlerini tek bir merkezden yürütmeyi sağlar.
 
-- ★ 12.383
+- ★ 12.426
 - TypeScript
 - GitHub Trending · 2026-06-15
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 12.383 → 12.426, son sürüm v1.0.86 (4 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 12.368 → 12.383, son sürüm v1.0.85 (29 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 12.288 → 12.368, son sürüm v1.0.84 (28 Kasım 2026).
 - **22 Kasım 2026:** Yıldız 12.244 → 12.288, son sürüm v1.0.83 (21 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 12.222 → 12.244, son sürüm v1.0.82 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

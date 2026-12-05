@@ -2,16 +2,16 @@
 
 ashhart/TensorFold bietet eine Inferenz-Engine für große Sprachmodelle (LLMs) mit Unterstützung für Metal, CUDA und Vulkan. Das in der Programmiersprache Zig entwickelte Tool ermöglicht das direkte Ausführen von Modellen auf Apple Silicon und NVIDIA-Grafikprozessoren, ohne dass eine Python- oder MLX-Installation erforderlich ist.
 
-- ★ 2.588
+- ★ 2.616
 - Zig
 - GitHub Trending · 2026-11-13
 
 ## Aktualisierungen
 
+- **5. Dezember 2026:** Sterne 2,588 → 2,616, neueste Version v1.3.10 (5. Dezember 2026).
 - **3. Dezember 2026:** Sterne 2,514 → 2,588, neueste Version v1.3.8 (2. Dezember 2026).
 - **28. November 2026:** Sterne 2,497 → 2,514, neueste Version v1.3.7 (27. November 2026).
 - **27. November 2026:** Sterne 2,422 → 2,497, neueste Version v1.3.6 (26. November 2026).
-- **25. November 2026:** Sterne 2,384 → 2,422, neueste Version v1.3.5 (25. November 2026).
 
 ## Was es bringt
 

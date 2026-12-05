@@ -2,16 +2,16 @@
 
 Openclaw es una herramienta de automatización basada en inteligencia artificial capaz de realizar tareas en diferentes sistemas operativos y plataformas. Desarrollado con TypeScript, este software permite a los usuarios estandarizar y automatizar operaciones en la computadora.
 
-- ★ 395.639
+- ★ 395.661
 - TypeScript
 - GitHub Trending · 2026-10-01
 
 ## Actualizaciones
 
+- **5 de diciembre de 2026:** Estrellas 395,639 → 395,661, última versión v2026.12.3 (5 de diciembre de 2026).
 - **4 de diciembre de 2026:** Estrellas 395,587 → 395,639, última versión v2026.12.2 (3 de diciembre de 2026).
 - **3 de diciembre de 2026:** Estrellas 395,524 → 395,587, última versión v2026.12.1 (2 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 395,429 → 395,524, última versión v2026.11.13 (1 de diciembre de 2026).
-- **29 de noviembre de 2026:** Estrellas 395,187 → 395,429, última versión v2026.11.12 (29 de noviembre de 2026).
 
 ## Qué aporta
 

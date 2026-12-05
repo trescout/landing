@@ -2,16 +2,16 @@
 
 AiSOC, güvenlik operasyonlarını otomatize etmek için geliştirilmiş açık kaynaklı bir yapay zekâ güvenlik merkezi. Büyük dil modelleri (LLM) ile uyarıları sınıflandıran ve MITRE ATT&CK çerçevesiyle incelemeler yapan araç, API anahtarı gerektirmeden kendi sunucunuzda çalışabiliyor.
 
-- ★ 8.886
+- ★ 9.391
 - Python
 - GitHub Trending · 2026-11-02
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 8.886 → 9.391, son sürüm v24.2.0 (5 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 8.711 → 8.886, son sürüm v24.1.0 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 8.639 → 8.711, son sürüm v24.0.1 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 8.517 → 8.639, son sürüm v24.0.0 (30 Kasım 2026).
-- **29 Kasım 2026:** Yıldız 8.018 → 8.517, son sürüm v23.8.0 (29 Kasım 2026).
 
 ## Ne kazandırır?
 

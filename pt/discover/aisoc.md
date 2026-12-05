@@ -2,16 +2,16 @@
 
 O AiSOC é um centro de segurança de inteligência artificial de código aberto desenvolvido para automatizar operações de segurança. A ferramenta, que classifica alertas com grandes modelos de linguagem (LLM) e realiza análises com a estrutura MITRE ATT&CK, pode ser executada no seu próprio servidor sem a necessidade de uma chave de API.
 
-- ★ 8.886
+- ★ 9.391
 - Python
 - GitHub Trending · 2026-11-02
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 8,886 → 9,391, versão mais recente v24.2.0 (5 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 8,711 → 8,886, versão mais recente v24.1.0 (2 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 8,639 → 8,711, versão mais recente v24.0.1 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 8,517 → 8,639, versão mais recente v24.0.0 (30 de novembro de 2026).
-- **29 de novembro de 2026:** Estrelas 8,018 → 8,517, versão mais recente v23.8.0 (29 de novembro de 2026).
 
 ## O que você ganha
 

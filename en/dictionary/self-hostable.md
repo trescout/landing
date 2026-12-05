@@ -42,6 +42,7 @@ Yes, installation and maintenance processes may require basic server administrat
 ## Related tools
 
 - [Karakeep](https://trescout.com/en/discover/karakeep/)
+- [Wacrm](https://trescout.com/en/discover/wacrm/)
 
 This explanation was written in plain language for TreScout with AI and **machine-translated** from the Turkish original · the Turkish version prevails. If something looks wrong or missing, write to [hello@trescout.com](mailto:hello@trescout.com). [Read in Turkish →](https://trescout.com/dictionary/self-hostable/)
 

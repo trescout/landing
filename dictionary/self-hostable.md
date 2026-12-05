@@ -42,6 +42,7 @@ Evet, kurulum ve bakım süreçleri için temel düzeyde sunucu yönetimi veya k
 ## İlgili araçlar
 
 - [Karakeep](https://trescout.com/discover/karakeep/)
+- [Wacrm](https://trescout.com/discover/wacrm/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 

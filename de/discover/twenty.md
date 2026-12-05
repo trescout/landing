@@ -75,8 +75,8 @@ Sag mir, was ich am Ende jedes Schrittes auf dem Bildschirm sehen sollte. Wenn e
 
 ## Verwandte Begriffe aus dem Glossar
 
-- [CRM](https://trescout.com/de/dictionary/crm/)
 - [SaaS](https://trescout.com/de/dictionary/saas/)
+- [CRM](https://trescout.com/de/dictionary/crm/)
 - [Self-hosting](https://trescout.com/de/dictionary/self-hosting/)
 - [Open Source](https://trescout.com/de/dictionary/open-source/)
 - [Artificial Intelligence](https://trescout.com/de/dictionary/artificial-intelligence/)

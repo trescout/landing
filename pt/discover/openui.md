@@ -2,12 +2,13 @@
 
 OpenUI é uma estrutura full-stack independente de estrutura desenvolvida para a criação de interfaces de usuário generativas (UI generativa). Usando uma linguagem proprietária que consome até 67% menos tokens do que o formato JSON, esta estrutura oferece suporte em tempo de execução para ferramentas populares de desenvolvimento web, como React, Vue, Svelte e Angular.
 
-- ★ 17.009
+- ★ 17.766
 - TypeScript
 - GitHub Trending · 2026-12-04
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 17,009 → 17,766, versão mais recente @openuidev/devtools@0.3.2 (4 de dezembro de 2026).
 - **4 de dezembro de 2026:** Estrelas 16,973 → 17,009, versão mais recente @openuidev/react-lang@1.2.1 (4 de dezembro de 2026).
 
 ## O que você ganha

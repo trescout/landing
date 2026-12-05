@@ -2,12 +2,13 @@
 
 Infisical, parolalar, sertifikalar, erişim izinleri ve yapay zekâ ajanları için güvenlik altyapısı sağlayan açık kaynaklı (open source) bir platformdur. Ekiplerin hassas verilerini ve sistem erişimlerini merkezi olarak yönetmelerine olanak tanır.
 
-- ★ 31.242
+- ★ 31.652
 - TypeScript
 - GitHub Trending · 2026-12-04
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 31.242 → 31.652, son sürüm v0.167.23 (4 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 31.226 → 31.242, son sürüm v0.167.22 (4 Aralık 2026).
 
 ## Ne kazandırır?

@@ -2,16 +2,16 @@
 
 Tracer-Cloud/opensre, yazılım güncellemelerinin otomatik olarak test edilip yayına alınmasını sağlayan süreçler (CI/CD) için geliştirilmiş açık kaynaklı (open source) bir yapay zekâ ajanıdır. Kurulumu sırasında yönetici yetkisi gerektirmeyen bu araç, sistem güvenilirliğini artırmayı amaçlar.
 
-- ★ 18.201
+- ★ 18.238
 - Python
 - GitHub Trending · 2026-11-20
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 18.201 → 18.238, son sürüm v0.1.2026.12.5 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 17.675 → 18.201, son sürüm v0.1.2026.12.4 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 17.372 → 17.675, son sürüm v0.1.2026.12.3 (3 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 17.268 → 17.372, son sürüm v0.1.2026.12.2 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 16.976 → 17.268, son sürüm v0.1.2026.12.1 (1 Aralık 2026).
 
 ## Ne kazandırır?
 

@@ -40,6 +40,7 @@ Yes, a good inference engine makes the model respond faster.
 
 ## Related tools
 
+- [Strata](https://trescout.com/en/discover/strata/)
 - [Ds4](https://trescout.com/en/discover/ds4/)
 - [TensorFold](https://trescout.com/en/discover/tensorfold/)
 

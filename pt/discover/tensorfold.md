@@ -2,16 +2,16 @@
 
 O ashhart/TensorFold oferece um mecanismo de inferência compatível com Metal, CUDA e Vulkan para modelos de linguagem grande (LLMs). Desenvolvido em Zig, esta ferramenta permite executar modelos diretamente em processadores gráficos Apple Silicon e NVIDIA, sem a necessidade de instalação de Python ou MLX.
 
-- ★ 2.588
+- ★ 2.616
 - Zig
 - GitHub Trending · 2026-11-13
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 2,588 → 2,616, versão mais recente v1.3.10 (5 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 2,514 → 2,588, versão mais recente v1.3.8 (2 de dezembro de 2026).
 - **28 de novembro de 2026:** Estrelas 2,497 → 2,514, versão mais recente v1.3.7 (27 de novembro de 2026).
 - **27 de novembro de 2026:** Estrelas 2,422 → 2,497, versão mais recente v1.3.6 (26 de novembro de 2026).
-- **25 de novembro de 2026:** Estrelas 2,384 → 2,422, versão mais recente v1.3.5 (25 de novembro de 2026).
 
 ## O que você ganha
 

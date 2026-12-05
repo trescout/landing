@@ -70,6 +70,7 @@ Evet, SuiteCRM ve Odoo gibi seçenekler vardır. Barındırma ve bakım maliyeti
 - [Twenty](https://trescout.com/discover/twenty/)
 - [Ever Gauzy](https://trescout.com/discover/ever-gauzy/)
 - [DeskcommCRM](https://trescout.com/discover/deskcommcrm/)
+- [Wacrm](https://trescout.com/discover/wacrm/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 

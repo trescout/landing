@@ -2,16 +2,16 @@
 
 Open SEO, Semrush ve Ahrefs gibi ücretli araçlara açık kaynaklı bir alternatif sunuyor. Arama motoru optimizasyonu (SEO) verilerini analiz etmek için geliştirilen bu yazılım, TypeScript tabanlı altyapısıyla süreçleri şeffaflaştırmayı hedefliyor.
 
-- ★ 29.423
+- ★ 29.690
 - TypeScript
 - GitHub Trending · 2026-06-26
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 29.423 → 29.690, son sürüm v0.1.34 (5 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 28.739 → 29.423, son sürüm v0.1.33 (1 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 28.386 → 28.739, son sürüm v0.1.32 (23 Kasım 2026).
 - **20 Kasım 2026:** Yıldız 28.269 → 28.386, son sürüm v0.1.31 (19 Kasım 2026).
-- **19 Kasım 2026:** Yıldız 28.217 → 28.269, son sürüm v0.1.30 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

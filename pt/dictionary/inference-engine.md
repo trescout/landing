@@ -40,6 +40,7 @@ Sim, um bom mecanismo de inferência faz o modelo responder mais rápido.
 
 ## Ferramentas relacionadas
 
+- [Strata](https://trescout.com/pt/discover/strata/)
 - [Ds4](https://trescout.com/pt/discover/ds4/)
 - [TensorFold](https://trescout.com/pt/discover/tensorfold/)
 

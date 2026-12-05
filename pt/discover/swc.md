@@ -2,17 +2,17 @@
 
 Desenvolvido com a linguagem Rust, SWC oferece uma plataforma rápida de compilação e agrupamento para projetos web. Ele acelera processos modernos de desenvolvimento web processando arquivos JavaScript e TypeScript com alto desempenho.
 
-- ★ 34.207
+- ★ 34.226
 - GitHub Trending · 2026-06-14
 
 **Nota da TreScout:** Ele traduz o código JavaScript moderno que você escreve em um formato que os navegadores entendem, muito mais rápido do que ferramentas mais antigas que fazem o mesmo trabalho. Ele não faz nenhuma verificação de erros, apenas traduz. Alguns frameworks populares já utilizam isso internamente, você pode estar utilizando sem perceber.
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 34,207 → 34,226, versão mais recente v1.16.30 (5 de dezembro de 2026).
 - **6 de novembro de 2026:** Estrelas 34,206 → 34,207, versão mais recente v1.16.22 (5 de novembro de 2026).
 - **31 de outubro de 2026:** Estrelas 34,194 → 34,206, versão mais recente v1.16.21 (31 de outubro de 2026).
 - **22 de outubro de 2026:** Estrelas 34,204 → 34,194, versão mais recente v1.16.20 (22 de outubro de 2026).
-- **15 de outubro de 2026:** Estrelas 34,206 → 34,204, versão mais recente v1.16.19-nightly-20261015.1 (15 de outubro de 2026).
 
 ## O que você ganha
 

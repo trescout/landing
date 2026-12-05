@@ -2,16 +2,16 @@
 
 Tinycast es un lanzador de aplicaciones ligero, gestor de atajos y herramienta de historial de portapapeles desarrollado para el sistema operativo macOS. Este software nativo, escrito en Swift, tiene como objetivo acelerar los flujos de trabajo de escritorio utilizando los recursos del sistema de manera eficiente.
 
-- ★ 9.923
+- ★ 10.260
 - Swift
 - GitHub Trending · 2026-09-18
 
 ## Actualizaciones
 
+- **5 de diciembre de 2026:** Estrellas 9,923 → 10,260, última versión v0.19.1 (4 de diciembre de 2026).
 - **27 de noviembre de 2026:** Estrellas 9,432 → 9,923, última versión v0.17.0 (27 de noviembre de 2026).
 - **14 de noviembre de 2026:** Estrellas 9,297 → 9,432, última versión v0.12.15 (14 de noviembre de 2026).
 - **9 de noviembre de 2026:** Estrellas 9,158 → 9,297, última versión v0.12.11 (8 de noviembre de 2026).
-- **5 de noviembre de 2026:** Estrellas 8,714 → 9,158, última versión v0.12.8 (4 de noviembre de 2026).
 
 ## Qué aporta
 

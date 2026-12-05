@@ -40,6 +40,7 @@ Ja, eine gute Inferenz-Engine sorgt dafür, dass das Modell schneller reagiert.
 
 ## Verwandte Werkzeuge
 
+- [Strata](https://trescout.com/de/discover/strata/)
 - [Ds4](https://trescout.com/de/discover/ds4/)
 - [TensorFold](https://trescout.com/de/discover/tensorfold/)
 

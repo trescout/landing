@@ -2,16 +2,16 @@
 
 Modly est une application de bureau qui crée des modèles 3D à partir d'images et effectue toutes les opérations sur la carte graphique locale (GPU). Cet outil, qui fonctionne sans connexion Internet, transpose le processus de modélisation basé sur l’intelligence artificielle sur les ordinateurs personnels.
 
-- ★ 8 712
+- ★ 8 900
 - TypeScript
 - GitHub Trending · 2026-08-14
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 8,712 → 8,900, dernière version v0.5.1 (5 décembre 2026).
 - **19 novembre 2026:** Étoiles 7,930 → 8,712, dernière version v0.5.0 (18 novembre 2026).
 - **5 octobre 2026:** Étoiles 7,347 → 7,930, dernière version v0.4.3 (4 octobre 2026).
 - **31 août 2026:** Étoiles 7,132 → 7,347, dernière version v0.4.2 (28 août 2026).
-- **22 août 2026:** Étoiles 6,115 → 7,132, dernière version v0.4.1 (16 juillet 2026).
 
 ## Ce que ça vous apporte
 

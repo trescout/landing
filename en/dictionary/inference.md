@@ -42,12 +42,12 @@ No, the model only makes predictions using the available information it has.
 
 - [Llama.cpp](https://trescout.com/en/discover/llama-cpp/)
 - [Vllm](https://trescout.com/en/discover/vllm/)
+- [Strata](https://trescout.com/en/discover/strata/)
 - [BitNet](https://trescout.com/en/discover/bitnet/)
 - [Ds4](https://trescout.com/en/discover/ds4/)
 - [Openvino](https://trescout.com/en/discover/openvino/)
 - [LTX 2](https://trescout.com/en/discover/ltx-2/)
 - [Magnitude](https://trescout.com/en/discover/magnitude/)
-- [Stable Diffusion.cpp](https://trescout.com/en/discover/stable-diffusion-cpp/)
 
 This explanation was written in plain language for TreScout with AI and **machine-translated** from the Turkish original · the Turkish version prevails. If something looks wrong or missing, write to [hello@trescout.com](mailto:hello@trescout.com). [Read in Turkish →](https://trescout.com/dictionary/inference/)
 

@@ -2,16 +2,16 @@
 
 Worldmonitor oferece um painel de inteligência global em tempo real que combina compilação de notícias com tecnologia de IA e recursos de monitoramento geopolítico em uma única interface. Essa ferramenta, que fornece monitoramento da infraestrutura e consciência situacional, facilita os processos de análise ao visualizar fluxos de dados complexos.
 
-- ★ 90.167
+- ★ 91.506
 - TypeScript
 - GitHub Trending · 2026-06-20
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 90,167 → 91,506, versão mais recente v2.11.10 (5 de dezembro de 2026).
 - **5 de novembro de 2026:** Estrelas 89,984 → 90,167, versão mais recente v2.11.8 (4 de novembro de 2026).
 - **2 de novembro de 2026:** Estrelas 89,538 → 89,984, versão mais recente v2.11.7 (1 de novembro de 2026).
 - **26 de outubro de 2026:** Estrelas 89,452 → 89,538, versão mais recente v2.11.6 (25 de outubro de 2026).
-- **25 de outubro de 2026:** Estrelas 89,281 → 89,452, versão mais recente v2.11.4 (24 de outubro de 2026).
 
 ## O que você ganha
 

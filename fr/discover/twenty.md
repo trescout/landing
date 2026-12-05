@@ -75,8 +75,8 @@ Dis-moi ce que je devrais voir à l'écran à la fin de chaque étape. Si une er
 
 ## Termes liés du glossaire
 
-- [CRM](https://trescout.com/fr/dictionary/crm/)
 - [SaaS](https://trescout.com/fr/dictionary/saas/)
+- [CRM](https://trescout.com/fr/dictionary/crm/)
 - [Self-hosting](https://trescout.com/fr/dictionary/self-hosting/)
 - [Open Source](https://trescout.com/fr/dictionary/open-source/)
 - [Artificial Intelligence](https://trescout.com/fr/dictionary/artificial-intelligence/)

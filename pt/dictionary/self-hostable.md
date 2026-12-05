@@ -42,6 +42,7 @@ Sim, os processos de instalação e manutenção podem exigir administração b�
 ## Ferramentas relacionadas
 
 - [Karakeep](https://trescout.com/pt/discover/karakeep/)
+- [Wacrm](https://trescout.com/pt/discover/wacrm/)
 
 Esta explicação foi escrita em linguagem simples para a TreScout com IA e **traduzida automaticamente** do original em turco · a versão turca é a que vale. Se algo parecer errado ou faltando, escreva para [hello@trescout.com](mailto:hello@trescout.com). [Ler em turco →](https://trescout.com/dictionary/self-hostable/)
 

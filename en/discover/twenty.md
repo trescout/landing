@@ -75,8 +75,8 @@ Tell me what I should see on the screen at the end of each step. If an error occ
 
 ## Related dictionary terms
 
-- [CRM](https://trescout.com/en/dictionary/crm/)
 - [SaaS](https://trescout.com/en/dictionary/saas/)
+- [CRM](https://trescout.com/en/dictionary/crm/)
 - [Self-hosting](https://trescout.com/en/dictionary/self-hosting/)
 - [Open Source](https://trescout.com/en/dictionary/open-source/)
 - [Artificial Intelligence](https://trescout.com/en/dictionary/artificial-intelligence/)

@@ -2,16 +2,16 @@
 
 Open SEO bietet eine Open-Source-Alternative zu kostenpflichtigen Tools wie SEMrush und Ahrefs. Diese zur Analyse von Suchmaschinenoptimierungsdaten (SEO) entwickelte Software zielt darauf ab, mit ihrer TypeScript-basierten Infrastruktur Prozesse transparent zu machen.
 
-- ★ 29.423
+- ★ 29.690
 - TypeScript
 - GitHub Trending · 2026-06-26
 
 ## Aktualisierungen
 
+- **5. Dezember 2026:** Sterne 29,423 → 29,690, neueste Version v0.1.34 (5. Dezember 2026).
 - **1. Dezember 2026:** Sterne 28,739 → 29,423, neueste Version v0.1.33 (1. Dezember 2026).
 - **24. November 2026:** Sterne 28,386 → 28,739, neueste Version v0.1.32 (23. November 2026).
 - **20. November 2026:** Sterne 28,269 → 28,386, neueste Version v0.1.31 (19. November 2026).
-- **19. November 2026:** Sterne 28,217 → 28,269, neueste Version v0.1.30 (18. November 2026).
 
 ## Was es bringt
 

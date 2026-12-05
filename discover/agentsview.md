@@ -2,16 +2,16 @@
 
 Agentsview, kodlama ajanları için yerel öncelikli (local-first) oturum zekası ve analitik verileri sunan bir izleme aracıdır. Claude Code ve Codex dahil yirmiden fazla ajanı destekleyen bu yazılım, ccusage aracına kıyasla daha hızlı bir performans vadediyor.
 
-- ★ 6.579
+- ★ 6.616
 - Go
 - GitHub Trending · 2026-06-12
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 6.579 → 6.616, son sürüm v0.50.0 (5 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 6.510 → 6.579, son sürüm v0.49.1 (1 Aralık 2026).
 - **23 Kasım 2026:** Yıldız 6.416 → 6.510, son sürüm v0.48.0 (22 Kasım 2026).
 - **10 Kasım 2026:** Yıldız 6.241 → 6.416, son sürüm v0.47.0 (9 Kasım 2026).
-- **23 Ekim 2026:** Yıldız 6.086 → 6.241, son sürüm v0.46.1 (23 Ekim 2026).
 
 ## Ne kazandırır?
 

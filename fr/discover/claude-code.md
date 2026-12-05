@@ -2,7 +2,7 @@
 
 Claude Code; Il s'agit d'un outil de codage basé sur un agent qui réside dans votre terminal et possède une compréhension approfondie de votre base de code. Il accélère votre processus de développement en lisant les fichiers, en apportant des modifications et en exécutant des tests avec des commandes en langage naturel. (Vous pouvez utiliser de nombreux outils de cette page avec.)
 
-- ★ 158 098
+- ★ 158 186
 - Anthropic ürünü
 - Açık kaynak değil
 - GitHub Trending · 30 May 2026
@@ -11,10 +11,10 @@ Claude Code; Il s'agit d'un outil de codage basé sur un agent qui réside dans 
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 158,098 → 158,186, dernière version v2.1.337 (4 décembre 2026).
 - **4 décembre 2026:** Étoiles 157,941 → 158,098, dernière version v2.1.336 (3 décembre 2026).
 - **3 décembre 2026:** Étoiles 157,788 → 157,941, dernière version v2.1.335 (3 décembre 2026).
 - **1 décembre 2026:** Étoiles 157,774 → 157,788, dernière version v2.1.334 (1 décembre 2026).
-- **1 décembre 2026:** Étoiles 157,029 → 157,774, dernière version v2.1.333 (30 novembre 2026).
 
 ## Ce que ça vous apporte
 

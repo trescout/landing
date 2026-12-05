@@ -2,12 +2,13 @@
 
 Infisical est une plateforme open source qui fournit une infrastructure de sécurité pour les mots de passe, les certificats, les autorisations d'accès et les agents d'intelligence artificielle. Il permet aux équipes de gérer de manière centralisée leurs données sensibles et leur accès au système.
 
-- ★ 31 242
+- ★ 31 652
 - TypeScript
 - GitHub Trending · 2026-12-04
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 31,242 → 31,652, dernière version v0.167.23 (4 décembre 2026).
 - **4 décembre 2026:** Étoiles 31,226 → 31,242, dernière version v0.167.22 (4 décembre 2026).
 
 ## Ce que ça vous apporte

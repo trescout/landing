@@ -40,6 +40,7 @@ Cela ne vient pas automatiquement, mais vous pouvez également transférer les n
 - [Googletest](https://trescout.com/fr/discover/googletest/)
 - [Open Deep Research](https://trescout.com/fr/discover/open-deep-research/)
 - [Kimi CLI](https://trescout.com/fr/discover/kimi-cli/)
+- [Wacrm](https://trescout.com/fr/discover/wacrm/)
 
 Cette explication a été rédigée en langage clair pour TreScout avec l’IA puis **traduite automatiquement** depuis l’original turc · la version turque fait foi. Si quelque chose vous semble erroné ou manquant, écrivez à [hello@trescout.com](mailto:hello@trescout.com). [Lire en turc →](https://trescout.com/dictionary/fork/)
 

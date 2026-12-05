@@ -2,15 +2,15 @@
 
 TradingAgents est un framework multi-agent basé sur LLM développé pour le trading sur les marchés financiers. Ce système, écrit en Python, permet aux agents commerciaux autonomes d'analyser les données financières, de créer des stratégies et de gérer les processus décisionnels.
 
-- ★ 123 750
+- ★ 125 415
 - GitHub Trending · 2026-06-02
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 123,750 → 125,415, dernière version v1.0.2 (4 décembre 2026).
 - **25 novembre 2026:** Étoiles 123,671 → 123,750, dernière version v1.0.1 (25 novembre 2026).
 - **24 novembre 2026:** Étoiles 123,067 → 123,671, dernière version v1.0.0 (24 novembre 2026).
 - **18 novembre 2026:** Étoiles 117,170 → 123,067, dernière version v0.7.1 (27 octobre 2026).
-- **27 octobre 2026:** Étoiles 111,593 → 117,170, dernière version v0.7.1 (27 octobre 2026).
 
 ## Ce que ça vous apporte
 

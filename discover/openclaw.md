@@ -2,16 +2,16 @@
 
 Openclaw, farklı işletim sistemlerinde ve platformlarda görevleri yerine getirebilen yapay zekâ tabanlı bir otomasyon aracıdır. TypeScript ile geliştirilen bu yazılım, kullanıcıların bilgisayar üzerindeki işlemleri standartlaştırmasını ve otomatize etmesini sağlar.
 
-- ★ 395.639
+- ★ 395.661
 - TypeScript
 - GitHub Trending · 2026-10-01
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 395.639 → 395.661, son sürüm v2026.12.3 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 395.587 → 395.639, son sürüm v2026.12.2 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 395.524 → 395.587, son sürüm v2026.12.1 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 395.429 → 395.524, son sürüm v2026.11.13 (1 Aralık 2026).
-- **29 Kasım 2026:** Yıldız 395.187 → 395.429, son sürüm v2026.11.12 (29 Kasım 2026).
 
 ## Ne kazandırır?
 

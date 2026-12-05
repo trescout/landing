@@ -2,15 +2,15 @@
 
 Flowsint, siber güvenlik analistleri ve araştırmacılar için görsel, esnek ve genişletilebilir çizge tabanlı inceleme (graph-based investigation) platformu sunuyor. TypeScript ile geliştirilen bu araç, karmaşık veri setlerinin görselleştirilerek analiz edilmesini kolaylaştırıyor.
 
-- ★ 10.097
+- ★ 10.305
 - GitHub Trending · 2026-06-03
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 10.097 → 10.305, son sürüm v1.2.14 (5 Aralık 2026).
 - **10 Kasım 2026:** Yıldız 9.092 → 10.097, son sürüm v1.2.13 (3 Ekim 2026).
 - **3 Ekim 2026:** Yıldız 8.922 → 9.092, son sürüm v1.2.13 (3 Ekim 2026).
 - **17 Eylül 2026:** Yıldız 7.755 → 8.922, son sürüm v1.2.12 (26 Ağustos 2026).
-- **27 Ağustos 2026:** Yıldız 7.528 → 7.755, son sürüm v1.2.12 (26 Ağustos 2026).
 
 ## Ne kazandırır?
 

@@ -70,6 +70,7 @@ Oui, il existe des options comme SuiteCRM et Odoo. Les coûts d'hébergement et 
 - [Twenty](https://trescout.com/fr/discover/twenty/)
 - [Ever Gauzy](https://trescout.com/fr/discover/ever-gauzy/)
 - [DeskcommCRM](https://trescout.com/fr/discover/deskcommcrm/)
+- [Wacrm](https://trescout.com/fr/discover/wacrm/)
 
 Cette explication a été rédigée en langage clair pour TreScout avec l’IA puis **traduite automatiquement** depuis l’original turc · la version turque fait foi. Si quelque chose vous semble erroné ou manquant, écrivez à [hello@trescout.com](mailto:hello@trescout.com). [Lire en turc →](https://trescout.com/dictionary/crm/)
 

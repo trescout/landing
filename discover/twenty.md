@@ -92,8 +92,8 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ## İlgili sözlük terimleri
 
-- [CRM](https://trescout.com/dictionary/crm/)
 - [SaaS](https://trescout.com/dictionary/saas/)
+- [CRM](https://trescout.com/dictionary/crm/)
 - [Self-hosting](https://trescout.com/dictionary/self-hosting/)
 - [Open Source](https://trescout.com/dictionary/open-source/)
 - [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)

@@ -40,6 +40,7 @@ Oui, un bon moteur d'inférence permet au modèle de répondre plus rapidement.
 
 ## Outils liés
 
+- [Strata](https://trescout.com/fr/discover/strata/)
 - [Ds4](https://trescout.com/fr/discover/ds4/)
 - [TensorFold](https://trescout.com/fr/discover/tensorfold/)
 

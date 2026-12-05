@@ -75,8 +75,8 @@ Dime qué debería ver en la pantalla al final de cada paso. Si ocurre un error,
 
 ## Términos relacionados del glosario
 
-- [CRM](https://trescout.com/es/dictionary/crm/)
 - [SaaS](https://trescout.com/es/dictionary/saas/)
+- [CRM](https://trescout.com/es/dictionary/crm/)
 - [Self-hosting](https://trescout.com/es/dictionary/self-hosting/)
 - [Open Source](https://trescout.com/es/dictionary/open-source/)
 - [Artificial Intelligence](https://trescout.com/es/dictionary/artificial-intelligence/)

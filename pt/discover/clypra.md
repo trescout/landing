@@ -2,16 +2,16 @@
 
 Clypra é um aplicativo editor de vídeo de código aberto desenvolvido usando Tauri, React e TypeScript. O software tem como objetivo oferecer recursos avançados encontrados em ferramentas pagas de edição de vídeo como alternativa gratuita.
 
-- ★ 3.415
+- ★ 3.416
 - TypeScript
 - GitHub Trending · 2026-07-15
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 3,415 → 3,416, versão mais recente v1.8.4 (5 de dezembro de 2026).
 - **4 de dezembro de 2026:** Estrelas 3,393 → 3,415, versão mais recente v1.8.3 (4 de dezembro de 2026).
 - **29 de novembro de 2026:** Estrelas 3,389 → 3,393, versão mais recente v1.7.6 (29 de novembro de 2026).
 - **28 de novembro de 2026:** Estrelas 3,389 → 3,389, versão mais recente v1.7.3 (28 de novembro de 2026).
-- **28 de novembro de 2026:** Estrelas 3,367 → 3,389, versão mais recente v1.7.1 (28 de novembro de 2026).
 
 ## O que você ganha
 

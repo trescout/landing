@@ -2,16 +2,16 @@
 
 Veyra-NRVideo es un reproductor de video avanzado para Windows y una herramienta de mejora de grabación que ofrece vista previa en tiempo real para videos y fuentes de imagen. Su objetivo es mejorar la experiencia visual mediante tecnologías de superresolución, mejora de imagen y generación de fotogramas impulsadas por inteligencia artificial.
 
-- ★ 6.709
+- ★ 6.865
 - C++
 - GitHub Trending · 2026-11-14
 
 ## Actualizaciones
 
+- **5 de diciembre de 2026:** Estrellas 6,709 → 6,865, última versión v2.2.4 (5 de diciembre de 2026).
 - **3 de diciembre de 2026:** Estrellas 6,368 → 6,709, última versión v2.2.3 (2 de diciembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 5,734 → 6,368, última versión v2.2.2 (28 de noviembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 4,815 → 5,734, última versión v2.2.1 (24 de noviembre de 2026).
-- **21 de noviembre de 2026:** Estrellas 4,252 → 4,815, última versión v2.2.0 (20 de noviembre de 2026).
 
 ## Qué aporta
 

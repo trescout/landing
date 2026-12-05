@@ -2,16 +2,16 @@
 
 Google Timeline Visualizer visualizes a year's worth of your travels with your Google Location History data.
 
-- ★ 3,070
+- ★ 3,077
 - Kotlin
 - GitHub Trending · 2026-08-20
 
 ## Updates
 
+- **December 5, 2026:** Stars 3,070 → 3,077, latest release v3.1.2 (December 5, 2026).
 - **November 20, 2026:** Stars 3,030 → 3,070, latest release v3.1.1 (November 19, 2026).
 - **October 5, 2026:** Stars 2,990 → 3,030, latest release v3.1.0 (October 5, 2026).
 - **September 13, 2026:** Stars 2,980 → 2,990, latest release v3.0.18 (September 12, 2026).
-- **September 9, 2026:** Stars 2,972 → 2,980, latest release v3.0.17 (September 9, 2026).
 
 ## What you get
 

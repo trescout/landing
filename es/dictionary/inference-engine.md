@@ -40,6 +40,7 @@ Sí, un buen motor de inferencia hace que el modelo responda más rápido.
 
 ## Herramientas relacionadas
 
+- [Strata](https://trescout.com/es/discover/strata/)
 - [Ds4](https://trescout.com/es/discover/ds4/)
 - [TensorFold](https://trescout.com/es/discover/tensorfold/)
 

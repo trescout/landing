@@ -2,15 +2,15 @@
 
 Oh-my-pi é um agente de codificação de inteligência artificial que roda em um ambiente de terminal e automatiza processos de edição de código. A ferramenta visa otimizar fluxos de trabalho de desenvolvimento de software com recursos como protocolo de servidor de linguagem (LSP), integração de navegador e gerenciamento de subagentes.
 
-- ★ 40.514
+- ★ 40.553
 - GitHub Trending · 2026-06-02
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 40,514 → 40,553, versão mais recente v19.4.4 (4 de dezembro de 2026).
 - **4 de dezembro de 2026:** Estrelas 40,299 → 40,514, versão mais recente v19.4.3 (4 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 40,221 → 40,299, versão mais recente v19.4.1 (1 de dezembro de 2026).
 - **30 de novembro de 2026:** Estrelas 40,129 → 40,221, versão mais recente v19.4.0 (30 de novembro de 2026).
-- **29 de novembro de 2026:** Estrelas 39,871 → 40,129, versão mais recente v19.3.0 (29 de novembro de 2026).
 
 ## O que você ganha
 

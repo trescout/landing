@@ -2,16 +2,16 @@
 
 Bitchat ofrece un entorno de chat local que no requiere conexión a Internet, utilizando tecnología de malla Bluetooth. Desarrollada en lenguaje Swift, la aplicación promete una experiencia similar a IRC que permite a los usuarios comunicarse directamente a corta distancia.
 
-- ★ 37.237
+- ★ 37.260
 - Swift
 - GitHub Trending · 2026-07-26
 
 ## Actualizaciones
 
+- **5 de diciembre de 2026:** Estrellas 37,237 → 37,260, última versión v2.1.3 (4 de diciembre de 2026).
 - **3 de diciembre de 2026:** Estrellas 37,232 → 37,237, última versión v2.1.2 (2 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 37,227 → 37,232, última versión v2.1.1 (1 de diciembre de 2026).
 - **30 de noviembre de 2026:** Estrellas 37,222 → 37,227, última versión v2.1.0 (30 de noviembre de 2026).
-- **29 de noviembre de 2026:** Estrellas 37,215 → 37,222, última versión v2.0.0 (29 de noviembre de 2026).
 
 ## Qué aporta
 

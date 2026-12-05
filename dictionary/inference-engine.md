@@ -40,6 +40,7 @@ Evet, iyi bir inference engine modelin daha hızlı yanıt vermesini sağlar.
 
 ## İlgili araçlar
 
+- [Strata](https://trescout.com/discover/strata/)
 - [Ds4](https://trescout.com/discover/ds4/)
 - [TensorFold](https://trescout.com/discover/tensorfold/)
 

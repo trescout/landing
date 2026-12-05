@@ -2,16 +2,16 @@
 
 FastAPI is a modern web framework that enables the development of high-performance application programming interfaces (APIs) using the Python programming language. Based on standard Python type hints, it offers fast coding and production-ready solutions.
 
-- ★ 105,250
+- ★ 105,262
 - Python
 - GitHub Trending · 2026-10-23
 
 ## Updates
 
+- **December 5, 2026:** Stars 105,250 → 105,262, latest release 0.165.2 (December 5, 2026).
 - **December 4, 2026:** Stars 104,903 → 105,250, latest release 0.165.1 (December 3, 2026).
 - **November 18, 2026:** Stars 104,771 → 104,903, latest release 0.165.0 (November 18, 2026).
 - **November 16, 2026:** Stars 104,737 → 104,771, latest release 0.163.1 (November 15, 2026).
-- **November 15, 2026:** Stars 104,692 → 104,737, latest release 0.163.0 (November 14, 2026).
 
 ## What you get
 

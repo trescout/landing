@@ -2,17 +2,17 @@
 
 claude-mem ermöglicht Ihren KI-Agenten einen sitzungsübergreifenden Rückruf. Es erfasst alles, was in einer Sitzung passiert, wandelt es mit KI in aussagekräftige Zusammenfassungen um und liefert in der nächsten Sitzung relevanten Kontext zurück. Kompatibel mit Claude Code, Codex, Gemini, Copilot und OpenCode.
 
-- ★ 121.746
+- ★ 121.822
 - TypeScript
 - Apache-2.0
 - GitHub Trending · 26 May 2026
 
 ## Aktualisierungen
 
+- **5. Dezember 2026:** Sterne 121,746 → 121,822, neueste Version v17.2.4 (4. Dezember 2026).
 - **4. Dezember 2026:** Sterne 121,228 → 121,746, neueste Version v17.2.3 (4. Dezember 2026).
 - **2. Dezember 2026:** Sterne 121,152 → 121,228, neueste Version v17.2.0 (2. Dezember 2026).
 - **1. Dezember 2026:** Sterne 120,866 → 121,152, neueste Version v17.1.3 (1. Dezember 2026).
-- **30. November 2026:** Sterne 120,126 → 120,866, neueste Version v17.1.1 (29. November 2026).
 
 ## Was es bringt
 

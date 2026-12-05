@@ -2,16 +2,16 @@
 
 kajisho5/ffmpeg-skill, kodlama ajanları (coding agents) için yerel video düzenleme araçları sunan bir Python projesidir. Claude Code, Cursor ve Codex gibi yazılım geliştirme araçlarıyla entegre çalışan bu yapı, 42 farklı FFmpeg aracını makine tarafından okunabilir bir sözleşme ve MCP sunucusu üzerinden bulut tabanlı API (iki farklı yazılımın birbirleriyle konuşmasını sağlayan dijital köprü) gereksinimi olmadan kullanıma sunar.
 
-- ★ 14.227
+- ★ 14.405
 - Python
 - GitHub Trending · 2026-11-17
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 14.227 → 14.405, son sürüm v4.40.8 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 13.335 → 14.227, son sürüm v4.40.6 (4 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 12.982 → 13.335, son sürüm v4.39.0 (1 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 12.500 → 12.982, son sürüm v4.37.2 (30 Kasım 2026).
-- **29 Kasım 2026:** Yıldız 12.190 → 12.500, son sürüm v4.34.0 (29 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,7 +2,7 @@
 
 Código Cláudio; É uma ferramenta de codificação baseada em agente que fica em seu terminal e tem um conhecimento profundo de sua base de código. Ele acelera seu processo de desenvolvimento lendo arquivos, fazendo alterações e executando testes com comandos de linguagem natural. (Você pode usar muitas das ferramentas desta página com ele.)
 
-- ★ 158.098
+- ★ 158.186
 - Anthropic ürünü
 - Açık kaynak değil
 - GitHub Trending · 30 May 2026
@@ -11,10 +11,10 @@ Código Cláudio; É uma ferramenta de codificação baseada em agente que fica 
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 158,098 → 158,186, versão mais recente v2.1.337 (4 de dezembro de 2026).
 - **4 de dezembro de 2026:** Estrelas 157,941 → 158,098, versão mais recente v2.1.336 (3 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 157,788 → 157,941, versão mais recente v2.1.335 (3 de dezembro de 2026).
 - **1 de dezembro de 2026:** Estrelas 157,774 → 157,788, versão mais recente v2.1.334 (1 de dezembro de 2026).
-- **1 de dezembro de 2026:** Estrelas 157,029 → 157,774, versão mais recente v2.1.333 (30 de novembro de 2026).
 
 ## O que você ganha
 

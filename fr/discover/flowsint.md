@@ -2,15 +2,15 @@
 
 Flowsint propose une plateforme d'investigation visuelle, flexible et extensible basée sur des graphiques pour les analystes et les chercheurs en cybersécurité. Développé avec TypeScript, cet outil facilite la visualisation et l'analyse d'ensembles de données complexes.
 
-- ★ 10 097
+- ★ 10 305
 - GitHub Trending · 2026-06-03
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 10,097 → 10,305, dernière version v1.2.14 (5 décembre 2026).
 - **10 novembre 2026:** Étoiles 9,092 → 10,097, dernière version v1.2.13 (3 octobre 2026).
 - **3 octobre 2026:** Étoiles 8,922 → 9,092, dernière version v1.2.13 (3 octobre 2026).
 - **17 septembre 2026:** Étoiles 7,755 → 8,922, dernière version v1.2.12 (26 août 2026).
-- **27 août 2026:** Étoiles 7,528 → 7,755, dernière version v1.2.12 (26 août 2026).
 
 ## Ce que ça vous apporte
 

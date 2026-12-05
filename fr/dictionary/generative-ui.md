@@ -41,8 +41,8 @@ Non, l'interface peut complètement changer pour chaque utilisateur et chaque t�
 ## Outils liés
 
 - [CopilotKit](https://trescout.com/fr/discover/copilotkit/)
-- [JSON Render](https://trescout.com/fr/discover/json-render/)
 - [Openui](https://trescout.com/fr/discover/openui/)
+- [JSON Render](https://trescout.com/fr/discover/json-render/)
 
 Cette explication a été rédigée en langage clair pour TreScout avec l’IA puis **traduite automatiquement** depuis l’original turc · la version turque fait foi. Si quelque chose vous semble erroné ou manquant, écrivez à [hello@trescout.com](mailto:hello@trescout.com). [Lire en turc →](https://trescout.com/dictionary/generative-ui/)
 

@@ -2,7 +2,7 @@
 
 OpenCode is an open source coding agent designed to automate software development processes. Developed with the TypeScript language, this tool offers autonomous task execution capabilities in software projects.
 
-- ★ 231,041
+- ★ 231,176
 - TypeScript
 - GitHub Trending · 2026-06-28
 
@@ -10,10 +10,10 @@ OpenCode is an open source coding agent designed to automate software developmen
 
 ## Updates
 
+- **December 5, 2026:** Stars 231,041 → 231,176, latest release v2.4.5 (December 4, 2026).
 - **December 4, 2026:** Stars 227,419 → 231,041, latest release v2.4.4 (December 3, 2026).
 - **November 17, 2026:** Stars 222,516 → 227,419, latest release v1.19.6 (November 17, 2026).
 - **October 28, 2026:** Stars 219,984 → 222,516, latest release v1.19.5 (October 28, 2026).
-- **October 22, 2026:** Stars 214,176 → 219,984, latest release v1.19.4 (October 22, 2026).
 
 ## What you get
 

@@ -2,16 +2,16 @@
 
 Desarrollado por Microsoft, MXC es una solución de contención y aislamiento en capas basada en políticas escrita en lenguaje Rust. Está diseñado para limitar de forma segura los recursos del sistema y aumentar la seguridad de las aplicaciones.
 
-- ★ 3.142
+- ★ 3.237
 - Rust
 - GitHub Trending · 2026-06-07
 
 ## Actualizaciones
 
+- **5 de diciembre de 2026:** Estrellas 3,142 → 3,237, última versión v1.2.0 (5 de diciembre de 2026).
 - **15 de noviembre de 2026:** Estrellas 2,882 → 3,142, última versión v1.1.0 (15 de noviembre de 2026).
 - **17 de octubre de 2026:** Estrellas 2,506 → 2,882, última versión v1.0.1 (17 de octubre de 2026).
 - **10 de octubre de 2026:** Estrellas 1,398 → 2,506, última versión v1.0.0 (7 de octubre de 2026).
-- **7 de octubre de 2026:** Estrellas 641 → 1,398, última versión v1.0.0 (7 de octubre de 2026).
 
 ## Qué aporta
 

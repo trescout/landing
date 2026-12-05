@@ -42,12 +42,12 @@ Hayır, model sadece sahip olduğu mevcut bilgiyi kullanarak tahmin yürütür.
 
 - [Llama.cpp](https://trescout.com/discover/llama-cpp/)
 - [Vllm](https://trescout.com/discover/vllm/)
+- [Strata](https://trescout.com/discover/strata/)
 - [BitNet](https://trescout.com/discover/bitnet/)
 - [Ds4](https://trescout.com/discover/ds4/)
 - [Openvino](https://trescout.com/discover/openvino/)
 - [LTX 2](https://trescout.com/discover/ltx-2/)
 - [Magnitude](https://trescout.com/discover/magnitude/)
-- [Stable Diffusion.cpp](https://trescout.com/discover/stable-diffusion-cpp/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 

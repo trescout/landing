@@ -2,16 +2,16 @@
 
 CUA, bilgisayar kullanım yeteneğine sahip yapay zekâ ajanları için açık kaynaklı bir altyapı sunuyor. Masaüstü işletim sistemlerini kontrol edebilen ajanların eğitimi ve değerlendirilmesi amacıyla kum havuzu (sandbox), yazılım geliştirme kiti (SDK) ve kıyaslama (benchmark) araçlarını tek bir çatı altında topluyor.
 
-- ★ 33.895
+- ★ 34.294
 - HTML
 - GitHub Trending · 2026-06-16
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 33.895 → 34.294, son sürüm cua-spaces-v0.41.59 (5 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 33.824 → 33.895, son sürüm cua-spaces-v0.41.53 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 33.670 → 33.824, son sürüm cua-spaces-v0.41.51 (3 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 33.632 → 33.670, son sürüm cua-spaces-v0.41.47 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 33.406 → 33.632, son sürüm cua-spaces-v0.41.46 (1 Aralık 2026).
 
 ## Ne kazandırır?
 

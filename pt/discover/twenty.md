@@ -75,8 +75,8 @@ Diga-me o que devo ver na tela ao final de cada etapa. Se ocorrer um erro, colar
 
 ## Termos relacionados do glossário
 
-- [CRM](https://trescout.com/pt/dictionary/crm/)
 - [SaaS](https://trescout.com/pt/dictionary/saas/)
+- [CRM](https://trescout.com/pt/dictionary/crm/)
 - [Self-hosting](https://trescout.com/pt/dictionary/self-hosting/)
 - [Open Source](https://trescout.com/pt/dictionary/open-source/)
 - [Artificial Intelligence](https://trescout.com/pt/dictionary/artificial-intelligence/)

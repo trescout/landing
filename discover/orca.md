@@ -2,16 +2,16 @@
 
 Stablyai tarafından geliştirilen Orca, birden fazla yapay zekâ ajanını eş zamanlı yönetmeye olanak tanıyan bir ajan geliştirme ortamı (agent development environment) sunuyor. Kullanıcılar, kendi aboneliklerini kullanarak çeşitli kodlama ajanlarını hem masaüstü hem de mobil platformlarda çalıştırabiliyor.
 
-- ★ 156.205
+- ★ 157.552
 - TypeScript
 - GitHub Trending · 2026-06-25
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 156.205 → 157.552, son sürüm v1.4.291 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 152.236 → 156.205, son sürüm v1.4.290 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 149.368 → 152.236, son sürüm v1.4.287 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 149.227 → 149.368, son sürüm v1.4.286 (1 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 147.127 → 149.227, son sürüm v1.4.285 (1 Aralık 2026).
 
 ## Ne kazandırır?
 

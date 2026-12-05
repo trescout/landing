@@ -2,16 +2,16 @@
 
 LiteLLM is an AI gateway that unifies more than 100 large language model (LLM) interfaces into a single standard format. It makes it easy to switch between different model providers by offering software developers features such as cost tracking, load balancing, and guardrails.
 
-- ★ 64,373
+- ★ 64,528
 - Python
 - GitHub Trending · 2026-10-09
 
 ## Updates
 
+- **December 5, 2026:** Stars 64,373 → 64,528, latest release v1.112.2 (December 4, 2026).
 - **December 3, 2026:** Stars 64,273 → 64,373, latest release v1.112.1 (December 2, 2026).
 - **December 1, 2026:** Stars 64,113 → 64,273, latest release v1.112.0 (December 1, 2026).
 - **November 29, 2026:** Stars 63,896 → 64,113, latest release v1.111.1 (November 29, 2026).
-- **November 25, 2026:** Stars 63,786 → 63,896, latest release v1.111.0 (November 25, 2026).
 
 ## What you get
 

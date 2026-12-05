@@ -2,16 +2,16 @@
 
 O OpenDisplay é uma ferramenta de extensão de tela de código aberto que transforma dispositivos iPhone ou iPad em um segundo monitor para computadores Mac. Oferecendo transmissão de imagem de baixa latência via USB ou conexão sem fio, o aplicativo apresenta uma alternativa gratuita ao Sidecar, a solução nativa da Apple.
 
-- ★ 6.703
+- ★ 6.750
 - Swift
 - GitHub Trending · 2026-09-15
 
 ## Atualizações
 
+- **5 de dezembro de 2026:** Estrelas 6,703 → 6,750, versão mais recente v1.31.1 (5 de dezembro de 2026).
 - **3 de dezembro de 2026:** Estrelas 6,361 → 6,703, versão mais recente v1.31.0 (2 de dezembro de 2026).
 - **15 de novembro de 2026:** Estrelas 6,235 → 6,361, versão mais recente v1.30.3 (14 de novembro de 2026).
 - **7 de novembro de 2026:** Estrelas 6,051 → 6,235, versão mais recente v1.30.2 (6 de novembro de 2026).
-- **30 de outubro de 2026:** Estrelas 5,960 → 6,051, versão mais recente v1.30.1 (29 de outubro de 2026).
 
 ## O que você ganha
 

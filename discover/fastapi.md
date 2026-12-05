@@ -2,16 +2,16 @@
 
 FastAPI, Python programlama diliyle yüksek performanslı uygulama programlama arayüzleri (API) geliştirmeye olanak tanıyan modern bir web çatısıdır. Standart Python tip ipuçlarını (type hints) temel alarak hızlı kodlama ve üretim ortamına hazır çözümler sunar.
 
-- ★ 105.250
+- ★ 105.262
 - Python
 - GitHub Trending · 2026-10-23
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 105.250 → 105.262, son sürüm 0.165.2 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 104.903 → 105.250, son sürüm 0.165.1 (3 Aralık 2026).
 - **18 Kasım 2026:** Yıldız 104.771 → 104.903, son sürüm 0.165.0 (18 Kasım 2026).
 - **16 Kasım 2026:** Yıldız 104.737 → 104.771, son sürüm 0.163.1 (15 Kasım 2026).
-- **15 Kasım 2026:** Yıldız 104.692 → 104.737, son sürüm 0.163.0 (14 Kasım 2026).
 
 ## Ne kazandırır?
 

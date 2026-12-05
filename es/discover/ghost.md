@@ -2,16 +2,16 @@
 
 Ghost es una plataforma tecnológica independiente para publicaciones modernas, membresías, suscripciones y boletines informativos por correo electrónico.
 
-- ★ 55.977
+- ★ 55.981
 - JavaScript
 - GitHub Trending · 2026-08-22
 
 ## Actualizaciones
 
+- **5 de diciembre de 2026:** Estrellas 55,977 → 55,981, última versión v6.81.2 (5 de diciembre de 2026).
 - **4 de diciembre de 2026:** Estrellas 55,967 → 55,977, última versión v6.81.0 (3 de diciembre de 2026).
 - **1 de diciembre de 2026:** Estrellas 55,894 → 55,967, última versión v6.80.0 (1 de diciembre de 2026).
 - **24 de noviembre de 2026:** Estrellas 55,853 → 55,894, última versión v6.79.0 (24 de noviembre de 2026).
-- **18 de noviembre de 2026:** Estrellas 55,787 → 55,853, última versión v6.78.0 (17 de noviembre de 2026).
 
 ## Qué aporta
 

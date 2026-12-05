@@ -2,13 +2,14 @@
 
 GitHub Docs is an open source repository containing the source code of documentation at docs.github.com. You can contribute to GitHub's official documentation and examine how the content is prepared.
 
-- ★ 20,600
+- ★ 21,636
 - TypeScript
 - CC-BY-4.0
 - GitHub Trending · 1 Haziran 2026
 
 ## Updates
 
+- **December 5, 2026:** Stars 20,600 → 21,636, latest release v1.0.1 (February 14, 2023).
 - **August 2, 2026:** Stars 19,817 → 20,600, latest release v1.0.1 (February 14, 2023).
 
 ## What you get
