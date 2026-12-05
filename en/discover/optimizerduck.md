@@ -2,16 +2,16 @@
 
 Developed in C# language, optimizerDuck is an open source tool that offers performance increase and privacy-oriented configurations on Windows operating systems. This software, which allows users to simplify system settings, collects Windows optimization processes in a single interface.
 
-- ★ 13,666
+- ★ 13,955
 - C#
 - GitHub Trending · 2026-06-16
 
 ## Updates
 
+- **December 5, 2026:** Stars 13,666 → 13,955, latest release v2.30.0 (December 5, 2026).
 - **November 30, 2026:** Stars 12,650 → 13,666, latest release v2.29.0 (October 7, 2026).
 - **November 18, 2026:** Stars 11,428 → 12,650, latest release v2.29.0 (October 7, 2026).
 - **November 10, 2026:** Stars 10,279 → 11,428, latest release v2.29.0 (October 7, 2026).
-- **October 7, 2026:** Stars 10,063 → 10,279, latest release v2.29.0 (October 7, 2026).
 
 ## What you get
 

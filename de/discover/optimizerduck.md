@@ -2,16 +2,16 @@
 
 OptimiererDuck wurde in der C#-Sprache entwickelt und ist ein Open-Source-Tool, das Leistungssteigerungen und datenschutzorientierte Konfigurationen auf Windows-Betriebssystemen bietet. Diese Software, die es Benutzern ermöglicht, Systemeinstellungen zu vereinfachen, sammelt Windows-Optimierungsprozesse in einer einzigen Oberfläche.
 
-- ★ 13.666
+- ★ 13.955
 - C#
 - GitHub Trending · 2026-06-16
 
 ## Aktualisierungen
 
+- **5. Dezember 2026:** Sterne 13,666 → 13,955, neueste Version v2.30.0 (5. Dezember 2026).
 - **30. November 2026:** Sterne 12,650 → 13,666, neueste Version v2.29.0 (7. Oktober 2026).
 - **18. November 2026:** Sterne 11,428 → 12,650, neueste Version v2.29.0 (7. Oktober 2026).
 - **10. November 2026:** Sterne 10,279 → 11,428, neueste Version v2.29.0 (7. Oktober 2026).
-- **7. Oktober 2026:** Sterne 10,063 → 10,279, neueste Version v2.29.0 (7. Oktober 2026).
 
 ## Was es bringt
 

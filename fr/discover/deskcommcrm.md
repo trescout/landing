@@ -8,10 +8,10 @@ DeskcommCRM est une plateforme de gestion de la relation client (CRM) open sourc
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 5,669 → 5,669, dernière version v1.136.0 (5 décembre 2026).
 - **5 décembre 2026:** Étoiles 5,661 → 5,669, dernière version v1.135.0 (5 décembre 2026).
 - **4 décembre 2026:** Étoiles 5,647 → 5,661, dernière version v1.134.0 (4 décembre 2026).
 - **3 décembre 2026:** Étoiles 5,632 → 5,647, dernière version v1.132.0 (2 décembre 2026).
-- **1 décembre 2026:** Étoiles 5,632 → 5,632, dernière version v1.131.0 (1 décembre 2026).
 
 ## Ce que ça vous apporte
 

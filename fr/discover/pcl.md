@@ -2,12 +2,13 @@
 
 Meloong-Git/PCL est un projet contenant le code source de l'outil Plain Craft Launcher, utilisé pour lancer le jeu Minecraft. Développé en Visual Basic .NET, ce travail intègre des composants essentiels tels que la bibliothèque d'interface, les modules d'animation et les processus de lancement du jeu.
 
-- ★ 9 919
+- ★ 9 920
 - Visual Basic .NET
 - GitHub Trending · 2026-10-23
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 9,919 → 9,920, dernière version 2.99.1.1 (5 décembre 2026).
 - **5 décembre 2026:** Étoiles 9,862 → 9,919, dernière version 2.99.1.0 (5 décembre 2026).
 - **28 novembre 2026:** Étoiles 8,860 → 9,862, dernière version 2.99.0.0 (20 octobre 2026).
 - **23 octobre 2026:** Étoiles 8,848 → 8,860, dernière version 2.99.0.0 (20 octobre 2026).

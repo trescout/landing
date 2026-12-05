@@ -8,10 +8,10 @@ DeskcommCRM, sohbet üzerinden satış yapan işletmeler için geliştirilmiş a
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 5.669 → 5.669, son sürüm v1.136.0 (5 Aralık 2026).
 - **5 Aralık 2026:** Yıldız 5.661 → 5.669, son sürüm v1.135.0 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 5.647 → 5.661, son sürüm v1.134.0 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 5.632 → 5.647, son sürüm v1.132.0 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 5.632 → 5.632, son sürüm v1.131.0 (1 Aralık 2026).
 
 ## Ne kazandırır?
 

@@ -2,15 +2,15 @@
 
 Developed by Google, Ax is an open-source orchestration runtime for artificial intelligence agents. Written in Go, this infrastructure facilitates the management and execution of complex agentic workflows.
 
-- ★ 14,093
+- ★ 15,095
 - GitHub Trending · 2026-09-23
 
 ## Updates
 
+- **December 5, 2026:** Stars 14,093 → 15,095, latest release v0.3.1 (September 25, 2026).
 - **October 26, 2026:** Stars 13,086 → 14,093, latest release v0.3.1 (September 25, 2026).
 - **October 5, 2026:** Stars 12,083 → 13,086, latest release v0.3.1 (September 25, 2026).
 - **September 27, 2026:** Stars 11,703 → 12,083, latest release v0.3.1 (September 25, 2026).
-- **September 25, 2026:** Stars 9,553 → 10,941.
 
 ## What you get
 

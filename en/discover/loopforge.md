@@ -2,16 +2,16 @@
 
 Developed by Tencent, LoopForge is a self-hosted workflow tool used to manage the delivery processes of coding agents. It supports local coding assistant processes by orchestrating software such as CodeBuddy, Codex, and Claude Code with scripts and human approval mechanisms.
 
-- ★ 6,010
+- ★ 6,373
 - Go
 - GitHub Trending · 2026-11-15
 
 ## Updates
 
+- **December 5, 2026:** Stars 6,010 → 6,373, latest release v0.4.4 (December 5, 2026).
 - **November 26, 2026:** Stars 5,859 → 6,010, latest release v0.4.3 (November 26, 2026).
 - **November 23, 2026:** Stars 5,104 → 5,859, latest release v0.4.2 (November 23, 2026).
 - **November 20, 2026:** Stars 3,785 → 5,104, latest release v0.4.0 (November 17, 2026).
-- **November 18, 2026:** Stars 2,090 → 3,785, latest release v0.4.0 (November 17, 2026).
 
 ## What you get
 

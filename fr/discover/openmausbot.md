@@ -2,16 +2,16 @@
 
 OpenMausBot est une alternative open source à Grok Bot qui vous permet de créer votre propre équipe de bots d'intelligence artificielle au sein d'applications de messagerie. Le logiciel est fourni avec un support de machine virtuelle que les bots peuvent utiliser.
 
-- ★ 30 760
+- ★ 30 777
 - TypeScript
 - GitHub Trending · 2026-10-30
 
 ## Mises à jour
 
+- **5 décembre 2026:** Étoiles 30,760 → 30,777, dernière version v0.1.196 (5 décembre 2026).
 - **5 décembre 2026:** Étoiles 30,559 → 30,760, dernière version v0.1.195 (4 décembre 2026).
 - **4 décembre 2026:** Étoiles 30,168 → 30,559, dernière version v0.1.194 (4 décembre 2026).
 - **3 décembre 2026:** Étoiles 30,112 → 30,168, dernière version v0.1.193 (3 décembre 2026).
-- **3 décembre 2026:** Étoiles 29,708 → 30,112, dernière version v0.1.192 (2 décembre 2026).
 
 ## Ce que ça vous apporte
 

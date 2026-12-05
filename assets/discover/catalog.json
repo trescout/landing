@@ -15554,14 +15554,14 @@
     "slug": "optimizerduck",
     "title": "optimizerDuck",
     "tagline": "C# diliyle geliştirilen optimizerDuck, Windows işletim sistemlerinde performans artışı ve gizlilik odaklı yapılandırmalar…",
-    "meta": "★ 13.666 · C#",
+    "meta": "★ 13.955 · C#",
     "image": "/assets/discover/og/optimizerduck.webp",
     "source": "GitHub",
     "date": "2026-06-16",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 13666,
+    "stars": 13955,
     "lite": false,
     "headline": "Windows performansını ve gizliliğini artırın",
     "last_review": "2026-12-05",
@@ -15628,6 +15628,13 @@
         "onceki_yildiz": 12650,
         "surum": "v2.29.0",
         "surum_tarihi": "2026-10-07"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 13955,
+        "onceki_yildiz": 13666,
+        "surum": "v2.30.0",
+        "surum_tarihi": "2026-12-05"
       }
     ],
     "tagline_en": "Developed with C# language, optimizerDuck provides performance increase and privacy-oriented configurations in Windows operating systems…",
@@ -60764,6 +60771,13 @@
         "onceki_yildiz": 5661,
         "surum": "v1.135.0",
         "surum_tarihi": "2026-12-05"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 5669,
+        "onceki_yildiz": 5669,
+        "surum": "v1.136.0",
+        "surum_tarihi": "2026-12-05"
       }
     ],
     "tagline_en": "DeskcommCRM is an open-source customer relationship management (CRM) system developed for businesses that sell via chat...",
@@ -64232,7 +64246,7 @@
     "slug": "ax",
     "title": "AX",
     "tagline": "Google tarafından geliştirilen Ax, yapay zekâ ajanları için açık kaynaklı bir orkestrasyon çalışma zamanı (runtime).",
-    "meta": "★ 14.093",
+    "meta": "★ 15.095",
     "image": "/assets/discover/og/ax.webp",
     "source": "GitHub",
     "date": "2026-09-23",
@@ -64240,7 +64254,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 14093,
+    "stars": 15095,
     "summary": "Google tarafından geliştirilen Ax, yapay zekâ ajanları için açık kaynaklı bir orkestrasyon çalışma zamanı (runtime). Go diliyle yazılan bu altyapı, karmaşık agentik iş akışlarının yönetilmesini ve yürütülmesini kolaylaştırıyor.",
     "lite": false,
     "headline": "Yapay zekâ ajanları için orkestrasyon aracı",
@@ -64273,6 +64287,13 @@
         "tarih": "2026-10-26",
         "yildiz": 14093,
         "onceki_yildiz": 13086,
+        "surum": "v0.3.1",
+        "surum_tarihi": "2026-09-25"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 15095,
+        "onceki_yildiz": 14093,
         "surum": "v0.3.1",
         "surum_tarihi": "2026-09-25"
       }
@@ -67684,7 +67705,7 @@
     "slug": "pstack-claude",
     "title": "Pstack Claude",
     "tagline": "Pstack-claude, yazılım geliştirme aracı Cursor'ın temel işlevlerini farklı yapay zekâ modelleri ve platformlar için uyarlayan…",
-    "meta": "★ 5.235 · JavaScript",
+    "meta": "★ 5.265 · JavaScript",
     "image": "/assets/discover/og/pstack-claude.webp",
     "source": "GitHub",
     "date": "2026-10-05",
@@ -67692,7 +67713,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 5235,
+    "stars": 5265,
     "last_seen": "2026-10-05",
     "summary": "Pstack-claude, yazılım geliştirme aracı Cursor'ın temel işlevlerini farklı yapay zekâ modelleri ve platformlar için uyarlayan bir otomasyon kütüphanesi. Geliştiricilerin karmaşık yapay zekâ ajan iş akışlarını (agentic workflows) çeşitli çalışma ortamlarında standart bir şekilde çalıştırmasına olanak tanıyor.",
     "lite": false,
@@ -68036,6 +68057,13 @@
         "onceki_yildiz": 5111,
         "surum": "v0.9.176",
         "surum_tarihi": "2026-12-04"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 5265,
+        "onceki_yildiz": 5235,
+        "surum": "v0.9.177",
+        "surum_tarihi": "2026-12-05"
       }
     ],
     "tagline_en": "Pstack-claude, which adapts the core functions of the software development tool Cursor for different artificial intelligence models and platforms...",
@@ -70621,14 +70649,14 @@
     "slug": "pcl",
     "title": "PCL",
     "tagline": "Meloong-Git/PCL, Minecraft oyununu başlatmak için kullanılan Plain Craft Launcher adlı aracın kaynak kodlarını içeren bir…",
-    "meta": "★ 9.919 · Visual Basic .NET",
+    "meta": "★ 9.920 · Visual Basic .NET",
     "image": "/assets/discover/og/pcl.webp",
     "source": "GitHub",
     "date": "2026-10-23",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 9919,
+    "stars": 9920,
     "last_seen": "2026-10-23",
     "summary": "Meloong-Git/PCL, Minecraft oyununu başlatmak için kullanılan Plain Craft Launcher adlı aracın kaynak kodlarını içeren bir projedir. Visual Basic .NET diliyle geliştirilen bu çalışma, arayüz kütüphanesi, animasyon modülleri ve oyun başlatma süreçleri gibi temel bileşenleri barındırır.",
     "lite": false,
@@ -70656,6 +70684,13 @@
         "yildiz": 9919,
         "onceki_yildiz": 9862,
         "surum": "2.99.1.0",
+        "surum_tarihi": "2026-12-05"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 9920,
+        "onceki_yildiz": 9919,
+        "surum": "2.99.1.1",
         "surum_tarihi": "2026-12-05"
       }
     ],
@@ -71677,7 +71712,7 @@
     "slug": "openmausbot",
     "title": "OpenMausBot",
     "tagline": "OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open…",
-    "meta": "★ 30.760 · TypeScript",
+    "meta": "★ 30.777 · TypeScript",
     "image": "/assets/discover/og/openmausbot.webp",
     "source": "GitHub",
     "date": "2026-10-30",
@@ -71685,7 +71720,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 30760,
+    "stars": 30777,
     "last_seen": "2026-11-09",
     "summary": "OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open source) bir Grok Bot alternatifidir. Yazılım, botların kullanabileceği sanal bir makine desteğiyle birlikte gelir.",
     "lite": false,
@@ -71950,6 +71985,13 @@
         "onceki_yildiz": 30559,
         "surum": "v0.1.195",
         "surum_tarihi": "2026-12-04"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 30777,
+        "onceki_yildiz": 30760,
+        "surum": "v0.1.196",
+        "surum_tarihi": "2026-12-05"
       }
     ],
     "tagline_en": "OpenMausBot is an open-source (open… tool that allows you to create your own AI bot team within chat applications.",
@@ -74994,7 +75036,7 @@
     "slug": "loopforge",
     "title": "LoopForge",
     "tagline": "Tencent tarafından geliştirilen LoopForge, kodlama ajanlarının teslimat süreçlerini yönetmek için kullanılan kendi sunucunuzda…",
-    "meta": "★ 6.010 · Go",
+    "meta": "★ 6.373 · Go",
     "image": "/assets/discover/og/loopforge.webp",
     "source": "GitHub",
     "date": "2026-11-15",
@@ -75003,7 +75045,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 6010,
+    "stars": 6373,
     "last_seen": "2026-11-16",
     "summary": "Tencent tarafından geliştirilen LoopForge, kodlama ajanlarının teslimat süreçlerini yönetmek için kullanılan kendi sunucunuzda barındırabileceğiniz (self-hosted) bir iş akışı aracıdır. CodeBuddy, Codex ve Claude Code gibi yazılımları betikler ve insan onay mekanizmalarıyla düzenleyerek yerel kodlama asistanı süreçlerini destekler.",
     "lite": false,
@@ -75051,6 +75093,13 @@
         "onceki_yildiz": 5859,
         "surum": "v0.4.3",
         "surum_tarihi": "2026-11-26"
+      },
+      {
+        "tarih": "2026-12-05",
+        "yildiz": 6373,
+        "onceki_yildiz": 6010,
+        "surum": "v0.4.4",
+        "surum_tarihi": "2026-12-05"
       }
     ],
     "tagline_en": "Developed by Tencent, LoopForge is a self-hosted tool used to manage delivery processes for coding agents...",
