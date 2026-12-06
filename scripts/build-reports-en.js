@@ -266,8 +266,6 @@ function buildVariant(V) {
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/report-cover.css">
 <script src="/assets/report.js" defer></script>
-<script defer src="/_vercel/insights/script.js"></script>
-<script defer src="/_vercel/speed-insights/script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">${D.atla}</a>
