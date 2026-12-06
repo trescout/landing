@@ -2,16 +2,16 @@
 
 Roboflow tarafından geliştirilen Supervision, bilgisayarlı görü (computer vision) projeleri için yeniden kullanılabilir yardımcı araçlar ve fonksiyonlar sunuyor. Python tabanlı bu kütüphane, nesne tespiti ve takibi gibi süreçlerdeki standart işlemleri kolaylaştırarak geliştirme iş akışlarını hızlandırıyor.
 
-- ★ 51.732
+- ★ 51.951
 - Python
 - GitHub Trending · 2026-06-09
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 51.732 → 51.951, son sürüm 0.33.0 (6 Aralık 2026).
 - **26 Kasım 2026:** Yıldız 51.720 → 51.732, son sürüm 0.32.3 (26 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 51.707 → 51.720, son sürüm 0.32.2 (25 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 51.671 → 51.707, son sürüm 0.32.1 (24 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 51.598 → 51.671, son sürüm 0.32.0 (18 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,12 +2,13 @@
 
 Desenvolvido pelo Google Labs, DESIGN.md fornece uma especificação de formato estruturado para passar credenciais visuais para agentes de codificação. Este padrão garante que os sistemas de design sejam compreendidos de forma consistente e permanente pelos agentes de inteligência artificial.
 
-- ★ 28.217
+- ★ 29.635
 - TypeScript
 - GitHub Trending · 2026-06-25
 
 ## Atualizações
 
+- **6 de dezembro de 2026:** Estrelas 28,217 → 29,635, versão mais recente 0.4.0 (27 de julho de 2026).
 - **2 de outubro de 2026:** Estrelas 26,873 → 28,217, versão mais recente 0.4.0 (27 de julho de 2026).
 - **2 de agosto de 2026:** Estrelas 17,720 → 26,873, versão mais recente 0.4.0 (27 de julho de 2026).
 

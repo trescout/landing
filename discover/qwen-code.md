@@ -2,16 +2,16 @@
 
 QwenLM/qwen-code, terminal, editör, masaüstü ve tarayıcı üzerinde çalışan açık kaynaklı (open-source) bir kodlama yapay zekâ ajanıdır. TypeScript diliyle geliştirilen bu araç, yazılım geliştirme süreçlerini farklı platformlarda desteklemeyi amaçlar.
 
-- ★ 31.119
+- ★ 31.153
 - TypeScript
 - GitHub Trending · 2026-11-13
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 31.119 → 31.153, son sürüm sdk-typescript-v0.1.46 (6 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 31.101 → 31.119, son sürüm sdk-typescript-v0.1.45 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 31.076 → 31.101, son sürüm v0.29.3 (3 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 31.054 → 31.076, son sürüm v0.29.2 (2 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 31.000 → 31.054, son sürüm sdk-typescript-v0.1.41 (29 Kasım 2026).
 
 ## Ne kazandırır?
 

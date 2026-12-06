@@ -2,16 +2,16 @@
 
 Supervision wurde von Roboflow entwickelt und bietet wiederverwendbare Hilfstools und Funktionen für Computer-Vision-Projekte. Diese Python-basierte Bibliothek beschleunigt Entwicklungsabläufe, indem sie Standardvorgänge in Prozessen wie der Objekterkennung und -verfolgung erleichtert.
 
-- ★ 51.732
+- ★ 51.951
 - Python
 - GitHub Trending · 2026-06-09
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 51,732 → 51,951, neueste Version 0.33.0 (6. Dezember 2026).
 - **26. November 2026:** Sterne 51,720 → 51,732, neueste Version 0.32.3 (26. November 2026).
 - **25. November 2026:** Sterne 51,707 → 51,720, neueste Version 0.32.2 (25. November 2026).
 - **24. November 2026:** Sterne 51,671 → 51,707, neueste Version 0.32.1 (24. November 2026).
-- **18. November 2026:** Sterne 51,598 → 51,671, neueste Version 0.32.0 (18. November 2026).
 
 ## Was es bringt
 

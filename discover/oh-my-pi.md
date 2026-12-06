@@ -2,15 +2,15 @@
 
 Oh-my-pi, terminal ortamında çalışan ve kod düzenleme süreçlerini otomatikleştiren bir yapay zekâ kodlama ajanıdır (AI coding agent). Araç, dil sunucusu protokolü (LSP), tarayıcı entegrasyonu ve alt ajan yönetimi gibi özelliklerle yazılım geliştirme iş akışlarını optimize etmeyi hedefler.
 
-- ★ 40.612
+- ★ 40.619
 - GitHub Trending · 2026-06-02
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 40.612 → 40.619, son sürüm v19.4.6 (6 Aralık 2026).
 - **6 Aralık 2026:** Yıldız 40.553 → 40.612, son sürüm v19.4.5 (5 Aralık 2026).
 - **5 Aralık 2026:** Yıldız 40.514 → 40.553, son sürüm v19.4.4 (4 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 40.299 → 40.514, son sürüm v19.4.3 (4 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 40.221 → 40.299, son sürüm v19.4.1 (1 Aralık 2026).
 
 ## Ne kazandırır?
 

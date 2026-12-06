@@ -2,16 +2,16 @@
 
 MathModelAgent, which automates mathematical modeling processes, solves complex problems and produces directly deliverable academic papers. This Python-based software accelerates modeling workflows by combining data analysis and reporting stages.
 
-- ★ 6,442
+- ★ 6,483
 - Python
 - GitHub Trending · 2026-09-12
 
 ## Updates
 
+- **December 6, 2026:** Stars 6,442 → 6,483, latest release v0.0.28 (December 6, 2026).
 - **November 26, 2026:** Stars 6,274 → 6,442, latest release v0.0.27 (November 26, 2026).
 - **November 2, 2026:** Stars 6,255 → 6,274, latest release v0.0.26 (November 2, 2026).
 - **October 27, 2026:** Stars 6,163 → 6,255, latest release v0.0.24 (October 26, 2026).
-- **October 3, 2026:** Stars 6,163 → 6,163, latest release v0.0.23 (October 3, 2026).
 
 ## What you get
 

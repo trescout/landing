@@ -2,16 +2,16 @@
 
 Unterstützt durch große Sprachmodelle analysiert dieses System Marktdaten und Echtzeitnachrichten aus mehreren Quellen und bietet visualisierte Panels für Investitionsentscheidungen. Es standardisiert Analyseprozesse für verschiedene Börsen mit automatischen Benachrichtigungen und kostenloser geplanter Studienunterstützung.
 
-- ★ 72.884
+- ★ 76.360
 - Python
 - GitHub Trending · 2026-06-22
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 72,884 → 76,360, neueste Version v3.36.0 (6. Dezember 2026).
 - **17. November 2026:** Sterne 69,326 → 72,884, neueste Version v3.35.0 (16. November 2026).
 - **10. November 2026:** Sterne 66,393 → 69,326, neueste Version v3.34.0 (9. November 2026).
 - **15. Oktober 2026:** Sterne 64,727 → 66,393, neueste Version v3.33.0 (15. Oktober 2026).
-- **7. September 2026:** Sterne 63,731 → 64,727, neueste Version v3.32.0 (6. September 2026).
 
 ## Was es bringt
 

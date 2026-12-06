@@ -2,16 +2,16 @@
 
 Apoiado em grandes modelos de linguagem, este sistema analisa dados de mercado de múltiplas fontes e notícias em tempo real e oferece painéis visualizados para decisões de investimento. Padroniza processos de análise para diferentes exchanges com notificações automáticas e suporte gratuito para estudos agendados.
 
-- ★ 72.884
+- ★ 76.360
 - Python
 - GitHub Trending · 2026-06-22
 
 ## Atualizações
 
+- **6 de dezembro de 2026:** Estrelas 72,884 → 76,360, versão mais recente v3.36.0 (6 de dezembro de 2026).
 - **17 de novembro de 2026:** Estrelas 69,326 → 72,884, versão mais recente v3.35.0 (16 de novembro de 2026).
 - **10 de novembro de 2026:** Estrelas 66,393 → 69,326, versão mais recente v3.34.0 (9 de novembro de 2026).
 - **15 de outubro de 2026:** Estrelas 64,727 → 66,393, versão mais recente v3.33.0 (15 de outubro de 2026).
-- **7 de setembro de 2026:** Estrelas 63,731 → 64,727, versão mais recente v3.32.0 (6 de setembro de 2026).
 
 ## O que você ganha
 

@@ -2,12 +2,13 @@
 
 Développé par Google Labs, DESIGN.md fournit une spécification de format structuré pour transmettre les informations d'identification visuelles aux agents de codage. Cette norme garantit que les systèmes de conception sont compris de manière cohérente et permanente par les agents d’intelligence artificielle.
 
-- ★ 28 217
+- ★ 29 635
 - TypeScript
 - GitHub Trending · 2026-06-25
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 28,217 → 29,635, dernière version 0.4.0 (27 juillet 2026).
 - **2 octobre 2026:** Étoiles 26,873 → 28,217, dernière version 0.4.0 (27 juillet 2026).
 - **2 août 2026:** Étoiles 17,720 → 26,873, dernière version 0.4.0 (27 juillet 2026).
 

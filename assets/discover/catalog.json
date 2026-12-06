@@ -1710,13 +1710,13 @@
     "slug": "ppf-contact-solver",
     "title": "PPF Contact Solver",
     "tagline": "Fizik simülasyonları için temas çözücü: Kumaş, katı ve ip etkileşimlerinde ZOZO'nun fizik motoru.",
-    "meta": "★ 4.624 · Apache-2.0",
+    "meta": "★ 4.637 · Apache-2.0",
     "source": "GitHub",
     "date": "2026-05-26",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 4624,
+    "stars": 4637,
     "image": "/assets/discover/og/ppf-contact-solver.webp",
     "headline": "Fizik simülasyonlarında temasları yönetin",
     "last_review": "2026-12-06",
@@ -1923,6 +1923,13 @@
         "onceki_yildiz": 4618,
         "surum": "addon-2026-11-28-1138",
         "surum_tarihi": "2026-11-28"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 4637,
+        "onceki_yildiz": 4624,
+        "surum": "addon-2026-12-06-2154",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "Contact solver for physics simulations: ZOZO's physics engine for fabric, solid and string interactions.",
@@ -6398,7 +6405,7 @@
     "slug": "oh-my-pi",
     "title": "Oh My Pi",
     "tagline": "Oh-my-pi, terminal ortamında çalışan ve kod düzenleme süreçlerini otomatikleştiren bir yapay zekâ kodlama ajanıdır (AI coding…",
-    "meta": "★ 40.612",
+    "meta": "★ 40.619",
     "image": "/assets/discover/og/oh-my-pi.webp",
     "source": "GitHub",
     "date": "2026-06-02",
@@ -6406,7 +6413,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 40612,
+    "stars": 40619,
     "lite": false,
     "headline": "Terminalde yapay zekâ destekli kodlama",
     "last_review": "2026-12-06",
@@ -7124,6 +7131,13 @@
         "onceki_yildiz": 40553,
         "surum": "v19.4.5",
         "surum_tarihi": "2026-12-05"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 40619,
+        "onceki_yildiz": 40612,
+        "surum": "v19.4.6",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "Oh-my-pi is an artificial intelligence coding agent (AI coding…) that runs in a terminal environment and automates code editing processes.",
@@ -11821,14 +11835,14 @@
     "slug": "supervision",
     "title": "Supervision",
     "tagline": "Roboflow tarafından geliştirilen Supervision, bilgisayarlı görü (computer vision) projeleri için yeniden kullanılabilir…",
-    "meta": "★ 51.732 · Python",
+    "meta": "★ 51.951 · Python",
     "image": "/assets/discover/og/supervision.webp",
     "source": "GitHub",
     "date": "2026-06-09",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 51732,
+    "stars": 51951,
     "lite": false,
     "headline": "Bilgisayarlı görü projeleri için araçlar",
     "last_review": "2026-12-06",
@@ -11993,6 +12007,13 @@
         "onceki_yildiz": 51720,
         "surum": "0.32.3",
         "surum_tarihi": "2026-11-26"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 51951,
+        "onceki_yildiz": 51732,
+        "surum": "0.33.0",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "Developed by Roboflow, Supervision can be reused for computer vision projects…",
@@ -19465,7 +19486,7 @@
     "slug": "daily-stock-analysis",
     "title": "Daily Stock Analysis",
     "tagline": "Büyük dil modelleri (large language models) ile desteklenen bu sistem, çok kaynaklı piyasa verilerini ve gerçek zamanlı…",
-    "meta": "★ 72.884 · Python",
+    "meta": "★ 76.360 · Python",
     "image": "/assets/discover/og/daily-stock-analysis.webp",
     "source": "GitHub",
     "date": "2026-06-22",
@@ -19473,7 +19494,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 72884,
+    "stars": 76360,
     "lite": false,
     "headline": "Yapay zekâ ile otomatik borsa analizi",
     "last_review": "2026-12-06",
@@ -19526,6 +19547,13 @@
         "onceki_yildiz": 69326,
         "surum": "v3.35.0",
         "surum_tarihi": "2026-11-16"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 76360,
+        "onceki_yildiz": 72884,
+        "surum": "v3.36.0",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "Supported by large language models, this system combines multi-source market data and real-time…",
@@ -22270,7 +22298,7 @@
     "slug": "design-md",
     "title": "Design.md",
     "tagline": "Google Labs tarafından geliştirilen DESIGN.md, görsel kimlik bilgilerini kodlama ajanlarına aktarmak için yapılandırılmış bir…",
-    "meta": "★ 28.217 · TypeScript",
+    "meta": "★ 29.635 · TypeScript",
     "image": "/assets/discover/og/design-md.webp",
     "source": "GitHub",
     "date": "2026-06-25",
@@ -22278,7 +22306,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 28217,
+    "stars": 29635,
     "lite": false,
     "headline": "Tasarım sistemlerini yapay zekâya tanıtın",
     "last_review": "2026-12-06",
@@ -22294,6 +22322,13 @@
         "tarih": "2026-10-02",
         "yildiz": 28217,
         "onceki_yildiz": 26873,
+        "surum": "0.4.0",
+        "surum_tarihi": "2026-07-27"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 29635,
+        "onceki_yildiz": 28217,
         "surum": "0.4.0",
         "surum_tarihi": "2026-07-27"
       }
@@ -30212,7 +30247,7 @@
     "slug": "stitch-skills",
     "title": "Stitch Skills",
     "tagline": "Google Labs tarafından geliştirilen Stitch Skills, Stitch MCP sunucusuyla uyumlu çalışmak üzere tasarlanmış bir ajan…",
-    "meta": "★ 15.900 · TypeScript",
+    "meta": "★ 16.917 · TypeScript",
     "image": "/assets/discover/og/stitch-skills.webp",
     "source": "GitHub",
     "date": "2026-07-11",
@@ -30220,7 +30255,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 15900,
+    "stars": 16917,
     "lite": false,
     "headline": "Yapay zekâ ajanları için tasarım yetenekleri",
     "last_review": "2026-12-06",
@@ -30278,6 +30313,13 @@
         "tarih": "2026-12-03",
         "yildiz": 15900,
         "onceki_yildiz": 14802,
+        "surum": "v1.0",
+        "surum_tarihi": "2026-05-18"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 16917,
+        "onceki_yildiz": 15900,
         "surum": "v1.0",
         "surum_tarihi": "2026-05-18"
       }
@@ -32791,14 +32833,14 @@
     "slug": "clypra",
     "title": "Clypra",
     "tagline": "Clypra, Tauri, React ve TypeScript kullanılarak geliştirilen açık kaynak kodlu bir video düzenleyici (video editor) uygulamasıdır.",
-    "meta": "★ 3.416 · TypeScript",
+    "meta": "★ 3.417 · TypeScript",
     "image": "/assets/discover/og/clypra.webp",
     "source": "GitHub",
     "date": "2026-07-15",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 3416,
+    "stars": 3417,
     "lite": false,
     "headline": "Açık kaynaklı masaüstü video düzenleyici",
     "last_review": "2026-12-06",
@@ -32998,6 +33040,13 @@
         "onceki_yildiz": 3415,
         "surum": "v1.8.4",
         "surum_tarihi": "2026-12-05"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 3417,
+        "onceki_yildiz": 3416,
+        "surum": "v1.9.0",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "Clypra is an open source video editor application developed using Tauri, React and TypeScript.",
@@ -59709,14 +59758,14 @@
     "slug": "system-design-notes",
     "title": "System Design Notes",
     "tagline": "Sistem tasarımı mülakatlarına hazırlık rehberi (System Design Interview - An Insider's Guide) kitabından derlenen notlar…",
-    "meta": "★ 28.298",
+    "meta": "★ 29.716",
     "image": "/assets/discover/og/system-design-notes.webp",
     "source": "GitHub",
     "date": "2026-09-09",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 28298,
+    "stars": 29716,
     "summary": "Sistem tasarımı mülakatlarına hazırlık rehberi (System Design Interview - An Insider's Guide) kitabından derlenen notlar, karmaşık yazılım mimarilerini anlamak için kapsamlı bir kaynak sunuyor. Ölçeklenebilir sistem tasarımı (system design) süreçlerini ve temel mühendislik prensiplerini pratik örneklerle açıklıyor.",
     "lite": false,
     "headline": "Sistem tasarımı mülakatlarına hazırlık notları",
@@ -59769,6 +59818,11 @@
         "tarih": "2026-11-13",
         "yildiz": 28298,
         "onceki_yildiz": 26887
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 29716,
+        "onceki_yildiz": 28298
       }
     ]
   },
@@ -60987,7 +61041,7 @@
     "slug": "mathmodelagent",
     "title": "MathModelAgent",
     "tagline": "Matematiksel modelleme süreçlerini otomatikleştiren MathModelAgent, karmaşık problemleri çözerek doğrudan teslim edilebilir…",
-    "meta": "★ 6.442 · Python",
+    "meta": "★ 6.483 · Python",
     "image": "/assets/discover/og/mathmodelagent.webp",
     "source": "GitHub",
     "date": "2026-09-12",
@@ -60995,7 +61049,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 6442,
+    "stars": 6483,
     "summary": "Matematiksel modelleme süreçlerini otomatikleştiren MathModelAgent, karmaşık problemleri çözerek doğrudan teslim edilebilir akademik makaleler üretiyor. Python tabanlı bu yazılım, veri analizi ve raporlama aşamalarını birleştirerek modelleme iş akışlarını hızlandırıyor.",
     "lite": false,
     "headline": "Matematiksel modelleme için yapay zekâ",
@@ -61049,6 +61103,13 @@
         "onceki_yildiz": 6274,
         "surum": "v0.0.27",
         "surum_tarihi": "2026-11-26"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 6483,
+        "onceki_yildiz": 6442,
+        "surum": "v0.0.28",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "MathModelAgent, which automates mathematical modeling processes, solves complex problems and provides directly deliverable...",
@@ -70365,14 +70426,14 @@
     "slug": "freehire",
     "title": "Freehire",
     "tagline": "Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve…",
-    "meta": "★ 3.867 · Go",
+    "meta": "★ 3.878 · Go",
     "image": "/assets/discover/og/freehire.webp",
     "source": "GitHub",
     "date": "2026-10-22",
     "tags": [
       "Geliştirici aracı"
     ],
-    "stars": 3867,
+    "stars": 3878,
     "last_seen": "2026-10-22",
     "summary": "Go diliyle geliştirilen freehire, iş arayanlar için tasarlanmış açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir arama motorudur. Kullanıcıların iş ilanlarını taramasına ve bulmasına olanak tanıyan bir platform sunar.",
     "lite": false,
@@ -70672,6 +70733,13 @@
         "onceki_yildiz": 3858,
         "surum": "deploy-20261205-1134",
         "surum_tarihi": "2026-12-05"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 3878,
+        "onceki_yildiz": 3867,
+        "surum": "deploy-20261206-1603",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "Developed with the Go language, freehire is designed for job seekers, open-source (source code is accessible to everyone and…",
@@ -74582,7 +74650,7 @@
     "slug": "qwen-code",
     "title": "Qwen Code",
     "tagline": "QwenLM/qwen-code, terminal, editör, masaüstü ve tarayıcı üzerinde çalışan açık kaynaklı (open-source) bir kodlama yapay zekâ…",
-    "meta": "★ 31.119 · TypeScript",
+    "meta": "★ 31.153 · TypeScript",
     "image": "/assets/discover/og/qwen-code.webp",
     "source": "GitHub",
     "date": "2026-11-13",
@@ -74590,7 +74658,7 @@
       "Yapay zekâ araçları",
       "Geliştirici aracı"
     ],
-    "stars": 31119,
+    "stars": 31153,
     "last_seen": "2026-11-15",
     "summary": "QwenLM/qwen-code, terminal, editör, masaüstü ve tarayıcı üzerinde çalışan açık kaynaklı (open-source) bir kodlama yapay zekâ ajanıdır. TypeScript diliyle geliştirilen bu araç, yazılım geliştirme süreçlerini farklı platformlarda desteklemeyi amaçlar.",
     "lite": false,
@@ -74687,6 +74755,13 @@
         "onceki_yildiz": 31101,
         "surum": "sdk-typescript-v0.1.45",
         "surum_tarihi": "2026-12-04"
+      },
+      {
+        "tarih": "2026-12-06",
+        "yildiz": 31153,
+        "onceki_yildiz": 31119,
+        "surum": "sdk-typescript-v0.1.46",
+        "surum_tarihi": "2026-12-06"
       }
     ],
     "tagline_en": "QwenLM/qwen-code, an open-source coding AI operating across the terminal, editor, desktop, and browser…",

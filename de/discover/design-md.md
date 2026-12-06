@@ -2,12 +2,13 @@
 
 DESIGN.md wurde von Google Labs entwickelt und bietet eine strukturierte Formatspezifikation für die Weitergabe visueller Anmeldeinformationen an Codierungsagenten. Dieser Standard stellt sicher, dass Designsysteme von Agenten der künstlichen Intelligenz konsistent und dauerhaft verstanden werden.
 
-- ★ 28.217
+- ★ 29.635
 - TypeScript
 - GitHub Trending · 2026-06-25
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 28,217 → 29,635, neueste Version 0.4.0 (27. Juli 2026).
 - **2. Oktober 2026:** Sterne 26,873 → 28,217, neueste Version 0.4.0 (27. Juli 2026).
 - **2. August 2026:** Sterne 17,720 → 26,873, neueste Version 0.4.0 (27. Juli 2026).
 
