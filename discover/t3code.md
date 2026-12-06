@@ -2,16 +2,16 @@
 
 T3Code, TypeScript tabanlı projelerde kod kalitesini artırmak ve standartlaştırmak için geliştirilen bir araç setidir. Geliştiricilere tip güvenliği (type safety) ve kod düzenleme süreçlerinde otomasyon desteği sağlar.
 
-- ★ 86.062
+- ★ 90.724
 - TypeScript
 - GitHub Trending · 2026-07-13
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 86.062 → 90.724, son sürüm v0.1.14 (5 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 81.795 → 86.062, son sürüm v0.1.13 (26 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 78.977 → 81.795, son sürüm v0.1.13 (26 Kasım 2026).
 - **25 Kasım 2026:** Yıldız 74.403 → 78.977, son sürüm v0.1.12 (25 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 70.339 → 74.403, son sürüm v0.1.11 (20 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,16 +2,16 @@
 
 Desarrollado en TypeScript, billion-context es un complemento de compresión que opera en la ventana de contexto, la cual representa la capacidad de información que los modelos de inteligencia artificial pueden procesar de una sola vez. Esta herramienta apunta a reducir el uso de tokens hasta cinco veces al ajustar miles de millones de tokens en espacios más pequeños durante sesiones largas mensuales.
 
-- ★ 8.706
+- ★ 9.105
 - TypeScript
 - GitHub Trending · 2026-11-08
 
 ## Actualizaciones
 
+- **6 de diciembre de 2026:** Estrellas 8,706 → 9,105, última versión v0.1.219 (6 de diciembre de 2026).
 - **29 de noviembre de 2026:** Estrellas 8,641 → 8,706, última versión v0.1.218 (29 de noviembre de 2026).
 - **28 de noviembre de 2026:** Estrellas 7,855 → 8,641, última versión v0.1.217 (28 de noviembre de 2026).
 - **18 de noviembre de 2026:** Estrellas 7,582 → 7,855, última versión v0.1.216 (17 de noviembre de 2026).
-- **16 de noviembre de 2026:** Estrellas 7,314 → 7,582, última versión v0.1.215 (15 de noviembre de 2026).
 
 ## Qué aporta
 

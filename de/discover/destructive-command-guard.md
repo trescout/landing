@@ -2,16 +2,16 @@
 
 Destructive Command Guard ist eine Sicherheitsschicht, die entwickelt wurde, um gefährliche Git- und Shell-Befehle zu verhindern, die von Agenten der künstlichen Intelligenz ausgeführt werden. Dieses in Rust geschriebene Tool reduziert das Risiko unerwünschter Datenverluste oder Systemschäden, indem es Befehlsausführungsprozesse auf Systemebene prüft.
 
-- ★ 6.381
+- ★ 6.402
 - Rust
 - GitHub Trending · 2026-07-13
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 6,381 → 6,402, neueste Version v0.18.1 (6. Dezember 2026).
 - **26. November 2026:** Sterne 6,378 → 6,381, neueste Version v0.17.2 (26. November 2026).
 - **23. November 2026:** Sterne 6,373 → 6,378, neueste Version v0.17.1 (23. November 2026).
 - **22. November 2026:** Sterne 6,238 → 6,373, neueste Version v0.17.0 (21. November 2026).
-- **1. November 2026:** Sterne 6,114 → 6,238, neueste Version v0.16.0 (1. November 2026).
 
 ## Was es bringt
 

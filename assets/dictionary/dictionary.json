@@ -11165,5 +11165,57 @@
     "kisa_es": "Método de intercambio de claves diseñado para ser resistente a los ataques de computadoras cuánticas, utilizado para la transmisión segura de datos.",
     "kisa_pt": "Método de troca de chaves usado para transmissão segura de dados, projetado para ser resistente a ataques de computadores quânticos.",
     "kisa_de": "Ein Schlüsselaustauschverfahren für die sichere Datenübertragung, das so konzipiert ist, dass es gegen Angriffe von Quantencomputern resistent ist."
+  },
+  {
+    "slug": "agent-architecture",
+    "en": "Agent Architecture",
+    "full": "",
+    "cat": "ai",
+    "kisa": "Yapay zekâ ajanlarının algılama, akıl yürütme, hafıza yönetimi ve eylem adımlarını koordine eden yapısal sistem tasarımıdır.",
+    "date": "2026-12-06",
+    "kisa_en": "It is the structural system design that coordinates the perception, reasoning, memory management, and action steps of artificial intelligence agents.",
+    "kisa_fr": "C'est la conception d'un système structurel qui coordonne les étapes de perception, de raisonnement, de gestion de la mémoire et d'action des agents d'intelligence artificielle.",
+    "kisa_es": "Es el diseño de sistema estructural que coordina los pasos de percepción, razonamiento, gestión de memoria y acción de los agentes de inteligencia artificial.",
+    "kisa_pt": "É o design de sistema estrutural que coordena as etapas de percepção, raciocínio, gestão de memória e ação dos agentes de inteligência artificial.",
+    "kisa_de": "Es ist das strukturelle Systemdesign, das die Wahrnehmungs-, Schlussfolgerungs-, Speicherverwaltungs- und Handlungsschritte von KI-Agenten koordiniert."
+  },
+  {
+    "slug": "codebase",
+    "en": "Codebase",
+    "full": "",
+    "cat": "dev",
+    "kisa": "Bir yazılım projesini veya uygulamasını oluşturan kaynak kodların, konfigürasyonların ve ilişkili dosyaların tamamıdır.",
+    "date": "2026-12-06",
+    "kisa_en": "It is the complete set of source code, configurations, and related files that constitute a software project or application.",
+    "kisa_fr": "C'est l'ensemble des codes sources, des configurations et des fichiers associés qui composent un projet ou une application logicielle.",
+    "kisa_es": "Es la totalidad de los códigos fuente, configuraciones y archivos asociados que componen un proyecto o aplicación de software.",
+    "kisa_pt": "É a totalidade dos códigos-fonte, configurações e arquivos associados que compõem um projeto ou aplicação de software.",
+    "kisa_de": "Es ist die Gesamtheit des Quellcodes, der Konfigurationen und der zugehörigen Dateien, die ein Softwareprojekt oder eine Anwendung ausmachen."
+  },
+  {
+    "slug": "event-logs",
+    "en": "Event Logs",
+    "full": "Event Logs",
+    "cat": "dev",
+    "kisa": "Sistemde gerçekleşen tüm işlem ve olayların zaman damgasıyla kayda alındığı kronolojik veri kütüğüdür.",
+    "date": "2026-12-06",
+    "kisa_en": "It is a chronological data log in which all transactions and events occurring in the system are recorded with a timestamp.",
+    "kisa_fr": "Il s'agit d'un registre chronologique de données dans lequel toutes les opérations et tous les événements survenus sur le système sont enregistrés avec un horodatage.",
+    "kisa_es": "Es un registro de datos cronológico en el que todas las transacciones y eventos que ocurren en el sistema se registran con una marca de tiempo.",
+    "kisa_pt": "É o registro cronológico de dados no qual todas as transações e eventos ocorridos no sistema são registrados com carimbo de data/hora.",
+    "kisa_de": "Es ist ein chronologisches Datenprotokoll, in dem alle im System stattfindenden Transaktionen und Ereignisse mit einem Zeitstempel aufgezeichnet werden."
+  },
+  {
+    "slug": "sota",
+    "en": "SOTA",
+    "full": "State of the Art",
+    "cat": "ai",
+    "kisa": "Belirli bir alanda veya görevde elde edilmiş en yüksek başarı ve performans seviyesini ifade eden terimdir.",
+    "date": "2026-12-06",
+    "kisa_en": "It is a term referring to the highest level of achievement and performance attained in a specific field or task.",
+    "kisa_fr": "C'est un terme qui désigne le niveau de réussite et de performance le plus élevé atteint dans un domaine ou une tâche spécifique.",
+    "kisa_es": "Es el término que expresa el nivel más alto de éxito y rendimiento alcanzado en un área o tarea específica.",
+    "kisa_pt": "É o termo que expressa o nível mais alto de sucesso e desempenho alcançado em uma área ou tarefa específica.",
+    "kisa_de": "Es ist ein Begriff, der das höchste Erfolgs- und Leistungsniveau bezeichnet, das in einem bestimmten Bereich oder bei einer bestimmten Aufgabe erreicht wurde."
   }
 ]

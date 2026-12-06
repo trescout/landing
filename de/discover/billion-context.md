@@ -2,16 +2,16 @@
 
 Das mit TypeScript entwickelte billion-context ist ein Kompressions-Plugin, das am Kontextfenster (context window) arbeitet – der Informationskapazität, die KI-Modelle auf einmal verarbeiten können. Dieses Tool zielt darauf ab, die Token-Nutzung um das Fünffache zu reduzieren, indem es Milliarden von Token (Tokens) in monatelangen, langen Sitzungen in kleinere Bereiche einpasst.
 
-- ★ 8.706
+- ★ 9.105
 - TypeScript
 - GitHub Trending · 2026-11-08
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 8,706 → 9,105, neueste Version v0.1.219 (6. Dezember 2026).
 - **29. November 2026:** Sterne 8,641 → 8,706, neueste Version v0.1.218 (29. November 2026).
 - **28. November 2026:** Sterne 7,855 → 8,641, neueste Version v0.1.217 (28. November 2026).
 - **18. November 2026:** Sterne 7,582 → 7,855, neueste Version v0.1.216 (17. November 2026).
-- **16. November 2026:** Sterne 7,314 → 7,582, neueste Version v0.1.215 (15. November 2026).
 
 ## Was es bringt
 

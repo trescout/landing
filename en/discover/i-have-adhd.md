@@ -2,16 +2,16 @@
 
 Developed to make the output of coding agents more focused and organized, i-have-adhd improves the user experience by breaking complex responses into parts. This Python-based skill standardizes AI's presentation of information in an attention-deficit hyperactivity disorder (ADHD)-friendly format.
 
-- ★ 64,266
+- ★ 64,813
 - Python
 - GitHub Trending · 2026-07-22
 
 ## Updates
 
+- **December 6, 2026:** Stars 64,266 → 64,813, latest release v0.5.0 (December 6, 2026).
 - **December 4, 2026:** Stars 60,910 → 64,266, latest release v0.4.1 (October 19, 2026).
 - **November 12, 2026:** Stars 57,916 → 60,910, latest release v0.4.1 (October 19, 2026).
 - **October 20, 2026:** Stars 56,851 → 57,916, latest release v0.4.1 (October 19, 2026).
-- **October 13, 2026:** Stars 54,097 → 56,851.
 
 ## What you get
 

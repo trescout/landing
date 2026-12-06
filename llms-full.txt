@@ -2,7 +2,7 @@
 
 > TreScout; GitHub, Hacker News ve Hugging Face gibi kaynakları her gün tarar, yapay zekâ ile Türkçe özetler hazırlar ve web ile PDF rapor olarak yayımlar. Raporlar herkese açıktır; okumak için kayıt olmanız gerekmez.
 
-Son güncelleme: 2026-12-05 · 721 araç · 859 terim
+Son güncelleme: 2026-12-06 · 722 araç · 863 terim
 
 ---
 
@@ -810,6 +810,57 @@ Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış
 
 ---
 Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/agent/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Agent Architecture nedir?
+
+*Yapay Zekâ · Son güncelleme: 6 Aralık 2026*
+
+Yapay zekâ ajanlarının algılama, akıl yürütme, hafıza yönetimi ve eylem adımlarını koordine eden yapısal sistem tasarımıdır.
+
+## Tanım
+
+Ajan mimarisi (agent architecture), bağımsız çalışan bir yapay zekâ yazılımının verilen hedeflere ulaşmak için hangi bileşenleri nasıl kullanacağını belirleyen organizasyon düzenidir. Bu yapı; büyük dil modelleri, uzun veya kısa vadeli hafıza katmanları, araç çağırma arayüzleri ve planlama mekanizmalarını tek bir uyumlu döngüde bir araya getirir. Böylece yapay zekâ tek seferlik bir yanıt üretmek yerine çevresini analiz eder, strateji kurar, araçları çalıştırır ve hatalardan ders çıkararak hedefine ilerler.
+
+*Bir şirketin operasyonel organizasyon şemasına benzer: Beyin hedefleri analiz edip görev dağıtır, hafıza departmanı arşivden geçmiş deneyimleri çeker, saha çalışanları ise dış dünyadaki işleri tamamlar.*
+
+## Nasıl çalışır?
+
+Geliştiriciler; algılama, düşünme, araç kullanma ve değerlendirme basamaklarını birbirine bağlayan döngüsel şablonlar tasarlar. Ajan bir hedef aldığında, mimari önce hafızayı sorgulayarak bağlam toplar, yapay zekâ modelini kullanarak alt görevler çıkarır ve dış dünya API bağlantılarını çalıştırarak elde ettiği çıktıyı doğrular.
+
+## Nerede kullanılır?
+
+Otonom yazılım geliştirme araçlarında, çoklu ajan (multi-agent) orkestrasyon sistemlerinde, finansal analiz botlarında ve gelişmiş müşteri destek platformlarında yaygın olarak karşınıza çıkar.
+
+## Sık karıştırılanlar
+
+Model mimarisiyle (örneğin Transformer mimarisi) karıştırılmamalıdır. Model mimarisi sinir ağının iç matematiksel katmanlarını tanımlarken ajan mimarisi bu modeli merkeze alan dış yazılım, hafıza ve karar verme düzenini ifade eder.
+
+## Sorular ve yanıtlar
+
+**Tek bir yapay zekâ modeli tek başına bir ajan mimarisi oluşturur mu?**
+
+Hayır, model sadece düşünen çekirdektir. Ajan mimarisi olabilmesi için modelin hafıza, araç kullanımı, ortam algısı ve kendi kendini denetleme döngüleriyle donatılması gerekir.
+
+**En yaygın ajan mimarisi türleri nelerdir?**
+
+ReAct (akıl yürütme ve eylem döngüsü), Plan-and-Solve (planla ve çöz), Reflexion (öz yansıma) ve hiyerarşik çoklu ajan mimarileri günümüzde en sık tercih edilen yaklaşımlardır.
+
+## İlgili terimler
+
+- [AI Agent](https://trescout.com/dictionary/ai-agent/)
+- [Agentic AI](https://trescout.com/dictionary/agentic-ai/)
+- [Autonomous Agent](https://trescout.com/dictionary/autonomous-agent/)
+- [Multi-agent LLM](https://trescout.com/dictionary/multi-agent-llm/)
+- [Memory Engine](https://trescout.com/dictionary/memory-engine/)
+
+Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+---
+Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/agent-architecture/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -9043,6 +9094,57 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Codebase nedir?
+
+*Geliştirme · Son güncelleme: 6 Aralık 2026*
+
+Bir yazılım projesini veya uygulamasını oluşturan kaynak kodların, konfigürasyonların ve ilişkili dosyaların tamamıdır.
+
+## Tanım
+
+Kod tabanı (codebase), bir yazılım sisteminin inşa edilmesi, çalıştırılması ve sürdürülmesi için gereken tüm kaynak kod dosyalarının, betiklerin, testlerin ve konfigürasyonların bütünüdür. Genellikle Git gibi bir sürüm kontrol sisteminde saklanır ve tek bir depoya veya birden çok servisi barındıran geniş bir yapıya yayılabilir. Projede çalışan tüm mühendisler ve yapay zekâ kodlama asistanları bu ortak temel üzerinde geliştirme yapar.
+
+*Bir mimarlık ofisindeki ana proje klasörüne benzer: Binanın tüm kat planları, statik hesapları, tesisat şemaları ve malzeme listeleri bu tek arşivde toplanmıştır.*
+
+## Nasıl çalışır?
+
+Yazılımcılar kod tabanını kendi bilgisayarlarına indirir (clone), yeni özellikler eklemek için bağımsız dallar (branch) oluşturur ve değişiklikleri test ettikten sonra ana gövdeyle birleştirir. Kod tabanının temiz, modüler ve iyi belgelenmiş olması hem ekibin hızını artırır hem de yapay zekâ araçlarının projeyi doğru kavramasını kolaylaştırır.
+
+## Nerede kullanılır?
+
+GitHub ve GitLab gibi kaynak kod yönetim platformlarında, CI/CD dağıtım hatlarında ve yapay zekâ destekli kod tamamlama sistemlerinin bağlam dizinlerinde yer alır.
+
+## Sık karıştırılanlar
+
+Veri tabanı ile karıştırılmamalıdır. Veri tabanı uygulamanın kullanıcılar tarafından üretilen dinamik verilerini tutarken kod tabanı uygulamanın kendisinin nasıl çalıştığını belirleyen kaynak kodları saklar.
+
+## Sorular ve yanıtlar
+
+**Monorepo ve çoklu repo (polyrepo) kod tabanı farkı nedir?**
+
+Monorepo yaklaşımında bir şirketin birden çok projesi tek bir devasa kod tabanında tutulur; çoklu repo yaklaşımında ise her servis veya uygulama bağımsız bir kod tabanına ayrılır.
+
+**Yapay zekâ asistanları tüm kod tabanını nasıl okur?**
+
+Modern yapay zekâ araçları, kod tabanını soyut sözdizim ağaçları (AST) ve vektör indeksleme teknikleriyle tarayarak aralarındaki ilişkileri haritalandırır ve sadece ihtiyaç duyduğu kısımları bağlam penceresine aktarır.
+
+## İlgili terimler
+
+- [Source Control](https://trescout.com/dictionary/source-control/)
+- [Monorepo](https://trescout.com/dictionary/monorepo/)
+- [Tech Stack](https://trescout.com/dictionary/tech-stack/)
+- [Code Intelligence Graph](https://trescout.com/dictionary/code-intelligence-graph/)
+- [Clean Code](https://trescout.com/dictionary/clean-code/)
+
+Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+---
+Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/codebase/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Codec nedir?
 
 *Geliştirme · Son güncelleme: 7 Kasım 2026*
@@ -17061,6 +17163,58 @@ Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış
 
 ---
 Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/eu-ai-act/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Event Logs nedir?
+
+*Geliştirme · Son güncelleme: 6 Aralık 2026*
+
+> Event Logs
+
+Sistemde gerçekleşen tüm işlem ve olayların zaman damgasıyla kayda alındığı kronolojik veri kütüğüdür.
+
+## Tanım
+
+Event logs (olay günlükleri), bir yazılımın veya işletim sisteminin arka planında meydana gelen durumları anbean kaydeder. Hatalar, kullanıcı girişleri ve sistem uyarıları gibi kritik gelişmeler bu kütüklerde saklanır. Sistem yöneticileri ile geliştiriciler, karşılaşılan sorunların kaynağını tespit etmek için bu kayıtlardan yararlanır.
+
+*Bir binanın güvenlik kamerasının kimin ne zaman girip çıktığını saat ve dakikasıyla kaydetmesi gibidir.*
+
+## Nasıl çalışır?
+
+Sistem bileşenleri belirli bir olay gerçekleştiğinde log motoruna bir mesaj iletir. Bu mesaj zaman bilgisi, olay kimliği ve ayrıntılarla birlikte veri tabanına veya metin dosyasına yazılır.
+
+## Nerede kullanılır?
+
+Siber güvenlik denetimlerinde, hata izleme sistemlerinde ve bulut altyapılarının durum takibinde sıklıkla kullanılır.
+
+## Sık karıştırılanlar
+
+Genel günlük kayıtları (logs) ile karıştırılabilir; event logs daha yapısaldır ve belirli bir olayın zamanı, türü ve doğrudan etkisine odaklanır.
+
+## Sorular ve yanıtlar
+
+**Event log verileri ne kadar süre saklanmalıdır?**
+
+Kurumsal güvenlik politikalarına ve mevzuat gereksinimlerine göre değişmekle birlikte genellikle 90 gün ile bir yıl arasında saklanır.
+
+**Event log kullanımı performans sorununa yol açar mı?**
+
+Aşırı detaylı loglama yapıldığında disk alanını hızlı tüketebilir ve veri yazma yükünü artırabilir.
+
+## İlgili terimler
+
+- [Logs](https://trescout.com/dictionary/logs/)
+- [Telemetry](https://trescout.com/dictionary/telemetry/)
+- [Observability](https://trescout.com/dictionary/observability/)
+- [Monitoring Tool](https://trescout.com/dictionary/monitoring-tool/)
+
+Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+---
+Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/event-logs/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -38986,7 +39140,7 @@ Self-hosted sistemlerde donanım bozulduğunda veriyi kurtaracak bir müşteri h
 - [Openship](https://trescout.com/discover/openship/)
 - [Instatic](https://trescout.com/discover/instatic/)
 - [TREK](https://trescout.com/discover/trek/)
-- [Celld](https://trescout.com/discover/celld/)
+- [LoopForge](https://trescout.com/discover/loopforge/)
 
 Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
@@ -40854,6 +41008,58 @@ Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış
 
 ---
 Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/software-reverse-engineering/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# SOTA nedir?
+
+*Yapay Zekâ · Son güncelleme: 6 Aralık 2026*
+
+> State of the Art
+
+Belirli bir alanda veya görevde elde edilmiş en yüksek başarı ve performans seviyesini ifade eden terimdir.
+
+## Tanım
+
+SOTA (State of the Art), yapay zekâ ve teknoloji literatüründe bir alandaki mevcut en gelişmiş teknolojiyi veya modeli tanımlar. Bir modelin SOTA olarak adlandırılması, açıkça tanımlanmış standart testlerde önceki tüm modelleri geride bıraktığı anlamına gelir. Teknolojinin sınırlarını belirleyen bu seviye, yeni araştırmalarla sürekli güncellenir.
+
+*Bir atletizm dalındaki dünya rekorunu elinde tutan en güncel dereceye benzer.*
+
+## Nasıl çalışır?
+
+Araştırmacılar yeni bir model geliştirdiklerinde, modeli sektörde kabul görmüş veri setleriyle test ederler. Elde edilen sonuçlar mevcut en iyi skorları aşarsa o model yeni SOTA ilan edilir.
+
+## Nerede kullanılır?
+
+Yapay zekâ makalelerinde, model karşılaştırma platformlarında ve teknoloji yatırımı değerlendirmelerinde kullanılır.
+
+## Sık karıştırılanlar
+
+Frontier yapay zekâ ile karıştırılabilir; Frontier AI genel sınırları zorlayan devasa modelleri ifade ederken SOTA belirli bir görevdeki en yüksek performansı tanımlar.
+
+## Sorular ve yanıtlar
+
+**Bir modelin SOTA kalma süresi ne kadardır?**
+
+Yapay zekâ alanındaki hızlı gelişim nedeniyle SOTA unvanı bazen birkaç hafta içinde yeni bir model tarafından el değiştirebilir.
+
+**SOTA modeller her zaman pratik kullanım için en iyisi midir?**
+
+Yüksek işlem gücü gerektirdikleri için günlük uygulamalarda SOTA yerine daha küçük ve verimli modeller tercih edilebilir.
+
+## İlgili terimler
+
+- [AI Benchmarks](https://trescout.com/dictionary/ai-benchmarks/)
+- [Benchmark](https://trescout.com/dictionary/benchmark/)
+- [AI Models](https://trescout.com/dictionary/ai-models/)
+- [Frontier AI](https://trescout.com/dictionary/frontier-ai/)
+
+Bu açıklama TreScout için yapay zekâ ile sade dille hazırlandı · yanlış ya da eksik gördüğünüz bir şey olursa [hello@trescout.com](mailto:hello@trescout.com). TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+---
+Kaynak: TreScout Teknoloji Sözlüğü · https://trescout.com/dictionary/sota/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -51927,6 +52133,78 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Birden fazla yapay zekâ ajanı yönetin
+
+Stablyai tarafından geliştirilen Orca, birden fazla yapay zekâ ajanını eş zamanlı yönetmeye olanak tanıyan bir ajan geliştirme ortamı (agent development environment) sunuyor. Kullanıcılar, kendi aboneliklerini kullanarak çeşitli kodlama ajanlarını hem masaüstü hem de mobil platformlarda çalıştırabiliyor.
+
+- ★ 157.552
+- TypeScript
+- GitHub Trending · 2026-06-25
+
+## Güncelleme
+
+- **5 Aralık 2026:** Yıldız 156.205 → 157.552, son sürüm v1.4.291 (5 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 152.236 → 156.205, son sürüm v1.4.290 (4 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 149.368 → 152.236, son sürüm v1.4.287 (2 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 149.227 → 149.368, son sürüm v1.4.286 (1 Aralık 2026).
+
+## Ne kazandırır?
+
+- Aynı anda birden fazla yapay zekâ ajanını farklı çalışma alanlarında çalıştırın.
+- Mobil uygulama üzerinden ajanlarınızı uzaktan izleyin ve yönlendirin.
+- GitHub ve Linear entegrasyonu ile projeleri uygulama içinden yönetin.
+
+## Kurulum
+
+**macOS için kurulum**
+
+```
+brew install --cask stablyai/orca/orca
+```
+
+**Arch Linux için kurulum**
+
+```
+yay -S stably-orca-bin
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Orca üzerinde birden fazla yapay zekâ ajanını eş zamanlı olarak farklı çalışma alanlarında başlat. Bir komutu beş farklı ajana aynı anda göndererek sonuçları karşılaştır ve en iyi olanı birleştir. Ajanların çalışma durumunu mobil uygulama üzerinden takip etmemi sağla ve süreç tamamlandığında bana bildirim gönder.
+
+Depo: https://github.com/stablyai/orca. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Aynı anda birden fazla yapay zekâ ajanıyla çalışan ve projelerini tek bir merkezden yönetmek isteyen yazılım geliştiriciler için uygundur.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/stablyai/orca)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-06-25 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Agent Development Environment](https://trescout.com/dictionary/agent-development-environment/)
+- [Development Environment](https://trescout.com/dictionary/development-environment/)
+- [Agent](https://trescout.com/dictionary/agent/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/orca/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Terminalde yapay zekâ destekli kodlama
 
 **Claude Code**; terminalinizde yaşayan ve **kod tabanınızı derinlemesine anlayan** ajan tabanlı bir kodlama aracıdır. Doğal dil komutlarıyla dosyaları okur, değişiklik yapar ve testleri çalıştırarak geliştirme sürecinizi hızlandırır. (Bu sayfadaki birçok aracı onunla birlikte kullanabilirsiniz.)
@@ -52011,48 +52289,51 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Birden fazla yapay zekâ ajanı yönetin
+# Projelerinizi yapay zekâ için bilgi çizgesine dönüştürün
 
-Stablyai tarafından geliştirilen Orca, birden fazla yapay zekâ ajanını eş zamanlı yönetmeye olanak tanıyan bir ajan geliştirme ortamı (agent development environment) sunuyor. Kullanıcılar, kendi aboneliklerini kullanarak çeşitli kodlama ajanlarını hem masaüstü hem de mobil platformlarda çalıştırabiliyor.
+Graphify, kod dosyaları, veritabanı şemaları ve dokümantasyon gibi farklı veri türlerini sorgulanabilir bir bilgi çizgesi (knowledge graph) yapısına dönüştürüyor. Python tabanlı bu araç, çeşitli yapay zekâ kod yardımcıları (AI coding assistants) için merkezi bir veri katmanı oluşturmayı hedefliyor.
 
-- ★ 157.552
-- TypeScript
-- GitHub Trending · 2026-06-25
+- ★ 157.025
+- Python
+- GitHub Trending · 2026-07-14
 
 ## Güncelleme
 
-- **5 Aralık 2026:** Yıldız 156.205 → 157.552, son sürüm v1.4.291 (5 Aralık 2026).
-- **4 Aralık 2026:** Yıldız 152.236 → 156.205, son sürüm v1.4.290 (4 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 149.368 → 152.236, son sürüm v1.4.287 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 149.227 → 149.368, son sürüm v1.4.286 (1 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 156.368 → 157.025, son sürüm v0.9.126 (3 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 155.395 → 156.368, son sürüm v0.9.125 (2 Aralık 2026).
+- **30 Kasım 2026:** Yıldız 154.830 → 155.395, son sürüm v0.9.124 (30 Kasım 2026).
+- **29 Kasım 2026:** Yıldız 154.448 → 154.830, son sürüm v0.9.123 (28 Kasım 2026).
 
 ## Ne kazandırır?
 
-- Aynı anda birden fazla yapay zekâ ajanını farklı çalışma alanlarında çalıştırın.
-- Mobil uygulama üzerinden ajanlarınızı uzaktan izleyin ve yönlendirin.
-- GitHub ve Linear entegrasyonu ile projeleri uygulama içinden yönetin.
+- Kod dosyalarınızı ve dokümanlarınızı sorgulanabilir bir bilgi ağına çevirir.
+- Kod analizi için yerel ve hızlı tree-sitter teknolojisini kullanır.
+- Dosyalar arasında bağlantı kurarak kavramlar arası geçişi kolaylaştırır.
 
 ## Kurulum
 
-**macOS için kurulum**
+**CLI kurulumu**
 
 ```
-brew install --cask stablyai/orca/orca
+uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)
+graphify install               # register the skill with your AI assistant
 ```
 
-**Arch Linux için kurulum**
+## Çalıştırma
+
+**Proje analizi**
 
 ```
-yay -S stably-orca-bin
+/graphify .
 ```
 
 ## Kod bilmiyorsanız
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Orca üzerinde birden fazla yapay zekâ ajanını eş zamanlı olarak farklı çalışma alanlarında başlat. Bir komutu beş farklı ajana aynı anda göndererek sonuçları karşılaştır ve en iyi olanı birleştir. Ajanların çalışma durumunu mobil uygulama üzerinden takip etmemi sağla ve süreç tamamlandığında bana bildirim gönder.
+Bu proje dizinini Graphify kullanarak bir bilgi çizgesine dönüştürdüm. Şimdi bu yapıyı kullanarak projedeki kavramlar arasındaki ilişkileri analiz etmeni, karmaşık kod bloklarının birbirine nasıl bağlandığını açıklamanı ve 'APIRouter' gibi ana düğümlerin sistemdeki rolünü detaylandırmanı istiyorum. Lütfen analizlerini yaparken 'EXTRACTED' ve 'INFERRED' etiketlerini dikkate alarak doğrudan kaynak koddan gelen bilgiler ile çıkarımsanan bağlantıları ayırt et.
 
-Depo: https://github.com/stablyai/orca. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+Depo: https://github.com/Graphify-Labs/graphify. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
 Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
 
@@ -52060,24 +52341,25 @@ Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli ara
 
 Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
 
-- **Kimin için:** Aynı anda birden fazla yapay zekâ ajanıyla çalışan ve projelerini tek bir merkezden yönetmek isteyen yazılım geliştiriciler için uygundur.
+- **Kimin için:** Kod tabanındaki karmaşık ilişkileri ve dosya bağımlılıklarını daha iyi anlamak isteyen yazılımcılar için uygundur.
 - **Lisans:** MIT
 
 ## Bağlantılar
 
-- [GitHub deposu →](https://github.com/stablyai/orca)
+- [GitHub deposu →](https://github.com/Graphify-Labs/graphify)
 
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-06-25 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-14 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
 
 ## İlgili sözlük terimleri
 
-- [Agent Development Environment](https://trescout.com/dictionary/agent-development-environment/)
-- [Development Environment](https://trescout.com/dictionary/development-environment/)
-- [Agent](https://trescout.com/dictionary/agent/)
+- [AI Coding Assistants](https://trescout.com/dictionary/ai-coding-assistants/)
+- [Coding Assistants](https://trescout.com/dictionary/coding-assistants/)
+- [Knowledge Graph](https://trescout.com/dictionary/knowledge-graph/)
+- [CLI](https://trescout.com/dictionary/cli/)
 - [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
 
 ---
-Kaynak: TreScout Keşif · https://trescout.com/discover/orca/
+Kaynak: TreScout Keşif · https://trescout.com/discover/graphify/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -52155,82 +52437,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/langflow/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Projelerinizi yapay zekâ için bilgi çizgesine dönüştürün
-
-Graphify, kod dosyaları, veritabanı şemaları ve dokümantasyon gibi farklı veri türlerini sorgulanabilir bir bilgi çizgesi (knowledge graph) yapısına dönüştürüyor. Python tabanlı bu araç, çeşitli yapay zekâ kod yardımcıları (AI coding assistants) için merkezi bir veri katmanı oluşturmayı hedefliyor.
-
-- ★ 157.025
-- Python
-- GitHub Trending · 2026-07-14
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 156.368 → 157.025, son sürüm v0.9.126 (3 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 155.395 → 156.368, son sürüm v0.9.125 (2 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 154.830 → 155.395, son sürüm v0.9.124 (30 Kasım 2026).
-- **29 Kasım 2026:** Yıldız 154.448 → 154.830, son sürüm v0.9.123 (28 Kasım 2026).
-
-## Ne kazandırır?
-
-- Kod dosyalarınızı ve dokümanlarınızı sorgulanabilir bir bilgi ağına çevirir.
-- Kod analizi için yerel ve hızlı tree-sitter teknolojisini kullanır.
-- Dosyalar arasında bağlantı kurarak kavramlar arası geçişi kolaylaştırır.
-
-## Kurulum
-
-**CLI kurulumu**
-
-```
-uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)
-graphify install               # register the skill with your AI assistant
-```
-
-## Çalıştırma
-
-**Proje analizi**
-
-```
-/graphify .
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Bu proje dizinini Graphify kullanarak bir bilgi çizgesine dönüştürdüm. Şimdi bu yapıyı kullanarak projedeki kavramlar arasındaki ilişkileri analiz etmeni, karmaşık kod bloklarının birbirine nasıl bağlandığını açıklamanı ve 'APIRouter' gibi ana düğümlerin sistemdeki rolünü detaylandırmanı istiyorum. Lütfen analizlerini yaparken 'EXTRACTED' ve 'INFERRED' etiketlerini dikkate alarak doğrudan kaynak koddan gelen bilgiler ile çıkarımsanan bağlantıları ayırt et.
-
-Depo: https://github.com/Graphify-Labs/graphify. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Kod tabanındaki karmaşık ilişkileri ve dosya bağımlılıklarını daha iyi anlamak isteyen yazılımcılar için uygundur.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/Graphify-Labs/graphify)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-14 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [AI Coding Assistants](https://trescout.com/dictionary/ai-coding-assistants/)
-- [Coding Assistants](https://trescout.com/dictionary/coding-assistants/)
-- [Knowledge Graph](https://trescout.com/dictionary/knowledge-graph/)
-- [CLI](https://trescout.com/dictionary/cli/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/graphify/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -53725,6 +53931,79 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yapay zekâ tasarımlarınızı mükemmelleştirin
+
+Impeccable, yapay zekâ modellerinin tasarım çıktılarını iyileştirmek için geliştirilmiş bir tasarım dili (design language) kütüphanesidir. Yazılım, üretken yapay zekâ (generative AI) araçlarının görsel tutarlılığını ve estetik kalitesini artırmak amacıyla standartlaştırılmış kurallar sunar.
+
+- ★ 121.981
+- GitHub Trending · 2026-06-02
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 121.185 → 121.981, son sürüm engine-v0.1.37 (4 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 121.057 → 121.185, son sürüm engine-v0.1.36 (3 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 120.295 → 121.057, son sürüm skill-v4.13.1 (2 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 120.229 → 120.295, son sürüm skill-v4.13.0 (1 Aralık 2026).
+
+## Ne kazandırır?
+
+- Yapay zekâ modelleri için standartlaştırılmış tasarım dili ve görsel tutarlılık sağlar.
+- 23 farklı komut ile tasarım denetimi, iyileştirme ve kullanıcı deneyimi süreçlerini hızlandırır.
+- 27 adet deterministik anti-pattern kuralı ile yaygın tasarım hatalarını otomatik olarak engeller.
+
+## Kurulum
+
+**CLI üzerinden kurulum**
+
+```
+npx impeccable skills install
+```
+
+## Çalıştırma
+
+**Tasarım denetimi**
+
+```
+/impeccable audit
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Projemin tasarım kalitesini ve görsel tutarlılığını artırmak istiyorum. Impeccable aracını kullanarak mevcut arayüzümü gözden geçirmeni ve tasarım dili standartlarına göre iyileştirmeni istiyorum. Lütfen /impeccable komutlarını kullanarak projemdeki görsel hataları denetle, eksiklikleri tespit et ve kullanıcı deneyimini geliştirecek düzenlemeleri yap.
+
+Depo: https://github.com/pbakaus/impeccable. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Yapay zekâ destekli kodlama araçlarını kullanan ve projelerinde profesyonel, estetik ve tutarlı bir tasarım dili oluşturmak isteyen geliştiriciler içindir.
+- **Lisans:** Apache-2.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/pbakaus/impeccable)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-06-02 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Design Language](https://trescout.com/dictionary/design-language/)
+- [Generative AI](https://trescout.com/dictionary/generative-ai/)
+- [CLI](https://trescout.com/dictionary/cli/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/impeccable/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yapay zekâ tarayıcı otomasyonu
 
 Browser-use, yapay zekâ ajanlarının web siteleriyle insanlar gibi etkileşime girmesini sağlayan bir Python kütüphanesi. İnternet üzerindeki karmaşık görevleri tarayıcı tabanlı işlemlerle otomatize etmeye imkân tanıyor.
@@ -53911,79 +54190,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/agent-skills/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Yapay zekâ tasarımlarınızı mükemmelleştirin
-
-Impeccable, yapay zekâ modellerinin tasarım çıktılarını iyileştirmek için geliştirilmiş bir tasarım dili (design language) kütüphanesidir. Yazılım, üretken yapay zekâ (generative AI) araçlarının görsel tutarlılığını ve estetik kalitesini artırmak amacıyla standartlaştırılmış kurallar sunar.
-
-- ★ 121.981
-- GitHub Trending · 2026-06-02
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 121.185 → 121.981, son sürüm engine-v0.1.37 (4 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 121.057 → 121.185, son sürüm engine-v0.1.36 (3 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 120.295 → 121.057, son sürüm skill-v4.13.1 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 120.229 → 120.295, son sürüm skill-v4.13.0 (1 Aralık 2026).
-
-## Ne kazandırır?
-
-- Yapay zekâ modelleri için standartlaştırılmış tasarım dili ve görsel tutarlılık sağlar.
-- 23 farklı komut ile tasarım denetimi, iyileştirme ve kullanıcı deneyimi süreçlerini hızlandırır.
-- 27 adet deterministik anti-pattern kuralı ile yaygın tasarım hatalarını otomatik olarak engeller.
-
-## Kurulum
-
-**CLI üzerinden kurulum**
-
-```
-npx impeccable skills install
-```
-
-## Çalıştırma
-
-**Tasarım denetimi**
-
-```
-/impeccable audit
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Projemin tasarım kalitesini ve görsel tutarlılığını artırmak istiyorum. Impeccable aracını kullanarak mevcut arayüzümü gözden geçirmeni ve tasarım dili standartlarına göre iyileştirmeni istiyorum. Lütfen /impeccable komutlarını kullanarak projemdeki görsel hataları denetle, eksiklikleri tespit et ve kullanıcı deneyimini geliştirecek düzenlemeleri yap.
-
-Depo: https://github.com/pbakaus/impeccable. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Yapay zekâ destekli kodlama araçlarını kullanan ve projelerinde profesyonel, estetik ve tutarlı bir tasarım dili oluşturmak isteyen geliştiriciler içindir.
-- **Lisans:** Apache-2.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/pbakaus/impeccable)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-06-02 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Design Language](https://trescout.com/dictionary/design-language/)
-- [Generative AI](https://trescout.com/dictionary/generative-ai/)
-- [CLI](https://trescout.com/dictionary/cli/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/impeccable/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -55286,6 +55492,71 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yapay zekâ ile interaktif sistem şemaları oluşturun
+
+Archify, mimari, veri akışı ve iş akışı şemalarını doğrulanabilir ve hareketli HTML dosyaları olarak oluşturan bir yapay zekâ yeteneğidir (agent skill). Karmaşık sistem tasarımlarını görselleştirmek için kullanılan bu araç, diyagramların yüksek çözünürlüklü dışa aktarımını destekler.
+
+- ★ 102.110
+- GitHub Trending · 2026-08-26
+
+## Güncelleme
+
+- **1 Aralık 2026:** Yıldız 101.753 → 102.110, son sürüm v3.3.4 (1 Aralık 2026).
+- **30 Kasım 2026:** Yıldız 99.851 → 101.753, son sürüm v3.3.3 (30 Kasım 2026).
+- **25 Kasım 2026:** Yıldız 99.428 → 99.851, son sürüm v3.3.2 (25 Kasım 2026).
+- **24 Kasım 2026:** Yıldız 99.065 → 99.428, son sürüm v3.3.1 (24 Kasım 2026).
+
+## Ne kazandırır?
+
+- fikirlerinizi ve planlarınızı hareketli HTML görsellerine dönüştürür
+- kod deposu gerektirmeden doğrudan metin açıklamalarıyla çalışır
+- detaylı mimari, veri akışı ve iş akışı şemaları hazırlar
+
+## Kurulum
+
+**Aracı kurmak için şu komutu çalıştırın**
+
+```
+npx skills add tt-a1i/archify -g
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.
+
+Depo: https://github.com/tt-a1i/archify. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Karmaşık sistem tasarımlarını, iş akışlarını ve mimari planları görselleştirmek isteyen geliştiriciler ve ekipler için uygundur.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/tt-a1i/archify)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-08-26 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Skill](https://trescout.com/dictionary/skill/)
+- [Agent](https://trescout.com/dictionary/agent/)
+- [API](https://trescout.com/dictionary/api/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/archify/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Wi-Fi sinyalleriyle kablosuz algılama platformu
 
 WiFi Channel State Information (CSI) kullanarak ortam değişimlerini incelemenize yardımcı olur. ESP32 veya araştırma NIC’leriyle çalışabilir; donanımınız yoksa simüle edilmiş verilerle değerlendirme yapabilirsiniz.
@@ -55383,71 +55654,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/ruview/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Yapay zekâ ile interaktif sistem şemaları oluşturun
-
-Archify, mimari, veri akışı ve iş akışı şemalarını doğrulanabilir ve hareketli HTML dosyaları olarak oluşturan bir yapay zekâ yeteneğidir (agent skill). Karmaşık sistem tasarımlarını görselleştirmek için kullanılan bu araç, diyagramların yüksek çözünürlüklü dışa aktarımını destekler.
-
-- ★ 102.110
-- GitHub Trending · 2026-08-26
-
-## Güncelleme
-
-- **1 Aralık 2026:** Yıldız 101.753 → 102.110, son sürüm v3.3.4 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 99.851 → 101.753, son sürüm v3.3.3 (30 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 99.428 → 99.851, son sürüm v3.3.2 (25 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 99.065 → 99.428, son sürüm v3.3.1 (24 Kasım 2026).
-
-## Ne kazandırır?
-
-- fikirlerinizi ve planlarınızı hareketli HTML görsellerine dönüştürür
-- kod deposu gerektirmeden doğrudan metin açıklamalarıyla çalışır
-- detaylı mimari, veri akışı ve iş akışı şemaları hazırlar
-
-## Kurulum
-
-**Aracı kurmak için şu komutu çalıştırın**
-
-```
-npx skills add tt-a1i/archify -g
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.
-
-Depo: https://github.com/tt-a1i/archify. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Karmaşık sistem tasarımlarını, iş akışlarını ve mimari planları görselleştirmek isteyen geliştiriciler ve ekipler için uygundur.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/tt-a1i/archify)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-08-26 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Skill](https://trescout.com/dictionary/skill/)
-- [Agent](https://trescout.com/dictionary/agent/)
-- [API](https://trescout.com/dictionary/api/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/archify/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -57170,6 +57376,78 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Kodlama ajanları için web arayüzü
+
+T3Code, TypeScript tabanlı projelerde kod kalitesini artırmak ve standartlaştırmak için geliştirilen bir araç setidir. Geliştiricilere tip güvenliği (type safety) ve kod düzenleme süreçlerinde otomasyon desteği sağlar.
+
+- ★ 86.062
+- TypeScript
+- GitHub Trending · 2026-07-13
+
+## Güncelleme
+
+- **1 Aralık 2026:** Yıldız 81.795 → 86.062, son sürüm v0.1.13 (26 Kasım 2026).
+- **27 Kasım 2026:** Yıldız 78.977 → 81.795, son sürüm v0.1.13 (26 Kasım 2026).
+- **25 Kasım 2026:** Yıldız 74.403 → 78.977, son sürüm v0.1.12 (25 Kasım 2026).
+- **23 Kasım 2026:** Yıldız 70.339 → 74.403, son sürüm v0.1.11 (20 Kasım 2026).
+
+## Ne kazandırır?
+
+- Codex, Claude, Cursor ve OpenCode desteği
+- Tarayıcı üzerinden görsel kod yönetimi
+- Hızlı kurulum ve çalıştırma seçenekleri
+
+## Kurulum
+
+**macOS üzerinde kurulum**
+
+```
+brew install --cask t3-code
+```
+
+## Çalıştırma
+
+**Kurulum yapmadan çalıştırma**
+
+```
+npx t3@latest
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+T3 Code aracını kullanarak Codex, Claude, Cursor veya OpenCode sağlayıcılarından birini yapılandır ve kodlama ajanı arayüzünü başlat. Seçtiğin sağlayıcının kimlik doğrulama işlemlerini tamamladıktan sonra aracı çalıştırarak projelerin üzerinde kodlama desteği almaya başla.
+
+Depo: https://github.com/pingdotgg/t3code. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Kodlama ajanlarını daha verimli yönetmek ve görsel bir arayüz üzerinden kullanmak isteyen yazılımcılar için uygundur.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/pingdotgg/t3code)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-13 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Type Safety](https://trescout.com/dictionary/type-safety/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/t3code/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Derleme zamanında çalışan arayüz çerçevesi
 
 Svelte, geleneksel çerçevelerin aksine tarayıcıda çalışma zamanı (runtime) yükünü azaltan bir derleme zamanı (compile-time) yaklaşımı kullanıyor. Bu JavaScript kütüphanesi, uygulama kodunu küçük ve hızlı çalışan saf JavaScript modüllerine dönüştürerek web geliştirme süreçlerini basitleştiriyor.
@@ -57477,78 +57755,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/devops-exercises/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Kodlama ajanları için web arayüzü
-
-T3Code, TypeScript tabanlı projelerde kod kalitesini artırmak ve standartlaştırmak için geliştirilen bir araç setidir. Geliştiricilere tip güvenliği (type safety) ve kod düzenleme süreçlerinde otomasyon desteği sağlar.
-
-- ★ 86.062
-- TypeScript
-- GitHub Trending · 2026-07-13
-
-## Güncelleme
-
-- **1 Aralık 2026:** Yıldız 81.795 → 86.062, son sürüm v0.1.13 (26 Kasım 2026).
-- **27 Kasım 2026:** Yıldız 78.977 → 81.795, son sürüm v0.1.13 (26 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 74.403 → 78.977, son sürüm v0.1.12 (25 Kasım 2026).
-- **23 Kasım 2026:** Yıldız 70.339 → 74.403, son sürüm v0.1.11 (20 Kasım 2026).
-
-## Ne kazandırır?
-
-- Codex, Claude, Cursor ve OpenCode desteği
-- Tarayıcı üzerinden görsel kod yönetimi
-- Hızlı kurulum ve çalıştırma seçenekleri
-
-## Kurulum
-
-**macOS üzerinde kurulum**
-
-```
-brew install --cask t3-code
-```
-
-## Çalıştırma
-
-**Kurulum yapmadan çalıştırma**
-
-```
-npx t3@latest
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-T3 Code aracını kullanarak Codex, Claude, Cursor veya OpenCode sağlayıcılarından birini yapılandır ve kodlama ajanı arayüzünü başlat. Seçtiğin sağlayıcının kimlik doğrulama işlemlerini tamamladıktan sonra aracı çalıştırarak projelerin üzerinde kodlama desteği almaya başla.
-
-Depo: https://github.com/pingdotgg/t3code. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Kodlama ajanlarını daha verimli yönetmek ve görsel bir arayüz üzerinden kullanmak isteyen yazılımcılar için uygundur.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/pingdotgg/t3code)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-13 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Type Safety](https://trescout.com/dictionary/type-safety/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/t3code/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -61160,6 +61366,53 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yapay zekâ yanıtlarını odaklı hale getirin
+
+Kodlama ajanlarının çıktılarını daha odaklı ve düzenli hale getirmek için geliştirilen i-have-adhd, karmaşık yanıtları parçalara bölerek kullanıcı deneyimini iyileştiriyor. Bu Python tabanlı yetenek (skill), yapay zekânın bilgi sunumunu dikkat eksikliği ve hiperaktivite bozukluğu (ADHD) dostu bir formatta standartlaştırıyor.
+
+- ★ 64.266
+- Python
+- GitHub Trending · 2026-07-22
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 60.910 → 64.266, son sürüm v0.4.1 (19 Ekim 2026).
+- **12 Kasım 2026:** Yıldız 57.916 → 60.910, son sürüm v0.4.1 (19 Ekim 2026).
+- **20 Ekim 2026:** Yıldız 56.851 → 57.916, son sürüm v0.4.1 (19 Ekim 2026).
+- **13 Ekim 2026:** Yıldız 54.097 → 56.851.
+
+## Ne kazandırır?
+
+- Yapay zekâ yanıtlarında gereksiz giriş cümlelerini kaldırır.
+- Karmaşık görevleri numaralandırılmış adımlara böler.
+- Doğrudan eyleme odaklanan net bir çıktı formatı sağlar.
+
+## Nasıl başlanır?
+
+Kullandığınız kodlama aracına (Claude Code veya Codex) bağlı olarak kurulum adımları değişiklik gösterir. Lütfen projenin GitHub sayfasındaki 'Install' bölümünü inceleyin veya detaylı talimatlar için INSTALL.md dosyasını takip edin.
+
+- **Kimin için:** Kodlama asistanlarının uzun ve dolaylı yanıtlarından yorulan, daha hızlı ve net bilgiye ulaşmak isteyen kullanıcılar için uygundur.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/ayghri/i-have-adhd)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-22 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [ADHD](https://trescout.com/dictionary/adhd/)
+- [Skill](https://trescout.com/dictionary/skill/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/i-have-adhd/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yatırım stratejileri için yapay zekâ ajanları
 
 Yapay zekâ destekli yatırım fonu (AI hedge fund), finansal piyasa analizi ve varlık yönetimi süreçlerini otomatize etmek için otonom ajanlar kullanıyor. Python tabanlı bu proje, piyasa verilerini işleyerek yatırım stratejileri geliştiren bir yapay zekâ ekibi (AI team) modeli sunuyor.
@@ -61469,53 +61722,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Yapay zekâ yanıtlarını odaklı hale getirin
-
-Kodlama ajanlarının çıktılarını daha odaklı ve düzenli hale getirmek için geliştirilen i-have-adhd, karmaşık yanıtları parçalara bölerek kullanıcı deneyimini iyileştiriyor. Bu Python tabanlı yetenek (skill), yapay zekânın bilgi sunumunu dikkat eksikliği ve hiperaktivite bozukluğu (ADHD) dostu bir formatta standartlaştırıyor.
-
-- ★ 64.266
-- Python
-- GitHub Trending · 2026-07-22
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 60.910 → 64.266, son sürüm v0.4.1 (19 Ekim 2026).
-- **12 Kasım 2026:** Yıldız 57.916 → 60.910, son sürüm v0.4.1 (19 Ekim 2026).
-- **20 Ekim 2026:** Yıldız 56.851 → 57.916, son sürüm v0.4.1 (19 Ekim 2026).
-- **13 Ekim 2026:** Yıldız 54.097 → 56.851.
-
-## Ne kazandırır?
-
-- Yapay zekâ yanıtlarında gereksiz giriş cümlelerini kaldırır.
-- Karmaşık görevleri numaralandırılmış adımlara böler.
-- Doğrudan eyleme odaklanan net bir çıktı formatı sağlar.
-
-## Nasıl başlanır?
-
-Kullandığınız kodlama aracına (Claude Code veya Codex) bağlı olarak kurulum adımları değişiklik gösterir. Lütfen projenin GitHub sayfasındaki 'Install' bölümünü inceleyin veya detaylı talimatlar için INSTALL.md dosyasını takip edin.
-
-- **Kimin için:** Kodlama asistanlarının uzun ve dolaylı yanıtlarından yorulan, daha hızlı ve net bilgiye ulaşmak isteyen kullanıcılar için uygundur.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/ayghri/i-have-adhd)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-22 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [ADHD](https://trescout.com/dictionary/adhd/)
-- [Skill](https://trescout.com/dictionary/skill/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/i-have-adhd/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # Araçlar için açık kaynaklı yapay zekâ
 
 Comma AI tarafından geliştirilen openpilot, robotik sistemler için tasarlanmış açık kaynaklı bir işletim sistemidir. Yazılım, 300'den fazla araç modelinde sürücü destek sistemini (driver assistance system) yükselterek otonom sürüş yetenekleri kazandırıyor.
@@ -61714,6 +61920,117 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# 34 ücretsiz LLM sağlayıcısını tek API'de birleştirin
+
+FreeLLMAPI, 34 farklı ücretsiz büyük dil modeli sağlayıcısını OpenAI formatında tek bir REST API altında toplayarak akıllı yönlendirme ve arıza toleransı sunar.
+
+- ★ 62.451
+- TypeScript
+- GitHub Trending · 2026-08-28
+
+## Güncelleme
+
+- **5 Aralık 2026:** Yıldız 62.203 → 62.451, son sürüm v0.16.65 (5 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 61.563 → 62.203, son sürüm v0.16.64 (4 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 61.038 → 61.563, son sürüm v0.16.60 (2 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 60.654 → 61.038, son sürüm v0.16.57 (1 Aralık 2026).
+
+## Ne kazandırır?
+
+- **34 ücretsiz model sağlayıcısı:** Google Gemini, Groq, Cloudflare Workers AI ve Hugging Face dahil onlarca ücretsiz sağlayıcıya tek noktadan erişim.
+- **OpenAI REST API uyumluluğu:** /v1/chat/completions uç noktası sayesinde LangChain, LlamaIndex ve mevcut yapay zekâ uygulamalarıyla kod değiştirmeden çalışma.
+- **Akıllı yönlendirme ve arıza kurtarma:** Bir sağlayıcı hız sınırına (rate limit) ulaştığında veya hata verdiğinde otomatik olarak alternatif sağlayıcıya geçiş.
+- **Streaming (Server-Sent Events) desteği:** Model çıktılarını gerçek zamanlı kelime kelime akış olarak alabilme imkânı.
+- **Hafif ve kolay dağıtım:** Docker veya Node.js ile saniyeler içinde yerel bilgisayarda ya da sunucuda ayağa kaldırılabilen mimari.
+
+## Kurulum
+
+**Depoyu klonlama ve bağımlılıkları yükleme**
+
+```
+git clone https://github.com/tashfeenahmed/freellmapi.git
+cd freellmapi
+npm install
+```
+
+## Çalıştırma
+
+**Servisi başlatma ve model sorgulama**
+
+```
+npm start
+# OpenAI uyumlu istek:
+curl http://localhost:3000/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Merhaba!"}]}'
+```
+
+**Kaynak:** Resmî kaynak: https://github.com/tashfeenahmed/freellmapi
+
+## Teknik mimari ve çalışma prensibi
+
+FreeLLMAPI, istemciden gelen OpenAI formatındaki istekleri sağlayıcıya özel imzalara çeviren bir ters proxy katmanı uygular:
+
+- **Sağlayıcı Adaptör Katmanı:** Farklı REST ve WebSocket API'lerini ortak bir JSON yanıt formatında normalize eden genişletilebilir mimari.
+- **Dinamik Yük Dengeleme ve Kota İzleme:** Her sağlayıcının anlık hız sınırlarını izleyerek istekleri en hızlı yanıt veren aktif modele yönlendirme.
+- **Yerleşik Önbellek ve Hata Yönetimi:** Tekrarlanan sorguları önbelleğe alıp zaman aşımlarında otomatik yeniden deneme (retry) mekanizması.
+
+## Model yönlendirme ve arıza toleransı mekanizması
+
+Geliştiriciler FreeLLMAPI ile maliyet oluşturmadan üretim ortamına yakın testler gerçekleştirebilir:
+
+- **Çoklu Model Karşılaştırma:** Aynı kullanıcı girdisini farklı açık kaynak modellerine göndererek yanıt kalitesini ve gecikme sürelerini ölçümleyin.
+- **Geliştirme ve Prototipleme Aşamasında Tasarruf:** Ücretli API anahtarları tanımlamadan yapay zekâ destekli prototipleri ve MVP projelerini hızlıca ayağa kaldırın.
+- **Yedekleme Stratejisi (Fallback Pipeline):** Birincil sağlayıcı kapandığında sisteminizin kesintiye uğramadan ikincil modellere yönlenmesini sağlayın.
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+FreeLLMAPI aracını Docker ile yerel sunucumda nasıl çalıştıracağımı, OpenAI Node.js SDK'sını bu yerel uç noktaya nasıl yönlendireceğimi ve bir sağlayıcı hata verdiğinde otomatik yedek model kullanımını nasıl sağlayacağımı kod örnekleriyle açıklar mısın?
+
+Depo: https://github.com/tashfeenahmed/freellmapi. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Yapay zekâ geliştiricileri, açık kaynak araştırmacıları, full-stack mühendisler ve prototip geliştirenler.
+- **Lisans:** MIT (Özgür açık kaynak lisansı)
+- **Çatı:** TypeScript / Node.js Ters Proxy
+- **Platformlar:** Docker, Linux, macOS, Windows
+
+## Sıkça sorulan sorular
+
+- **FreeLLMAPI kullanmak için API anahtarı satın almam gerekir mi?** Hayır. Sistem, ücretsiz katman sunan veya kamuya açık ücretsiz çıkarım sağlayan 34 yapay zekâ modelini bir araya getirir.
+- **Hangi büyük dil modelleri destekleniyor?** Llama 3, Mistral, Gemma, Claude benzeri açık ağırlıklı modeller ve Google Gemini ücretsiz katmanı gibi popüler modeller desteklenmektedir.
+- **Kurumsal gizlilik için uygun mudur?** FreeLLMAPI açık kaynaklıdır ve yerel ağınızda çalışır, ancak arkadaki ücretsiz sağlayıcıların kendi kullanım şartları ve gizlilik politikaları geçerlidir.
+- **LangChain veya CrewAI ile uyumlu mudur?** Evet. Tam bir OpenAI REST API emülasyonu sağladığı için baseURL adresini localhost:3000/v1 yaparak tüm LLM çatılarıyla doğrudan kullanılabilir.
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/tashfeenahmed/freellmapi)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-08-28 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Full-stack](https://trescout.com/dictionary/full-stack/)
+- [Pipeline](https://trescout.com/dictionary/pipeline/)
+- [Proxy](https://trescout.com/dictionary/proxy/)
+- [Localhost](https://trescout.com/dictionary/localhost/)
+- [SDK](https://trescout.com/dictionary/sdk/)
+- [LLM](https://trescout.com/dictionary/llm/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/freellmapi/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Tasarım ve yazılımı birleştiren platform
 
 Penpot, tasarımcılar ve yazılımcılar arasında iş birliğini güçlendiren açık kaynaklı bir tasarım aracıdır. Vektör tabanlı arayüzü sayesinde tasarım süreçlerini kodlama aşamasıyla bütünleşik bir şekilde yönetmeyi sağlar.
@@ -61824,117 +62141,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/anyps5/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# 34 ücretsiz LLM sağlayıcısını tek API'de birleştirin
-
-FreeLLMAPI, 34 farklı ücretsiz büyük dil modeli sağlayıcısını OpenAI formatında tek bir REST API altında toplayarak akıllı yönlendirme ve arıza toleransı sunar.
-
-- ★ 62.451
-- TypeScript
-- GitHub Trending · 2026-08-28
-
-## Güncelleme
-
-- **5 Aralık 2026:** Yıldız 62.203 → 62.451, son sürüm v0.16.65 (5 Aralık 2026).
-- **4 Aralık 2026:** Yıldız 61.563 → 62.203, son sürüm v0.16.64 (4 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 61.038 → 61.563, son sürüm v0.16.60 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 60.654 → 61.038, son sürüm v0.16.57 (1 Aralık 2026).
-
-## Ne kazandırır?
-
-- **34 ücretsiz model sağlayıcısı:** Google Gemini, Groq, Cloudflare Workers AI ve Hugging Face dahil onlarca ücretsiz sağlayıcıya tek noktadan erişim.
-- **OpenAI REST API uyumluluğu:** /v1/chat/completions uç noktası sayesinde LangChain, LlamaIndex ve mevcut yapay zekâ uygulamalarıyla kod değiştirmeden çalışma.
-- **Akıllı yönlendirme ve arıza kurtarma:** Bir sağlayıcı hız sınırına (rate limit) ulaştığında veya hata verdiğinde otomatik olarak alternatif sağlayıcıya geçiş.
-- **Streaming (Server-Sent Events) desteği:** Model çıktılarını gerçek zamanlı kelime kelime akış olarak alabilme imkânı.
-- **Hafif ve kolay dağıtım:** Docker veya Node.js ile saniyeler içinde yerel bilgisayarda ya da sunucuda ayağa kaldırılabilen mimari.
-
-## Kurulum
-
-**Depoyu klonlama ve bağımlılıkları yükleme**
-
-```
-git clone https://github.com/tashfeenahmed/freellmapi.git
-cd freellmapi
-npm install
-```
-
-## Çalıştırma
-
-**Servisi başlatma ve model sorgulama**
-
-```
-npm start
-# OpenAI uyumlu istek:
-curl http://localhost:3000/v1/chat/completions \
-  -H "Content-Type: application/json" \
-  -d '{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Merhaba!"}]}'
-```
-
-**Kaynak:** Resmî kaynak: https://github.com/tashfeenahmed/freellmapi
-
-## Teknik mimari ve çalışma prensibi
-
-FreeLLMAPI, istemciden gelen OpenAI formatındaki istekleri sağlayıcıya özel imzalara çeviren bir ters proxy katmanı uygular:
-
-- **Sağlayıcı Adaptör Katmanı:** Farklı REST ve WebSocket API'lerini ortak bir JSON yanıt formatında normalize eden genişletilebilir mimari.
-- **Dinamik Yük Dengeleme ve Kota İzleme:** Her sağlayıcının anlık hız sınırlarını izleyerek istekleri en hızlı yanıt veren aktif modele yönlendirme.
-- **Yerleşik Önbellek ve Hata Yönetimi:** Tekrarlanan sorguları önbelleğe alıp zaman aşımlarında otomatik yeniden deneme (retry) mekanizması.
-
-## Model yönlendirme ve arıza toleransı mekanizması
-
-Geliştiriciler FreeLLMAPI ile maliyet oluşturmadan üretim ortamına yakın testler gerçekleştirebilir:
-
-- **Çoklu Model Karşılaştırma:** Aynı kullanıcı girdisini farklı açık kaynak modellerine göndererek yanıt kalitesini ve gecikme sürelerini ölçümleyin.
-- **Geliştirme ve Prototipleme Aşamasında Tasarruf:** Ücretli API anahtarları tanımlamadan yapay zekâ destekli prototipleri ve MVP projelerini hızlıca ayağa kaldırın.
-- **Yedekleme Stratejisi (Fallback Pipeline):** Birincil sağlayıcı kapandığında sisteminizin kesintiye uğramadan ikincil modellere yönlenmesini sağlayın.
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-FreeLLMAPI aracını Docker ile yerel sunucumda nasıl çalıştıracağımı, OpenAI Node.js SDK'sını bu yerel uç noktaya nasıl yönlendireceğimi ve bir sağlayıcı hata verdiğinde otomatik yedek model kullanımını nasıl sağlayacağımı kod örnekleriyle açıklar mısın?
-
-Depo: https://github.com/tashfeenahmed/freellmapi. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Yapay zekâ geliştiricileri, açık kaynak araştırmacıları, full-stack mühendisler ve prototip geliştirenler.
-- **Lisans:** MIT (Özgür açık kaynak lisansı)
-- **Çatı:** TypeScript / Node.js Ters Proxy
-- **Platformlar:** Docker, Linux, macOS, Windows
-
-## Sıkça sorulan sorular
-
-- **FreeLLMAPI kullanmak için API anahtarı satın almam gerekir mi?** Hayır. Sistem, ücretsiz katman sunan veya kamuya açık ücretsiz çıkarım sağlayan 34 yapay zekâ modelini bir araya getirir.
-- **Hangi büyük dil modelleri destekleniyor?** Llama 3, Mistral, Gemma, Claude benzeri açık ağırlıklı modeller ve Google Gemini ücretsiz katmanı gibi popüler modeller desteklenmektedir.
-- **Kurumsal gizlilik için uygun mudur?** FreeLLMAPI açık kaynaklıdır ve yerel ağınızda çalışır, ancak arkadaki ücretsiz sağlayıcıların kendi kullanım şartları ve gizlilik politikaları geçerlidir.
-- **LangChain veya CrewAI ile uyumlu mudur?** Evet. Tam bir OpenAI REST API emülasyonu sağladığı için baseURL adresini localhost:3000/v1 yaparak tüm LLM çatılarıyla doğrudan kullanılabilir.
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/tashfeenahmed/freellmapi)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-08-28 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Full-stack](https://trescout.com/dictionary/full-stack/)
-- [Pipeline](https://trescout.com/dictionary/pipeline/)
-- [Proxy](https://trescout.com/dictionary/proxy/)
-- [Localhost](https://trescout.com/dictionary/localhost/)
-- [SDK](https://trescout.com/dictionary/sdk/)
-- [LLM](https://trescout.com/dictionary/llm/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/freellmapi/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -65344,6 +65550,70 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Dil modellerinde güvenlik sınırlarını aşın
+
+**Heretic**, transformer tabanlı dil modellerinden **güvenlik hizalaması (safety alignment)** kısıtlarını, pahalı yeniden eğitim süreçlerine gerek kalmadan kaldıran teknik bir araçtır. 'Abliteration' tekniğini kullanan bu çözüm, ileri düzey ve araştırma odaklı bir yapıdadır.
+
+- ★ 43.556
+- Python
+- AGPL-3.0
+- GitHub Trending · 28 May 2026
+
+## Kurulum
+
+**Resmî depoyu klonla**
+
+```
+git clone https://github.com/p-e-w/heretic.git
+```
+
+**Kaynak:** Resmî kaynak: https://github.com/p-e-w/heretic
+
+## Güncelleme
+
+- **28 Kasım 2026:** Yıldız 41.948 → 43.556, son sürüm v2.1.0 (8 Kasım 2026), depo arşivlendi, geliştirme durdu.
+- **18 Kasım 2026:** Yıldız 39.947 → 41.948, son sürüm v2.1.0 (8 Kasım 2026).
+- **8 Kasım 2026:** Yıldız 39.601 → 39.947, son sürüm v2.1.0 (8 Kasım 2026).
+- **6 Kasım 2026:** Yıldız 37.706 → 39.601, son sürüm v2.0.0 (1 Kasım 2026).
+
+- **Kimin için:** ML araştırmacıları / ileri düzey kullanıcılar
+- **Zorluk:** İleri · model ağırlıklarıyla çalışma bilgisi
+- **Ne yapar:** Modelden güvenlik kısıtlarını kaldırma
+- **Ücret:** Ücretsiz · açık kaynak (AGPL-3.0)
+- **Lisans:** AGPL-3.0 · ayrıntı aşağıda
+
+## Ne yapar?
+
+- 'Abliteration' tekniğiyle modeldeki kısıtları kaldırır.
+- Pahalı yeniden eğitim gerektirmez.
+- Yöntem açık kaynak ve otomatiktir.
+
+## Sorumluluk notu
+
+Bu araç modelin güvenlik korumalarını kaldırır. Üretilecek çıktıların yasal ve etik sorumluluğu **tamamen kullanıcıya** aittir; zararlı veya yasa dışı kullanım önerilmez. Araştırma/ileri düzey amaçlıdır.
+
+**Lisans:** AGPL-3.0 · kullanımı serbest; ancak kodu değiştirip dağıtır ya da bir servis olarak sunarsanız kendi kaynağınızı da açmanız gerekir (copyleft).
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/p-e-w/heretic)
+- [Proje sayfası →](https://heretic-project.org)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun keşif tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Transformer](https://trescout.com/dictionary/transformer/)
+- [Open Source](https://trescout.com/dictionary/open-source/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/heretic/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yazılım hatalarını gerçek zamanlı takip edin
 
 Sentry, yazılım hatalarını gerçek zamanlı takip eden ve uygulama performansını izleyen bir hata izleme aracıdır. Geliştiricilerin kod tabanındaki sorunları hızlıca tespit edip çözüm üretmelerine yardımcı olan bir hata izleme platformu (error tracking) olarak kullanılır.
@@ -65759,70 +66029,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/librechat/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Dil modellerinde güvenlik sınırlarını aşın
-
-**Heretic**, transformer tabanlı dil modellerinden **güvenlik hizalaması (safety alignment)** kısıtlarını, pahalı yeniden eğitim süreçlerine gerek kalmadan kaldıran teknik bir araçtır. 'Abliteration' tekniğini kullanan bu çözüm, ileri düzey ve araştırma odaklı bir yapıdadır.
-
-- ★ 43.556
-- Python
-- AGPL-3.0
-- GitHub Trending · 28 May 2026
-
-## Kurulum
-
-**Resmî depoyu klonla**
-
-```
-git clone https://github.com/p-e-w/heretic.git
-```
-
-**Kaynak:** Resmî kaynak: https://github.com/p-e-w/heretic
-
-## Güncelleme
-
-- **28 Kasım 2026:** Yıldız 41.948 → 43.556, son sürüm v2.1.0 (8 Kasım 2026), depo arşivlendi, geliştirme durdu.
-- **18 Kasım 2026:** Yıldız 39.947 → 41.948, son sürüm v2.1.0 (8 Kasım 2026).
-- **8 Kasım 2026:** Yıldız 39.601 → 39.947, son sürüm v2.1.0 (8 Kasım 2026).
-- **6 Kasım 2026:** Yıldız 37.706 → 39.601, son sürüm v2.0.0 (1 Kasım 2026).
-
-- **Kimin için:** ML araştırmacıları / ileri düzey kullanıcılar
-- **Zorluk:** İleri · model ağırlıklarıyla çalışma bilgisi
-- **Ne yapar:** Modelden güvenlik kısıtlarını kaldırma
-- **Ücret:** Ücretsiz · açık kaynak (AGPL-3.0)
-- **Lisans:** AGPL-3.0 · ayrıntı aşağıda
-
-## Ne yapar?
-
-- 'Abliteration' tekniğiyle modeldeki kısıtları kaldırır.
-- Pahalı yeniden eğitim gerektirmez.
-- Yöntem açık kaynak ve otomatiktir.
-
-## Sorumluluk notu
-
-Bu araç modelin güvenlik korumalarını kaldırır. Üretilecek çıktıların yasal ve etik sorumluluğu **tamamen kullanıcıya** aittir; zararlı veya yasa dışı kullanım önerilmez. Araştırma/ileri düzey amaçlıdır.
-
-**Lisans:** AGPL-3.0 · kullanımı serbest; ancak kodu değiştirip dağıtır ya da bir servis olarak sunarsanız kendi kaynağınızı da açmanız gerekir (copyleft).
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/p-e-w/heretic)
-- [Proje sayfası →](https://heretic-project.org)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun keşif tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Transformer](https://trescout.com/dictionary/transformer/)
-- [Open Source](https://trescout.com/dictionary/open-source/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/heretic/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -67336,54 +67542,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Wayland üzerinde özelleştirilebilir masaüstü deneyimi
-
-Hyprland, Wayland görüntü sunucusu (compositor) üzerinde çalışan ve özelleştirilebilir dinamik döşeme (tiling) yapısı sunan bir pencere yöneticisidir. C++ ile geliştirilen bu araç, görsel estetikten ödün vermeden yüksek performanslı bir masaüstü deneyimi sağlar.
-
-- ★ 40.594
-- C++
-- GitHub Trending · 2026-07-22
-
-## Güncelleme
-
-- **10 Kasım 2026:** Yıldız 40.242 → 40.594, son sürüm v0.57.2 (9 Kasım 2026).
-- **4 Kasım 2026:** Yıldız 39.014 → 40.242, son sürüm v0.57.1 (3 Kasım 2026).
-- **29 Ekim 2026:** Yıldız 37.732 → 39.014, son sürüm v0.57.0 (28 Ekim 2026).
-- **6 Ağustos 2026:** Yıldız 37.701 → 37.732, son sürüm v0.56.2 (5 Ağustos 2026).
-
-## Ne kazandırır?
-
-- Dinamik pencere döşeme yapısı
-- Gelişmiş görsel efektler ve animasyonlar
-- Yüksek performanslı ve bağımsız mimari
-
-## Nasıl başlanır?
-
-Kurulum adımları ve başlangıç rehberi için resmî dokümantasyon sayfasını ziyaret etmeniz gerekmektedir. İlgili kurulum yönergelerine ve hızlı başlangıç kılavuzuna Hyprland'in resmî wiki sayfası üzerinden ulaşabilirsiniz.
-
-- [Resmî kaynak →](https://hypr.land)
-
-- **Kimin için:** Masaüstü ortamını kendi ihtiyaçlarına göre özelleştirmek isteyen ve Wayland tabanlı yüksek performanslı bir pencere yöneticisi arayan kullanıcılar için uygundur.
-- **Lisans:** BSD-3-Clause
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/hyprwm/Hyprland)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-22 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Compositor](https://trescout.com/dictionary/compositor/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/hyprland/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # Terminalde yapay zekâ destekli kodlama
 
 Oh-my-pi, terminal ortamında çalışan ve kod düzenleme süreçlerini otomatikleştiren bir yapay zekâ kodlama ajanıdır (AI coding agent). Araç, dil sunucusu protokolü (LSP), tarayıcı entegrasyonu ve alt ajan yönetimi gibi özelliklerle yazılım geliştirme iş akışlarını optimize etmeyi hedefler.
@@ -67467,6 +67625,54 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/oh-my-pi/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Wayland üzerinde özelleştirilebilir masaüstü deneyimi
+
+Hyprland, Wayland görüntü sunucusu (compositor) üzerinde çalışan ve özelleştirilebilir dinamik döşeme (tiling) yapısı sunan bir pencere yöneticisidir. C++ ile geliştirilen bu araç, görsel estetikten ödün vermeden yüksek performanslı bir masaüstü deneyimi sağlar.
+
+- ★ 40.594
+- C++
+- GitHub Trending · 2026-07-22
+
+## Güncelleme
+
+- **10 Kasım 2026:** Yıldız 40.242 → 40.594, son sürüm v0.57.2 (9 Kasım 2026).
+- **4 Kasım 2026:** Yıldız 39.014 → 40.242, son sürüm v0.57.1 (3 Kasım 2026).
+- **29 Ekim 2026:** Yıldız 37.732 → 39.014, son sürüm v0.57.0 (28 Ekim 2026).
+- **6 Ağustos 2026:** Yıldız 37.701 → 37.732, son sürüm v0.56.2 (5 Ağustos 2026).
+
+## Ne kazandırır?
+
+- Dinamik pencere döşeme yapısı
+- Gelişmiş görsel efektler ve animasyonlar
+- Yüksek performanslı ve bağımsız mimari
+
+## Nasıl başlanır?
+
+Kurulum adımları ve başlangıç rehberi için resmî dokümantasyon sayfasını ziyaret etmeniz gerekmektedir. İlgili kurulum yönergelerine ve hızlı başlangıç kılavuzuna Hyprland'in resmî wiki sayfası üzerinden ulaşabilirsiniz.
+
+- [Resmî kaynak →](https://hypr.land)
+
+- **Kimin için:** Masaüstü ortamını kendi ihtiyaçlarına göre özelleştirmek isteyen ve Wayland tabanlı yüksek performanslı bir pencere yöneticisi arayan kullanıcılar için uygundur.
+- **Lisans:** BSD-3-Clause
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/hyprwm/Hyprland)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-22 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Compositor](https://trescout.com/dictionary/compositor/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/hyprland/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -68753,6 +68959,70 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Macos için modüler menü çubuğu aracı
+
+Vorssaint-utils, macOS işletim sistemi için geliştirilmiş, açık kaynak kodlu (open source) bir menü çubuğu araç setidir. Uygulama bazlı ses denetimi, sistem izleme, pencere düzenleme ve pano geçmişi gibi birçok farklı işlevi tek bir arayüzde birleştirerek sunar.
+
+- ★ 36.280
+- Swift
+- GitHub Trending · 2026-11-01
+
+## Güncelleme
+
+- **25 Kasım 2026:** Yıldız 34.334 → 36.280, son sürüm v3.4.5 (25 Kasım 2026).
+- **12 Kasım 2026:** Yıldız 33.936 → 34.334, son sürüm v3.4.4 (11 Kasım 2026).
+- **10 Kasım 2026:** Yıldız 32.146 → 33.936, son sürüm v3.4.3 (29 Ekim 2026).
+- **1 Kasım 2026:** Yıldız 32.143 → 32.146, son sürüm v3.4.3 (29 Ekim 2026).
+
+## Ne kazandırır?
+
+- tek menü çubuğu simgesiyle ses denetimi, sistem izleme ve pencere yönetimi sağlar
+- kullanılmayan özellikleri kaldırarak sadece ihtiyaç duyulan modülleri çalıştırır
+- hesap gerektirmez, veri toplamaz ve abonelik istemez
+
+## Kurulum
+
+**Brew ile kur**
+
+```
+brew install --cask vorssaint
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+vorssaint-utils aracını kurmak istiyorum. Lütfen brew install --cask vorssaint komutunu çalıştırarak kurulumu tamamla.
+
+Depo: https://github.com/vorssaint/vorssaint-utils. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** macOS işletim sisteminde sistem izleme ve ses denetimi gibi birçok aracı tek bir menü çubuğunda toplamak isteyen kullanıcılar içindir.
+- **Lisans:** GPL-3.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/vorssaint/vorssaint-utils)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-01 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Open Source](https://trescout.com/dictionary/open-source/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/vorssaint-utils/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Merkeziyetsiz kovan zihni iletişim platformu
 
 Block tarafından Rust diliyle geliştirilen Buzz, merkeziyetsiz bir kovan zihni iletişim platformu (hive mind communication platform) olarak tasarlanmıştır. Dağıtık ağ yapısı üzerinden kolektif veri paylaşımını ve eş zamanlı etkileşimi destekleyen bir altyapı sunar.
@@ -69138,6 +69408,88 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yapay zekâ dostu hızlı arayüzler
+
+Solid, kullanıcı arayüzleri oluşturmak için kullanılan bildirimsel (declarative) bir JavaScript kütüphanesidir. Sanal belge nesne modeli (Virtual DOM) kullanmak yerine şablonları doğrudan gerçek belge nesne modeli (DOM) düğümlerine derleyerek ince taneli tepkisellik (fine-grained reactivity) ile güncellemeler yapar.
+
+- ★ 36.961
+- TypeScript
+- GitHub Trending · 2026-11-19
+
+## Güncelleme
+
+- **25 Kasım 2026:** Yıldız 36.840 → 36.961, son sürüm @solidjs/signals@2.0.4 (25 Kasım 2026).
+- **20 Kasım 2026:** Yıldız 36.714 → 36.840, son sürüm @solidjs/signals@2.0.3 (19 Kasım 2026).
+- **19 Kasım 2026:** Yıldız 36.669 → 36.714, son sürüm @solidjs/babel-plugin@2.0.2 (19 Kasım 2026).
+- **19 Kasım 2026:** Yıldız 36.662 → 36.669, son sürüm @solidjs/diagnostics@2.0.1 (18 Kasım 2026).
+
+## Ne kazandırır?
+
+- Arayüz yönetim yapısı Virtual DOM yerine doğrudan gerçek tarayıcı düğümlerini güncelleyerek hız kazanır.
+- Bileşenleri sadece bir kez çalıştırarak işlemci üzerindeki yükü minimize eder.
+- Veri değişimlerini otomatik takip eden yapısıyla sadece etkilenen küçük parçaları yeniler.
+
+## Kurulum
+
+**Hazır şablonla yeni proje oluşturma**
+
+```
+npx degit solidjs/templates/solid-v2/basic my-app
+cd my-app
+npm install
+npm run dev
+```
+
+## Çalıştırma
+
+**Geliştirme aracı Vite projesine dahil et**
+
+```
+npm i solid-js @solidjs/web
+npm i -D vite @solidjs/vite-plugin
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Yapay zekâ asistanım, JavaScript kütüphanesi Solid kullanarak yeni bir kullanıcı arayüzü projesi başlatmak istiyorum. Lütfen şu komutları sırasıyla çalıştırarak kurulumu tamamlayın: npx degit solidjs/templates/solid-v2/basic my-app
+cd my-app
+npm install
+npm run dev
+
+Depo: https://github.com/solidjs/solid. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** İnternet siteleri için yüksek performanslı ve verimli kullanıcı arayüzleri geliştirmek isteyen yazılımcılar içindir.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/solidjs/solid)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-19 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Virtual DOM](https://trescout.com/dictionary/virtual-dom/)
+- [Fine-grained Reactivity](https://trescout.com/dictionary/fine-grained-reactivity/)
+- [Declarative](https://trescout.com/dictionary/declarative/)
+- [DOM](https://trescout.com/dictionary/dom/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/solid/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Claude ile uzman asistan deneyimi
 
 Anthropic tarafından sunulan bu açık kaynaklı eklenti seti, her iş fonksiyonu için **beceriler, bağlayıcılar, slash komutları ve alt-ajanları** bir araya getirir. Claude'un o işin uzmanı gibi davranmasını sağlayan bu çözüm, **Claude Cowork** için tasarlanmış 11 hazır eklenti içerir.
@@ -69301,88 +69653,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/anthropic-cybersecurity-skills/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Yapay zekâ dostu hızlı arayüzler
-
-Solid, kullanıcı arayüzleri oluşturmak için kullanılan bildirimsel (declarative) bir JavaScript kütüphanesidir. Sanal belge nesne modeli (Virtual DOM) kullanmak yerine şablonları doğrudan gerçek belge nesne modeli (DOM) düğümlerine derleyerek ince taneli tepkisellik (fine-grained reactivity) ile güncellemeler yapar.
-
-- ★ 36.961
-- TypeScript
-- GitHub Trending · 2026-11-19
-
-## Güncelleme
-
-- **25 Kasım 2026:** Yıldız 36.840 → 36.961, son sürüm @solidjs/signals@2.0.4 (25 Kasım 2026).
-- **20 Kasım 2026:** Yıldız 36.714 → 36.840, son sürüm @solidjs/signals@2.0.3 (19 Kasım 2026).
-- **19 Kasım 2026:** Yıldız 36.669 → 36.714, son sürüm @solidjs/babel-plugin@2.0.2 (19 Kasım 2026).
-- **19 Kasım 2026:** Yıldız 36.662 → 36.669, son sürüm @solidjs/diagnostics@2.0.1 (18 Kasım 2026).
-
-## Ne kazandırır?
-
-- Arayüz yönetim yapısı Virtual DOM yerine doğrudan gerçek tarayıcı düğümlerini güncelleyerek hız kazanır.
-- Bileşenleri sadece bir kez çalıştırarak işlemci üzerindeki yükü minimize eder.
-- Veri değişimlerini otomatik takip eden yapısıyla sadece etkilenen küçük parçaları yeniler.
-
-## Kurulum
-
-**Hazır şablonla yeni proje oluşturma**
-
-```
-npx degit solidjs/templates/solid-v2/basic my-app
-cd my-app
-npm install
-npm run dev
-```
-
-## Çalıştırma
-
-**Geliştirme aracı Vite projesine dahil et**
-
-```
-npm i solid-js @solidjs/web
-npm i -D vite @solidjs/vite-plugin
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Yapay zekâ asistanım, JavaScript kütüphanesi Solid kullanarak yeni bir kullanıcı arayüzü projesi başlatmak istiyorum. Lütfen şu komutları sırasıyla çalıştırarak kurulumu tamamlayın: npx degit solidjs/templates/solid-v2/basic my-app
-cd my-app
-npm install
-npm run dev
-
-Depo: https://github.com/solidjs/solid. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** İnternet siteleri için yüksek performanslı ve verimli kullanıcı arayüzleri geliştirmek isteyen yazılımcılar içindir.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/solidjs/solid)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-19 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Virtual DOM](https://trescout.com/dictionary/virtual-dom/)
-- [Fine-grained Reactivity](https://trescout.com/dictionary/fine-grained-reactivity/)
-- [Declarative](https://trescout.com/dictionary/declarative/)
-- [DOM](https://trescout.com/dictionary/dom/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/solid/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -69711,70 +69981,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/smarttube/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Macos için modüler menü çubuğu aracı
-
-Vorssaint-utils, macOS işletim sistemi için geliştirilmiş, açık kaynak kodlu (open source) bir menü çubuğu araç setidir. Uygulama bazlı ses denetimi, sistem izleme, pencere düzenleme ve pano geçmişi gibi birçok farklı işlevi tek bir arayüzde birleştirerek sunar.
-
-- ★ 36.280
-- Swift
-- GitHub Trending · 2026-11-01
-
-## Güncelleme
-
-- **25 Kasım 2026:** Yıldız 34.334 → 36.280, son sürüm v3.4.5 (25 Kasım 2026).
-- **12 Kasım 2026:** Yıldız 33.936 → 34.334, son sürüm v3.4.4 (11 Kasım 2026).
-- **10 Kasım 2026:** Yıldız 32.146 → 33.936, son sürüm v3.4.3 (29 Ekim 2026).
-- **1 Kasım 2026:** Yıldız 32.143 → 32.146, son sürüm v3.4.3 (29 Ekim 2026).
-
-## Ne kazandırır?
-
-- tek menü çubuğu simgesiyle ses denetimi, sistem izleme ve pencere yönetimi sağlar
-- kullanılmayan özellikleri kaldırarak sadece ihtiyaç duyulan modülleri çalıştırır
-- hesap gerektirmez, veri toplamaz ve abonelik istemez
-
-## Kurulum
-
-**Brew ile kur**
-
-```
-brew install --cask vorssaint
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-vorssaint-utils aracını kurmak istiyorum. Lütfen brew install --cask vorssaint komutunu çalıştırarak kurulumu tamamla.
-
-Depo: https://github.com/vorssaint/vorssaint-utils. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** macOS işletim sisteminde sistem izleme ve ses denetimi gibi birçok aracı tek bir menü çubuğunda toplamak isteyen kullanıcılar içindir.
-- **Lisans:** GPL-3.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/vorssaint/vorssaint-utils)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-01 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Open Source](https://trescout.com/dictionary/open-source/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/vorssaint-utils/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -72041,6 +72247,66 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Kendi sunucunuzda dijital arşiv yönetimi
+
+Karakeep, bağlantıları, notları ve görselleri tek bir merkezde toplayan, kendi sunucunuzda barındırabileceğiniz (self-hostable) bir içerik yönetim uygulamasıdır. Yapay zekâ destekli otomatik etiketleme (automatic tagging) ve tam metin arama (full text search) özellikleri ile dijital arşivleme süreçlerini kolaylaştırır.
+
+- ★ 30.595
+- TypeScript
+- GitHub Trending · 2026-07-07
+
+## Güncelleme
+
+- **16 Kasım 2026:** Yıldız 29.886 → 30.595, son sürüm v0.35.0 (15 Kasım 2026).
+- **22 Ekim 2026:** Yıldız 29.731 → 29.886, son sürüm v0.34.1 (22 Ekim 2026).
+- **18 Ekim 2026:** Yıldız 29.676 → 29.731, son sürüm v0.34.0 (17 Ekim 2026).
+- **15 Ekim 2026:** Yıldız 28.260 → 29.676, son sürüm v0.33.2 (11 Ağustos 2026).
+
+## Ne kazandırır?
+
+- Bağlantıları, notları ve dosyaları tek merkezde toplayın.
+- Yapay zekâ ile otomatik etiketleme ve özetleme yapın.
+- Tam metin arama ile içeriklerinize hızla ulaşın.
+
+## Kurulum
+
+**Komut satırı aracı (Homebrew)**
+
+```
+brew install karakeep
+```
+
+**Kaynak:** Homebrew formülü · karakeep.app
+
+## Nasıl başlanır?
+
+Kurulum yapmak için resmî dokümantasyon sayfasındaki Docker kurulum rehberini takip edebilirsiniz. Detaylı adımlar ve yapılandırma seçenekleri için docs.karakeep.app adresindeki kurulum kılavuzunu incelemeniz yeterlidir.
+
+- [Resmî kaynak →](https://karakeep.app)
+
+- **Kimin için:** Dijital içeriklerini, bağlantılarını ve notlarını kendi sunucusunda düzenli bir şekilde saklamak isteyen kullanıcılar içindir.
+- **Lisans:** AGPL-3.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/karakeep-app/karakeep)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-07 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Automatic Tagging](https://trescout.com/dictionary/automatic-tagging/)
+- [Full Text Search](https://trescout.com/dictionary/full-text-search/)
+- [Self-hostable](https://trescout.com/dictionary/self-hostable/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/karakeep/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yapay zekâ ajanları için katmanlı bellek
 
 TencentDB Agent Memory, yapay zekâ ajanları için dört aşamalı bir süreçle tamamen yerel uzun süreli bellek (long-term memory) çözümü sunuyor. Dış kaynaklı uygulama programlama arayüzlerine (API) ihtiyaç duymadan veri saklama ve geri çağırma işlemlerini gerçekleştiriyor.
@@ -72194,6 +72460,73 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/how-to-secure-a-linux-server/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Sohbet odaklı yapay zekâ bot ekibi
+
+OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open source) bir Grok Bot alternatifidir. Yazılım, botların kullanabileceği sanal bir makine desteğiyle birlikte gelir.
+
+- ★ 30.777
+- TypeScript
+- GitHub Trending · 2026-10-30
+
+## Güncelleme
+
+- **5 Aralık 2026:** Yıldız 30.760 → 30.777, son sürüm v0.1.196 (5 Aralık 2026).
+- **5 Aralık 2026:** Yıldız 30.559 → 30.760, son sürüm v0.1.195 (4 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 30.168 → 30.559, son sürüm v0.1.194 (4 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 30.112 → 30.168, son sürüm v0.1.193 (3 Aralık 2026).
+
+## Ne kazandırır?
+
+- Masaüstü uygulama altyapısı Electron üzerinden kendi yapay zekâ bot ekibinizi yönetebilirsiniz.
+- Sohbet geçmişinizi ve verilerinizi bulut yerine yerel bilgisayarınızda saklayabilirsiniz.
+- Komut satırı aracı CLI entegrasyonuyla farklı yapay zekâ modellerini botlarınıza tanımlayabilirsiniz.
+
+## Kurulum
+
+**OpenMausBot paketinin kurulması ve çalış**
+
+```
+npm install -g openmausbot
+openmausbot
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Kendi bilgisayarımda sohbet odaklı bir yapay zekâ bot ekibi çalıştırmak istiyorum. Lütfen komut satırını açarak npm install -g openmausbot
+openmausbot komutunu çalıştırın ve kurulumu tamamlayın.
+
+Depo: https://github.com/milind-soni/OpenMausBot. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Kendi bilgisayarında yerel olarak çalışan özelleştirilebilir bir yapay zekâ bot ekibi kurmak isteyen kullanıcılar içindir.
+- **Lisans:** Apache-2.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/milind-soni/OpenMausBot)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-10-30 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [CLI](https://trescout.com/dictionary/cli/)
+- [Open Source](https://trescout.com/dictionary/open-source/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/openmausbot/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -72361,133 +72694,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/claude-skills/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Sohbet odaklı yapay zekâ bot ekibi
-
-OpenMausBot, sohbet uygulamaları içerisinde kendi yapay zekâ bot ekibinizi oluşturmanıza olanak tanıyan açık kaynaklı (open source) bir Grok Bot alternatifidir. Yazılım, botların kullanabileceği sanal bir makine desteğiyle birlikte gelir.
-
-- ★ 30.760
-- TypeScript
-- GitHub Trending · 2026-10-30
-
-## Güncelleme
-
-- **5 Aralık 2026:** Yıldız 30.559 → 30.760, son sürüm v0.1.195 (4 Aralık 2026).
-- **4 Aralık 2026:** Yıldız 30.168 → 30.559, son sürüm v0.1.194 (4 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 30.112 → 30.168, son sürüm v0.1.193 (3 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 29.708 → 30.112, son sürüm v0.1.192 (2 Aralık 2026).
-
-## Ne kazandırır?
-
-- Masaüstü uygulama altyapısı Electron üzerinden kendi yapay zekâ bot ekibinizi yönetebilirsiniz.
-- Sohbet geçmişinizi ve verilerinizi bulut yerine yerel bilgisayarınızda saklayabilirsiniz.
-- Komut satırı aracı CLI entegrasyonuyla farklı yapay zekâ modellerini botlarınıza tanımlayabilirsiniz.
-
-## Kurulum
-
-**OpenMausBot paketinin kurulması ve çalış**
-
-```
-npm install -g openmausbot
-openmausbot
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Kendi bilgisayarımda sohbet odaklı bir yapay zekâ bot ekibi çalıştırmak istiyorum. Lütfen komut satırını açarak npm install -g openmausbot
-openmausbot komutunu çalıştırın ve kurulumu tamamlayın.
-
-Depo: https://github.com/milind-soni/OpenMausBot. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Kendi bilgisayarında yerel olarak çalışan özelleştirilebilir bir yapay zekâ bot ekibi kurmak isteyen kullanıcılar içindir.
-- **Lisans:** Apache-2.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/milind-soni/OpenMausBot)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-10-30 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [CLI](https://trescout.com/dictionary/cli/)
-- [Open Source](https://trescout.com/dictionary/open-source/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/openmausbot/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Kendi sunucunuzda dijital arşiv yönetimi
-
-Karakeep, bağlantıları, notları ve görselleri tek bir merkezde toplayan, kendi sunucunuzda barındırabileceğiniz (self-hostable) bir içerik yönetim uygulamasıdır. Yapay zekâ destekli otomatik etiketleme (automatic tagging) ve tam metin arama (full text search) özellikleri ile dijital arşivleme süreçlerini kolaylaştırır.
-
-- ★ 30.595
-- TypeScript
-- GitHub Trending · 2026-07-07
-
-## Güncelleme
-
-- **16 Kasım 2026:** Yıldız 29.886 → 30.595, son sürüm v0.35.0 (15 Kasım 2026).
-- **22 Ekim 2026:** Yıldız 29.731 → 29.886, son sürüm v0.34.1 (22 Ekim 2026).
-- **18 Ekim 2026:** Yıldız 29.676 → 29.731, son sürüm v0.34.0 (17 Ekim 2026).
-- **15 Ekim 2026:** Yıldız 28.260 → 29.676, son sürüm v0.33.2 (11 Ağustos 2026).
-
-## Ne kazandırır?
-
-- Bağlantıları, notları ve dosyaları tek merkezde toplayın.
-- Yapay zekâ ile otomatik etiketleme ve özetleme yapın.
-- Tam metin arama ile içeriklerinize hızla ulaşın.
-
-## Kurulum
-
-**Komut satırı aracı (Homebrew)**
-
-```
-brew install karakeep
-```
-
-**Kaynak:** Homebrew formülü · karakeep.app
-
-## Nasıl başlanır?
-
-Kurulum yapmak için resmî dokümantasyon sayfasındaki Docker kurulum rehberini takip edebilirsiniz. Detaylı adımlar ve yapılandırma seçenekleri için docs.karakeep.app adresindeki kurulum kılavuzunu incelemeniz yeterlidir.
-
-- [Resmî kaynak →](https://karakeep.app)
-
-- **Kimin için:** Dijital içeriklerini, bağlantılarını ve notlarını kendi sunucusunda düzenli bir şekilde saklamak isteyen kullanıcılar içindir.
-- **Lisans:** AGPL-3.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/karakeep-app/karakeep)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-07 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Automatic Tagging](https://trescout.com/dictionary/automatic-tagging/)
-- [Full Text Search](https://trescout.com/dictionary/full-text-search/)
-- [Self-hostable](https://trescout.com/dictionary/self-hostable/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/karakeep/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -74857,6 +75063,121 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yerel dizinleri otomatik indeksleyen yapay zekâ aracı
+
+Rust diliyle geliştirilen xerj, yapay zekâ sistemlerinin veri üzerinde arama yapmasını sağlayan otomatik indeksleme (autoindex) yeteneği sunuyor. Kod, belge ve günlük dosyalarını daha az belirteç (token) tüketimiyle işleyerek arama, güvenlik denetimleri ve yapay zekânın güncel verilerden cevap üretmesini sağlayan yöntem (RAG) süreçlerini destekliyor.
+
+- ★ 23.714
+- Rust
+- GitHub Trending · 2026-10-16
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 22.463 → 23.714, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
+- **28 Kasım 2026:** Yıldız 21.314 → 22.463, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
+- **24 Kasım 2026:** Yıldız 20.283 → 21.314, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
+- **24 Kasım 2026:** Yıldız 20.226 → 20.283, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
+
+## Ne kazandırır?
+
+- herhangi bir klasörü otomatik olarak tarayıp arama dizini oluşturur
+- kod yazma süreçlerinde belirteç tüketimini azaltır
+- yapay zekâ asistanlarının belgeler üzerinde arama yapmasını sağlar
+
+## Kurulum
+
+**Aracı indirip kurmak için**
+
+```
+curl -fsSL https://xerj.org/get | sh
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+XERJ aracını kullanarak bu projenin kaynak kodlarını indeksle ve daha önce benzer sorunların nasıl çözüldüğünü arayarak kod yazmaya başla.
+
+Depo: https://github.com/xerj-org/xerj. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Yapay zekâ kodlama asistanları kullanan yazılımcılar için uygundur.
+- **Lisans:** Apache-2.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/xerj-org/xerj)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-10-16 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Autoindex](https://trescout.com/dictionary/autoindex/)
+- [RAG](https://trescout.com/dictionary/rag/)
+- [Token](https://trescout.com/dictionary/token/)
+- [Rust](https://trescout.com/dictionary/rust/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/xerj/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Gelişmiş dosya indirme yöneticisi
+
+XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir dosya indirme aracıdır. Python diliyle geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde işlevselliğini genişletebilen bir yapı sunar.
+
+- ★ 24.677
+- Python
+- GitHub Trending · 2026-11-20
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 23.894 → 24.677, son sürüm v4.6.4 (3 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 22.623 → 23.894, son sürüm v4.6.3 (1 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 20.962 → 22.623, son sürüm v4.6.3 (1 Aralık 2026).
+- **29 Kasım 2026:** Yıldız 20.279 → 20.962, son sürüm v4.6.2 (29 Kasım 2026).
+
+## Ne kazandırır?
+
+- HTTP ve torrent protokolleriyle dosya indirir
+- video akışlarını ve canlı yayınları kaydeder
+- birden fazla platformda yerleşik çalışır
+
+## Nasıl başlanır?
+
+Resmî belge sayfasına giderek veya proje deposundan uygulama paketlerini indirerek cihazınıza kurabilirsiniz. Ayarlar menüsünden komut satırı aracı olan ghd aracını etkinleştirebilirsiniz.
+
+- [Resmî kaynak →](https://gd.xychr.com/)
+
+- **Kimin için:** Farklı kaynaklardan dosya ve video indirmek isteyen masaüstü ve mobil kullanıcılar içindir.
+- **Lisans:** GPL-3.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/XiaoYouChR/Ghost-Downloader-3)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-20 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Feature Packs](https://trescout.com/dictionary/feature-packs/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/ghost-downloader-3/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Kubernetes dağıtımlarını otomatikleştirin
 
 Argo CD, Kubernetes ortamları için bildirimsel sürekli dağıtım (declarative continuous deployment) süreçlerini yöneten bir araçtır. Uygulama durumlarını Git depolarıyla senkronize ederek altyapı üzerinde otomatik güncellemeler sağlar.
@@ -74993,54 +75314,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/skills/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Gelişmiş dosya indirme yöneticisi
-
-XiaoYouChR/Ghost-Downloader-3, dört farklı platformda çalışan ve neredeyse tüm indirme protokollerini destekleyen kapsamlı bir dosya indirme aracıdır. Python diliyle geliştirilen bu proje, eklenti tabanlı özellik paketleri (feature packs) sayesinde işlevselliğini genişletebilen bir yapı sunar.
-
-- ★ 24.677
-- Python
-- GitHub Trending · 2026-11-20
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 23.894 → 24.677, son sürüm v4.6.4 (3 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 22.623 → 23.894, son sürüm v4.6.3 (1 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 20.962 → 22.623, son sürüm v4.6.3 (1 Aralık 2026).
-- **29 Kasım 2026:** Yıldız 20.279 → 20.962, son sürüm v4.6.2 (29 Kasım 2026).
-
-## Ne kazandırır?
-
-- HTTP ve torrent protokolleriyle dosya indirir
-- video akışlarını ve canlı yayınları kaydeder
-- birden fazla platformda yerleşik çalışır
-
-## Nasıl başlanır?
-
-Resmî belge sayfasına giderek veya proje deposundan uygulama paketlerini indirerek cihazınıza kurabilirsiniz. Ayarlar menüsünden komut satırı aracı olan ghd aracını etkinleştirebilirsiniz.
-
-- [Resmî kaynak →](https://gd.xychr.com/)
-
-- **Kimin için:** Farklı kaynaklardan dosya ve video indirmek isteyen masaüstü ve mobil kullanıcılar içindir.
-- **Lisans:** GPL-3.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/XiaoYouChR/Ghost-Downloader-3)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-20 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Feature Packs](https://trescout.com/dictionary/feature-packs/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/ghost-downloader-3/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -75513,42 +75786,48 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Yerel dizinleri otomatik indeksleyen yapay zekâ aracı
+# Sistem süreçlerinin kökenini keşfedin
 
-Rust diliyle geliştirilen xerj, yapay zekâ sistemlerinin veri üzerinde arama yapmasını sağlayan otomatik indeksleme (autoindex) yeteneği sunuyor. Kod, belge ve günlük dosyalarını daha az belirteç (token) tüketimiyle işleyerek arama, güvenlik denetimleri ve yapay zekânın güncel verilerden cevap üretmesini sağlayan yöntem (RAG) süreçlerini destekliyor.
+Witr, sistemdeki süreçleri, portları, konteynerleri veya dosyaları izleyerek bunların hangi kaynak tarafından başlatıldığını tespit eden bir komut satırı aracıdır. Kullanıcıların sistem üzerindeki etkinlikleri takip etmesini sağlayan bu yazılım, hem komut satırı (CLI) hem de metin tabanlı kullanıcı arayüzü (TUI) desteği sunar.
 
-- ★ 23.714
-- Rust
-- GitHub Trending · 2026-10-16
+- ★ 22.580
+- Go
+- GitHub Trending · 2026-08-08
 
 ## Güncelleme
 
-- **4 Aralık 2026:** Yıldız 22.463 → 23.714, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
-- **28 Kasım 2026:** Yıldız 21.314 → 22.463, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 20.283 → 21.314, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 20.226 → 20.283, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
+- **5 Ekim 2026:** Yıldız 21.963 → 22.580, son sürüm v0.3.4 (4 Ekim 2026).
+- **31 Ağustos 2026:** Yıldız 20.875 → 21.963, son sürüm v0.3.3 (24 Haziran 2026).
+- **10 Ağustos 2026:** Yıldız 19.853 → 20.875, son sürüm v0.3.3 (24 Haziran 2026).
+- **8 Ağustos 2026:** Yıldız 19.848 → 19.853, son sürüm v0.3.3 (24 Haziran 2026).
 
 ## Ne kazandırır?
 
-- herhangi bir klasörü otomatik olarak tarayıp arama dizini oluşturur
-- kod yazma süreçlerinde belirteç tüketimini azaltır
-- yapay zekâ asistanlarının belgeler üzerinde arama yapmasını sağlar
+- Süreçlerin neden çalıştığını adım adım gösterir
+- Konteyner ve port etkinliklerini detaylı izler
+- Etkileşimli arayüz ile sistem takibini kolaylaştırır
 
 ## Kurulum
 
-**Aracı indirip kurmak için**
+**Unix sistemler için hızlı kurulum**
 
 ```
-curl -fsSL https://xerj.org/get | sh
+curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash
+```
+
+**Homebrew paket yöneticisi ile kurulum**
+
+```
+brew install witr
 ```
 
 ## Kod bilmiyorsanız
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-XERJ aracını kullanarak bu projenin kaynak kodlarını indeksle ve daha önce benzer sorunların nasıl çözüldüğünü arayarak kod yazmaya başla.
+Sistemimde çalışan bir sürecin, portun veya konteynerin hangi kaynak tarafından başlatıldığını ve sistem üzerindeki çalışma zincirini anlamak istiyorum. Bu süreci izlemek ve neden çalıştığını tespit etmek için witr aracını nasıl kullanabilirim?
 
-Depo: https://github.com/xerj-org/xerj. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+Depo: https://github.com/pranshuparmar/witr. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
 Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
 
@@ -75556,25 +75835,23 @@ Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli ara
 
 Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
 
-- **Kimin için:** Yapay zekâ kodlama asistanları kullanan yazılımcılar için uygundur.
+- **Kimin için:** Sistem üzerindeki süreçlerin kökenini ve çalışma nedenlerini anlamak isteyen yazılım geliştiricileri ve sistem yöneticileri içindir.
 - **Lisans:** Apache-2.0
 
 ## Bağlantılar
 
-- [GitHub deposu →](https://github.com/xerj-org/xerj)
+- [GitHub deposu →](https://github.com/pranshuparmar/witr)
 
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-10-16 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-08-08 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
 
 ## İlgili sözlük terimleri
 
-- [Autoindex](https://trescout.com/dictionary/autoindex/)
-- [RAG](https://trescout.com/dictionary/rag/)
-- [Token](https://trescout.com/dictionary/token/)
-- [Rust](https://trescout.com/dictionary/rust/)
+- [TUI](https://trescout.com/dictionary/tui/)
+- [CLI](https://trescout.com/dictionary/cli/)
 - [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
 
 ---
-Kaynak: TreScout Keşif · https://trescout.com/discover/xerj/
+Kaynak: TreScout Keşif · https://trescout.com/discover/witr/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -75947,77 +76224,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/ag-ui/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Sistem süreçlerinin kökenini keşfedin
-
-Witr, sistemdeki süreçleri, portları, konteynerleri veya dosyaları izleyerek bunların hangi kaynak tarafından başlatıldığını tespit eden bir komut satırı aracıdır. Kullanıcıların sistem üzerindeki etkinlikleri takip etmesini sağlayan bu yazılım, hem komut satırı (CLI) hem de metin tabanlı kullanıcı arayüzü (TUI) desteği sunar.
-
-- ★ 22.580
-- Go
-- GitHub Trending · 2026-08-08
-
-## Güncelleme
-
-- **5 Ekim 2026:** Yıldız 21.963 → 22.580, son sürüm v0.3.4 (4 Ekim 2026).
-- **31 Ağustos 2026:** Yıldız 20.875 → 21.963, son sürüm v0.3.3 (24 Haziran 2026).
-- **10 Ağustos 2026:** Yıldız 19.853 → 20.875, son sürüm v0.3.3 (24 Haziran 2026).
-- **8 Ağustos 2026:** Yıldız 19.848 → 19.853, son sürüm v0.3.3 (24 Haziran 2026).
-
-## Ne kazandırır?
-
-- Süreçlerin neden çalıştığını adım adım gösterir
-- Konteyner ve port etkinliklerini detaylı izler
-- Etkileşimli arayüz ile sistem takibini kolaylaştırır
-
-## Kurulum
-
-**Unix sistemler için hızlı kurulum**
-
-```
-curl -fsSL https://raw.githubusercontent.com/pranshuparmar/witr/main/install.sh | bash
-```
-
-**Homebrew paket yöneticisi ile kurulum**
-
-```
-brew install witr
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Sistemimde çalışan bir sürecin, portun veya konteynerin hangi kaynak tarafından başlatıldığını ve sistem üzerindeki çalışma zincirini anlamak istiyorum. Bu süreci izlemek ve neden çalıştığını tespit etmek için witr aracını nasıl kullanabilirim?
-
-Depo: https://github.com/pranshuparmar/witr. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Sistem üzerindeki süreçlerin kökenini ve çalışma nedenlerini anlamak isteyen yazılım geliştiricileri ve sistem yöneticileri içindir.
-- **Lisans:** Apache-2.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/pranshuparmar/witr)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-08-08 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [TUI](https://trescout.com/dictionary/tui/)
-- [CLI](https://trescout.com/dictionary/cli/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/witr/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -77919,6 +78125,69 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yapay zekâ için üretken kullanıcı arayüzleri oluşturun
+
+OpenUI, üretken kullanıcı arayüzleri (generative UI) oluşturmak için geliştirilmiş, çerçeveden bağımsız (framework-agnostic) tam yığın bir çatıdır. JSON formatına göre yüzde 67'ye kadar daha az belirteç (token) tüketen özel bir dil kullanan bu yapı, React, Vue, Svelte ve Angular gibi popüler web geliştirme araçları için çalışma zamanı desteği sunar.
+
+- ★ 17.766
+- TypeScript
+- GitHub Trending · 2026-12-04
+
+## Güncelleme
+
+- **5 Aralık 2026:** Yıldız 17.009 → 17.766, son sürüm @openuidev/devtools@0.3.2 (4 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 16.973 → 17.009, son sürüm @openuidev/react-lang@1.2.1 (4 Aralık 2026).
+
+## Ne kazandırır?
+
+- Çerçeveden bağımsız özel bir dil kullanarak veriyi daha az belirteçle iletir
+- React, Vue, Svelte ve Angular gibi popüler web geliştirme araçları için çalışma zamanı desteği sunar
+- Akış halindeki veriyi anlık olarak işleyip arayüze yansıtır
+
+## Kurulum
+
+**Uygulama oluşturma**
+
+```
+npx @openuidev/cli@latest create --name genui-chat-app
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+OpenUI ile hızlı bir şekilde yeni bir uygulama başlatmak istiyorum. Bunun için npx @openuidev/cli@latest create --name genui-chat-app komutunu kullan.
+
+Depo: https://github.com/thesysdev/openui. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Modellerin çıktılarını doğrudan etkileşimli bileşenlere dönüştürmek isteyen geliştiriciler için uygundur.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/thesysdev/openui)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-12-04 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Generative UI](https://trescout.com/dictionary/generative-ui/)
+- [Token](https://trescout.com/dictionary/token/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/openui/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Açık kaynaklı kişisel finans yönetimi
 
 Ruby diliyle geliştirilen sure, herkesin kullanımına açık bir kişisel finans ve varlık yönetimi uygulamasıdır. Kullanıcıların finansal danışmanlarla (CFP/CFA) doğrudan bağlantı kurmasını sağlayan özellikler sunan bu proje, açık kaynaklı bir platform olarak tasarlanmıştır.
@@ -78828,69 +79097,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Yapay zekâ için üretken kullanıcı arayüzleri oluşturun
-
-OpenUI, üretken kullanıcı arayüzleri (generative UI) oluşturmak için geliştirilmiş, çerçeveden bağımsız (framework-agnostic) tam yığın bir çatıdır. JSON formatına göre yüzde 67'ye kadar daha az belirteç (token) tüketen özel bir dil kullanan bu yapı, React, Vue, Svelte ve Angular gibi popüler web geliştirme araçları için çalışma zamanı desteği sunar.
-
-- ★ 17.766
-- TypeScript
-- GitHub Trending · 2026-12-04
-
-## Güncelleme
-
-- **5 Aralık 2026:** Yıldız 17.009 → 17.766, son sürüm @openuidev/devtools@0.3.2 (4 Aralık 2026).
-- **4 Aralık 2026:** Yıldız 16.973 → 17.009, son sürüm @openuidev/react-lang@1.2.1 (4 Aralık 2026).
-
-## Ne kazandırır?
-
-- Çerçeveden bağımsız özel bir dil kullanarak veriyi daha az belirteçle iletir
-- React, Vue, Svelte ve Angular gibi popüler web geliştirme araçları için çalışma zamanı desteği sunar
-- Akış halindeki veriyi anlık olarak işleyip arayüze yansıtır
-
-## Kurulum
-
-**Uygulama oluşturma**
-
-```
-npx @openuidev/cli@latest create --name genui-chat-app
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-OpenUI ile hızlı bir şekilde yeni bir uygulama başlatmak istiyorum. Bunun için npx @openuidev/cli@latest create --name genui-chat-app komutunu kullan.
-
-Depo: https://github.com/thesysdev/openui. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Modellerin çıktılarını doğrudan etkileşimli bileşenlere dönüştürmek isteyen geliştiriciler için uygundur.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/thesysdev/openui)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-12-04 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Generative UI](https://trescout.com/dictionary/generative-ui/)
-- [Token](https://trescout.com/dictionary/token/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/openui/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # JSON Render
 
 Vercel Labs tarafından geliştirilen json-render, üretken arayüz (generative UI) kurguları için veri yapılarını görsel bileşenlere dönüştüren bir çerçeve (framework). Geliştiricilerin yapay zekâ modellerinden gelen yapılandırılmış verileri, web arayüzlerinde dinamik ve etkileşimli öğeler olarak sunmasını sağlıyor.
@@ -79533,6 +79739,69 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yapay zekâ ajanları için inceleme katmanı
+
+plannotator, yapay zekâ ajanları için planlama, kod inceleme ve geri bildirim süreçlerini tek bir çalışma alanında birleştiren bir platformdur. TypeScript ile geliştirilen bu araç, ekiplerin ajanlarla olan etkileşimlerini yönetmelerini ve geri bildirimleri doğrudan ajanlara aktarmalarını sağlar.
+
+- ★ 16.558
+- TypeScript
+- GitHub Trending · 2026-11-14
+
+## Güncelleme
+
+- **5 Aralık 2026:** Yıldız 16.487 → 16.558, son sürüm v0.29.19 (5 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 16.236 → 16.487, son sürüm v0.29.18 (4 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 16.095 → 16.236, son sürüm v0.29.17 (3 Aralık 2026).
+- **2 Aralık 2026:** Yıldız 16.054 → 16.095, son sürüm v0.29.12 (2 Aralık 2026).
+
+## Ne kazandırır?
+
+- Ajan planlarını ve kodlarını tarayıcıda inceleyin.
+- Doğrudan arayüz üzerinden geri bildirim gönderin.
+- Yerel değişiklikleri veya çekme isteklerini gözden geçirin.
+
+## Kurulum
+
+**Aracı kurmak için şu komutu çalıştırın:**
+
+```
+curl -fsSL https://plannotator.ai/install.sh | bash
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Yapay zekâ ajanımın planlama, kod inceleme ve geri bildirim süreçlerini yönetebilmesi için Plannotator aracını kurmak istiyorum. Lütfen gerekli kurulumu başlatmak için şu komutu çalıştır: curl -fsSL https://plannotator.ai/install.sh | bash
+
+Depo: https://github.com/backnotprop/plannotator. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Kodlama yaparken yapay zekâ ajanlarıyla çalışan ve süreçleri tarayıcı üzerinden yönetmek isteyen geliştiriciler içindir.
+- **Lisans:** Apache-2.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/backnotprop/plannotator)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-14 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/plannotator/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yapay zekâ geliştirme için temel kaynaklar
 
 Awesome-artificial-intelligence, yapay zekâ (artificial intelligence) alanındaki eğitimleri, kitapları, video dersleri ve akademik makaleleri bir araya getiren kapsamlı bir kaynak listesidir. Bu derleme, öğrenme sürecindeki kullanıcılar için disipline dayalı yapılandırılmış bir içerik havuzu sunar.
@@ -79645,69 +79914,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/turbovec/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Yapay zekâ ajanları için inceleme katmanı
-
-plannotator, yapay zekâ ajanları için planlama, kod inceleme ve geri bildirim süreçlerini tek bir çalışma alanında birleştiren bir platformdur. TypeScript ile geliştirilen bu araç, ekiplerin ajanlarla olan etkileşimlerini yönetmelerini ve geri bildirimleri doğrudan ajanlara aktarmalarını sağlar.
-
-- ★ 16.558
-- TypeScript
-- GitHub Trending · 2026-11-14
-
-## Güncelleme
-
-- **5 Aralık 2026:** Yıldız 16.487 → 16.558, son sürüm v0.29.19 (5 Aralık 2026).
-- **4 Aralık 2026:** Yıldız 16.236 → 16.487, son sürüm v0.29.18 (4 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 16.095 → 16.236, son sürüm v0.29.17 (3 Aralık 2026).
-- **2 Aralık 2026:** Yıldız 16.054 → 16.095, son sürüm v0.29.12 (2 Aralık 2026).
-
-## Ne kazandırır?
-
-- Ajan planlarını ve kodlarını tarayıcıda inceleyin.
-- Doğrudan arayüz üzerinden geri bildirim gönderin.
-- Yerel değişiklikleri veya çekme isteklerini gözden geçirin.
-
-## Kurulum
-
-**Aracı kurmak için şu komutu çalıştırın:**
-
-```
-curl -fsSL https://plannotator.ai/install.sh | bash
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Yapay zekâ ajanımın planlama, kod inceleme ve geri bildirim süreçlerini yönetebilmesi için Plannotator aracını kurmak istiyorum. Lütfen gerekli kurulumu başlatmak için şu komutu çalıştır: curl -fsSL https://plannotator.ai/install.sh | bash
-
-Depo: https://github.com/backnotprop/plannotator. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Kodlama yaparken yapay zekâ ajanlarıyla çalışan ve süreçleri tarayıcı üzerinden yönetmek isteyen geliştiriciler içindir.
-- **Lisans:** Apache-2.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/backnotprop/plannotator)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-14 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/plannotator/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -80917,15 +81123,15 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Google tarafından geliştirilen Ax, yapay zekâ ajanları için açık kaynaklı bir orkestrasyon çalışma zamanı (runtime). Go diliyle yazılan bu altyapı, karmaşık agentik iş akışlarının yönetilmesini ve yürütülmesini kolaylaştırıyor.
 
-- ★ 14.093
+- ★ 15.095
 - GitHub Trending · 2026-09-23
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 14.093 → 15.095, son sürüm v0.3.1 (25 Eylül 2026).
 - **26 Ekim 2026:** Yıldız 13.086 → 14.093, son sürüm v0.3.1 (25 Eylül 2026).
 - **5 Ekim 2026:** Yıldız 12.083 → 13.086, son sürüm v0.3.1 (25 Eylül 2026).
 - **27 Eylül 2026:** Yıldız 11.703 → 12.083, son sürüm v0.3.1 (25 Eylül 2026).
-- **25 Eylül 2026:** Yıldız 9.553 → 10.941.
 
 ## Ne kazandırır?
 
@@ -81229,6 +81435,57 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# MacOS için yapay zekâlı video düzenleyici
+
+Palmier Pro, macOS işletim sistemi üzerinde çalışan ve yapay zekâ destekli düzenleme araçları sunan bir video düzenleyici (video editor) olarak geliştirildi. Swift diliyle yazılan bu uygulama, yapay zekâ tabanlı iş akışlarını yerel sistem performansı ile birleştirmeyi amaçlıyor.
+
+- ★ 14.674
+- Swift
+- GitHub Trending · 2026-06-20
+
+## Güncelleme
+
+- **3 Kasım 2026:** Yıldız 14.659 → 14.674, son sürüm v0.12.1 (2 Kasım 2026).
+- **30 Ekim 2026:** Yıldız 14.511 → 14.659, son sürüm v0.12.0 (30 Ekim 2026).
+- **5 Ekim 2026:** Yıldız 14.472 → 14.511, son sürüm v0.11.0 (5 Ekim 2026).
+- **27 Eylül 2026:** Yıldız 14.335 → 14.472, son sürüm v0.10.1 (26 Eylül 2026).
+
+## Ne kazandırır?
+
+- Timeline üzerinde yapay zekâ ile video ve görsel üretimi
+- Claude, Codex ve Cursor ile MCP üzerinden entegrasyon
+- Apple Silicon cihazlar için yerel Swift performansı
+
+## Nasıl başlanır?
+
+Resmî GitHub sayfasındaki indirme bağlantısını kullanarak Palmier Pro uygulamasını macOS cihazınıza indirin ve kurun. Uygulamayı çalıştırdıktan sonra yapay zekâ araçlarını kullanmak için giriş yapabilir veya MCP entegrasyonlarını uygulama içindeki Yardım menüsünden yapılandırabilirsiniz.
+
+- [Resmî kaynak →](https://palmier.io)
+
+- **Kimin için:** Video düzenleme süreçlerine yapay zekâ entegre etmek isteyen macOS ve Apple Silicon kullanıcıları içindir.
+- **Lisans:** GPL-3.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/palmier-io/palmier-pro)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-06-20 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Video Editor](https://trescout.com/dictionary/video-editor/)
+- [Editor](https://trescout.com/dictionary/editor/)
+- [Apple Silicon](https://trescout.com/dictionary/apple-silicon/)
+- [MCP](https://trescout.com/dictionary/mcp/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/palmier-pro/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Kişisel yapay zekâ haber takip radarı
 
 Thysrael/Horizon, farklı kaynaklardan gelen haberleri yapay zekâ kullanarak toplayan, filtreleyen ve özetleyen bir haber takip aracıdır. İngilizce ve Çince dillerinde günlük bültenler hazırlayan bu yazılım, içerikleri bağlam ve topluluk tartışmalarıyla birlikte sunarak kullanıcıların bilgi akışını yönetmesine yardımcı olur.
@@ -81309,57 +81566,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# MacOS için yapay zekâlı video düzenleyici
-
-Palmier Pro, macOS işletim sistemi üzerinde çalışan ve yapay zekâ destekli düzenleme araçları sunan bir video düzenleyici (video editor) olarak geliştirildi. Swift diliyle yazılan bu uygulama, yapay zekâ tabanlı iş akışlarını yerel sistem performansı ile birleştirmeyi amaçlıyor.
-
-- ★ 14.674
-- Swift
-- GitHub Trending · 2026-06-20
-
-## Güncelleme
-
-- **3 Kasım 2026:** Yıldız 14.659 → 14.674, son sürüm v0.12.1 (2 Kasım 2026).
-- **30 Ekim 2026:** Yıldız 14.511 → 14.659, son sürüm v0.12.0 (30 Ekim 2026).
-- **5 Ekim 2026:** Yıldız 14.472 → 14.511, son sürüm v0.11.0 (5 Ekim 2026).
-- **27 Eylül 2026:** Yıldız 14.335 → 14.472, son sürüm v0.10.1 (26 Eylül 2026).
-
-## Ne kazandırır?
-
-- Timeline üzerinde yapay zekâ ile video ve görsel üretimi
-- Claude, Codex ve Cursor ile MCP üzerinden entegrasyon
-- Apple Silicon cihazlar için yerel Swift performansı
-
-## Nasıl başlanır?
-
-Resmî GitHub sayfasındaki indirme bağlantısını kullanarak Palmier Pro uygulamasını macOS cihazınıza indirin ve kurun. Uygulamayı çalıştırdıktan sonra yapay zekâ araçlarını kullanmak için giriş yapabilir veya MCP entegrasyonlarını uygulama içindeki Yardım menüsünden yapılandırabilirsiniz.
-
-- [Resmî kaynak →](https://palmier.io)
-
-- **Kimin için:** Video düzenleme süreçlerine yapay zekâ entegre etmek isteyen macOS ve Apple Silicon kullanıcıları içindir.
-- **Lisans:** GPL-3.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/palmier-io/palmier-pro)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-06-20 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Video Editor](https://trescout.com/dictionary/video-editor/)
-- [Editor](https://trescout.com/dictionary/editor/)
-- [Apple Silicon](https://trescout.com/dictionary/apple-silicon/)
-- [MCP](https://trescout.com/dictionary/mcp/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/palmier-pro/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # Python projelerinde test süreçlerini hızlandırın
 
 Pytest, Python projelerinde küçük ölçekli birim testlerinden (unit testing) karmaşık işlevsel testlere kadar geniş bir yelpazeyi destekleyen bir test çerçevesidir (testing framework). Geliştiricilerin daha az kodla daha kapsamlı testler yazmasına olanak tanıyan yapısı sayesinde yazılım geliştirme süreçlerinde standart bir araç haline gelmiştir.
@@ -81430,6 +81636,86 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/pytest/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Yapay zekâ ajanları için yerel video düzenleme araçları
+
+kajisho5/ffmpeg-skill, kodlama ajanları (coding agents) için yerel video düzenleme araçları sunan bir Python projesidir. Claude Code, Cursor ve Codex gibi yazılım geliştirme araçlarıyla entegre çalışan bu yapı, 42 farklı FFmpeg aracını makine tarafından okunabilir bir sözleşme ve MCP sunucusu üzerinden bulut tabanlı API (iki farklı yazılımın birbirleriyle konuşmasını sağlayan dijital köprü) gereksinimi olmadan kullanıma sunar.
+
+- ★ 14.405
+- Python
+- GitHub Trending · 2026-11-17
+
+## Güncelleme
+
+- **5 Aralık 2026:** Yıldız 14.227 → 14.405, son sürüm v4.40.8 (5 Aralık 2026).
+- **4 Aralık 2026:** Yıldız 13.335 → 14.227, son sürüm v4.40.6 (4 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 12.982 → 13.335, son sürüm v4.39.0 (1 Aralık 2026).
+- **30 Kasım 2026:** Yıldız 12.500 → 12.982, son sürüm v4.37.2 (30 Kasım 2026).
+
+## Ne kazandırır?
+
+- Yazılım geliştirme araçlarıyla entegre çalışır.
+- Bulut tabanlı API gereksinimi olmadan işlem yapar.
+- Kırk iki farklı video aracı sunar.
+
+## Kurulum
+
+**Aracı Kurma**
+
+```
+npx ffmpeg-skill
+```
+
+**Sistemi Kontrol Etme**
+
+```
+npx ffmpeg-skill doctor
+```
+
+## Çalıştırma
+
+**Sözleşmeyi İnceleme**
+
+```
+npx ffmpeg-skill contract --json | head -40
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Ffmpeg Skill kullanarak yazılım geliştirme asistanımın yerel video düzenleme komutlarını çalıştırmasını istiyorum. Kurulumu tamamlamak için npx ffmpeg-skill komutunu kullanabilirsin.
+
+Depo: https://github.com/kajisho5/ffmpeg-skill. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Kodlama ajanları ile yerel ortamda video düzenlemek isteyen yazılımcılar içindir.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/kajisho5/ffmpeg-skill)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-17 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Skill](https://trescout.com/dictionary/skill/)
+- [MCP](https://trescout.com/dictionary/mcp/)
+- [API](https://trescout.com/dictionary/api/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/ffmpeg-skill/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -81584,86 +81870,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Yapay zekâ ajanları için yerel video düzenleme araçları
-
-kajisho5/ffmpeg-skill, kodlama ajanları (coding agents) için yerel video düzenleme araçları sunan bir Python projesidir. Claude Code, Cursor ve Codex gibi yazılım geliştirme araçlarıyla entegre çalışan bu yapı, 42 farklı FFmpeg aracını makine tarafından okunabilir bir sözleşme ve MCP sunucusu üzerinden bulut tabanlı API (iki farklı yazılımın birbirleriyle konuşmasını sağlayan dijital köprü) gereksinimi olmadan kullanıma sunar.
-
-- ★ 14.405
-- Python
-- GitHub Trending · 2026-11-17
-
-## Güncelleme
-
-- **5 Aralık 2026:** Yıldız 14.227 → 14.405, son sürüm v4.40.8 (5 Aralık 2026).
-- **4 Aralık 2026:** Yıldız 13.335 → 14.227, son sürüm v4.40.6 (4 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 12.982 → 13.335, son sürüm v4.39.0 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 12.500 → 12.982, son sürüm v4.37.2 (30 Kasım 2026).
-
-## Ne kazandırır?
-
-- Yazılım geliştirme araçlarıyla entegre çalışır.
-- Bulut tabanlı API gereksinimi olmadan işlem yapar.
-- Kırk iki farklı video aracı sunar.
-
-## Kurulum
-
-**Aracı Kurma**
-
-```
-npx ffmpeg-skill
-```
-
-**Sistemi Kontrol Etme**
-
-```
-npx ffmpeg-skill doctor
-```
-
-## Çalıştırma
-
-**Sözleşmeyi İnceleme**
-
-```
-npx ffmpeg-skill contract --json | head -40
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Ffmpeg Skill kullanarak yazılım geliştirme asistanımın yerel video düzenleme komutlarını çalıştırmasını istiyorum. Kurulumu tamamlamak için npx ffmpeg-skill komutunu kullanabilirsin.
-
-Depo: https://github.com/kajisho5/ffmpeg-skill. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Kodlama ajanları ile yerel ortamda video düzenlemek isteyen yazılımcılar içindir.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/kajisho5/ffmpeg-skill)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-17 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Skill](https://trescout.com/dictionary/skill/)
-- [MCP](https://trescout.com/dictionary/mcp/)
-- [API](https://trescout.com/dictionary/api/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/ffmpeg-skill/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # Yapay zekâ modelleriyle çalışan ördek robot
 
 Pollen Robotics tarafından geliştirilen microduck, Rockchip RK3566 işlemcisiyle çalışan 25 santimetrelik iki ayaklı bir ördek robot projesidir. Rust diliyle yazılan yazılım, yapay zekâ politikaları (neural policies) üzerinden on beş servoyu yöneterek robotun hareket ve kontrol süreçlerini yürütür.
@@ -81785,16 +81991,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 C# diliyle geliştirilen optimizerDuck, Windows işletim sistemlerinde performans artışı ve gizlilik odaklı yapılandırmalar sunan açık kaynaklı bir araçtır. Kullanıcıların sistem ayarlarını basitleştirmesini sağlayan bu yazılım, Windows optimizasyon süreçlerini tek bir arayüzde toplar.
 
-- ★ 13.666
+- ★ 13.955
 - C#
 - GitHub Trending · 2026-06-16
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 13.666 → 13.955, son sürüm v2.30.0 (5 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 12.650 → 13.666, son sürüm v2.29.0 (7 Ekim 2026).
 - **18 Kasım 2026:** Yıldız 11.428 → 12.650, son sürüm v2.29.0 (7 Ekim 2026).
 - **10 Kasım 2026:** Yıldız 10.279 → 11.428, son sürüm v2.29.0 (7 Ekim 2026).
-- **7 Ekim 2026:** Yıldız 10.063 → 10.279, son sürüm v2.29.0 (7 Ekim 2026).
 
 ## Ne kazandırır?
 
@@ -84466,6 +84672,64 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# WhatsApp Web protokolü ile entegrasyon
+
+Baileys, WhatsApp Web protokolünü temel alan ve TypeScript ile JavaScript tabanlı uygulamalar geliştirmeye olanak tanıyan soket tabanlı bir arayüz (API) sunuyor. Geliştiriciler, bu kütüphane sayesinde WhatsApp mesajlaşma işlevlerini kendi projelerine doğrudan entegre edebiliyor.
+
+- ★ 11.847
+- JavaScript
+- GitHub Trending · 2026-07-31
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 11.803 → 11.847, son sürüm v7.0.2 (4 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 11.557 → 11.803, son sürüm v7.0.0 (1 Aralık 2026).
+- **7 Kasım 2026:** Yıldız 10.556 → 11.557, son sürüm v7.0.0-rc14 (29 Temmuz 2026).
+- **2 Ağustos 2026:** Yıldız 10.485 → 10.556, son sürüm v7.0.0-rc14 (29 Temmuz 2026).
+
+## Ne kazandırır?
+
+- WhatsApp Web API ile doğrudan etkileşim kurun
+- TypeScript ve JavaScript tabanlı projeler geliştirin
+- Mesajlaşma işlevlerini kendi uygulamalarınıza ekleyin
+
+## Kurulum
+
+**npm ile**
+
+```
+npm install baileys
+```
+
+**Kaynak:** npm kayıt defteri
+
+## Nasıl başlanır?
+
+Bu kütüphaneyi kullanmaya başlamak için öncelikle https://baileys.wiki adresindeki güncel rehberi inceleyebilirsiniz. Ayrıca projenin eski dokümantasyonuna GitHub üzerindeki README dosyasından veya NPM ana sayfasından ulaşarak temel bilgilere erişebilirsiniz.
+
+- [Resmî kaynak →](https://baileys.wiki/)
+
+- **Kimin için:** WhatsApp Web protokolü üzerinden kendi mesajlaşma uygulamalarını geliştirmek isteyen yazılımcılar içindir.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/WhiskeySockets/Baileys)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-31 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [API](https://trescout.com/dictionary/api/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/baileys/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # NASA uçuş yazılımları geliştirme çerçevesi
 
 NASA tarafından geliştirilen F´, uçuş yazılımları ve gömülü sistemler (embedded systems) için tasarlanmış açık kaynaklı bir çerçevedir (framework). C++ diliyle yazılan bu yapı, uzay araçları ve karmaşık sistemler için modüler bir geliştirme ortamı sunar.
@@ -84533,64 +84797,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/fprime/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# WhatsApp Web protokolü ile entegrasyon
-
-Baileys, WhatsApp Web protokolünü temel alan ve TypeScript ile JavaScript tabanlı uygulamalar geliştirmeye olanak tanıyan soket tabanlı bir arayüz (API) sunuyor. Geliştiriciler, bu kütüphane sayesinde WhatsApp mesajlaşma işlevlerini kendi projelerine doğrudan entegre edebiliyor.
-
-- ★ 11.847
-- JavaScript
-- GitHub Trending · 2026-07-31
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 11.803 → 11.847, son sürüm v7.0.2 (4 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 11.557 → 11.803, son sürüm v7.0.0 (1 Aralık 2026).
-- **7 Kasım 2026:** Yıldız 10.556 → 11.557, son sürüm v7.0.0-rc14 (29 Temmuz 2026).
-- **2 Ağustos 2026:** Yıldız 10.485 → 10.556, son sürüm v7.0.0-rc14 (29 Temmuz 2026).
-
-## Ne kazandırır?
-
-- WhatsApp Web API ile doğrudan etkileşim kurun
-- TypeScript ve JavaScript tabanlı projeler geliştirin
-- Mesajlaşma işlevlerini kendi uygulamalarınıza ekleyin
-
-## Kurulum
-
-**npm ile**
-
-```
-npm install baileys
-```
-
-**Kaynak:** npm kayıt defteri
-
-## Nasıl başlanır?
-
-Bu kütüphaneyi kullanmaya başlamak için öncelikle https://baileys.wiki adresindeki güncel rehberi inceleyebilirsiniz. Ayrıca projenin eski dokümantasyonuna GitHub üzerindeki README dosyasından veya NPM ana sayfasından ulaşarak temel bilgilere erişebilirsiniz.
-
-- [Resmî kaynak →](https://baileys.wiki/)
-
-- **Kimin için:** WhatsApp Web protokolü üzerinden kendi mesajlaşma uygulamalarını geliştirmek isteyen yazılımcılar içindir.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/WhiskeySockets/Baileys)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-31 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [API](https://trescout.com/dictionary/api/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/baileys/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -86693,6 +86899,75 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Yerel yapay zekâ modellerini bilgisayarınızda çalıştırın
+
+Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık kaynaklı bir çıkarım sunucusu (inference server). Cline gibi kodlama asistanları ve çeşitli açık kaynaklı modellerle uyumlu çalışarak yerel bilgisayar gücünden yararlanmayı kolaylaştırıyor.
+
+- ★ 9.716
+- TypeScript
+- GitHub Trending · 2026-09-04
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 9.488 → 9.716, son sürüm @magnitudedev/cli@0.3.17 (4 Aralık 2026).
+- **3 Aralık 2026:** Yıldız 9.362 → 9.488, son sürüm @magnitudedev/cli@0.3.15 (3 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 9.353 → 9.362, son sürüm @magnitudedev/cli@0.3.14 (1 Aralık 2026).
+- **1 Aralık 2026:** Yıldız 9.310 → 9.353, son sürüm @magnitudedev/cli@0.3.12 (1 Aralık 2026).
+
+## Ne kazandırır?
+
+- Donanımınıza en uygun yerel modelleri otomatik belirler
+- İnternet bağlantısı olmadan tamamen çevrimdışı çalışır
+- Yapay zekâ asistanlarıyla entegre olarak token maliyetini sıfırlar
+
+## Kurulum
+
+**CLI aracını yükleyin ve kurulumu başlatı**
+
+```
+npm i -g @magnitudedev/cli
+magnitude setup
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Set up local models for me with the Magnitude CLI. Install it with `npm i -g @magnitudedev/cli` (or my package manager), then run `magnitude docs onboarding` and follow the instructions.
+
+Depo: https://github.com/magnitudedev/magnitude. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Kodlama asistanlarını kullanan ve verilerini bulut yerine kendi bilgisayarında tutmak isteyen geliştiriciler için uygundur.
+- **Lisans:** Apache-2.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/magnitudedev/magnitude)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-09-04 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Inference Server](https://trescout.com/dictionary/inference-server/)
+- [Local](https://trescout.com/dictionary/local/)
+- [Inference](https://trescout.com/dictionary/inference/)
+- [Token](https://trescout.com/dictionary/token/)
+- [CLI](https://trescout.com/dictionary/cli/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/magnitude/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Dağıtık sistemler için ölçeklenebilir veritabanı
 
 Apache Cassandra, standart donanımlar veya bulut altyapıları üzerinde performans kaybı yaşatmadan doğrusal ölçeklenebilirlik (linear scalability) ve hata toleransı (fault-tolerance) sağlayan açık kaynaklı, dağıtık bir işlemsel veritabanıdır (transactional distributed database). Java diliyle geliştirilen bu sistem, yüksek erişilebilirlik gerektiren büyük ölçekli veri yönetim süreçleri için tasarlanmıştır.
@@ -86980,12 +87255,13 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Meloong-Git/PCL, Minecraft oyununu başlatmak için kullanılan Plain Craft Launcher adlı aracın kaynak kodlarını içeren bir projedir. Visual Basic .NET diliyle geliştirilen bu çalışma, arayüz kütüphanesi, animasyon modülleri ve oyun başlatma süreçleri gibi temel bileşenleri barındırır.
 
-- ★ 9.919
+- ★ 9.920
 - Visual Basic .NET
 - GitHub Trending · 2026-10-23
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 9.919 → 9.920, son sürüm 2.99.1.1 (5 Aralık 2026).
 - **5 Aralık 2026:** Yıldız 9.862 → 9.919, son sürüm 2.99.1.0 (5 Aralık 2026).
 - **28 Kasım 2026:** Yıldız 8.860 → 9.862, son sürüm 2.99.0.0 (20 Ekim 2026).
 - **23 Ekim 2026:** Yıldız 8.848 → 8.860, son sürüm 2.99.0.0 (20 Ekim 2026).
@@ -87263,75 +87539,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/obliteratus/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Yerel yapay zekâ modellerini bilgisayarınızda çalıştırın
-
-Magnitude, mevcut yapay zekâ ajanlarıyla entegre çalışan ve donanımınıza uygun yerel modelleri çalıştırmanızı sağlayan açık kaynaklı bir çıkarım sunucusu (inference server). Cline gibi kodlama asistanları ve çeşitli açık kaynaklı modellerle uyumlu çalışarak yerel bilgisayar gücünden yararlanmayı kolaylaştırıyor.
-
-- ★ 9.716
-- TypeScript
-- GitHub Trending · 2026-09-04
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 9.488 → 9.716, son sürüm @magnitudedev/cli@0.3.17 (4 Aralık 2026).
-- **3 Aralık 2026:** Yıldız 9.362 → 9.488, son sürüm @magnitudedev/cli@0.3.15 (3 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 9.353 → 9.362, son sürüm @magnitudedev/cli@0.3.14 (1 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 9.310 → 9.353, son sürüm @magnitudedev/cli@0.3.12 (1 Aralık 2026).
-
-## Ne kazandırır?
-
-- Donanımınıza en uygun yerel modelleri otomatik belirler
-- İnternet bağlantısı olmadan tamamen çevrimdışı çalışır
-- Yapay zekâ asistanlarıyla entegre olarak token maliyetini sıfırlar
-
-## Kurulum
-
-**CLI aracını yükleyin ve kurulumu başlatı**
-
-```
-npm i -g @magnitudedev/cli
-magnitude setup
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Set up local models for me with the Magnitude CLI. Install it with `npm i -g @magnitudedev/cli` (or my package manager), then run `magnitude docs onboarding` and follow the instructions.
-
-Depo: https://github.com/magnitudedev/magnitude. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Kodlama asistanlarını kullanan ve verilerini bulut yerine kendi bilgisayarında tutmak isteyen geliştiriciler için uygundur.
-- **Lisans:** Apache-2.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/magnitudedev/magnitude)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-09-04 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Inference Server](https://trescout.com/dictionary/inference-server/)
-- [Local](https://trescout.com/dictionary/local/)
-- [Inference](https://trescout.com/dictionary/inference/)
-- [Token](https://trescout.com/dictionary/token/)
-- [CLI](https://trescout.com/dictionary/cli/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/magnitude/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -87897,6 +88104,66 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Bulut tabanlı açık kaynaklı haritalama
+
+GeoLibre, coğrafi verileri görselleştirmek, keşfetmek ve analiz etmek için tasarlanmış hafif, bulut tabanlı bir coğrafi bilgi sistemi (GIS) platformudur. TypeScript ile geliştirilen bu araç, web tarayıcıları, masaüstü, mobil cihazlar ve Jupyter not defterleri (Jupyter notebooks) üzerinde çalışabilmektedir.
+
+- ★ 9.189
+- TypeScript
+- GitHub Trending · 2026-07-28
+
+## Güncelleme
+
+- **2 Aralık 2026:** Yıldız 8.912 → 9.189, son sürüm v3.12.0 (1 Aralık 2026).
+- **28 Kasım 2026:** Yıldız 8.856 → 8.912, son sürüm v3.11.0 (28 Kasım 2026).
+- **26 Kasım 2026:** Yıldız 8.810 → 8.856, son sürüm v3.10.1 (25 Kasım 2026).
+- **25 Kasım 2026:** Yıldız 8.722 → 8.810, son sürüm v3.10.0 (25 Kasım 2026).
+
+## Ne kazandırır?
+
+- Tarayıcıda kurulumsuz coğrafi veri analizi
+- Masaüstü, mobil ve Jupyter desteği
+- Yerel ve gizli veri işleme
+
+## Kurulum
+
+**pip ile (PyPI)**
+
+```
+pip install GeoLibre
+```
+
+**Kaynak:** PyPI · GeoLibre
+
+## Nasıl başlanır?
+
+GeoLibre'yi kullanmaya başlamak için herhangi bir kurulum yapmanıza gerek yoktur. Tarayıcınız üzerinden web sürümüne erişebilir veya masaüstü işletim sisteminize uygun yükleyiciyi indirmek için resmî web sitesindeki indirme sayfasını ziyaret edebilirsiniz.
+
+- [Resmî kaynak →](https://geolibre.app)
+
+- **Kimin için:** Coğrafi verileri görselleştirmek, analiz etmek ve keşfetmek isteyen araştırmacılar, veri analistleri ve harita meraklıları için uygundur.
+- **Lisans:** MIT
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/opengeos/GeoLibre)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-28 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [GIS](https://trescout.com/dictionary/gis/)
+- [Notebooks](https://trescout.com/dictionary/notebooks/)
+- [Jupyter Notebooks](https://trescout.com/dictionary/jupyter-notebooks/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/geolibre/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yapay zekâ destekli yatırım karar araçları
 
 tradermonty/claude-trading-skills, hisse senedi yatırımcıları ve işlemciler için piyasa analizi, teknik grafikler ve strateji geliştirme gibi süreçleri otomatize eden Claude Code yetenekleri (skills) sunuyor. Python diliyle hazırlanan bu proje, ekonomik takvim ve tarayıcı araçlarıyla finansal veri işleme süreçlerini desteklemeyi amaçlıyor.
@@ -88028,66 +88295,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Bulut tabanlı açık kaynaklı haritalama
-
-GeoLibre, coğrafi verileri görselleştirmek, keşfetmek ve analiz etmek için tasarlanmış hafif, bulut tabanlı bir coğrafi bilgi sistemi (GIS) platformudur. TypeScript ile geliştirilen bu araç, web tarayıcıları, masaüstü, mobil cihazlar ve Jupyter not defterleri (Jupyter notebooks) üzerinde çalışabilmektedir.
-
-- ★ 9.189
-- TypeScript
-- GitHub Trending · 2026-07-28
-
-## Güncelleme
-
-- **2 Aralık 2026:** Yıldız 8.912 → 9.189, son sürüm v3.12.0 (1 Aralık 2026).
-- **28 Kasım 2026:** Yıldız 8.856 → 8.912, son sürüm v3.11.0 (28 Kasım 2026).
-- **26 Kasım 2026:** Yıldız 8.810 → 8.856, son sürüm v3.10.1 (25 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 8.722 → 8.810, son sürüm v3.10.0 (25 Kasım 2026).
-
-## Ne kazandırır?
-
-- Tarayıcıda kurulumsuz coğrafi veri analizi
-- Masaüstü, mobil ve Jupyter desteği
-- Yerel ve gizli veri işleme
-
-## Kurulum
-
-**pip ile (PyPI)**
-
-```
-pip install GeoLibre
-```
-
-**Kaynak:** PyPI · GeoLibre
-
-## Nasıl başlanır?
-
-GeoLibre'yi kullanmaya başlamak için herhangi bir kurulum yapmanıza gerek yoktur. Tarayıcınız üzerinden web sürümüne erişebilir veya masaüstü işletim sisteminize uygun yükleyiciyi indirmek için resmî web sitesindeki indirme sayfasını ziyaret edebilirsiniz.
-
-- [Resmî kaynak →](https://geolibre.app)
-
-- **Kimin için:** Coğrafi verileri görselleştirmek, analiz etmek ve keşfetmek isteyen araştırmacılar, veri analistleri ve harita meraklıları için uygundur.
-- **Lisans:** MIT
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/opengeos/GeoLibre)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-07-28 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [GIS](https://trescout.com/dictionary/gis/)
-- [Notebooks](https://trescout.com/dictionary/notebooks/)
-- [Jupyter Notebooks](https://trescout.com/dictionary/jupyter-notebooks/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/geolibre/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # Kendi sunucunuzda modern görsel CMS
 
 Instatic, TypeScript tabanlı, kendi kendine barındırılan (self-hosted) modern bir görsel içerik yönetim sistemi (CMS) olarak sunuluyor. Kullanıcıların hızlı kurulum süreciyle içerik yönetimi arayüzünü kendi sunucularında çalıştırmasına olanak tanıyor.
@@ -88148,6 +88355,81 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/instatic/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
+# Yapay zekâ sohbetlerinde hafıza sıkıştırma
+
+TypeScript ile geliştirilen billion-context, yapay zekâ modellerinin tek seferde işleyebildiği bilgi kapasitesini ifade eden bağlam penceresi (context window) üzerinde çalışan bir sıkıştırma eklentisidir. Bu araç, aylık uzun oturumlarda milyarlarca belirteci (token) daha küçük alanlara sığdırarak belirteç kullanımını beş kat azaltmayı hedefler.
+
+- ★ 8.706
+- TypeScript
+- GitHub Trending · 2026-11-08
+
+## Güncelleme
+
+- **29 Kasım 2026:** Yıldız 8.641 → 8.706, son sürüm v0.1.218 (29 Kasım 2026).
+- **28 Kasım 2026:** Yıldız 7.855 → 8.641, son sürüm v0.1.217 (28 Kasım 2026).
+- **18 Kasım 2026:** Yıldız 7.582 → 7.855, son sürüm v0.1.216 (17 Kasım 2026).
+- **16 Kasım 2026:** Yıldız 7.314 → 7.582, son sürüm v0.1.215 (15 Kasım 2026).
+
+## Ne kazandırır?
+
+- uzun oturumlarda milyarlarca belirteci işler
+- girdi maliyetlerini ve belirteç kullanımını azaltır
+- yapay zekâ modelinin bağlam penceresini verimli kullanır
+
+## Kurulum
+
+**paketi yükleme**
+
+```
+npm install -g billion-context --prefix=~/.local
+```
+
+## Çalıştırma
+
+**sağlık kontrolü**
+
+```
+curl -s http://localhost:8787/__bili/health
+```
+
+## Kod bilmiyorsanız
+
+Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
+
+Billion Context aracını kurmak ve çalıştırmak istiyorum. Bunun için npm install -g billion-context --prefix=~/.local komutunu kullanarak paketi kurabilir ve curl -s http://localhost:8787/__bili/health komutu ile durumunu kontrol edebilirsin.
+
+Depo: https://github.com/ranxianglei/billion-context. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
+
+Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
+
+Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
+
+Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
+
+- **Kimin için:** Yapay zekâ modelleriyle uzun kodlama oturumları yapan ve bağlam penceresi sınırlarını aşmak isteyen geliştiriciler için uygundur.
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/ranxianglei/billion-context)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-08 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Context Window](https://trescout.com/dictionary/context-window/)
+- [Local](https://trescout.com/dictionary/local/)
+- [Localhost](https://trescout.com/dictionary/localhost/)
+- [Context](https://trescout.com/dictionary/context/)
+- [Token](https://trescout.com/dictionary/token/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/billion-context/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -88518,81 +88800,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/longcat-video/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Yapay zekâ sohbetlerinde hafıza sıkıştırma
-
-TypeScript ile geliştirilen billion-context, yapay zekâ modellerinin tek seferde işleyebildiği bilgi kapasitesini ifade eden bağlam penceresi (context window) üzerinde çalışan bir sıkıştırma eklentisidir. Bu araç, aylık uzun oturumlarda milyarlarca belirteci (token) daha küçük alanlara sığdırarak belirteç kullanımını beş kat azaltmayı hedefler.
-
-- ★ 8.706
-- TypeScript
-- GitHub Trending · 2026-11-08
-
-## Güncelleme
-
-- **29 Kasım 2026:** Yıldız 8.641 → 8.706, son sürüm v0.1.218 (29 Kasım 2026).
-- **28 Kasım 2026:** Yıldız 7.855 → 8.641, son sürüm v0.1.217 (28 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 7.582 → 7.855, son sürüm v0.1.216 (17 Kasım 2026).
-- **16 Kasım 2026:** Yıldız 7.314 → 7.582, son sürüm v0.1.215 (15 Kasım 2026).
-
-## Ne kazandırır?
-
-- uzun oturumlarda milyarlarca belirteci işler
-- girdi maliyetlerini ve belirteç kullanımını azaltır
-- yapay zekâ modelinin bağlam penceresini verimli kullanır
-
-## Kurulum
-
-**paketi yükleme**
-
-```
-npm install -g billion-context --prefix=~/.local
-```
-
-## Çalıştırma
-
-**sağlık kontrolü**
-
-```
-curl -s http://localhost:8787/__bili/health
-```
-
-## Kod bilmiyorsanız
-
-Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
-
-Billion Context aracını kurmak ve çalıştırmak istiyorum. Bunun için npm install -g billion-context --prefix=~/.local komutunu kullanarak paketi kurabilir ve curl -s http://localhost:8787/__bili/health komutu ile durumunu kontrol edebilirsin.
-
-Depo: https://github.com/ranxianglei/billion-context. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
-
-Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli araçların (ör. Python, Node.js, Git, Docker) kurulu olup olmadığını kontrol et; eksik olanları bu sisteme göre adım adım kur.
-
-Çalışmak için yeni ve boş bir klasör oluştur. Bu klasörün dışındaki dosyalarıma dokunma, hiçbir şeyi silme. Her komutu çalıştırmadan önce ne yapacağını bir cümleyle söyle.
-
-Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
-
-- **Kimin için:** Yapay zekâ modelleriyle uzun kodlama oturumları yapan ve bağlam penceresi sınırlarını aşmak isteyen geliştiriciler için uygundur.
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/ranxianglei/billion-context)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-11-08 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Context Window](https://trescout.com/dictionary/context-window/)
-- [Local](https://trescout.com/dictionary/local/)
-- [Localhost](https://trescout.com/dictionary/localhost/)
-- [Context](https://trescout.com/dictionary/context/)
-- [Token](https://trescout.com/dictionary/token/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/billion-context/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 
@@ -92086,16 +92293,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Tencent tarafından geliştirilen LoopForge, kodlama ajanlarının teslimat süreçlerini yönetmek için kullanılan kendi sunucunuzda barındırabileceğiniz (self-hosted) bir iş akışı aracıdır. CodeBuddy, Codex ve Claude Code gibi yazılımları betikler ve insan onay mekanizmalarıyla düzenleyerek yerel kodlama asistanı süreçlerini destekler.
 
-- ★ 6.010
+- ★ 6.373
 - Go
 - GitHub Trending · 2026-11-15
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 6.010 → 6.373, son sürüm v0.4.4 (5 Aralık 2026).
 - **26 Kasım 2026:** Yıldız 5.859 → 6.010, son sürüm v0.4.3 (26 Kasım 2026).
 - **23 Kasım 2026:** Yıldız 5.104 → 5.859, son sürüm v0.4.2 (23 Kasım 2026).
 - **20 Kasım 2026:** Yıldız 3.785 → 5.104, son sürüm v0.4.0 (17 Kasım 2026).
-- **18 Kasım 2026:** Yıldız 2.090 → 3.785, son sürüm v0.4.0 (17 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -92825,6 +93032,52 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Videolarınızı onarın ve iyileştirin
+
+Kruk2/jasna, videoları iyileştirmek için geliştirilmiş bir video onarım aracıdır (video restoration tool). Python diliyle yazılan bu proje, görüntü kalitesini artırmaya yönelik teknik süreçleri otomatize eder.
+
+- ★ 5.399
+- Python
+- GitHub Trending · 2026-10-19
+
+## Güncelleme
+
+- **24 Kasım 2026:** Yıldız 5.020 → 5.399, son sürüm v0.12.4 (24 Kasım 2026).
+- **15 Kasım 2026:** Yıldız 4.603 → 5.020, son sürüm v0.12.3 (14 Kasım 2026).
+- **7 Kasım 2026:** Yıldız 4.295 → 4.603, son sürüm v0.12.2 (6 Kasım 2026).
+- **2 Kasım 2026:** Yıldız 3.317 → 4.295, son sürüm v0.12.1 (1 Kasım 2026).
+
+## Ne kazandırır?
+
+- Videolardaki mozaikli alanları otomatik tespit ederek görüntünün kalanını bozmadan temizler
+- Düzenleme aracıyla tüm videoyu işlemek yerine yalnızca belirlediğiniz bölümleri onarır
+- Dahili video oynatıcısı sayesinde yeni dosya kaydetmeden düzeltilmiş görüntüyü anlık izletir
+
+## Nasıl başlanır?
+
+GitHub sayfasındaki sürümler bölümünden işletim sisteminize ve grafik işlemcinize uygun paketi indirin. İndirdiğiniz arşivi dosya yolunda Türkçe veya özel karakter bulunmayan yerel bir klasöre çıkartın. Windows kullanıyorsanız klasördeki jasna.exe uygulamasını çalıştırarak grafik arayüze ulaşabilirsiniz.
+
+- **Kimin için:** Videolardaki ve görsellerdeki mozaikli alanları donanım gücünden yararlanarak netleştirmek isteyen kullanıcılar içindir.
+- **Lisans:** AGPL-3.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/Kruk2/jasna)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-10-19 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Video Restoration Tool](https://trescout.com/dictionary/video-restoration-tool/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/jasna/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Yapay zekâ ajanlarını ekip standartlarıyla yönetin
 
 Tencent tarafından geliştirilen teamai-cli, ekiplerin komut satırı arayüzü (CLI) üzerinden yapay zekâ araçlarıyla etkileşime girmesini sağlayan bir yazılım geliştirme aracıdır. Bu araç, iş akışlarına üretken yapay zekâ (generative AI) özelliklerini entegre ederek ekiplerin çalışma süreçlerini dijitalleştirmeyi hedefler.
@@ -93301,10 +93554,10 @@ DeskcommCRM, sohbet üzerinden satış yapan işletmeler için geliştirilmiş a
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 5.669 → 5.669, son sürüm v1.136.0 (5 Aralık 2026).
 - **5 Aralık 2026:** Yıldız 5.661 → 5.669, son sürüm v1.135.0 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 5.647 → 5.661, son sürüm v1.134.0 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 5.632 → 5.647, son sürüm v1.132.0 (2 Aralık 2026).
-- **1 Aralık 2026:** Yıldız 5.632 → 5.632, son sürüm v1.131.0 (1 Aralık 2026).
 
 ## Ne kazandırır?
 
@@ -93833,52 +94086,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
-# Videolarınızı onarın ve iyileştirin
-
-Kruk2/jasna, videoları iyileştirmek için geliştirilmiş bir video onarım aracıdır (video restoration tool). Python diliyle yazılan bu proje, görüntü kalitesini artırmaya yönelik teknik süreçleri otomatize eder.
-
-- ★ 5.399
-- Python
-- GitHub Trending · 2026-10-19
-
-## Güncelleme
-
-- **24 Kasım 2026:** Yıldız 5.020 → 5.399, son sürüm v0.12.4 (24 Kasım 2026).
-- **15 Kasım 2026:** Yıldız 4.603 → 5.020, son sürüm v0.12.3 (14 Kasım 2026).
-- **7 Kasım 2026:** Yıldız 4.295 → 4.603, son sürüm v0.12.2 (6 Kasım 2026).
-- **2 Kasım 2026:** Yıldız 3.317 → 4.295, son sürüm v0.12.1 (1 Kasım 2026).
-
-## Ne kazandırır?
-
-- Videolardaki mozaikli alanları otomatik tespit ederek görüntünün kalanını bozmadan temizler
-- Düzenleme aracıyla tüm videoyu işlemek yerine yalnızca belirlediğiniz bölümleri onarır
-- Dahili video oynatıcısı sayesinde yeni dosya kaydetmeden düzeltilmiş görüntüyü anlık izletir
-
-## Nasıl başlanır?
-
-GitHub sayfasındaki sürümler bölümünden işletim sisteminize ve grafik işlemcinize uygun paketi indirin. İndirdiğiniz arşivi dosya yolunda Türkçe veya özel karakter bulunmayan yerel bir klasöre çıkartın. Windows kullanıyorsanız klasördeki jasna.exe uygulamasını çalıştırarak grafik arayüze ulaşabilirsiniz.
-
-- **Kimin için:** Videolardaki ve görsellerdeki mozaikli alanları donanım gücünden yararlanarak netleştirmek isteyen kullanıcılar içindir.
-- **Lisans:** AGPL-3.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/Kruk2/jasna)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-10-19 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Video Restoration Tool](https://trescout.com/dictionary/video-restoration-tool/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/jasna/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
 # Java projeleri için proje yönetimi
 
 Apache Maven, Java tabanlı projelerde yazılım oluşturma süreçlerini yöneten bir proje yönetim ve anlama aracıdır (build automation tool). Yazılım geliştirme yaşam döngüsünü standartlaştırmak için proje nesne modeli (project object model) yapısını kullanır.
@@ -94032,16 +94239,16 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 Pstack-claude, yazılım geliştirme aracı Cursor'ın temel işlevlerini farklı yapay zekâ modelleri ve platformlar için uyarlayan bir otomasyon kütüphanesi. Geliştiricilerin karmaşık yapay zekâ ajan iş akışlarını (agentic workflows) çeşitli çalışma ortamlarında standart bir şekilde çalıştırmasına olanak tanıyor.
 
-- ★ 5.235
+- ★ 5.265
 - JavaScript
 - GitHub Trending · 2026-10-05
 
 ## Güncelleme
 
+- **5 Aralık 2026:** Yıldız 5.235 → 5.265, son sürüm v0.9.177 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 5.111 → 5.235, son sürüm v0.9.176 (4 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 5.094 → 5.111, son sürüm v0.9.163 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 5.048 → 5.094, son sürüm v0.9.162 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 4.999 → 5.048, son sürüm v0.9.161 (30 Kasım 2026).
 
 ## Ne kazandırır?
 
@@ -95810,6 +96017,53 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ---
 
+# Android ve Linux cihazlarda tam Linux dağıtımları
+
+Droidspaces-OSS, Android ve Linux üzerinde tam Linux dağıtımlarını performans kaybı olmadan çalıştırmayı sağlayan hafif bir kapsayıcı çalışma zamanı (container runtime) sunuyor. LXC benzeri bir yapı kullanan bu açık kaynaklı araç, Kotlin diliyle geliştirilmiştir.
+
+- ★ 3.003
+- Kotlin
+- GitHub Trending · 2026-12-04
+
+## Güncelleme
+
+- **4 Aralık 2026:** Yıldız 2.991 → 3.003, son sürüm v7.2.0 (7 Kasım 2026).
+
+## Ne kazandırır?
+
+- Sanal makine veya öykünme olmadan yerel hızda çalışma performansı sunar.
+- Ubuntu ve Debian gibi dağıtımları kendi başlatma sistemleriyle çalıştırır.
+- Android üzerinde arka planda sürekli çalışma desteği sağlar.
+
+## Nasıl başlanır?
+
+Android cihazınızda kullanmak için en son sürüm APK dosyasını resmî GitHub sayfasından indirip kurun. Uygulamayı açarak gerekli kök erişim izinlerini verin ve arka uç kurulumunu tamamlayıp cihazı yeniden başlatın. Ardından uygulama içindeki Konteynerler sekmesinden istediğiniz dağıtımı indirip kurulumu başlatabilirsiniz.
+
+- [Resmî kaynak →](https://www.droidspaces.org)
+
+- **Kimin için:** Kök erişimine sahip Android cihazında veya Linux bilgisayarında performans kaybı yaşamadan tam bir Linux dağıtımı çalıştırmak isteyen kullanıcılar içindir.
+- **Lisans:** GPL-3.0
+
+## Bağlantılar
+
+- [GitHub deposu →](https://github.com/ravindu644/Droidspaces-OSS)
+
+TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-12-04 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
+
+## İlgili sözlük terimleri
+
+- [Container Runtime](https://trescout.com/dictionary/container-runtime/)
+- [Container](https://trescout.com/dictionary/container/)
+- [Runtime](https://trescout.com/dictionary/runtime/)
+- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
+
+---
+Kaynak: TreScout Keşif · https://trescout.com/discover/droidspaces-oss/
+TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
+
+
+---
+
 # Açık kaynaklı dijital müzik sunucusu
 
 Music Assistant, farklı dijital yayın servislerini ve bağlı hoparlörleri tek bir arayüzde birleştiren açık kaynaklı bir medya kütüphanesi yöneticisidir. Python tabanlı bu sunucu yazılımı, sürekli çalışan cihazlar üzerinde merkezi bir müzik yönetim sistemi oluşturulmasını sağlar.
@@ -96713,53 +96967,6 @@ TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanı
 
 ---
 Kaynak: TreScout Keşif · https://trescout.com/discover/madeira/
-TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
-
-
----
-
-# Android ve Linux cihazlarda tam Linux dağıtımları
-
-Droidspaces-OSS, Android ve Linux üzerinde tam Linux dağıtımlarını performans kaybı olmadan çalıştırmayı sağlayan hafif bir kapsayıcı çalışma zamanı (container runtime) sunuyor. LXC benzeri bir yapı kullanan bu açık kaynaklı araç, Kotlin diliyle geliştirilmiştir.
-
-- ★ 3.003
-- Kotlin
-- GitHub Trending · 2026-12-04
-
-## Güncelleme
-
-- **4 Aralık 2026:** Yıldız 2.991 → 3.003, son sürüm v7.2.0 (7 Kasım 2026).
-
-## Ne kazandırır?
-
-- Sanal makine veya öykünme olmadan yerel hızda çalışma performansı sunar.
-- Ubuntu ve Debian gibi dağıtımları kendi başlatma sistemleriyle çalıştırır.
-- Android üzerinde arka planda sürekli çalışma desteği sağlar.
-
-## Nasıl başlanır?
-
-Android cihazınızda kullanmak için en son sürüm APK dosyasını resmî GitHub sayfasından indirip kurun. Uygulamayı açarak gerekli kök erişim izinlerini verin ve arka uç kurulumunu tamamlayıp cihazı yeniden başlatın. Ardından uygulama içindeki Konteynerler sekmesinden istediğiniz dağıtımı indirip kurulumu başlatabilirsiniz.
-
-- [Resmî kaynak →](https://www.droidspaces.org)
-
-- **Kimin için:** Kök erişimine sahip Android cihazında veya Linux bilgisayarında performans kaybı yaşamadan tam bir Linux dağıtımı çalıştırmak isteyen kullanıcılar içindir.
-- **Lisans:** GPL-3.0
-
-## Bağlantılar
-
-- [GitHub deposu →](https://github.com/ravindu644/Droidspaces-OSS)
-
-TreScout bu aracı geliştirmedi · GitHub trendlerinde keşfedip Türkçe tanıttı. Tanıtım metni deponun kendi belgelerinden yapay zekâ ile hazırlandı. Bu sayfa deponun 2026-12-04 tarihindeki hâlini anlatır: Yıldız sayısı ve yazdığımız metin o güne aittir, depo sonrasında değişmiş olabilir. Güncel durum için depo bağlantısına bakın.
-
-## İlgili sözlük terimleri
-
-- [Container Runtime](https://trescout.com/dictionary/container-runtime/)
-- [Container](https://trescout.com/dictionary/container/)
-- [Runtime](https://trescout.com/dictionary/runtime/)
-- [Artificial Intelligence](https://trescout.com/dictionary/artificial-intelligence/)
-
----
-Kaynak: TreScout Keşif · https://trescout.com/discover/droidspaces-oss/
 TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türkçe özetler.
 
 

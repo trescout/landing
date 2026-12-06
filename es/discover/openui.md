@@ -2,12 +2,13 @@
 
 OpenUI es un marco de trabajo completo independiente del marco desarrollado para crear interfaces de usuario generativas (UI generativa). Utilizando un lenguaje propietario que consume hasta un 67 por ciento menos de tokens que el formato JSON, este marco ofrece soporte de tiempo de ejecución para herramientas de desarrollo web populares como React, Vue, Svelte y Angular.
 
-- ★ 17.766
+- ★ 18.778
 - TypeScript
 - GitHub Trending · 2026-12-04
 
 ## Actualizaciones
 
+- **6 de diciembre de 2026:** Estrellas 17,766 → 18,778, última versión @openuidev/devtools@0.3.2 (4 de diciembre de 2026).
 - **5 de diciembre de 2026:** Estrellas 17,009 → 17,766, última versión @openuidev/devtools@0.3.2 (4 de diciembre de 2026).
 - **4 de diciembre de 2026:** Estrellas 16,973 → 17,009, última versión @openuidev/react-lang@1.2.1 (4 de diciembre de 2026).
 

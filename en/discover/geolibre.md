@@ -2,16 +2,16 @@
 
 GeoLibre is a lightweight, cloud-based geographic information system (GIS) platform designed to visualize, explore, and analyze geographic data. Developed with TypeScript, this tool can run on web browsers, desktop, mobile devices and Jupyter notebooks.
 
-- ★ 9,189
+- ★ 9,240
 - TypeScript
 - GitHub Trending · 2026-07-28
 
 ## Updates
 
+- **December 6, 2026:** Stars 9,189 → 9,240, latest release v3.13.0 (December 6, 2026).
 - **December 2, 2026:** Stars 8,912 → 9,189, latest release v3.12.0 (December 1, 2026).
 - **November 28, 2026:** Stars 8,856 → 8,912, latest release v3.11.0 (November 28, 2026).
 - **November 26, 2026:** Stars 8,810 → 8,856, latest release v3.10.1 (November 25, 2026).
-- **November 25, 2026:** Stars 8,722 → 8,810, latest release v3.10.0 (November 25, 2026).
 
 ## What you get
 

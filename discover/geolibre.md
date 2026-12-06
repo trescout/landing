@@ -2,16 +2,16 @@
 
 GeoLibre, coğrafi verileri görselleştirmek, keşfetmek ve analiz etmek için tasarlanmış hafif, bulut tabanlı bir coğrafi bilgi sistemi (GIS) platformudur. TypeScript ile geliştirilen bu araç, web tarayıcıları, masaüstü, mobil cihazlar ve Jupyter not defterleri (Jupyter notebooks) üzerinde çalışabilmektedir.
 
-- ★ 9.189
+- ★ 9.240
 - TypeScript
 - GitHub Trending · 2026-07-28
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 9.189 → 9.240, son sürüm v3.13.0 (6 Aralık 2026).
 - **2 Aralık 2026:** Yıldız 8.912 → 9.189, son sürüm v3.12.0 (1 Aralık 2026).
 - **28 Kasım 2026:** Yıldız 8.856 → 8.912, son sürüm v3.11.0 (28 Kasım 2026).
 - **26 Kasım 2026:** Yıldız 8.810 → 8.856, son sürüm v3.10.1 (25 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 8.722 → 8.810, son sürüm v3.10.0 (25 Kasım 2026).
 
 ## Ne kazandırır?
 

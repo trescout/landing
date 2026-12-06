@@ -2,12 +2,13 @@
 
 Droidspaces-OSS, Android ve Linux üzerinde tam Linux dağıtımlarını performans kaybı olmadan çalıştırmayı sağlayan hafif bir kapsayıcı çalışma zamanı (container runtime) sunuyor. LXC benzeri bir yapı kullanan bu açık kaynaklı araç, Kotlin diliyle geliştirilmiştir.
 
-- ★ 3.003
+- ★ 3.444
 - Kotlin
 - GitHub Trending · 2026-12-04
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 3.003 → 3.444, son sürüm v7.3.0 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 2.991 → 3.003, son sürüm v7.2.0 (7 Kasım 2026).
 
 ## Ne kazandırır?

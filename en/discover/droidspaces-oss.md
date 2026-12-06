@@ -2,12 +2,13 @@
 
 Droidspaces-OSS offers a lightweight container runtime that allows running full Linux distributions on Android and Linux without loss of performance. This open source tool, which uses an LXC-like structure, was developed with the Kotlin language.
 
-- ★ 3,003
+- ★ 3,444
 - Kotlin
 - GitHub Trending · 2026-12-04
 
 ## Updates
 
+- **December 6, 2026:** Stars 3,003 → 3,444, latest release v7.3.0 (December 5, 2026).
 - **December 4, 2026:** Stars 2,991 → 3,003, latest release v7.2.0 (November 7, 2026).
 
 ## What you get

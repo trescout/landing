@@ -2,16 +2,16 @@
 
 Rust diliyle geliştirilen xerj, yapay zekâ sistemlerinin veri üzerinde arama yapmasını sağlayan otomatik indeksleme (autoindex) yeteneği sunuyor. Kod, belge ve günlük dosyalarını daha az belirteç (token) tüketimiyle işleyerek arama, güvenlik denetimleri ve yapay zekânın güncel verilerden cevap üretmesini sağlayan yöntem (RAG) süreçlerini destekliyor.
 
-- ★ 23.714
+- ★ 25.048
 - Rust
 - GitHub Trending · 2026-10-16
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 23.714 → 25.048, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
 - **4 Aralık 2026:** Yıldız 22.463 → 23.714, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 21.314 → 22.463, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
 - **24 Kasım 2026:** Yıldız 20.283 → 21.314, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
-- **24 Kasım 2026:** Yıldız 20.226 → 20.283, son sürüm v1.0.0-rc.105 (23 Kasım 2026).
 
 ## Ne kazandırır?
 

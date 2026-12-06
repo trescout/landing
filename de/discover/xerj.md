@@ -2,16 +2,16 @@
 
 Das in Rust entwickelte xerj bietet eine automatische Indizierungsfunktion (Autoindex), die es KI-Systemen ermöglicht, Daten zu durchsuchen. Durch die Verarbeitung von Code-, Dokument- und Protokolldateien mit geringerem Token-Verbrauch unterstützt es Suchvorgänge, Sicherheitsüberprüfungen und RAG-Prozesse (Retrieval-Augmented Generation), die es der KI ermöglichen, Antworten auf Basis aktueller Daten zu generieren.
 
-- ★ 23.714
+- ★ 25.048
 - Rust
 - GitHub Trending · 2026-10-16
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 23,714 → 25,048, neueste Version v1.0.0-rc.105 (23. November 2026).
 - **4. Dezember 2026:** Sterne 22,463 → 23,714, neueste Version v1.0.0-rc.105 (23. November 2026).
 - **28. November 2026:** Sterne 21,314 → 22,463, neueste Version v1.0.0-rc.105 (23. November 2026).
 - **24. November 2026:** Sterne 20,283 → 21,314, neueste Version v1.0.0-rc.105 (23. November 2026).
-- **24. November 2026:** Sterne 20,226 → 20,283, neueste Version v1.0.0-rc.105 (23. November 2026).
 
 ## Was es bringt
 

@@ -2,17 +2,17 @@
 
 Heretic ist ein technisches Tool, das Einschränkungen bei der Sicherheitsausrichtung aus transformatorbasierten Sprachmodellen entfernt, ohne dass teure Umschulungsprozesse erforderlich sind. Diese Lösung nutzt die Technik der „Abliteration“ und ist fortschrittlich und forschungsorientiert.
 
-- ★ 43.556
+- ★ 45.841
 - Python
 - AGPL-3.0
 - GitHub Trending · 28 May 2026
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 43,556 → 45,841, neueste Version v2.1.0 (8. November 2026), Repository archiviert, Entwicklung eingestellt.
 - **28. November 2026:** Sterne 41,948 → 43,556, neueste Version v2.1.0 (8. November 2026), Repository archiviert, Entwicklung eingestellt.
 - **18. November 2026:** Sterne 39,947 → 41,948, neueste Version v2.1.0 (8. November 2026).
 - **8. November 2026:** Sterne 39,601 → 39,947, neueste Version v2.1.0 (8. November 2026).
-- **6. November 2026:** Sterne 37,706 → 39,601, neueste Version v2.0.0 (1. November 2026).
 
 ## Installation
 

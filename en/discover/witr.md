@@ -2,16 +2,16 @@
 
 Witr is a command line tool that monitors processes, ports, containers or files in the system and determines from which source they were started. This software, which allows users to track activities on the system, offers both command line (CLI) and text-based user interface (TUI) support.
 
-- ★ 22,580
+- ★ 23,560
 - Go
 - GitHub Trending · 2026-08-08
 
 ## Updates
 
+- **December 6, 2026:** Stars 22,580 → 23,560, latest release v0.4.0 (December 6, 2026).
 - **October 5, 2026:** Stars 21,963 → 22,580, latest release v0.3.4 (October 4, 2026).
 - **August 31, 2026:** Stars 20,875 → 21,963, latest release v0.3.3 (June 24, 2026).
 - **August 10, 2026:** Stars 19,853 → 20,875, latest release v0.3.3 (June 24, 2026).
-- **August 8, 2026:** Stars 19,848 → 19,853, latest release v0.3.3 (June 24, 2026).
 
 ## What you get
 

@@ -2,17 +2,17 @@
 
 Twenty est une alternative open source à Salesforce qui permet aux équipes techniques de créer un CRM moderne pouvant être personnalisé en fonction de leurs processus métier. Vous pouvez héberger ce système, axé sur les flux de travail basés sur l'intelligence artificielle, sur votre propre serveur.
 
-- ★ 61 892
+- ★ 61 935
 - TypeScript
 - Lisans: özel
 - GitHub Trending · 26 May 2026
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 61,892 → 61,935, dernière version twenty/v2.68.1 (5 décembre 2026).
 - **4 décembre 2026:** Étoiles 61,558 → 61,892, dernière version twenty/v2.67.0 (4 décembre 2026).
 - **27 novembre 2026:** Étoiles 61,545 → 61,558, dernière version twenty/v2.65.0 (27 novembre 2026).
 - **27 novembre 2026:** Étoiles 61,465 → 61,545, dernière version twenty/v2.64.1 (27 novembre 2026).
-- **25 novembre 2026:** Étoiles 61,372 → 61,465, dernière version twenty/v2.63.0 (24 novembre 2026).
 
 ## Ce que ça vous apporte
 

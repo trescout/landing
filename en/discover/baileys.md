@@ -2,16 +2,16 @@
 
 Baileys offers a socket-based interface (API) that is based on the WhatsApp Web protocol and allows developing TypeScript and JavaScript-based applications. Thanks to this library, developers can directly integrate WhatsApp messaging functions into their own projects.
 
-- ★ 11,847
+- ★ 11,870
 - JavaScript
 - GitHub Trending · 2026-07-31
 
 ## Updates
 
+- **December 6, 2026:** Stars 11,847 → 11,870, latest release v7.1.0 (December 5, 2026).
 - **December 4, 2026:** Stars 11,803 → 11,847, latest release v7.0.2 (December 4, 2026).
 - **December 1, 2026:** Stars 11,557 → 11,803, latest release v7.0.0 (December 1, 2026).
 - **November 7, 2026:** Stars 10,556 → 11,557, latest release v7.0.0-rc14 (July 29, 2026).
-- **August 2, 2026:** Stars 10,485 → 10,556, latest release v7.0.0-rc14 (July 29, 2026).
 
 ## What you get
 

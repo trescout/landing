@@ -2,16 +2,16 @@
 
 plannotator, yapay zekâ ajanları için planlama, kod inceleme ve geri bildirim süreçlerini tek bir çalışma alanında birleştiren bir platformdur. TypeScript ile geliştirilen bu araç, ekiplerin ajanlarla olan etkileşimlerini yönetmelerini ve geri bildirimleri doğrudan ajanlara aktarmalarını sağlar.
 
-- ★ 16.558
+- ★ 16.670
 - TypeScript
 - GitHub Trending · 2026-11-14
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 16.558 → 16.670, son sürüm v0.29.21 (6 Aralık 2026).
 - **5 Aralık 2026:** Yıldız 16.487 → 16.558, son sürüm v0.29.19 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 16.236 → 16.487, son sürüm v0.29.18 (4 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 16.095 → 16.236, son sürüm v0.29.17 (3 Aralık 2026).
-- **2 Aralık 2026:** Yıldız 16.054 → 16.095, son sürüm v0.29.12 (2 Aralık 2026).
 
 ## Ne kazandırır?
 

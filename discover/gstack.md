@@ -2,16 +2,16 @@
 
 Gstack, Garry Tan'ın Claude Code yapılandırmasını temel alan ve CEO, tasarımcı, mühendislik yöneticisi gibi farklı roller üstlenen 23 özelleşmiş araçtan oluşan bir sistemdir. Bu TypeScript tabanlı yapı, yazılım geliştirme süreçlerini otomatize etmek için tanımlanmış iş akışları (workflows) sunar.
 
-- ★ 142.508
+- ★ 142.663
 - TypeScript
 - GitHub Trending · 2026-06-23
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 142.508 → 142.663, son sürüm v1.109.0.0 (6 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 143.295 → 142.508, son sürüm v1.107.0.0 (3 Aralık 2026).
 - **3 Aralık 2026:** Yıldız 143.182 → 143.295, son sürüm v1.106.5.0 (2 Aralık 2026).
 - **1 Aralık 2026:** Yıldız 143.104 → 143.182, son sürüm v1.106.1.0 (1 Aralık 2026).
-- **30 Kasım 2026:** Yıldız 142.980 → 143.104, son sürüm v1.105.4.0 (30 Kasım 2026).
 
 ## Ne kazandırır?
 

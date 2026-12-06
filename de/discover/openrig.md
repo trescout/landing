@@ -2,16 +2,16 @@
 
 Openrig ist eine Multi-Agenten-Infrastruktur, die Anthropics Programmierwerkzeug Claude Code und OpenAIs Programmiermodell Codex in einem einzigen System zusammenführt. Sie ermöglicht Entwicklern, verschiedene KI-Modelle gleichzeitig im selben Arbeitsablauf zu nutzen.
 
-- ★ 9.038
+- ★ 9.046
 - TypeScript
 - GitHub Trending · 2026-09-28
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 9,038 → 9,046, neueste Version v0.7.30 (6. Dezember 2026).
 - **5. Dezember 2026:** Sterne 9,035 → 9,038, neueste Version v0.7.29 (5. Dezember 2026).
 - **4. Dezember 2026:** Sterne 9,027 → 9,035, neueste Version v0.7.28 (4. Dezember 2026).
 - **3. Dezember 2026:** Sterne 9,013 → 9,027, neueste Version v0.7.27 (2. Dezember 2026).
-- **29. November 2026:** Sterne 9,005 → 9,013, neueste Version v0.7.26 (29. November 2026).
 
 ## Was es bringt
 

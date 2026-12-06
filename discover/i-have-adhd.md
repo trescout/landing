@@ -2,16 +2,16 @@
 
 Kodlama ajanlarının çıktılarını daha odaklı ve düzenli hale getirmek için geliştirilen i-have-adhd, karmaşık yanıtları parçalara bölerek kullanıcı deneyimini iyileştiriyor. Bu Python tabanlı yetenek (skill), yapay zekânın bilgi sunumunu dikkat eksikliği ve hiperaktivite bozukluğu (ADHD) dostu bir formatta standartlaştırıyor.
 
-- ★ 64.266
+- ★ 64.813
 - Python
 - GitHub Trending · 2026-07-22
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 64.266 → 64.813, son sürüm v0.5.0 (6 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 60.910 → 64.266, son sürüm v0.4.1 (19 Ekim 2026).
 - **12 Kasım 2026:** Yıldız 57.916 → 60.910, son sürüm v0.4.1 (19 Ekim 2026).
 - **20 Ekim 2026:** Yıldız 56.851 → 57.916, son sürüm v0.4.1 (19 Ekim 2026).
-- **13 Ekim 2026:** Yıldız 54.097 → 56.851.
 
 ## Ne kazandırır?
 

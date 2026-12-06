@@ -2,16 +2,16 @@
 
 Graphify transforme différents types de données tels que les fichiers de code, les schémas de base de données et la documentation en une structure de graphe de connaissances interrogeable. Cet outil basé sur Python vise à créer une couche de données centrale pour divers assistants de codage IA.
 
-- ★ 157 025
+- ★ 157 611
 - Python
 - GitHub Trending · 2026-07-14
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 157,025 → 157,611, dernière version v0.9.127 (5 décembre 2026).
 - **4 décembre 2026:** Étoiles 156,368 → 157,025, dernière version v0.9.126 (3 décembre 2026).
 - **3 décembre 2026:** Étoiles 155,395 → 156,368, dernière version v0.9.125 (2 décembre 2026).
 - **30 novembre 2026:** Étoiles 154,830 → 155,395, dernière version v0.9.124 (30 novembre 2026).
-- **29 novembre 2026:** Étoiles 154,448 → 154,830, dernière version v0.9.123 (28 novembre 2026).
 
 ## Ce que ça vous apporte
 

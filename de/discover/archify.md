@@ -2,15 +2,15 @@
 
 Archify ist eine KI-Agentenfunktion (Agent Skill), die Architektur-, Datenfluss- und Workflow-Diagramme als verifizierbare und animierte HTML-Dateien generiert. Dieses Tool, das zur Visualisierung komplexer Systemdesigns verwendet wird, unterstützt den hochauflösenden Export von Diagrammen.
 
-- ★ 102.110
+- ★ 104.217
 - GitHub Trending · 2026-08-26
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 102,110 → 104,217, neueste Version v3.3.5 (6. Dezember 2026).
 - **1. Dezember 2026:** Sterne 101,753 → 102,110, neueste Version v3.3.4 (1. Dezember 2026).
 - **30. November 2026:** Sterne 99,851 → 101,753, neueste Version v3.3.3 (30. November 2026).
 - **25. November 2026:** Sterne 99,428 → 99,851, neueste Version v3.3.2 (25. November 2026).
-- **24. November 2026:** Sterne 99,065 → 99,428, neueste Version v3.3.1 (24. November 2026).
 
 ## Was es bringt
 

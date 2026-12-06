@@ -2,16 +2,16 @@
 
 PageIndex, vektör tabanlı arama yöntemlerine ihtiyaç duymadan akıl yürütme yeteneğiyle çalışan bir belge indeksleme aracıdır. Geleneksel vektör veritabanları (Vector Databases) yerine metin tabanlı mantıksal çıkarım kullanarak RAG (Geri Getirme Destekli Üretim) süreçlerini optimize eder.
 
-- ★ 40.883
+- ★ 40.887
 - Python
 - GitHub Trending · 2026-09-29
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 40.883 → 40.887, son sürüm v0.8.5 (6 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 40.847 → 40.883, son sürüm v0.8.4 (3 Aralık 2026).
 - **30 Kasım 2026:** Yıldız 40.840 → 40.847, son sürüm v0.8.3 (30 Kasım 2026).
 - **29 Kasım 2026:** Yıldız 40.830 → 40.840, son sürüm v0.8.1 (28 Kasım 2026).
-- **28 Kasım 2026:** Yıldız 40.784 → 40.830, son sürüm v0.8.0 (28 Kasım 2026).
 
 ## Ne kazandırır?
 

@@ -2,16 +2,16 @@
 
 Graphify wandelt verschiedene Arten von Daten wie Codedateien, Datenbankschemata und Dokumentation in eine abfragbare Knowledge-Graph-Struktur um. Dieses Python-basierte Tool zielt darauf ab, eine zentrale Datenschicht für verschiedene KI-Codierungsassistenten zu schaffen.
 
-- ★ 157.025
+- ★ 157.611
 - Python
 - GitHub Trending · 2026-07-14
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 157,025 → 157,611, neueste Version v0.9.127 (5. Dezember 2026).
 - **4. Dezember 2026:** Sterne 156,368 → 157,025, neueste Version v0.9.126 (3. Dezember 2026).
 - **3. Dezember 2026:** Sterne 155,395 → 156,368, neueste Version v0.9.125 (2. Dezember 2026).
 - **30. November 2026:** Sterne 154,830 → 155,395, neueste Version v0.9.124 (30. November 2026).
-- **29. November 2026:** Sterne 154,448 → 154,830, neueste Version v0.9.123 (28. November 2026).
 
 ## Was es bringt
 

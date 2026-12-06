@@ -2,16 +2,16 @@
 
 FreeLLMAPI brings together 34 different free large language model providers under a single REST API in OpenAI format, offering intelligent routing and fault tolerance.
 
-- ★ 62,451
+- ★ 62,797
 - TypeScript
 - GitHub Trending · 2026-08-28
 
 ## Updates
 
+- **December 6, 2026:** Stars 62,451 → 62,797, latest release v0.16.67 (December 6, 2026).
 - **December 5, 2026:** Stars 62,203 → 62,451, latest release v0.16.65 (December 5, 2026).
 - **December 4, 2026:** Stars 61,563 → 62,203, latest release v0.16.64 (December 4, 2026).
 - **December 3, 2026:** Stars 61,038 → 61,563, latest release v0.16.60 (December 2, 2026).
-- **December 1, 2026:** Stars 60,654 → 61,038, latest release v0.16.57 (December 1, 2026).
 
 ## What you get
 

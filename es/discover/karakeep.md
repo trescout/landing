@@ -2,16 +2,16 @@
 
 Karakeep es una aplicación de gestión de contenidos autohospedable que recopila enlaces, notas e imágenes en un único centro. Facilita los procesos de archivo digital con etiquetado automático respaldado por inteligencia artificial y funciones de búsqueda de texto completo.
 
-- ★ 30.595
+- ★ 31.063
 - TypeScript
 - GitHub Trending · 2026-07-07
 
 ## Actualizaciones
 
+- **6 de diciembre de 2026:** Estrellas 30,595 → 31,063, última versión v0.36.0 (6 de diciembre de 2026).
 - **16 de noviembre de 2026:** Estrellas 29,886 → 30,595, última versión v0.35.0 (15 de noviembre de 2026).
 - **22 de octubre de 2026:** Estrellas 29,731 → 29,886, última versión v0.34.1 (22 de octubre de 2026).
 - **18 de octubre de 2026:** Estrellas 29,676 → 29,731, última versión v0.34.0 (17 de octubre de 2026).
-- **15 de octubre de 2026:** Estrellas 28,260 → 29,676, última versión v0.33.2 (11 de agosto de 2026).
 
 ## Qué aporta
 

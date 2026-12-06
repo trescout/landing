@@ -2,12 +2,13 @@
 
 OpenUI ist ein Framework-unabhängiges Full-Stack-Framework, das für die Erstellung generativer Benutzeroberflächen (generative UI) entwickelt wurde. Mithilfe einer proprietären Sprache, die bis zu 67 Prozent weniger Token verbraucht als das JSON-Format, bietet dieses Framework Laufzeitunterstützung für beliebte Webentwicklungstools wie React, Vue, Svelte und Angular.
 
-- ★ 17.766
+- ★ 18.778
 - TypeScript
 - GitHub Trending · 2026-12-04
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 17,766 → 18,778, neueste Version @openuidev/devtools@0.3.2 (4. Dezember 2026).
 - **5. Dezember 2026:** Sterne 17,009 → 17,766, neueste Version @openuidev/devtools@0.3.2 (4. Dezember 2026).
 - **4. Dezember 2026:** Sterne 16,973 → 17,009, neueste Version @openuidev/react-lang@1.2.1 (4. Dezember 2026).
 

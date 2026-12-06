@@ -2,16 +2,16 @@
 
 Unciv est une adaptation open-source, minimaliste et multiplateforme pour bureau et Android du jeu Civilization V. Développé avec l'infrastructure Kotlin et LibGDX, le projet propose les mécaniques du jeu de stratégie 4X original avec une charge matérielle nulle et un support élevé des mods.
 
-- ★ 11 697
+- ★ 11 706
 - Kotlin
 - GitHub Trending · 2026-06-18
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 11,697 → 11,706, dernière version 5.0.6 (6 décembre 2026).
 - **4 décembre 2026:** Étoiles 11,683 → 11,697, dernière version 5.0.5 (4 décembre 2026).
 - **30 novembre 2026:** Étoiles 11,634 → 11,683, dernière version 5.0.4 (30 novembre 2026).
 - **24 novembre 2026:** Étoiles 11,626 → 11,634, dernière version 5.0.3 (24 novembre 2026).
-- **22 novembre 2026:** Étoiles 11,605 → 11,626, dernière version 5.0.2 (22 novembre 2026).
 
 ## Ce que ça vous apporte
 

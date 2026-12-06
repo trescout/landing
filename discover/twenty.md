@@ -2,17 +2,17 @@
 
 **Twenty**, teknik ekiplere iş süreçlerine göre özelleştirilebilir modern bir CRM kurma imkânı veren açık kaynaklı bir **Salesforce alternatifidir**. Yapay zekâ destekli iş akışlarına odaklanan bu sistemi kendi sunucunuzda barındırabilirsiniz.
 
-- ★ 61.892
+- ★ 61.935
 - TypeScript
 - Lisans: özel
 - GitHub Trending · 26 May 2026
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 61.892 → 61.935, son sürüm twenty/v2.68.1 (5 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 61.558 → 61.892, son sürüm twenty/v2.67.0 (4 Aralık 2026).
 - **27 Kasım 2026:** Yıldız 61.545 → 61.558, son sürüm twenty/v2.65.0 (27 Kasım 2026).
 - **27 Kasım 2026:** Yıldız 61.465 → 61.545, son sürüm twenty/v2.64.1 (27 Kasım 2026).
-- **25 Kasım 2026:** Yıldız 61.372 → 61.465, son sürüm twenty/v2.63.0 (24 Kasım 2026).
 
 - **Kimin için:** Kendi CRM'ini kurmak isteyen teknik ekipler
 - **Zorluk:** İleri · self-host (geliştirici gerekir)

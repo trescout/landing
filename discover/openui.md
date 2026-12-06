@@ -2,12 +2,13 @@
 
 OpenUI, üretken kullanıcı arayüzleri (generative UI) oluşturmak için geliştirilmiş, çerçeveden bağımsız (framework-agnostic) tam yığın bir çatıdır. JSON formatına göre yüzde 67'ye kadar daha az belirteç (token) tüketen özel bir dil kullanan bu yapı, React, Vue, Svelte ve Angular gibi popüler web geliştirme araçları için çalışma zamanı desteği sunar.
 
-- ★ 17.766
+- ★ 18.778
 - TypeScript
 - GitHub Trending · 2026-12-04
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 17.766 → 18.778, son sürüm @openuidev/devtools@0.3.2 (4 Aralık 2026).
 - **5 Aralık 2026:** Yıldız 17.009 → 17.766, son sürüm @openuidev/devtools@0.3.2 (4 Aralık 2026).
 - **4 Aralık 2026:** Yıldız 16.973 → 17.009, son sürüm @openuidev/react-lang@1.2.1 (4 Aralık 2026).
 

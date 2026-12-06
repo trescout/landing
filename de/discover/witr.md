@@ -2,16 +2,16 @@
 
 Witr ist ein Befehlszeilentool, das Prozesse, Ports, Container oder Dateien im System überwacht und ermittelt, von welcher Quelle sie gestartet wurden. Diese Software, mit der Benutzer Aktivitäten auf dem System verfolgen können, bietet sowohl Unterstützung für die Befehlszeile (CLI) als auch für die textbasierte Benutzeroberfläche (TUI).
 
-- ★ 22.580
+- ★ 23.560
 - Go
 - GitHub Trending · 2026-08-08
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 22,580 → 23,560, neueste Version v0.4.0 (6. Dezember 2026).
 - **5. Oktober 2026:** Sterne 21,963 → 22,580, neueste Version v0.3.4 (4. Oktober 2026).
 - **31. August 2026:** Sterne 20,875 → 21,963, neueste Version v0.3.3 (24. Juni 2026).
 - **10. August 2026:** Sterne 19,853 → 20,875, neueste Version v0.3.3 (24. Juni 2026).
-- **8. August 2026:** Sterne 19,848 → 19,853, neueste Version v0.3.3 (24. Juni 2026).
 
 ## Was es bringt
 

@@ -2,16 +2,16 @@
 
 XiaoYouChR/Ghost-Downloader-3 est un outil de téléchargement de fichiers complet fonctionnant sur quatre plateformes différentes et prenant en charge presque tous les protocoles de téléchargement. Développé en langage Python, ce projet offre une structure capable d'étendre ses fonctionnalités grâce à des packs de fonctionnalités (feature packs) basés sur des plugins.
 
-- ★ 24 677
+- ★ 24 911
 - Python
 - GitHub Trending · 2026-11-20
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 24,677 → 24,911, dernière version v4.6.5 (6 décembre 2026).
 - **4 décembre 2026:** Étoiles 23,894 → 24,677, dernière version v4.6.4 (3 décembre 2026).
 - **3 décembre 2026:** Étoiles 22,623 → 23,894, dernière version v4.6.3 (1 décembre 2026).
 - **1 décembre 2026:** Étoiles 20,962 → 22,623, dernière version v4.6.3 (1 décembre 2026).
-- **29 novembre 2026:** Étoiles 20,279 → 20,962, dernière version v4.6.2 (29 novembre 2026).
 
 ## Ce que ça vous apporte
 

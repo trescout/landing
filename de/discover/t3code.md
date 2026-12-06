@@ -2,16 +2,16 @@
 
 T3Code ist ein Toolset, das zur Verbesserung und Standardisierung der Codequalität in TypeScript-basierten Projekten entwickelt wurde. Es bietet Entwicklern Automatisierungsunterstützung bei Typsicherheits- und Codebearbeitungsprozessen.
 
-- ★ 86.062
+- ★ 90.724
 - TypeScript
 - GitHub Trending · 2026-07-13
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 86,062 → 90,724, neueste Version v0.1.14 (5. Dezember 2026).
 - **1. Dezember 2026:** Sterne 81,795 → 86,062, neueste Version v0.1.13 (26. November 2026).
 - **27. November 2026:** Sterne 78,977 → 81,795, neueste Version v0.1.13 (26. November 2026).
 - **25. November 2026:** Sterne 74,403 → 78,977, neueste Version v0.1.12 (25. November 2026).
-- **23. November 2026:** Sterne 70,339 → 74,403, neueste Version v0.1.11 (20. November 2026).
 
 ## Was es bringt
 

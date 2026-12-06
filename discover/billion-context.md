@@ -2,16 +2,16 @@
 
 TypeScript ile geliştirilen billion-context, yapay zekâ modellerinin tek seferde işleyebildiği bilgi kapasitesini ifade eden bağlam penceresi (context window) üzerinde çalışan bir sıkıştırma eklentisidir. Bu araç, aylık uzun oturumlarda milyarlarca belirteci (token) daha küçük alanlara sığdırarak belirteç kullanımını beş kat azaltmayı hedefler.
 
-- ★ 8.706
+- ★ 9.105
 - TypeScript
 - GitHub Trending · 2026-11-08
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 8.706 → 9.105, son sürüm v0.1.219 (6 Aralık 2026).
 - **29 Kasım 2026:** Yıldız 8.641 → 8.706, son sürüm v0.1.218 (29 Kasım 2026).
 - **28 Kasım 2026:** Yıldız 7.855 → 8.641, son sürüm v0.1.217 (28 Kasım 2026).
 - **18 Kasım 2026:** Yıldız 7.582 → 7.855, son sürüm v0.1.216 (17 Kasım 2026).
-- **16 Kasım 2026:** Yıldız 7.314 → 7.582, son sürüm v0.1.215 (15 Kasım 2026).
 
 ## Ne kazandırır?
 

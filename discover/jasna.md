@@ -2,16 +2,16 @@
 
 Kruk2/jasna, videoları iyileştirmek için geliştirilmiş bir video onarım aracıdır (video restoration tool). Python diliyle yazılan bu proje, görüntü kalitesini artırmaya yönelik teknik süreçleri otomatize eder.
 
-- ★ 5.399
+- ★ 6.034
 - Python
 - GitHub Trending · 2026-10-19
 
 ## Güncelleme
 
+- **6 Aralık 2026:** Yıldız 5.399 → 6.034, son sürüm v0.13.0 (5 Aralık 2026).
 - **24 Kasım 2026:** Yıldız 5.020 → 5.399, son sürüm v0.12.4 (24 Kasım 2026).
 - **15 Kasım 2026:** Yıldız 4.603 → 5.020, son sürüm v0.12.3 (14 Kasım 2026).
 - **7 Kasım 2026:** Yıldız 4.295 → 4.603, son sürüm v0.12.2 (6 Kasım 2026).
-- **2 Kasım 2026:** Yıldız 3.317 → 4.295, son sürüm v0.12.1 (1 Kasım 2026).
 
 ## Ne kazandırır?
 

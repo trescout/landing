@@ -2,16 +2,16 @@
 
 Vorssaint-utils es un conjunto de herramientas de barra de menús de código abierto desarrollado para el sistema operativo macOS. Combina y ofrece muchas funciones diferentes, como control de audio basado en aplicaciones, monitorización del sistema, organización de ventanas y portapapeles, en una sola interfaz.
 
-- ★ 36.280
+- ★ 37.717
 - Swift
 - GitHub Trending · 2026-11-01
 
 ## Actualizaciones
 
+- **6 de diciembre de 2026:** Estrellas 36,280 → 37,717, última versión v3.4.6 (6 de diciembre de 2026).
 - **25 de noviembre de 2026:** Estrellas 34,334 → 36,280, última versión v3.4.5 (25 de noviembre de 2026).
 - **12 de noviembre de 2026:** Estrellas 33,936 → 34,334, última versión v3.4.4 (11 de noviembre de 2026).
 - **10 de noviembre de 2026:** Estrellas 32,146 → 33,936, última versión v3.4.3 (29 de octubre de 2026).
-- **1 de noviembre de 2026:** Estrellas 32,143 → 32,146, última versión v3.4.3 (29 de octubre de 2026).
 
 ## Qué aporta
 

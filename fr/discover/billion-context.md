@@ -2,16 +2,16 @@
 
 Développé avec TypeScript, billion-context est un plugin de compression fonctionnant sur la fenêtre de contexte, qui désigne la capacité d'information que les modèles d'intelligence artificielle peuvent traiter en une seule fois. Cet outil vise à réduire l'utilisation des jetons par cinq en faisant tenir des milliards de jetons (tokens) dans des espaces plus petits lors de longues sessions mensuelles.
 
-- ★ 8 706
+- ★ 9 105
 - TypeScript
 - GitHub Trending · 2026-11-08
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 8,706 → 9,105, dernière version v0.1.219 (6 décembre 2026).
 - **29 novembre 2026:** Étoiles 8,641 → 8,706, dernière version v0.1.218 (29 novembre 2026).
 - **28 novembre 2026:** Étoiles 7,855 → 8,641, dernière version v0.1.217 (28 novembre 2026).
 - **18 novembre 2026:** Étoiles 7,582 → 7,855, dernière version v0.1.216 (17 novembre 2026).
-- **16 novembre 2026:** Étoiles 7,314 → 7,582, dernière version v0.1.215 (15 novembre 2026).
 
 ## Ce que ça vous apporte
 

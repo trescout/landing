@@ -2,17 +2,17 @@
 
 Twenty ist eine Open-Source-Salesforce-Alternative, die es technischen Teams ermöglicht, ein modernes CRM aufzubauen, das an ihre Geschäftsprozesse angepasst werden kann. Sie können dieses System, das auf künstliche Intelligenz-gestützte Workflows setzt, auf Ihrem eigenen Server hosten.
 
-- ★ 61.892
+- ★ 61.935
 - TypeScript
 - Lisans: özel
 - GitHub Trending · 26 May 2026
 
 ## Aktualisierungen
 
+- **6. Dezember 2026:** Sterne 61,892 → 61,935, neueste Version twenty/v2.68.1 (5. Dezember 2026).
 - **4. Dezember 2026:** Sterne 61,558 → 61,892, neueste Version twenty/v2.67.0 (4. Dezember 2026).
 - **27. November 2026:** Sterne 61,545 → 61,558, neueste Version twenty/v2.65.0 (27. November 2026).
 - **27. November 2026:** Sterne 61,465 → 61,545, neueste Version twenty/v2.64.1 (27. November 2026).
-- **25. November 2026:** Sterne 61,372 → 61,465, neueste Version twenty/v2.63.0 (24. November 2026).
 
 ## Was es bringt
 

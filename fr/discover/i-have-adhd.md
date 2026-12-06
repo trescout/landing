@@ -2,16 +2,16 @@
 
 Développé pour rendre la sortie des agents de codage plus ciblée et organisée, i-have-adhd améliore l'expérience utilisateur en divisant les réponses complexes en plusieurs parties. Cette compétence basée sur Python standardise la présentation des informations par l'IA dans un format compatible avec le trouble déficitaire de l'attention avec hyperactivité (TDAH).
 
-- ★ 64 266
+- ★ 64 813
 - Python
 - GitHub Trending · 2026-07-22
 
 ## Mises à jour
 
+- **6 décembre 2026:** Étoiles 64,266 → 64,813, dernière version v0.5.0 (6 décembre 2026).
 - **4 décembre 2026:** Étoiles 60,910 → 64,266, dernière version v0.4.1 (19 octobre 2026).
 - **12 novembre 2026:** Étoiles 57,916 → 60,910, dernière version v0.4.1 (19 octobre 2026).
 - **20 octobre 2026:** Étoiles 56,851 → 57,916, dernière version v0.4.1 (19 octobre 2026).
-- **13 octobre 2026:** Étoiles 54,097 → 56,851.
 
 ## Ce que ça vous apporte
 

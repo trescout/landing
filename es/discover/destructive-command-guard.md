@@ -2,16 +2,16 @@
 
 Destructivo Command Guard es una capa de seguridad desarrollada para evitar comandos peligrosos de git y shell ejecutados por agentes de inteligencia artificial. Escrita en Rust, esta herramienta reduce los riesgos de pérdida de datos no deseados o daños al sistema al auditar los procesos de ejecución de comandos a nivel del sistema.
 
-- ★ 6.381
+- ★ 6.402
 - Rust
 - GitHub Trending · 2026-07-13
 
 ## Actualizaciones
 
+- **6 de diciembre de 2026:** Estrellas 6,381 → 6,402, última versión v0.18.1 (6 de diciembre de 2026).
 - **26 de noviembre de 2026:** Estrellas 6,378 → 6,381, última versión v0.17.2 (26 de noviembre de 2026).
 - **23 de noviembre de 2026:** Estrellas 6,373 → 6,378, última versión v0.17.1 (23 de noviembre de 2026).
 - **22 de noviembre de 2026:** Estrellas 6,238 → 6,373, última versión v0.17.0 (21 de noviembre de 2026).
-- **1 de noviembre de 2026:** Estrellas 6,114 → 6,238, última versión v0.16.0 (1 de noviembre de 2026).
 
 ## Qué aporta
 
