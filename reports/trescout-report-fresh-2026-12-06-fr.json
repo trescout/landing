@@ -1,0 +1,277 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-06",
+  "capturedAt": "2026-12-06T12:39:43.875Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "summary": "VoiceStudio est un outil de traitement vocal open source proposant des fonctionnalités telles que le clonage vocal, la conception sonore, le doublage vidéo et la transcription. Développé comme une alternative aux services payants comme ElevenLabs, ce logiciel permet de créer des livres audio et de dicter dans 646 langues différentes.",
+          "meta": "Python · ★ 123 857 · +756 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "debpalash/VoiceStudio",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 123857,
+              "engagementCount": 756,
+              "rank": 7,
+              "extra": {
+                "starsToday": 756
+              }
+            },
+            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+          }
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "summary": "Développé avec Python, icm-architect vous permet de transformer des idées ou des problèmes en espaces de travail ICM, une architecture d'agent d'intelligence artificielle. Il fonctionne comme un outil qui réorganise les structures de dossiers existantes pour en faire une architecture d'agent (agent architecture).",
+          "meta": "Python · ★ 6 653 · +2 810 aujourd'hui",
+          "snapshot": {
+            "sourceId": "RinDig/icm-architect",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 6653,
+              "engagementCount": 2810,
+              "rank": 8,
+              "extra": {
+                "starsToday": 2810
+              }
+            },
+            "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "summary": "Anthropic et OpenAI ont publié une déclaration commune sur les développements récents dans le domaine de la cryptographie. Les entreprises évaluent l'impact des progrès dans ce domaine sur la sécurité des systèmes d'intelligence artificielle.",
+          "meta": "1 137 votes · 758 commentaires",
+          "snapshot": {
+            "sourceId": "50775641",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 1137,
+              "engagementCount": 758,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50775641",
+                  "popularity": 1137,
+                  "engagementCount": 758
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-05T17:22:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50775641"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50775641",
+              "popularity": 1137,
+              "engagementCount": 758
+            }
+          ]
+        },
+        {
+          "title": "Owls in Towels",
+          "url": "https://owlsintowels.org/",
+          "summary": "Owls in Towels est un site web qui rassemble des images de chouettes enveloppées dans des serviettes ainsi que des informations sur ces créatures. La plateforme offre une ressource numérique où les utilisateurs peuvent accéder à du contenu sur les chouettes.",
+          "meta": "519 votes · 50 commentaires",
+          "snapshot": {
+            "sourceId": "50761662",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 519,
+              "engagementCount": 50,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50761662",
+                  "popularity": 519,
+                  "engagementCount": 50
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-04T14:55:21Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50761662"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50761662",
+              "popularity": 519,
+              "engagementCount": 50
+            }
+          ]
+        },
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "summary": "Mistral Vibe, développé par Mistral AI, est un agent de codage et une interface de chat IA conçus pour travailler sur de vastes bases de code (codebases). Connu auparavant sous le nom de Le Chat, cet outil aide les utilisateurs à automatiser leurs flux de travail et à gérer les processus d'écriture de code dans des projets logiciels complexes.",
+          "meta": "434 votes · 151 commentaires",
+          "snapshot": {
+            "sourceId": "50774578",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 434,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50774578",
+                  "popularity": 434,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-05T15:38:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50774578",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50774578",
+              "popularity": 434,
+              "engagementCount": 151
+            }
+          ]
+        },
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "summary": "La méthode permettant aux agents d'intelligence artificielle d'interroger leurs propres journaux d'événements (event logs) obtient les meilleurs résultats (SOTA) sur tous les benchmarks de mémoire de base. Cette approche montre que la capacité de mémoire des agents peut évoluer avec leur niveau d'intelligence.",
+          "meta": "384 votes · 121 commentaires",
+          "snapshot": {
+            "sourceId": "50779419",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 384,
+              "engagementCount": 121,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50779419",
+                  "popularity": 384,
+                  "engagementCount": 121
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-06T00:06:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50779419",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50779419",
+              "popularity": 384,
+              "engagementCount": 121
+            }
+          ]
+        },
+        {
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "url": "https://www.openbridge.no/",
+          "summary": "OpenBridge est un standard moderne développé pour les interfaces utilisateur (UI) industrielles. Ce standard vise à créer un langage de conception cohérent et fonctionnel pour les panneaux de contrôle des systèmes industriels.",
+          "meta": "352 votes · 75 commentaires",
+          "snapshot": {
+            "sourceId": "50778049",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 352,
+              "engagementCount": 75,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50778049",
+                  "popularity": 352,
+                  "engagementCount": 75
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-05T21:31:51Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50778049"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50778049",
+              "popularity": 352,
+              "engagementCount": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": []
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent architecture",
+      "explanation": "Ordre de prise de décision et d'exécution suivi par les agents d'intelligence artificielle lors de l'accomplissement de leurs tâches."
+    },
+    {
+      "term": "codebases",
+      "explanation": "L'ensemble de tous les fichiers de code source constituant un projet logiciel."
+    },
+    {
+      "term": "event logs",
+      "explanation": "Données historiques dans lesquelles les opérations effectuées dans un système ou un logiciel sont enregistrées avec un horodatage."
+    },
+    {
+      "term": "SOTA",
+      "explanation": "Terme désignant le niveau de performance le plus élevé pouvant être atteint dans un domaine."
+    },
+    {
+      "term": "UI",
+      "explanation": "Écran visuel et panneau de contrôle permettant à l'utilisateur d'interagir avec un logiciel ou un appareil."
+    }
+  ]
+}

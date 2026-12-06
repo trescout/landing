@@ -1,0 +1,788 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-06",
+  "capturedAt": "2026-12-06T12:39:43.875Z",
+  "editorial": "Today, autonomous research agents and visual processing technologies are at the forefront of the developer ecosystem. The joint statement published by Anthropic and OpenAI on cryptography signals a new era of collaboration for secure artificial intelligence systems.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata",
+          "summary": "Niko1221/Strata is an inference engine that enables running large artificial intelligence models on standard consumer hardware. This C++-based software, which offers one-click installation on Windows, Linux, and macOS operating systems, is compatible with Intel, AMD, Nvidia, and Apple hardware.",
+          "meta": "C++ · ★ 52,694 · +1,171 today",
+          "snapshot": {
+            "sourceId": "Niko1221/Strata",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 52694,
+              "engagementCount": 1171,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1171
+              }
+            },
+            "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+          }
+        },
+        {
+          "title": "bitcoin/bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "summary": "Bitcoin Core is the integration and development repository for the core software that powers the Bitcoin network. Written in C++, this project serves as the reference client that implements the Bitcoin protocol.",
+          "meta": "C++ · ★ 91,445 · +276 today",
+          "snapshot": {
+            "sourceId": "bitcoin/bitcoin",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 91445,
+              "engagementCount": 276,
+              "rank": 2,
+              "extra": {
+                "starsToday": 276,
+                "baglam": "readme"
+              }
+            },
+            "description": "Bitcoin Core integration/staging tree. Bitcoin Core integration/staging tree ====================================="
+          }
+        },
+        {
+          "title": "andrewyng/openworker",
+          "url": "https://github.com/andrewyng/openworker",
+          "summary": "Developed by Andrew Ng, openworker is a Python project that allows users to utilize their choice of local or cloud-based models. The project enables the management of permissions for artificial intelligence agents and the determination of which actions require approval.",
+          "meta": "Python · ★ 21,069 · +423 today",
+          "snapshot": {
+            "sourceId": "andrewyng/openworker",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 21069,
+              "engagementCount": 423,
+              "rank": 3,
+              "extra": {
+                "starsToday": 423,
+                "baglam": "readme"
+              }
+            },
+            "description": "Bring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval."
+          }
+        },
+        {
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "summary": "omlx is a large language model (LLM) inference server that offers continuous batching and SSD caching support on Apple Silicon processors. Manageable via the macOS menu bar, this tool makes it easier to run local artificial intelligence models on Apple Silicon-equipped devices.",
+          "meta": "Python · ★ 24,610 · +307 today",
+          "snapshot": {
+            "sourceId": "jundot/omlx",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 24610,
+              "engagementCount": 307,
+              "rank": 4,
+              "extra": {
+                "starsToday": 307,
+                "baglam": "readme"
+              }
+            },
+            "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar. Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5)."
+          }
+        },
+        {
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "summary": "Infisical is an open-source platform that provides security infrastructure for passwords, certificates, access permissions, and artificial intelligence agents. Teams use this platform to centralize sensitive data protection and privileged access management processes.",
+          "meta": "TypeScript · ★ 32,281 · +702 today",
+          "snapshot": {
+            "sourceId": "Infisical/infisical",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 32281,
+              "engagementCount": 702,
+              "rank": 5,
+              "extra": {
+                "starsToday": 702,
+                "baglam": "readme"
+              }
+            },
+            "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. Infisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access."
+          }
+        },
+        {
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "summary": "ChromeDevTools/chrome-devtools-mcp allows coding assistants (such as Antigravity, Claude, Cursor, or Copilot) to inspect and control a live Chrome browser. Offered as a Model Context Protocol server and command-line interface, this tool provides automation, debugging, and performance analysis capabilities in AI-assisted software development processes.",
+          "meta": "TypeScript · ★ 61,175 · +405 today",
+          "snapshot": {
+            "sourceId": "ChromeDevTools/chrome-devtools-mcp",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 61175,
+              "engagementCount": 405,
+              "rank": 6,
+              "extra": {
+                "starsToday": 405,
+                "baglam": "readme"
+              }
+            },
+            "description": "Chrome DevTools for coding agents. Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis."
+          }
+        },
+        {
+          "title": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "summary": "VoiceStudio is an open-source audio processing tool that offers features such as voice cloning, sound design, video dubbing, and transcription. Developed as an alternative to paid services like ElevenLabs, this software allows for the creation of audiobooks and dictation in 646 different languages.",
+          "meta": "Python · ★ 123,857 · +756 today",
+          "snapshot": {
+            "sourceId": "debpalash/VoiceStudio",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 123857,
+              "engagementCount": 756,
+              "rank": 7,
+              "extra": {
+                "starsToday": 756
+              }
+            },
+            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+          }
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "summary": "Developed with Python, icm-architect allows you to transform ideas or problems into ICM workspaces, which is an artificial intelligence agent architecture. It functions as a tool that reorganizes existing folder structures into an agent architecture.",
+          "meta": "Python · ★ 6,653 · +2,810 today",
+          "snapshot": {
+            "sourceId": "RinDig/icm-architect",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 6653,
+              "engagementCount": 2810,
+              "rank": 8,
+              "extra": {
+                "starsToday": 2810
+              }
+            },
+            "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+          }
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Unsloth is an interface developed for running and training large language models (LLMs) and diffusion models on local computers. It provides support for GGUF, MLX, and various artificial intelligence models, enabling the management of models in a local environment.",
+          "meta": "Python · ★ 81,439 · +476 today",
+          "snapshot": {
+            "sourceId": "unslothai/unsloth",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 81439,
+              "engagementCount": 476,
+              "rank": 9,
+              "extra": {
+                "starsToday": 476
+              }
+            },
+            "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          }
+        },
+        {
+          "title": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui",
+          "summary": "OpenUI is a framework-agnostic infrastructure developed for creating generative AI-supported interfaces (generative UI). Compatible with popular web development tools such as React, Vue, Svelte, and Angular, this system uses a unique language structure that consumes less data than the JSON format.",
+          "meta": "TypeScript · ★ 18,757 · +1,055 today",
+          "snapshot": {
+            "sourceId": "thesysdev/openui",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 18757,
+              "engagementCount": 1055,
+              "rank": 10,
+              "extra": {
+                "starsToday": 1055,
+                "baglam": "readme"
+              }
+            },
+            "description": "The Open Standard for Generative UI. OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON."
+          }
+        },
+        {
+          "title": "ArnasDon/wacrm",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "summary": "ArnasDon/wacrm offers a self-hostable template for customer relationship management (CRM) processes conducted via WhatsApp. With features like a shared inbox, sales funnels, and no-code automation creation, it provides businesses with a customizable communication infrastructure.",
+          "meta": "TypeScript · ★ 3,410 · +357 today",
+          "snapshot": {
+            "sourceId": "ArnasDon/wacrm",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3410,
+              "engagementCount": 357,
+              "rank": 11,
+              "extra": {
+                "starsToday": 357
+              }
+            },
+            "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "summary": "Anthropic and OpenAI have published a joint statement on current developments in the field of cryptography. The companies are evaluating the impact of advancements in this area on the security of artificial intelligence systems.",
+          "meta": "1,137 points · 758 comments",
+          "snapshot": {
+            "sourceId": "50775641",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 1137,
+              "engagementCount": 758,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50775641",
+                  "popularity": 1137,
+                  "engagementCount": 758
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-05T17:22:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50775641"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50775641",
+              "popularity": 1137,
+              "engagementCount": 758
+            }
+          ]
+        },
+        {
+          "title": "Owls in Towels",
+          "url": "https://owlsintowels.org/",
+          "summary": "Owls in Towels is a website that brings together images of owls wrapped in towels and information about these creatures. The platform provides a digital resource where users can access content about owls.",
+          "meta": "519 points · 50 comments",
+          "snapshot": {
+            "sourceId": "50761662",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 519,
+              "engagementCount": 50,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50761662",
+                  "popularity": 519,
+                  "engagementCount": 50
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-04T14:55:21Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50761662"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50761662",
+              "popularity": 519,
+              "engagementCount": 50
+            }
+          ]
+        },
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "summary": "Mistral Vibe, developed by Mistral AI, is a coding agent and AI chat interface designed to work on large codebases. Previously known as Le Chat, this tool helps users automate their workflows and manage coding processes in complex software projects.",
+          "meta": "434 points · 151 comments",
+          "snapshot": {
+            "sourceId": "50774578",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 434,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50774578",
+                  "popularity": 434,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-05T15:38:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50774578",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50774578",
+              "popularity": 434,
+              "engagementCount": 151
+            }
+          ]
+        },
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "summary": "The method that allows AI agents to query their own event logs achieves state-of-the-art (SOTA) results across all major memory benchmarks. This approach demonstrates that the memory capacity of agents can scale alongside their intelligence level.",
+          "meta": "384 points · 121 comments",
+          "snapshot": {
+            "sourceId": "50779419",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 384,
+              "engagementCount": 121,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50779419",
+                  "popularity": 384,
+                  "engagementCount": 121
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-06T00:06:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50779419",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50779419",
+              "popularity": 384,
+              "engagementCount": 121
+            }
+          ]
+        },
+        {
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "url": "https://www.openbridge.no/",
+          "summary": "OpenBridge is a modern standard developed for industrial user interfaces (UI). This standard aims to create a consistent and functional design language for the control panels of industrial systems.",
+          "meta": "352 points · 75 comments",
+          "snapshot": {
+            "sourceId": "50778049",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 352,
+              "engagementCount": 75,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50778049",
+                  "popularity": 352,
+                  "engagementCount": 75
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-05T21:31:51Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50778049"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50778049",
+              "popularity": 352,
+              "engagementCount": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Qwen/Qwen4-35B-A3B, shared on Hugging Face, is an AI model capable of converting visual and text inputs into text. Designed for efficient inference, the Qwen4 architecture is particularly preferred for local and self-hosted installations.",
+          "meta": "♥ 5,514 · 102,783 downloads",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-06T12:39:44.044Z",
+            "metadata": {
+              "popularity": 5514,
+              "engagementCount": 102783,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 4875,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "summary": "Amazon-FMR/Ergo is an open-weights text-generation model developed for software engineering and agentic workflows. Featuring a 1.1 trillion parameter mixture-of-experts architecture, the model aims to perform long-term tasks quickly and cost-effectively with a 1 million token context window.",
+          "meta": "♥ 2,434 · 22,534 downloads",
+          "snapshot": {
+            "sourceId": "Amazon-FMR/Ergo",
+            "capturedAt": "2026-12-06T12:39:44.044Z",
+            "metadata": {
+              "popularity": 2434,
+              "engagementCount": 22534,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1966,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "ergo",
+                  "text-generation",
+                  "conversational",
+                  "moe",
+                  "coding",
+                  "en",
+                  "base_model:Amazon-FMR/Ergo-bf16",
+                  "base_model:quantized:Amazon-FMR/Ergo-bf16",
+                  "license:other",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "mxfp4",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "unsloth/Qwen4-35B-A3B-GGUF, shared on Hugging Face, is an AI model with image and text processing capabilities. Based on the Qwen4 architecture, this work was developed for efficient inference in local and self-hosted installations.",
+          "meta": "♥ 1,969 · 11,246,009 downloads",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-06T12:39:44.044Z",
+            "metadata": {
+              "popularity": 1969,
+              "engagementCount": 11246009,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1772,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "Unlimited-SVG, developed by Baidu, is a vision-text-to-text model designed to generate scalable vector graphics (SVG) from complex images. Based on DeepSeek-OCR technology, this model aims to solve the slowdown issues caused by high token usage in complex image processing tasks that require long-context.",
+          "meta": "♥ 2,397 · 25,432 downloads",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-06T12:39:44.044Z",
+            "metadata": {
+              "popularity": 2397,
+              "engagementCount": 25432,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 1650,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        },
+        {
+          "title": "thinkingmachines/Inkling-2-Mini",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "Inkling-2-Mini, shared on Hugging Face, is a multimodal AI model that processes text and image inputs to produce text outputs. Supporting various programming languages in addition to English and other languages, this general-purpose model is designed to process different types of data.",
+          "meta": "♥ 4,000 · 350,195 downloads",
+          "snapshot": {
+            "sourceId": "thinkingmachines/Inkling-2-Mini",
+            "capturedAt": "2026-12-06T12:39:44.044Z",
+            "metadata": {
+              "popularity": 4000,
+              "engagementCount": 350195,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 684,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "inkling2_loop",
+                  "image-text-to-text",
+                  "conversational",
+                  "moe",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "modelopt",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+          "url": "https://huggingface.co/papers/2612.04936",
+          "summary": "Copanion, shared by Hugging Face, is a reliable autonomous research agent aimed at accelerating scientific discovery processes. The system provides a framework built on three core principles to overcome issues such as hallucinations and insufficient verification experienced by existing AI models.",
+          "meta": "2 likes · 2 comments",
+          "snapshot": {
+            "sourceId": "2612.04936",
+            "capturedAt": "2026-12-06T12:39:44.059Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04936",
+                "publishedAt": "2026-12-03T00:00:00.000Z"
+              }
+            },
+            "description": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-"
+          }
+        },
+        {
+          "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+          "url": "https://huggingface.co/papers/2610.10703",
+          "summary": "The 'Seeing Through the Glare' paper presents a multi-source benchmark and an Ocular-Adaptive Pixel MeanFlow method for removing reflections from eyeglass lenses. This study aims to correct image distortions caused by reflections in face-focused applications like smartphone imaging and video conferencing, while preserving the person's natural appearance.",
+          "meta": "0 likes · 2 comments",
+          "snapshot": {
+            "sourceId": "2610.10703",
+            "capturedAt": "2026-12-06T12:39:44.059Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 2,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2610.10703",
+                "publishedAt": "2026-11-21T00:00:00.000Z",
+                "githubRepo": "https://github.com/NTU-AI4X/OcuFlow",
+                "githubStars": 8
+              }
+            },
+            "description": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection conditions, constraining generalization to complex real-world scenes and systematic evaluation. We int"
+          }
+        },
+        {
+          "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+          "url": "https://huggingface.co/papers/2612.02599",
+          "summary": "ARC3D is a system that converts outdoor driving scenes into three-dimensional models using multi-angle videos and LiDAR data. Using a Large Language Model (LLM)-based agent, this structure runs a control loop to reconstruct scenes completely and in an object-decomposable manner.",
+          "meta": "1 likes · 2 comments",
+          "snapshot": {
+            "sourceId": "2612.02599",
+            "capturedAt": "2026-12-06T12:39:44.059Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02599",
+                "publishedAt": "2026-12-01T00:00:00.000Z",
+                "githubRepo": "https://github.com/nicolasugrinovic/ARC3D",
+                "githubStars": 27
+              }
+            },
+            "description": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a "
+          }
+        },
+        {
+          "title": "IPE: Inverse Physics Engine for Video",
+          "url": "https://huggingface.co/papers/2612.06280",
+          "summary": "IPE (Inverse Physics Engine), shared on Hugging Face, is a feed-forward network that directly extracts motion-governing physical properties from real videos. This method estimates physical attributes by analyzing object dynamics without the need to set up a separate simulator for each scene.",
+          "meta": "2 likes · 2 comments",
+          "snapshot": {
+            "sourceId": "2612.06280",
+            "capturedAt": "2026-12-06T12:39:44.059Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06280",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/IPE",
+                "githubStars": 4
+              }
+            },
+            "description": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-c"
+          }
+        },
+        {
+          "title": "Diffusion-Based View Synthesis Revisited",
+          "url": "https://huggingface.co/papers/2612.06207",
+          "summary": "The 'Diffusion-Based View Synthesis Revisited' paper focuses on adapting pre-trained video diffusion models for novel view synthesis. The study aims to synthesize images without the need for geometric constraints by using a method that trains only the missing parts while preserving the existing capabilities of the base model.",
+          "meta": "7 likes · 4 comments",
+          "snapshot": {
+            "sourceId": "2612.06207",
+            "capturedAt": "2026-12-06T12:39:44.059Z",
+            "metadata": {
+              "popularity": 7,
+              "engagementCount": 4,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.06207",
+                "publishedAt": "2026-12-03T00:00:00.000Z",
+                "githubRepo": "https://github.com/phai-lab/ViewNext",
+                "githubStars": 94
+              }
+            },
+            "description": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what it lacks. Probing a frozen video model, we find that it can already transfer content from a referen"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "inference engine",
+      "explanation": "A software component that enables artificial intelligence models to make predictions on new data after being trained."
+    },
+    {
+      "term": "continuous batching",
+      "explanation": "A method that increases processing speed by handling a large number of requests to an artificial intelligence model continuously and concurrently without queuing."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Artificial intelligence models trained on massive amounts of data that can understand human language and generate text."
+    },
+    {
+      "term": "inference",
+      "explanation": "The process of a trained artificial intelligence model analyzing new data provided to it and producing a result or prediction."
+    },
+    {
+      "term": "open source",
+      "explanation": "A type of software whose source code is open for anyone to inspect, modify, and improve."
+    },
+    {
+      "term": "Model Context Protocol",
+      "explanation": "A connection protocol that allows artificial intelligence models to communicate with different data sources in a secure and standardized way."
+    },
+    {
+      "term": "agent architecture",
+      "explanation": "The decision-making and processing order that artificial intelligence agents follow while performing their tasks."
+    },
+    {
+      "term": "generative UI",
+      "explanation": "Software interfaces that are created or shaped instantly by artificial intelligence according to the user's current needs."
+    },
+    {
+      "term": "framework-agnostic",
+      "explanation": "A system capable of running in any environment without being dependent on a specific software infrastructure or library."
+    },
+    {
+      "term": "CRM",
+      "explanation": "A management system that allows companies to regularly track their interactions and relationships with their customers."
+    },
+    {
+      "term": "codebases",
+      "explanation": "The entirety of all source code files that make up a software project."
+    },
+    {
+      "term": "event logs",
+      "explanation": "Historical data where operations occurring in a system or software are recorded along with timestamps."
+    },
+    {
+      "term": "SOTA",
+      "explanation": "A term expressing the highest performance level achievable in a field."
+    },
+    {
+      "term": "UI",
+      "explanation": "The visual screen and control panel that allows a user to interact with software or a device."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Hosting software on the user's own servers instead of using third-party services."
+    },
+    {
+      "term": "agentic workflows",
+      "explanation": "Workflows where artificial intelligence agents plan and follow steps on their own to solve complex tasks."
+    }
+  ]
+}

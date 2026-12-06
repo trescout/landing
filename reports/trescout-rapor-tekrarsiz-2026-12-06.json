@@ -1,0 +1,277 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-06",
+  "capturedAt": "2026-12-06T12:39:43.875Z",
+  "editorial": "Rapora dahil edilen içerikler 30 gün boyunca tekrarlanmaz. Bu sürenin sonunda gündemde kalmaya devam eden kayıtlar, \"yeniden gündemde\" etiketiyle tekrar listelenir.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "summary": "VoiceStudio, ses klonlama, ses tasarımı, video dublajı ve transkripsiyon gibi işlemler sunan açık kaynaklı bir ses işleme aracıdır. ElevenLabs gibi ücretli servislere alternatif olarak geliştirilen bu yazılım, 646 farklı dilde sesli kitap oluşturma ve dikte etme imkânı tanır.",
+          "meta": "Python · ★ 123.857 · +756 bugün",
+          "snapshot": {
+            "sourceId": "debpalash/VoiceStudio",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 123857,
+              "engagementCount": 756,
+              "rank": 7,
+              "extra": {
+                "starsToday": 756
+              }
+            },
+            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+          },
+          "returning": true
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
+          "summary": "Python ile geliştirilen icm-architect, fikirleri veya problemleri bir yapay zekâ ajanı mimarisi olan ICM çalışma alanlarına dönüştürmenize olanak tanıyor. Mevcut klasör yapılarını yeniden düzenleyerek bunları birer ajan mimarisi (agent architecture) haline getiren bir araç olarak işlev görüyor.",
+          "meta": "Python · ★ 6.653 · +2.810 bugün",
+          "snapshot": {
+            "sourceId": "RinDig/icm-architect",
+            "capturedAt": "2026-12-06T12:39:44.859Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 6653,
+              "engagementCount": 2810,
+              "rank": 8,
+              "extra": {
+                "starsToday": 2810
+              }
+            },
+            "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "summary": "Anthropic ve OpenAI, kriptografi alanındaki güncel gelişmeler üzerine ortak bir bildiri yayımladı. Şirketler, bu alandaki ilerlemelerin yapay zekâ sistemlerinin güvenliği üzerindeki etkilerini değerlendiriyor.",
+          "meta": "1.137 oy · 758 yorum",
+          "snapshot": {
+            "sourceId": "50775641",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 1137,
+              "engagementCount": 758,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50775641",
+                  "popularity": 1137,
+                  "engagementCount": 758
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-05T17:22:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50775641"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50775641",
+              "popularity": 1137,
+              "engagementCount": 758
+            }
+          ]
+        },
+        {
+          "title": "Owls in Towels",
+          "url": "https://owlsintowels.org/",
+          "summary": "Owls in Towels, baykuşların havlularla sarılı olduğu görselleri ve bu canlılara dair bilgileri bir araya getiren bir internet sitesidir. Platform, kullanıcıların baykuşlar hakkında içeriklere erişebileceği dijital bir kaynak sunar.",
+          "meta": "519 oy · 50 yorum",
+          "snapshot": {
+            "sourceId": "50761662",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 519,
+              "engagementCount": 50,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50761662",
+                  "popularity": 519,
+                  "engagementCount": 50
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-04T14:55:21Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50761662"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50761662",
+              "popularity": 519,
+              "engagementCount": 50
+            }
+          ]
+        },
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "summary": "Mistral AI tarafından geliştirilen Mistral Vibe, geniş kod tabanları (codebases) üzerinde çalışmak üzere tasarlanmış bir kodlama ajanı ve yapay zekâ sohbet arayüzüdür. Daha önce Le Chat olarak bilinen bu araç, kullanıcıların iş akışlarını otomatikleştirmelerine ve karmaşık yazılım projelerinde kod yazma süreçlerini yönetmelerine yardımcı olur.",
+          "meta": "434 oy · 151 yorum",
+          "snapshot": {
+            "sourceId": "50774578",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 434,
+              "engagementCount": 151,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50774578",
+                  "popularity": 434,
+                  "engagementCount": 151
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-05T15:38:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50774578",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Vibe (formerly Le Chat) is Mistral's AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50774578",
+              "popularity": 434,
+              "engagementCount": 151
+            }
+          ]
+        },
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "summary": "Yapay zekâ ajanlarının kendi olay günlüklerini (event logs) sorgulamasına izin veren yöntem, tüm temel bellek kıyaslamalarında en iyi sonuçları (SOTA) veriyor. Bu yaklaşım, ajanların bellek kapasitesinin zekâ düzeyiyle birlikte ölçeklenebildiğini gösteriyor.",
+          "meta": "384 oy · 121 yorum",
+          "snapshot": {
+            "sourceId": "50779419",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 384,
+              "engagementCount": 121,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50779419",
+                  "popularity": 384,
+                  "engagementCount": 121
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-06T00:06:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50779419",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50779419",
+              "popularity": 384,
+              "engagementCount": 121
+            }
+          ]
+        },
+        {
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "url": "https://www.openbridge.no/",
+          "summary": "OpenBridge, endüstriyel kullanıcı arayüzleri (UI) için geliştirilmiş modern bir standarttır. Bu standart, endüstriyel sistemlerin kontrol panellerinde tutarlı ve işlevsel bir tasarım dili oluşturmayı hedefler.",
+          "meta": "352 oy · 75 yorum",
+          "snapshot": {
+            "sourceId": "50778049",
+            "capturedAt": "2026-12-06T12:39:44.131Z",
+            "metadata": {
+              "popularity": 352,
+              "engagementCount": 75,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50778049",
+                  "popularity": 352,
+                  "engagementCount": 75
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-05T21:31:51Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50778049"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50778049",
+              "popularity": 352,
+              "engagementCount": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": []
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent architecture",
+      "explanation": "Yapay zekâ ajanlarının görevlerini yerine getirirken izledikleri karar verme ve işlem yapma düzeni."
+    },
+    {
+      "term": "codebases",
+      "explanation": "Bir yazılım projesini oluşturan tüm kaynak kod dosyalarının bütünü."
+    },
+    {
+      "term": "event logs",
+      "explanation": "Sistemde veya yazılımda gerçekleşen işlemlerin zaman damgasıyla birlikte kaydedildiği geçmiş veriler."
+    },
+    {
+      "term": "SOTA",
+      "explanation": "Bir alanda ulaşılabilecek en yüksek performans seviyesini ifade eden terim."
+    },
+    {
+      "term": "UI",
+      "explanation": "Kullanıcının bir yazılım veya cihazla etkileşime girmesini sağlayan görsel ekran ve kontrol paneli."
+    }
+  ]
+}
