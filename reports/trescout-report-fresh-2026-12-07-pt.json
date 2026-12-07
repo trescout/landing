@@ -1,0 +1,527 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-07",
+  "capturedAt": "2026-12-07T16:41:25.217Z",
+  "editorial": "O conteúdo incluído no relatório não se repete por 30 dias. Os posts que permanecerem na agenda após esse período serão listados novamente com a tag “na agenda novamente”.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "summary": "",
+          "meta": "C++ · ★ 3.890 · +304 hoje",
+          "snapshot": {
+            "sourceId": "jesdga95/basalt",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 3890,
+              "engagementCount": 304,
+              "rank": 6,
+              "extra": {
+                "starsToday": 304,
+                "baglam": "readme"
+              }
+            },
+            "description": "Local inference engine optimized for NVIDIA Blackwell. Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash."
+          }
+        },
+        {
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "summary": "",
+          "meta": "Rust · ★ 11.402 · +1.026 hoje",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "magnitudedev/magnitude",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 11402,
+              "engagementCount": 1026,
+              "rank": 7,
+              "extra": {
+                "starsToday": 1026
+              }
+            },
+            "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+          }
+        },
+        {
+          "title": "lukasz-madon/awesome-remote-job",
+          "url": "https://github.com/lukasz-madon/awesome-remote-job",
+          "summary": "",
+          "meta": "★ 53.893 · +1.076 hoje",
+          "snapshot": {
+            "sourceId": "lukasz-madon/awesome-remote-job",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "popularity": 53893,
+              "engagementCount": 1076,
+              "rank": 10,
+              "extra": {
+                "starsToday": 1076,
+                "baglam": "readme"
+              }
+            },
+            "description": "A curated list of awesome remote jobs and resources. Inspired by A curated list of awesome remote working resources."
+          }
+        },
+        {
+          "title": "flectar/mail",
+          "url": "https://github.com/flectar/mail",
+          "summary": "",
+          "meta": "Rust · ★ 2.719 · +268 hoje",
+          "snapshot": {
+            "sourceId": "flectar/mail",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 2719,
+              "engagementCount": 268,
+              "rank": 11,
+              "extra": {
+                "starsToday": 268
+              }
+            },
+            "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle."
+          }
+        },
+        {
+          "title": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI",
+          "summary": "",
+          "meta": "JavaScript · ★ 32.052 · +138 hoje",
+          "snapshot": {
+            "sourceId": "jackwener/OpenCLI",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 32052,
+              "engagementCount": 138,
+              "rank": 12,
+              "extra": {
+                "starsToday": 138,
+                "baglam": "readme"
+              }
+            },
+            "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. OpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative. Navigate, inspect, click, fill forms, extract, and screenshot websites without a site adapter. Built-in adapters add reusable, deterministic site commands. See OpenCLI vs agent-browser and migration."
+          }
+        },
+        {
+          "title": "avelino/awesome-go",
+          "url": "https://github.com/avelino/awesome-go",
+          "summary": "",
+          "meta": "Go · ★ 198.078 · +210 hoje",
+          "snapshot": {
+            "sourceId": "avelino/awesome-go",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 198078,
+              "engagementCount": 210,
+              "rank": 14,
+              "extra": {
+                "starsToday": 210,
+                "baglam": "readme"
+              }
+            },
+            "description": "A curated list of awesome Go frameworks, libraries and software. We use the Golang Bridge community Slack for instant communication, follow the form here to join."
+          }
+        },
+        {
+          "title": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "summary": "",
+          "meta": "JavaScript · ★ 105.111 · +713 hoje",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "tt-a1i/archify",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 105111,
+              "engagementCount": 713,
+              "rank": 15,
+              "extra": {
+                "starsToday": 713
+              }
+            },
+            "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more."
+          }
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "",
+          "meta": "Python · ★ 8.349 · +751 hoje",
+          "snapshot": {
+            "sourceId": "BitterSecurity/Decepticon",
+            "capturedAt": "2026-12-07T16:41:26.745Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 8349,
+              "engagementCount": 751,
+              "rank": 16,
+              "extra": {
+                "starsToday": 751,
+                "baglam": "readme"
+              }
+            },
+            "description": "Autonomous Hacking Agent for Red Team. These commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "url": "https://chetaslua.github.io/pelican-ride/",
+          "summary": "",
+          "meta": "650 pontos · 143 comentários",
+          "snapshot": {
+            "sourceId": "50790743",
+            "capturedAt": "2026-12-07T16:41:25.459Z",
+            "metadata": {
+              "popularity": 650,
+              "engagementCount": 143,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50790743",
+                  "popularity": 650,
+                  "engagementCount": 143
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-07T03:41:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50790743"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50790743",
+              "popularity": 650,
+              "engagementCount": 143
+            }
+          ]
+        },
+        {
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+          "summary": "",
+          "meta": "600 pontos · 99 comentários",
+          "snapshot": {
+            "sourceId": "50785014",
+            "capturedAt": "2026-12-07T16:41:25.459Z",
+            "metadata": {
+              "popularity": 600,
+              "engagementCount": 99,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50785014",
+                  "popularity": 600,
+                  "engagementCount": 99
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-06T16:20:37Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50785014",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "A Zürich law firm's office windows display some cryptic symbols. What do they mean?"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50785014",
+              "popularity": 600,
+              "engagementCount": 99
+            }
+          ]
+        },
+        {
+          "title": "I randomly started caring about coconut water",
+          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+          "summary": "",
+          "meta": "549 pontos · 338 comentários",
+          "snapshot": {
+            "sourceId": "50716851",
+            "capturedAt": "2026-12-07T16:41:25.459Z",
+            "metadata": {
+              "popularity": 549,
+              "engagementCount": 338,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50716851",
+                  "popularity": 549,
+                  "engagementCount": 338
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-01T16:14:11Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50716851"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50716851",
+              "popularity": 549,
+              "engagementCount": 338
+            }
+          ]
+        },
+        {
+          "title": "Hardware design rules you should never break",
+          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+          "summary": "",
+          "meta": "479 pontos · 144 comentários",
+          "snapshot": {
+            "sourceId": "50753954",
+            "capturedAt": "2026-12-07T16:41:25.459Z",
+            "metadata": {
+              "popularity": 479,
+              "engagementCount": 144,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50753954",
+                  "popularity": 479,
+                  "engagementCount": 144
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-03T23:23:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50753954",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Breaking just one of the rules in this video can mean a failed certification test, a pile of returns, or a battery fire in a customer's – PREDICTABLE DESIGNS"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50753954",
+              "popularity": 479,
+              "engagementCount": 144
+            }
+          ]
+        },
+        {
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "summary": "",
+          "meta": "432 pontos · 441 comentários",
+          "snapshot": {
+            "sourceId": "50787397",
+            "capturedAt": "2026-12-07T16:41:25.459Z",
+            "metadata": {
+              "popularity": 432,
+              "engagementCount": 441,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50787397",
+                  "popularity": 432,
+                  "engagementCount": 441
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-06T20:29:13Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50787397"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50787397",
+              "popularity": 432,
+              "engagementCount": 441
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "",
+          "meta": "♥ 1.325 · 3.389.710 downloads",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-07T16:41:25.347Z",
+            "metadata": {
+              "popularity": 1325,
+              "engagementCount": 3389710,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 680.4,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Based on Qwen/Qwen4-35B-A3B, a multimodal mixture-of-experts model. The GGUFs include the edit. The standalone adapter is available for the original BF16 model."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+          "url": "https://huggingface.co/papers/2612.07837",
+          "summary": "",
+          "meta": "0 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.07837",
+            "capturedAt": "2026-12-07T16:41:25.359Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.07837",
+                "publishedAt": "2026-12-04T00:00:00.000Z",
+                "githubRepo": "https://github.com/kyutai-labs/beyondpixels",
+                "githubStars": 0
+              }
+            },
+            "description": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-co"
+          }
+        },
+        {
+          "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+          "url": "https://huggingface.co/papers/2612.07857",
+          "summary": "",
+          "meta": "0 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.07857",
+            "capturedAt": "2026-12-07T16:41:25.359Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.07857",
+                "publishedAt": "2026-12-04T00:00:00.000Z",
+                "githubRepo": "https://github.com/yagobski/EvoPrivacy"
+              }
+            },
+            "description": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization conte"
+          }
+        },
+        {
+          "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+          "url": "https://huggingface.co/papers/2612.07718",
+          "summary": "",
+          "meta": "0 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.07718",
+            "capturedAt": "2026-12-07T16:41:25.359Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.07718",
+                "publishedAt": "2026-12-04T00:00:00.000Z"
+              }
+            },
+            "description": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models exhibit distinct linguistic styles, whose distinctiveness decreases with mod"
+          }
+        },
+        {
+          "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+          "url": "https://huggingface.co/papers/2612.07331",
+          "summary": "",
+          "meta": "7 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.07331",
+            "capturedAt": "2026-12-07T16:41:25.359Z",
+            "metadata": {
+              "popularity": 7,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.07331",
+                "publishedAt": "2026-12-04T00:00:00.000Z",
+                "githubRepo": "https://github.com/kkt94/suspicion-refusal",
+                "githubStars": 0
+              }
+            },
+            "description": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of "
+          }
+        },
+        {
+          "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+          "url": "https://huggingface.co/papers/2611.02509",
+          "summary": "",
+          "meta": "7 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.02509",
+            "capturedAt": "2026-12-07T16:41:25.359Z",
+            "metadata": {
+              "popularity": 7,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.02509",
+                "publishedAt": "2026-12-04T00:00:00.000Z",
+                "githubRepo": "https://github.com/kkt94/balloon-effect",
+                "githubStars": 2
+              }
+            },
+            "description": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can pass on unwanted traits. The intuitive defence is to find and forbid the tokens through which a trait shows, but how a trait's trace behaves under such bans, and what of it a student learns, has not been resolved. We closed a trait's outlets one by one in two stress tests, a preference chain and a "
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": []
+}
