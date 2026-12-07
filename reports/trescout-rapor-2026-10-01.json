@@ -28,26 +28,6 @@
           "streakDays": 3
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video dublaj gibi işlemleri tamamen yerel cihaz üzerinde gerçekleştiren açık kaynaklı bir ses işleme aracıdır. Ses sentezleme servisi ElevenLabs için geliştirilen bu alternatif, 646 dilde dikte, transkripsiyon ve sesli kitap oluşturma desteği sunar.",
-          "meta": "Python · ★ 50.989 · +3.483 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-01T10:59:06.654Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 50989,
-              "engagementCount": 3483,
-              "rank": 2,
-              "extra": {
-                "starsToday": 3483
-              }
-            }
-          },
-          "streakDays": 4
-        },
-        {
           "title": "mvschwarz/openrig",
           "url": "https://github.com/mvschwarz/openrig",
           "summary": "Openrig, yapay zekâ kodlama araçları Claude Code ve Codex'i tek bir sistemde birleştiren çoklu ajan (multi-agent) altyapısıdır. Bu yazılım, farklı yapay zekâ modellerinin birlikte çalışmasını sağlayarak yazılım geliştirme süreçlerinde iş birliğine dayalı bir çalışma ortamı sunar.",

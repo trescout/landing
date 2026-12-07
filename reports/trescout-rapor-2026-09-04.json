@@ -321,26 +321,6 @@
           "streakDays": 3
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video seslendirme gibi işlemleri internet bağlantısı gerektirmeden yapan açık kaynaklı bir ses işleme platformudur. Ses teknolojileri sunan ElevenLabs'e yerel ve ücretsiz bir alternatif olarak 646 farklı dilde metin okuma, transkripsiyon ve sesli kitap oluşturma imkânı tanır.",
-          "meta": "Python · ★ 16.802 · +1.672 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-04T08:34:58.652Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 16802,
-              "engagementCount": 1672,
-              "rank": 17,
-              "extra": {
-                "starsToday": 1672
-              }
-            }
-          },
-          "streakDays": 2
-        },
-        {
           "title": "f/prompts.chat",
           "url": "https://github.com/f/prompts.chat",
           "summary": "Prompts.chat, kullanıcıların yapay zekâ modelleri için hazırladıkları komutları (prompts) paylaştığı ve keşfettiği açık kaynaklı bir platformdur. Kurumsal kullanım için kendi sunucunuzda barındırabileceğiniz bu araç, komut kütüphanelerini gizlilik odaklı bir yapıda yönetmenize olanak tanır.",

@@ -8,25 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video dublaj gibi işlemleri internet bağlantısı olmadan gerçekleştiren açık kaynaklı bir ses işleme platformu. Ses sentezleme servisi ElevenLabs'e yerel bir alternatif sunarak 646 farklı dilde metin seslendirme, dikte ve sesli kitap oluşturma imkânı tanıyor.",
-          "meta": "Python · ★ 41.433 · +3.086 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-28T10:54:52.458Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 41433,
-              "engagementCount": 3086,
-              "rank": 1,
-              "extra": {
-                "starsToday": 3086
-              }
-            }
-          }
-        },
-        {
           "title": "paperclipai/paperclip",
           "url": "https://github.com/paperclipai/paperclip",
           "summary": "Paperclip, iş yerindeki yapay zekâ ajanlarını (AI agents) yönetmek için geliştirilen açık kaynaklı bir uygulama. Yazılım, farklı platformlarda çalışan dijital asistanların merkezi bir noktadan kontrol edilmesini sağlıyor.",

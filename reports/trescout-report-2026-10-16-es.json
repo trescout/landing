@@ -88,26 +88,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio es una herramienta de procesamiento de audio de código abierto que realiza operaciones como la clonación de voz y el doblaje de vídeo de forma local. Desarrollado como una alternativa a servicios de pago como ElevenLabs, este software incorpora muchas funciones, como la creación de audiolibros en 646 idiomas y la transcripción.",
-          "meta": "Python · ★ 69.826 · +3.024 hoy",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-16T09:02:46.661Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 69826,
-              "engagementCount": 3024,
-              "rank": 5,
-              "extra": {
-                "starsToday": 3024
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "summary": "obra/superpowers es un marco de habilidades (agentic skills framework) y una metodología de desarrollo de software diseñada para agentes de inteligencia artificial. El proyecto ofrece un método estructurado para crear y gestionar flujos de trabajo basados en agentes.",

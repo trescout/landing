@@ -27,25 +27,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio est une plateforme de traitement audio open source qui effectue localement des opérations telles que le clonage vocal, la conception sonore, le doublage vidéo, la dictée, la transcription et la création de livres audio. Offrant une alternative à des services comme ElevenLabs, cet outil prend en charge 646 langues différentes et vise à exécuter tous les processus sur l'ordinateur de l'utilisateur.",
-          "meta": "Python · ★ 67 531 · +3 538 aujourd'hui",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-15T09:10:01.927Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 67531,
-              "engagementCount": 3538,
-              "rank": 2,
-              "extra": {
-                "starsToday": 3538
-              }
-            }
-          }
-        },
-        {
           "title": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
           "summary": "mksglu/context-mode est un outil TypeScript qui optimise la fenêtre de contexte pour les agents de codage IA. Il réduit la taille des données en isolant la sortie de l'outil dans un environnement sandbox, préserve la mémoire de session et assure le routage sur 17 plateformes différentes via le Model Context Protocol (MCP).",

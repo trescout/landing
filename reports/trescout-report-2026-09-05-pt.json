@@ -198,25 +198,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio é uma plataforma de processamento de áudio de código aberto que realiza operações como clonagem de voz, dublagem de vídeo e transcrição sem a necessidade de internet. Oferecendo uma alternativa local ao serviço de síntese de voz ElevenLabs, fornece recursos como a criação de audiolivros e ditado em 646 idiomas diferentes.",
-          "meta": "Python · ★ 18.374 · +1.345 hoje",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-05T08:04:08.837Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 18374,
-              "engagementCount": 1345,
-              "rank": 12,
-              "extra": {
-                "starsToday": 1345
-              }
-            }
-          }
-        },
-        {
           "title": "google-research/timesfm",
           "url": "https://github.com/google-research/timesfm",
           "summary": "O TimesFM, desenvolvido pelo Google Research, é um modelo de base (foundation model) projetado para operações de previsão de séries temporais. Esta ferramenta baseada em Python analisa dados históricos para fazer previsões numéricas sobre o futuro.",

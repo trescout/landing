@@ -27,25 +27,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio é uma ferramenta de processamento de áudio de código aberto que realiza operações como clonagem de voz, design de som e dublagem de vídeo inteiramente no dispositivo local. Esta alternativa desenvolvida para o serviço de síntese de voz ElevenLabs oferece suporte para ditado, transcrição e criação de audiolivros em 646 idiomas.",
-          "meta": "Python · ★ 50.989 · +3.483 hoje",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-01T10:59:06.654Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 50989,
-              "engagementCount": 3483,
-              "rank": 2,
-              "extra": {
-                "starsToday": 3483
-              }
-            }
-          }
-        },
-        {
           "title": "mvschwarz/openrig",
           "url": "https://github.com/mvschwarz/openrig",
           "summary": "Openrig é uma infraestrutura multiagente que combina as ferramentas de codificação de IA Claude Code e Codex em um único sistema. Este software permite que diferentes modelos de IA trabalhem juntos, oferecendo um ambiente de trabalho colaborativo nos processos de desenvolvimento de software.",

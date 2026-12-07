@@ -148,6 +148,16 @@
       "tarih": "2026-12-04",
       "gerekce": "Kaynak doğrulama kararı · katalogdaki GitHub deposu 404 dönüyor; güncel resmî kaynak doğrulanana kadar stale/yanlış keşif kaydı olarak yayından alındı.",
       "pdf_arsivinde_tarihsel_iz": true
+    },
+    {
+      "slug": "voicestudio",
+      "repolar": [
+        "https://github.com/debpalash/VoiceStudio"
+      ],
+      "sozluk_terimleri": [],
+      "tarih": "2026-12-07",
+      "gerekce": "Kaynak doğrulama kararı · katalogdaki GitHub deposu 404 dönüyor; aktif resmî halef doğrulanana kadar stale/yanlış keşif kaydı olarak yayından alındı.",
+      "pdf_arsivinde_tarihsel_iz": true
     }
   ]
 }

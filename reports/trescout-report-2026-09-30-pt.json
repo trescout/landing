@@ -8,25 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio é uma ferramenta de processamento de áudio de código aberto que realiza operações como clonagem de voz, design de som e dublagem de vídeo sem conexão com a internet. Ele cria uma alternativa que roda localmente para o serviço de síntese de voz ElevenLabs, oferecendo suporte a 646 idiomas.",
-          "meta": "Python · ★ 49.570 · +4.758 hoje",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-30T10:49:28.696Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 49570,
-              "engagementCount": 4758,
-              "rank": 1,
-              "extra": {
-                "starsToday": 4758
-              }
-            }
-          }
-        },
-        {
           "title": "NVIDIA/OpenShell",
           "url": "https://github.com/NVIDIA/OpenShell",
           "summary": "O OpenShell, desenvolvido pela NVIDIA, oferece um ambiente de tempo de execução (runtime) seguro e focado em privacidade para agentes de inteligência artificial autônomos. Escrita na linguagem Rust, esta infraestrutura visa criar uma camada de execução segura, controlando o acesso dos agentes aos recursos do sistema.",

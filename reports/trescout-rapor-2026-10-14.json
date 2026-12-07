@@ -48,26 +48,6 @@
           "streakDays": 3
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses kopyalama, ses tasarımı, video seslendirme ve metin dökümü gibi işlemleri gerçekleştiren açık kaynaklı bir ses işleme aracıdır. ElevenLabs, ses sentezleme servisi, yerine tamamen yerel olarak çalışabilen ve 646 dili destekleyen bir alternatif sunar.",
-          "meta": "Python · ★ 64.620 · +1.748 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-14T09:47:08.111Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 64620,
-              "engagementCount": 1748,
-              "rank": 3,
-              "extra": {
-                "starsToday": 1748
-              }
-            }
-          },
-          "streakDays": 2
-        },
-        {
           "title": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
           "summary": "mksglu/context-mode, yapay zekâ kodlama ajanları için bağlam penceresi optimizasyonu (context window optimization) sağlayan bir araçtır. Araç çıktılarını izole ederek veri boyutunu küçültür, oturum belleğini korur ve Model Bağlantı Protokolü (Model Context Protocol - MCP) üzerinden 17 farklı platformda yönlendirme yapar.",

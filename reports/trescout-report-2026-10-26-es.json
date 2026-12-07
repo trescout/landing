@@ -50,26 +50,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio es una plataforma de código abierto (open source) que le permite realizar procesos como clonación de voz, diseño de sonido, doblaje de video y creación de audiolibros en su computadora local. El software ofrece soporte para dictado y transcripción en 646 idiomas diferentes, creando una alternativa local a las tecnologías de voz de pago como ElevenLabs.",
-          "meta": "Python · ★ 87.194 · +1.592 hoy",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-26T04:52:39.832Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 87194,
-              "engagementCount": 1592,
-              "rank": 3,
-              "extra": {
-                "starsToday": 1592
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "pbakaus/impeccable",
           "url": "https://github.com/pbakaus/impeccable",
           "summary": "pbakaus/impeccable es un lenguaje de diseño y un sistema de guía diseñado para agentes de codificación de inteligencia artificial. El proyecto ofrece 24 comandos y 62 reglas de detección deterministas para mejorar los procesos de diseño de interfaz (frontend design).",

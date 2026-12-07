@@ -8,27 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio é uma plataforma de código aberto (open source) que permite realizar processos como clonagem de voz, design de som, dublagem de vídeo e criação de audiolivros em seu computador local. O software oferece suporte a ditado e transcrição em 646 idiomas diferentes, criando uma alternativa local a tecnologias de voz pagas como o ElevenLabs.",
-          "meta": "Python · ★ 87.194 · +1.592 hoje",
-          "returning": true,
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-26T04:52:39.832Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 87194,
-              "engagementCount": 1592,
-              "rank": 3,
-              "extra": {
-                "starsToday": 1592
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "TauricResearch/TradingAgents",
           "url": "https://github.com/TauricResearch/TradingAgents",
           "summary": "TauricResearch/TradingAgents é uma estrutura de negociação baseada em múltiplos agentes de inteligência artificial desenvolvida para imitar a dinâmica dos mercados financeiros. Agentes que utilizam grandes modelos de linguagem (LLM) especializados em análise fundamentalista, análise de sentimento e gestão de risco avaliam as condições de mercado e geram decisões de negociação de forma colaborativa.",

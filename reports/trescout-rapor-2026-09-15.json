@@ -68,26 +68,6 @@
           "streakDays": 3
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video dublaj gibi işlemleri internet bağlantısı olmadan gerçekleştiren açık kaynaklı bir ses işleme platformu. Ses sentezleme servisi ElevenLabs'e yerel olarak çalışan bir alternatif sunarak 646 dilde dikte, transkripsiyon ve sesli kitap oluşturma imkânı sağlıyor.",
-          "meta": "Python · ★ 29.990 · +2.776 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-15T09:13:23.658Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 29990,
-              "engagementCount": 2776,
-              "rank": 4,
-              "extra": {
-                "starsToday": 2776
-              }
-            }
-          },
-          "streakDays": 2
-        },
-        {
           "title": "666ghj/MiroFish",
           "url": "https://github.com/666ghj/MiroFish",
           "summary": "MiroFish, çeşitli veri setleri üzerinde tahminleme yapmak için tasarlanmış basit ve evrensel bir sürü zekâsı (swarm intelligence) motorudur. Python diliyle geliştirilen bu araç, karmaşık sistemlerdeki örüntüleri analiz ederek farklı alanlarda öngörü modelleri oluşturulmasına olanak tanır.",

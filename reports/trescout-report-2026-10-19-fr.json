@@ -168,26 +168,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio est un outil de traitement audio open source qui effectue des opérations telles que le clonage vocal, la conception sonore, le doublage vidéo et la transcription. Offrant une alternative fonctionnant localement aux services payants comme ElevenLabs, ce logiciel permet de créer des livres audio et de dicter dans 646 langues différentes.",
-          "meta": "Python · ★ 76 473 · +2 082 aujourd'hui",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-19T09:53:58.563Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 76473,
-              "engagementCount": 2082,
-              "rank": 10,
-              "extra": {
-                "starsToday": 2082
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "android/skills",
           "url": "https://github.com/android/skills",
           "summary": "android/skills, partagé par l'équipe Android, est un dépôt de code développé en langage Kotlin qui standardise les fonctionnalités des applications. Il offre une ressource guidant les développeurs de logiciels sur la manière de structurer et de gérer les capacités (skills) au sein des applications.",

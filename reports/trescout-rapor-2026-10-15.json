@@ -28,26 +28,6 @@
           "streakDays": 10
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı, video dublajı, dikte, transkripsiyon ve sesli kitap oluşturma gibi işlemleri yerel olarak gerçekleştiren açık kaynaklı bir ses işleme platformudur. ElevenLabs benzeri hizmetlere alternatif sunan bu araç, 646 farklı dilde destek vererek tüm süreçleri kullanıcı bilgisayarında çalıştırmayı hedefler.",
-          "meta": "Python · ★ 67.531 · +3.538 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-15T09:10:01.927Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 67531,
-              "engagementCount": 3538,
-              "rank": 2,
-              "extra": {
-                "starsToday": 3538
-              }
-            }
-          },
-          "streakDays": 3
-        },
-        {
           "title": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
           "summary": "mksglu/context-mode, yapay zekâ kodlama ajanları için bağlam penceresini (context window) optimize eden bir TypeScript aracıdır. Araç çıktısını kum havuzu (sandbox) ortamında izole ederek veri boyutunu düşürür, oturum hafızasını korur ve Model Context Protocol (MCP) üzerinden 17 farklı platformda yönlendirme sağlar.",

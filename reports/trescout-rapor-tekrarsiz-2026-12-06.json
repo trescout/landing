@@ -8,27 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı, video dublajı ve transkripsiyon gibi işlemler sunan açık kaynaklı bir ses işleme aracıdır. ElevenLabs gibi ücretli servislere alternatif olarak geliştirilen bu yazılım, 646 farklı dilde sesli kitap oluşturma ve dikte etme imkânı tanır.",
-          "meta": "Python · ★ 123.857 · +756 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-12-06T12:39:44.859Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 123857,
-              "engagementCount": 756,
-              "rank": 7,
-              "extra": {
-                "starsToday": 756
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          },
-          "returning": true
-        },
-        {
           "title": "RinDig/icm-architect",
           "url": "https://github.com/RinDig/icm-architect",
           "summary": "Python ile geliştirilen icm-architect, fikirleri veya problemleri bir yapay zekâ ajanı mimarisi olan ICM çalışma alanlarına dönüştürmenize olanak tanıyor. Mevcut klasör yapılarını yeniden düzenleyerek bunları birer ajan mimarisi (agent architecture) haline getiren bir araç olarak işlev görüyor.",

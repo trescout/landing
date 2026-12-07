@@ -8,27 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio é uma ferramenta de processamento de áudio de código aberto que oferece operações como clonagem de voz, design de som, dublagem de vídeo e transcrição. Desenvolvido como uma alternativa a serviços pagos como o ElevenLabs, este software permite a criação de audiolivros e ditado em 646 idiomas diferentes.",
-          "meta": "Python · ★ 123.857 · +756 hoje",
-          "returning": true,
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-12-06T12:39:44.859Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 123857,
-              "engagementCount": 756,
-              "rank": 7,
-              "extra": {
-                "starsToday": 756
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "RinDig/icm-architect",
           "url": "https://github.com/RinDig/icm-architect",
           "summary": "Desenvolvido com Python, o icm-architect permite transformar ideias ou problemas em espaços de trabalho ICM, que é uma arquitetura de agente de inteligência artificial. Ele funciona como uma ferramenta que reorganiza estruturas de pastas existentes, transformando-as em uma arquitetura de agente (agent architecture).",

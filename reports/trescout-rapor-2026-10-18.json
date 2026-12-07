@@ -193,27 +193,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı, video dublajı ve transkripsiyon gibi işlemler sunan açık kaynaklı (open source) bir ses işleme platformu. ElevenLabs gibi ücretli servislere tamamen yerel çalışan bir alternatif olarak 646 farklı dilde sesli kitap oluşturma ve dikte imkânı sağlıyor.",
-          "meta": "Python · ★ 73.968 · +2.125 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-18T08:52:27.557Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 73968,
-              "engagementCount": 2125,
-              "rank": 10,
-              "extra": {
-                "starsToday": 2125
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          },
-          "streakDays": 6
-        },
-        {
           "title": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
           "summary": "Anomalyco tarafından geliştirilen opencode, yazılım geliştirme süreçlerini otomatize etmeyi amaçlayan açık kaynaklı (kaynak kodları herkesin erişimine ve geliştirmesine açık) bir kodlama ajanıdır. TypeScript diliyle yazılan bu araç, yazılım projelerinde görev odaklı işlemler gerçekleştirmek için tasarlanmıştır.",

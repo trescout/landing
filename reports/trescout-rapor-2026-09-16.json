@@ -68,26 +68,6 @@
           "streakDays": 3
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video dublaj gibi işlemleri internet bağlantısı olmadan gerçekleştiren açık kaynaklı bir ses işleme aracıdır. Ücretli ses sentezleme servisi ElevenLabs'a yerel bir alternatif sunarak 646 farklı dilde dikte, transkripsiyon ve sesli kitap oluşturma imkânı tanır.",
-          "meta": "Python · ★ 31.544 · +2.072 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-16T09:05:42.228Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 31544,
-              "engagementCount": 2072,
-              "rank": 4,
-              "extra": {
-                "starsToday": 2072
-              }
-            }
-          },
-          "streakDays": 3
-        },
-        {
           "title": "Homebrew/BrewUI",
           "url": "https://github.com/Homebrew/BrewUI",
           "summary": "Homebrew, macOS işletim sisteminde yazılım paketlerini yönetmeye yarayan bir komut satırı aracıdır. BrewUI ise bu aracın karmaşık komutlarını grafiksel bir arayüzle (GUI) yönetmenizi sağlayan resmi bir masaüstü uygulamasıdır.",

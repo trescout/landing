@@ -46,25 +46,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio is an open-source audio processing platform that offers voice cloning, sound design, video dubbing, dictation, transcription, and audiobook creation. It creates a locally running alternative to cloud-based voice services like ElevenLabs and supports 646 languages.",
-          "meta": "Python · ★ 62,587 · +2,277 today",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-13T18:57:47.085Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 62587,
-              "engagementCount": 2277,
-              "rank": 3,
-              "extra": {
-                "starsToday": 2277
-              }
-            }
-          }
-        },
-        {
           "title": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
           "summary": "mksglu/context-mode is a tool that provides context window optimization for AI coding agents. By isolating (sandboxing) tool outputs, it reduces data size by 98 percent, preserves session memory, and routes across 17 different platforms via the Model Context Protocol (MCP).",

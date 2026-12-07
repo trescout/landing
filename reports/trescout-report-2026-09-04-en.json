@@ -311,25 +311,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio is an open-source audio processing platform that performs tasks such as voice cloning, sound design, and video dubbing without requiring an internet connection. As a local and free alternative to ElevenLabs, which offers voice technologies, it provides text-to-speech, transcription, and audiobook creation capabilities in 646 different languages.",
-          "meta": "Python · ★ 16,802 · +1,672 today",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-04T08:34:58.652Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 16802,
-              "engagementCount": 1672,
-              "rank": 17,
-              "extra": {
-                "starsToday": 1672
-              }
-            }
-          }
-        },
-        {
           "title": "f/prompts.chat",
           "url": "https://github.com/f/prompts.chat",
           "summary": "Prompts.chat is an open-source platform where users share and discover prompts prepared for AI models. This tool, which you can host on your own server for corporate use, allows you to manage prompt libraries in a privacy-focused structure.",

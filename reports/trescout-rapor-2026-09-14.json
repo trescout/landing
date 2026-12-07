@@ -223,25 +223,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video dublaj gibi işlemleri yerel bilgisayarınızda gerçekleştiren açık kaynaklı bir ses işleme platformu. Ses sentezleme servisi ElevenLabs'e alternatif olarak geliştirilen bu araç, 646 farklı dilde metinden sese dönüştürme ve transkripsiyon desteği sunuyor.",
-          "meta": "Python · ★ 27.896 · +2.632 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-14T09:35:03.237Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 27896,
-              "engagementCount": 2632,
-              "rank": 12,
-              "extra": {
-                "starsToday": 2632
-              }
-            }
-          }
-        },
-        {
           "title": "SnailSploit/Claude-Red",
           "url": "https://github.com/SnailSploit/Claude-Red",
           "summary": "Claude-Red, yapay zekâ modeli Claude için saldırı odaklı güvenlik yetenekleri (offensive security skills) içeren bir kütüphanedir. SQL enjeksiyonu ve uç nokta koruma sistemlerini (EDR) atlatma gibi konularda uzman seviyesinde metodolojiler sunarak siber güvenlik testlerini kolaylaştırmayı amaçlar.",

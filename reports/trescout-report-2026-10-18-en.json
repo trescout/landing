@@ -187,26 +187,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio is an open-source audio processing platform that offers services such as voice cloning, sound design, video dubbing, and transcription. As a fully local alternative to paid services like ElevenLabs, it provides the ability to create audiobooks and perform dictation in 646 different languages.",
-          "meta": "Python · ★ 73,968 · +2,125 today",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-18T08:52:27.557Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 73968,
-              "engagementCount": 2125,
-              "rank": 10,
-              "extra": {
-                "starsToday": 2125
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
           "summary": "opencode, developed by Anomalyco, is an open-source (source code accessible and open for development by everyone) coding agent that aims to automate software development processes. Written in TypeScript, this tool is designed to perform task-oriented operations in software projects.",

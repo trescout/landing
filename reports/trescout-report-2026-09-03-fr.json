@@ -65,25 +65,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio est une plateforme de traitement audio open source qui effectue des opérations telles que le clonage vocal, le doublage et la transcription sans avoir besoin d'Internet. Il propose une alternative fonctionnant localement au service de synthèse vocale ElevenLabs et prend en charge 646 langues.",
-          "meta": "Python · ★ 15 394 · +832 aujourd'hui",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-03T08:34:24.569Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 15394,
-              "engagementCount": 832,
-              "rank": 4,
-              "extra": {
-                "starsToday": 832
-              }
-            }
-          }
-        },
-        {
           "title": "sngyai/Sequoia-X",
           "url": "https://github.com/sngyai/Sequoia-X",
           "summary": "Sequoia-X est un logiciel basé sur Python qui effectue une sélection automatique d'actions selon des formules d'analyse technique en utilisant les données boursières chinoises. Il effectue des opérations de scan après la clôture du marché en fin de journée et transmet les résultats via Feishu, une application de messagerie d'entreprise.",

@@ -8,25 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio ist eine Open-Source-Plattform zur Sprachverarbeitung, die Aufgaben wie Stimmenklonen, Sounddesign und Videosynchronisation ohne Internetverbindung ausführt. Als lokale Alternative zum Sprachsynthesedienst ElevenLabs bietet sie Text-to-Speech, Diktierfunktionen und die Erstellung von Hörbüchern in 646 verschiedenen Sprachen.",
-          "meta": "Python · ★ 41.433 · +3.086 heute",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-28T10:54:52.458Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 41433,
-              "engagementCount": 3086,
-              "rank": 1,
-              "extra": {
-                "starsToday": 3086
-              }
-            }
-          }
-        },
-        {
           "title": "paperclipai/paperclip",
           "url": "https://github.com/paperclipai/paperclip",
           "summary": "Paperclip ist eine Open-Source-Anwendung zur Verwaltung von KI-Agenten am Arbeitsplatz. Die Software ermöglicht die zentrale Steuerung digitaler Assistenten, die auf verschiedenen Plattformen arbeiten.",

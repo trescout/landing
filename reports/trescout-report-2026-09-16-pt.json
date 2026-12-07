@@ -65,25 +65,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio é uma ferramenta de processamento de áudio de código aberto que realiza operações como clonagem de voz, design de som e dublagem de vídeo sem conexão com a internet. Oferecendo uma alternativa local ao serviço pago de síntese de voz ElevenLabs, permite ditado, transcrição e criação de audiolivros em 646 idiomas diferentes.",
-          "meta": "Python · ★ 31.544 · +2.072 hoje",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-16T09:05:42.228Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 31544,
-              "engagementCount": 2072,
-              "rank": 4,
-              "extra": {
-                "starsToday": 2072
-              }
-            }
-          }
-        },
-        {
           "title": "Homebrew/BrewUI",
           "url": "https://github.com/Homebrew/BrewUI",
           "summary": "Homebrew é uma ferramenta de linha de comando usada para gerenciar pacotes de software no sistema operacional macOS. BrewUI é um aplicativo de desktop oficial que permite gerenciar os comandos complexos desta ferramenta com uma interface gráfica (GUI).",

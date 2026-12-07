@@ -217,25 +217,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio es una plataforma de procesamiento de audio de código abierto que realiza tareas como clonación de voz, diseño de sonido y doblaje de video en su computadora local. Desarrollada como una alternativa al servicio de síntesis de voz ElevenLabs, esta herramienta ofrece soporte para conversión de texto a voz y transcripción en 646 idiomas diferentes.",
-          "meta": "Python · ★ 27.896 · +2.632 hoy",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-14T09:35:03.237Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 27896,
-              "engagementCount": 2632,
-              "rank": 12,
-              "extra": {
-                "starsToday": 2632
-              }
-            }
-          }
-        },
-        {
           "title": "SnailSploit/Claude-Red",
           "url": "https://github.com/SnailSploit/Claude-Red",
           "summary": "Claude-Red es una biblioteca que contiene capacidades de seguridad ofensiva para el modelo de inteligencia artificial Claude. Su objetivo es facilitar las pruebas de ciberseguridad ofreciendo metodologías de nivel experto en temas como inyección SQL y evasión de sistemas de protección de puntos finales (EDR).",

@@ -187,26 +187,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio ist eine Open-Source-Plattform für die Sprachverarbeitung, die Aufgaben wie Stimmenklonen, Sounddesign und Videosynchronisation vollständig lokal ausführt. Mit Funktionen wie der Erstellung von Hörbüchern und Transkription in 646 Sprachen stellt sie eine Alternative zum ElevenLabs-Dienst für Audiotechnologien dar.",
-          "meta": "Python · ★ 71.860 · +2.301 heute",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-17T08:34:35.856Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 71860,
-              "engagementCount": 2301,
-              "rank": 10,
-              "extra": {
-                "starsToday": 2301
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          }
-        },
-        {
           "title": "MadsLorentzen/ai-job-search",
           "url": "https://github.com/MadsLorentzen/ai-job-search",
           "summary": "MadsLorentzen/ai-job-search ist ein auf Claude Code entwickeltes Jobsuche-Framework, das lokal auf Ihrem Computer läuft. Es automatisiert mithilfe von KI die Prozesse der Bewertung von Stellenanzeigen, der Personalisierung von Lebensläufen, des Schreibens von Anschreiben und der Vorbereitung auf Vorstellungsgespräche.",

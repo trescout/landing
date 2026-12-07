@@ -193,27 +193,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı ve video dublaj gibi işlemleri tamamen yerel olarak gerçekleştiren açık kaynaklı bir ses işleme platformu. Sesli kitap oluşturma ve 646 dilde transkripsiyon gibi özellikleriyle ses teknolojileri sunan ElevenLabs servisine bir alternatif oluşturuyor.",
-          "meta": "Python · ★ 71.860 · +2.301 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-17T08:34:35.856Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 71860,
-              "engagementCount": 2301,
-              "rank": 10,
-              "extra": {
-                "starsToday": 2301
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          },
-          "streakDays": 5
-        },
-        {
           "title": "MadsLorentzen/ai-job-search",
           "url": "https://github.com/MadsLorentzen/ai-job-search",
           "summary": "MadsLorentzen/ai-job-search, yerel bilgisayarınızda çalışan ve Claude Code üzerinde geliştirilmiş bir iş arama çerçevesi (framework). İlanları değerlendirme, öz geçmişleri kişiselleştirme, ön yazı yazma ve mülakat hazırlığı yapma süreçlerini yapay zekâ yardımıyla otomatikleştiriyor.",

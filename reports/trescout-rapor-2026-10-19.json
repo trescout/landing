@@ -175,27 +175,6 @@
           "streakDays": 3
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı, video dublajı ve transkripsiyon gibi işlemleri gerçekleştiren açık kaynaklı (open source) bir ses işleme aracıdır. ElevenLabs gibi ücretli servislere yerel olarak çalışan bir alternatif sunan bu yazılım, 646 farklı dilde sesli kitap oluşturma ve dikte etme imkânı tanır.",
-          "meta": "Python · ★ 76.473 · +2.082 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-19T09:53:58.563Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 76473,
-              "engagementCount": 2082,
-              "rank": 10,
-              "extra": {
-                "starsToday": 2082
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          },
-          "streakDays": 7
-        },
-        {
           "title": "android/skills",
           "url": "https://github.com/android/skills",
           "summary": "Android ekibi tarafından paylaşılan android/skills, Kotlin diliyle geliştirilen ve uygulama işlevlerini standartlaştıran bir kod deposu. Yazılım geliştiricilere uygulama içi yetenekleri (skills) yapılandırma ve yönetme konusunda rehberlik eden bir kaynak sunuyor.",

@@ -311,25 +311,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio ist eine Open-Source-Plattform zur Audioverarbeitung, die Aufgaben wie Stimmenklonen, Sounddesign und Videovertonung ohne Internetverbindung durchführt. Als lokale und kostenlose Alternative zu ElevenLabs bietet es Text-to-Speech in 646 Sprachen, Transkription und die Erstellung von Hörbüchern.",
-          "meta": "Python · ★ 16.802 · +1.672 heute",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-04T08:34:58.652Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 16802,
-              "engagementCount": 1672,
-              "rank": 17,
-              "extra": {
-                "starsToday": 1672
-              }
-            }
-          }
-        },
-        {
           "title": "f/prompts.chat",
           "url": "https://github.com/f/prompts.chat",
           "summary": "Prompts.chat ist eine Open-Source-Plattform, auf der Benutzer Prompts für KI-Modelle teilen und entdecken können. Dieses Tool, das Sie für die unternehmerische Nutzung auf Ihrem eigenen Server hosten können, ermöglicht es Ihnen, Prompt-Bibliotheken datenschutzorientiert zu verwalten.",

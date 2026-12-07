@@ -8,26 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama ve video dublaj gibi işlemleri internete ihtiyaç duymadan gerçekleştiren açık kaynaklı bir ses işleme platformu. Ses sentezleme servisi ElevenLabs'e yerel ve ücretsiz bir alternatif sunarak 646 dilde metin seslendirme, dikte ve transkripsiyon gibi özellikler sağlıyor.",
-          "meta": "Python · ★ 46.164 · +3.221 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-29T11:02:41.583Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 46164,
-              "engagementCount": 3221,
-              "rank": 1,
-              "extra": {
-                "starsToday": 3221
-              }
-            }
-          },
-          "streakDays": 2
-        },
-        {
           "title": "NVIDIA/OpenShell",
           "url": "https://github.com/NVIDIA/OpenShell",
           "summary": "NVIDIA tarafından geliştirilen OpenShell, otonom yapay zekâ ajanları için güvenli ve gizlilik odaklı bir çalışma zamanı (runtime) ortamı sunuyor. Rust diliyle yazılan bu altyapı, ajanların sistem kaynaklarına erişimini izole ederek güvenli bir yürütme alanı oluşturmayı amaçlıyor.",

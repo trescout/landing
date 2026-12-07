@@ -65,25 +65,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio ist eine Open-Source-Plattform zur Audioverarbeitung, die Aufgaben wie Stimmenklonen, Sounddesign und Videosynchronisation ohne Internetverbindung durchführt. Als lokal laufende Alternative zum Sprachsynthesedienst ElevenLabs bietet sie Diktat, Transkription und die Erstellung von Hörbüchern in 646 Sprachen.",
-          "meta": "Python · ★ 29.990 · +2.776 heute",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-15T09:13:23.658Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 29990,
-              "engagementCount": 2776,
-              "rank": 4,
-              "extra": {
-                "starsToday": 2776
-              }
-            }
-          }
-        },
-        {
           "title": "666ghj/MiroFish",
           "url": "https://github.com/666ghj/MiroFish",
           "summary": "MiroFish ist eine einfache und universelle Schwarmintelligenz-Engine, die für Vorhersagen auf verschiedenen Datensätzen konzipiert wurde. Dieses in Python entwickelte Tool analysiert Muster in komplexen Systemen und ermöglicht die Erstellung von Prognosemodellen in verschiedenen Bereichen.",

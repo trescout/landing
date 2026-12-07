@@ -208,26 +208,6 @@
           "streakDays": 2
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, video seslendirme ve transkripsiyon gibi işlemleri internete ihtiyaç duymadan gerçekleştiren açık kaynaklı bir ses işleme platformu. Ses sentezleme servisi ElevenLabs'e yerel bir alternatif sunarak 646 farklı dilde sesli kitap oluşturma ve dikte gibi özellikler sağlıyor.",
-          "meta": "Python · ★ 18.374 · +1.345 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-05T08:04:08.837Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 18374,
-              "engagementCount": 1345,
-              "rank": 12,
-              "extra": {
-                "starsToday": 1345
-              }
-            }
-          },
-          "streakDays": 3
-        },
-        {
           "title": "google-research/timesfm",
           "url": "https://github.com/google-research/timesfm",
           "summary": "Google Research tarafından geliştirilen TimesFM, zaman serisi tahminleme işlemleri için tasarlanmış bir temel model (foundation model). Python tabanlı bu araç, geçmiş verileri analiz ederek geleceğe yönelik sayısal öngörülerde bulunuyor.",

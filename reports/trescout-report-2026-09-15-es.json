@@ -65,25 +65,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio es una plataforma de procesamiento de voz de código abierto que realiza operaciones como clonación de voz, diseño de sonido y doblaje de video sin conexión a Internet. Ofrece una alternativa de ejecución local al servicio de síntesis de voz ElevenLabs, proporcionando capacidades de dictado, transcripción y creación de audiolibros en 646 idiomas.",
-          "meta": "Python · ★ 29.990 · +2.776 hoy",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-09-15T09:13:23.658Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 29990,
-              "engagementCount": 2776,
-              "rank": 4,
-              "extra": {
-                "starsToday": 2776
-              }
-            }
-          }
-        },
-        {
           "title": "666ghj/MiroFish",
           "url": "https://github.com/666ghj/MiroFish",
           "summary": "MiroFish es un motor de inteligencia de enjambre (swarm intelligence) simple y universal diseñado para realizar predicciones sobre diversos conjuntos de datos. Desarrollada en lenguaje Python, esta herramienta permite crear modelos de previsión en diferentes campos mediante el análisis de patrones en sistemas complejos.",

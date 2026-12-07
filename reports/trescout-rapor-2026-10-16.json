@@ -90,27 +90,6 @@
           }
         },
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses kopyalama ve video dublaj gibi işlemleri yerel olarak gerçekleştiren açık kaynaklı bir ses işleme aracıdır. ElevenLabs gibi ücretli servislere alternatif olarak geliştirilen bu yazılım, 646 dilde sesli kitap oluşturma ve transkripsiyon gibi birçok özelliği bünyesinde barındırıyor.",
-          "meta": "Python · ★ 69.826 · +3.024 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-16T09:02:46.661Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 69826,
-              "engagementCount": 3024,
-              "rank": 5,
-              "extra": {
-                "starsToday": 3024
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          },
-          "streakDays": 4
-        },
-        {
           "title": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "summary": "obra/superpowers, yapay zekâ ajanları için geliştirilen bir yetenek çatısı (agentic skills framework) ve yazılım geliştirme metodolojisidir. Proje, ajan tabanlı iş akışlarını oluşturmak ve yönetmek için yapılandırılmış bir yöntem sunar.",

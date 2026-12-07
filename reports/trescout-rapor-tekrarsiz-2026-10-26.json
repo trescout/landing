@@ -8,27 +8,6 @@
       "sourceName": "github",
       "items": [
         {
-          "title": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "summary": "VoiceStudio, ses klonlama, ses tasarımı, video dublajı ve sesli kitap oluşturma gibi işlemleri yerel bilgisayarınızda gerçekleştirmenize olanak tanıyan açık kaynaklı (open source) bir platformdur. Yazılım, 646 farklı dilde dikte ve transkripsiyon desteği sunarak ElevenLabs gibi ücretli ses teknolojilerine yerel bir alternatif oluşturuyor.",
-          "meta": "Python · ★ 87.194 · +1.592 bugün",
-          "snapshot": {
-            "sourceId": "debpalash/VoiceStudio",
-            "capturedAt": "2026-10-26T04:52:39.832Z",
-            "metadata": {
-              "language": "Python",
-              "popularity": 87194,
-              "engagementCount": 1592,
-              "rank": 3,
-              "extra": {
-                "starsToday": 1592
-              }
-            },
-            "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-          },
-          "returning": true
-        },
-        {
           "title": "TauricResearch/TradingAgents",
           "url": "https://github.com/TauricResearch/TradingAgents",
           "summary": "TauricResearch/TradingAgents, finansal piyasalardaki dinamikleri taklit etmek için geliştirilmiş çoklu yapay zekâ ajanı tabanlı bir alım satım çerçevesidir. Temel analiz, duygu analizi ve risk yönetimi gibi özelleşmiş büyük dil modelleri (LLM) kullanan ajanlar, piyasa koşullarını değerlendirerek iş birliği içinde alım satım kararları üretir.",
