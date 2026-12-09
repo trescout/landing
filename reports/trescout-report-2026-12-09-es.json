@@ -1,0 +1,810 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-09",
+  "capturedAt": "2026-12-09T18:01:08.368Z",
+  "editorial": "En la agenda tecnológica de hoy destacan los protocolos asistidos por inteligencia artificial (Model Context Protocol) para herramientas de desarrollo y los nuevos métodos de cuantización (quantization) que aumentan la eficiencia de los modelos de lenguaje grandes (LLM). El lanzamiento del modelo Qwen4-35B-A3B y las recetas de cuantización optimizadas para este modelo marcan un umbral técnico en el uso más eficiente de los recursos de hardware.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "summary": "ChromeDevTools/chrome-devtools-mcp permite que los asistentes de codificación (como Claude, Cursor o Copilot) inspeccionen y controlen un navegador Chrome en vivo. Esta herramienta, presentada como un servidor de Model Context Protocol y una interfaz de línea de comandos, ofrece capacidades de depuración y análisis de rendimiento en los procesos de desarrollo de software asistidos por IA.",
+          "meta": "TypeScript · ★ 62.843 · +577 hoy",
+          "snapshot": {
+            "sourceId": "ChromeDevTools/chrome-devtools-mcp",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 62843,
+              "engagementCount": 577,
+              "rank": 1,
+              "extra": {
+                "starsToday": 577,
+                "baglam": "readme"
+              }
+            },
+            "description": "Chrome DevTools for coding agents. Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis."
+          }
+        },
+        {
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "summary": "Magnitude, un motor de inferencia (inference engine) de código abierto desarrollado con el lenguaje Rust, permite ejecutar modelos de IA en computadoras estándar distribuyéndolos entre la GPU, la RAM y el SSD. El software es compatible con diversos procesadores y hardware de tarjetas gráficas, incluido Apple Silicon.",
+          "meta": "Rust · ★ 14.470 · +1.585 hoy",
+          "snapshot": {
+            "sourceId": "magnitudedev/magnitude",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 14470,
+              "engagementCount": 1585,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1585
+              }
+            },
+            "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+          }
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "BitterSecurity/Decepticon es un agente de hacking autónomo diseñado para procesos de pruebas de penetración (red team). Esta herramienta, que anteriormente se ofrecía como una aplicación web de pago, ahora está disponible como una imagen de Docker gratuita que puede ejecutar en su propio servidor.",
+          "meta": "Python · ★ 9.712 · +602 hoy",
+          "snapshot": {
+            "sourceId": "BitterSecurity/Decepticon",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 9712,
+              "engagementCount": 602,
+              "rank": 3,
+              "extra": {
+                "starsToday": 602,
+                "baglam": "readme"
+              }
+            },
+            "description": "Autonomous Hacking Agent for Red Team. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image."
+          }
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "summary": "Unsloth es una interfaz diseñada para ejecutar y entrenar modelos de lenguaje grandes (LLM) y modelos de difusión en computadoras locales. Admite diversas arquitecturas de modelos como GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 y FLUX.",
+          "meta": "Python · ★ 82.781 · +344 hoy",
+          "snapshot": {
+            "sourceId": "unslothai/unsloth",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 82781,
+              "engagementCount": 344,
+              "rank": 4,
+              "extra": {
+                "starsToday": 344
+              }
+            },
+            "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          }
+        },
+        {
+          "title": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "summary": "Hindsight es un sistema de memoria que dota a los agentes de IA de la capacidad de aprender con el tiempo. Se centra en que los agentes aprendan de sus experiencias en lugar de simplemente recordar el historial de conversaciones.",
+          "meta": "Python · ★ 68.181 · +1.563 hoy",
+          "snapshot": {
+            "sourceId": "hindsightai/hindsight",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 68181,
+              "engagementCount": 1563,
+              "rank": 5,
+              "extra": {
+                "starsToday": 1563,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hindsight: Agent Memory That Learns. Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember."
+          }
+        },
+        {
+          "title": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "summary": "Ruflo, desarrollado con TypeScript, es un marco de trabajo para agentes diseñado para coordinar flujos de trabajo autónomos y crear enjambres de IA multijugador. El sistema ofrece memoria adaptable, capacidad de autoaprendizaje e integración de generación aumentada por recuperación (RAG) que permite alimentar los datos desde fuentes actualizadas.",
+          "meta": "TypeScript · ★ 83.729 · +470 hoy",
+          "snapshot": {
+            "sourceId": "ruvnet/ruflo",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 83729,
+              "engagementCount": 470,
+              "rank": 6,
+              "extra": {
+                "starsToday": 470
+              }
+            },
+            "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated"
+          }
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode es un complemento local que reduce el uso de datos al limpiar las salidas de las herramientas que se encuentran dentro de la ventana de contexto (context window) de los agentes de codificación. Esta herramienta, que utiliza funciones de búsqueda Sandbox y SQLite FTS5, funciona de manera compatible con varios agentes de codificación como Claude Code y Copilot CLI.",
+          "meta": "JavaScript · ★ 35.309 · +175 hoy",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 35309,
+              "engagementCount": 175,
+              "rank": 7,
+              "extra": {
+                "starsToday": 175
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          }
+        },
+        {
+          "title": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "summary": "PurpleDoubleD/locally-uncensored es un estudio de IA de código abierto (cuyo código fuente está abierto al acceso y desarrollo de todos) que combina funciones de chat de texto, generación de imágenes y video, y agente de codificación en computadoras de escritorio. La aplicación, que funciona en Windows y Linux, ofrece servicio localmente sin necesidad de conexión a la nube ni uso de terminal.",
+          "meta": "TypeScript · ★ 6.087 · +463 hoy",
+          "snapshot": {
+            "sourceId": "PurpleDoubleD/locally-uncensored",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 6087,
+              "engagementCount": 463,
+              "rank": 8,
+              "extra": {
+                "starsToday": 463
+              }
+            },
+            "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+          }
+        },
+        {
+          "title": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "summary": "LangBot es una plataforma de nivel de producción para desarrollar agentes asistidos por IA en diversas plataformas de mensajería como Discord, Slack y Telegram. El software ofrece gestión de bases de conocimiento, sistemas de complementos e integración con modelos de IA populares como ChatGPT, Claude o DeepSeek.",
+          "meta": "Python · ★ 20.467 · +387 hoy",
+          "snapshot": {
+            "sourceId": "langbot-app/LangBot",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 20467,
+              "engagementCount": 387,
+              "rank": 9,
+              "extra": {
+                "starsToday": 387
+              }
+            },
+            "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow"
+          }
+        },
+        {
+          "title": "ethanplusai/sellbird",
+          "url": "https://github.com/ethanplusai/sellbird",
+          "summary": "Sellbird es una plataforma de acceso por correo electrónico de código abierto (cuyo código fuente está abierto al acceso de todos) que funciona a través de suscripciones a Claude o ChatGPT. Identifica empresas y tomadores de decisiones, verifica sus direcciones de correo electrónico y luego prepara correos electrónicos en frío personalizados para gestionar los procesos de envío y respuesta.",
+          "meta": "Python · ★ 9.583 · +241 hoy",
+          "snapshot": {
+            "sourceId": "ethanplusai/sellbird",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 9583,
+              "engagementCount": 241,
+              "rank": 10,
+              "extra": {
+                "starsToday": 241
+              }
+            },
+            "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies."
+          }
+        },
+        {
+          "title": "rancher/rancher",
+          "url": "https://github.com/rancher/rancher",
+          "summary": "Rancher es una plataforma de gestión de contenedores de código abierto que permite a las organizaciones ejecutar contenedores en entornos de producción. Su objetivo es facilitar la ejecución de clústeres de Kubernetes en cualquier lugar, satisfacer los requisitos de tecnología de la información y apoyar a los equipos de DevOps.",
+          "meta": "Go · ★ 26.341 · +168 hoy",
+          "snapshot": {
+            "sourceId": "rancher/rancher",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 26341,
+              "engagementCount": 168,
+              "rank": 11,
+              "extra": {
+                "starsToday": 168,
+                "baglam": "readme"
+              }
+            },
+            "description": "Complete container management platform. Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams."
+          }
+        },
+        {
+          "title": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "summary": "XiaomingX/ai-money-maker-handbook es una guía que contiene métodos para obtener ingresos adicionales utilizando herramientas de inteligencia artificial. El proyecto tiene como objetivo ayudar a los usuarios a desarrollar diversos trabajos secundarios (side hustles) aprovechando las tecnologías de IA.",
+          "meta": "CSS · ★ 9.553 · +217 hoy",
+          "snapshot": {
+            "sourceId": "XiaomingX/ai-money-maker-handbook",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "CSS",
+              "popularity": 9553,
+              "engagementCount": 217,
+              "rank": 12,
+              "extra": {
+                "starsToday": 217
+              }
+            },
+            "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+          }
+        },
+        {
+          "title": "elastic/elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch",
+          "summary": "Elasticsearch es un motor de búsqueda y almacén de datos de código abierto (open source) capaz de realizar búsquedas y análisis en tiempo real sobre grandes conjuntos de datos. El sistema, que puede integrarse con aplicaciones de inteligencia artificial generativa (generative AI), ofrece características de base de datos vectorial (vector database) centradas en la velocidad y la relevancia.",
+          "meta": "Java · ★ 79.175 · +196 hoy",
+          "snapshot": {
+            "sourceId": "elastic/elasticsearch",
+            "capturedAt": "2026-12-09T18:01:09.562Z",
+            "metadata": {
+              "language": "Java",
+              "popularity": 79175,
+              "engagementCount": 196,
+              "rank": 13,
+              "extra": {
+                "starsToday": 196,
+                "baglam": "readme"
+              }
+            },
+            "description": "Free and Open Source, Distributed, RESTful Search Engine. Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "summary": "Nano Banana 3, presentado por Google, permite realizar ediciones precisas en imágenes con fondos transparentes y garantizar la consistencia en múltiples turnos (multi-turn). Este nuevo modelo tiene como objetivo lograr resultados más controlados y estables en los procesos de procesamiento de imágenes.",
+          "meta": "1.245 puntos · 568 comentarios",
+          "snapshot": {
+            "sourceId": "50810966",
+            "capturedAt": "2026-12-09T18:01:11.452Z",
+            "metadata": {
+              "popularity": 1245,
+              "engagementCount": 568,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50810966",
+                  "popularity": 1245,
+                  "engagementCount": 568
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-08T17:03:55Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50810966",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Google introduces Nano Banana 3, enabling precise image edits with transparent backgrounds and multi-turn consistency. See what’s new."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50810966",
+              "popularity": 1245,
+              "engagementCount": 568
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
+          "summary": "Una publicación compartida en la plataforma Hacker News abre el debate sobre la contradicción entre el entusiasmo de los desarrolladores de software por los rápidos cambios en áreas como la inteligencia artificial y la codificación basada en agentes (agentic coding), y el agotamiento profesional que experimentan. Los usuarios cuestionan el cansancio generado por el ritmo de trabajo general en el sector frente a la intensidad de las posibilidades que ofrecen los modelos de frontera (frontier models).",
+          "meta": "1.071 puntos · 575 comentarios",
+          "snapshot": {
+            "sourceId": "50808749",
+            "capturedAt": "2026-12-09T18:01:11.452Z",
+            "metadata": {
+              "popularity": 1071,
+              "engagementCount": 575,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50808749",
+                  "popularity": 1071,
+                  "engagementCount": 575
+                },
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50822944",
+                  "popularity": 589,
+                  "engagementCount": 478
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-08T14:25:02Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50808749"
+              }
+            },
+            "description": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire c"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50808749",
+              "popularity": 1071,
+              "engagementCount": 575
+            },
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50822944",
+              "popularity": 589,
+              "engagementCount": 478
+            }
+          ]
+        },
+        {
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "summary": "El informático Donald Knuth dio una charla titulada \"Claude and The Art of Computer Programming\" en su tradicional conferencia de Navidad. La charla aborda la relación entre el modelo de inteligencia artificial generativa Claude y el arte de la programación.",
+          "meta": "1.029 puntos · 656 comentarios",
+          "snapshot": {
+            "sourceId": "50809071",
+            "capturedAt": "2026-12-09T18:01:11.452Z",
+            "metadata": {
+              "popularity": 1029,
+              "engagementCount": 656,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50809071",
+                  "popularity": 1029,
+                  "engagementCount": 656
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-08T14:48:53Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50809071",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50809071",
+              "popularity": 1029,
+              "engagementCount": 656
+            }
+          ]
+        },
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "summary": "Anneal es una herramienta desarrollada para la verificación formal (formal verification) de programas en Rust, basada en el lenguaje Lean 4. Este proyecto, presentado por Google, permite auditar programas mediante métodos matemáticos con el fin de mejorar la seguridad del software.",
+          "meta": "655 puntos · 192 comentarios",
+          "snapshot": {
+            "sourceId": "50818064",
+            "capturedAt": "2026-12-09T18:01:11.452Z",
+            "metadata": {
+              "popularity": 655,
+              "engagementCount": 192,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50818064",
+                  "popularity": 655,
+                  "engagementCount": 192
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-09T03:30:24Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50818064",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50818064",
+              "popularity": 655,
+              "engagementCount": 192
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Qwen/Qwen4-35B-A3B es un modelo de inteligencia artificial que procesa entradas visuales y de texto para generar salidas de texto. Construido sobre la arquitectura Qwen4, este modelo fue desarrollado específicamente para realizar inferencias eficientes en instalaciones locales y alojadas en servidores propios (self-hosted).",
+          "meta": "♥ 7.376 · 185.717 descargas",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-09T18:01:08.510Z",
+            "metadata": {
+              "popularity": 7376,
+              "engagementCount": 185717,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 6144,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "Qwen4-35B-A3B-GGUF, compartido por Unsloth, es un modelo de inteligencia artificial capaz de procesar datos basados en imágenes y texto. Optimizado para ejecutarse en servidores locales, este modelo tiene como objetivo llevar las capacidades de inferencia eficiente de la arquitectura Qwen4 a diferentes áreas de uso.",
+          "meta": "♥ 2.907 · 19.657.794 descargas",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-09T18:01:08.510Z",
+            "metadata": {
+              "popularity": 2907,
+              "engagementCount": 19657794,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 2423,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF es un modelo de inteligencia artificial capaz de procesar datos visuales y de texto. Debido a que se alcanzó la cuota de almacenamiento, los archivos de pesos anteriores han sido eliminados, y el archivo 1.8 LoRA necesario para el uso del modelo se encuentra en el repositorio.",
+          "meta": "♥ 1.976 · 5.282.855 descargas",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-09T18:01:08.510Z",
+            "metadata": {
+              "popularity": 1976,
+              "engagementCount": 5282855,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 929.5999999999999,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The organization public-storage quota was reached. Previous 1.8 GGUF weight files and intermediate presets were removed; the 1.8 LoRA remains at the repository root for applying 1.8 to BF16."
+          }
+        },
+        {
+          "title": "Amazon-FMR/Ergo",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "summary": "Amazon-FMR/Ergo es un modelo de generación de texto de pesos abiertos desarrollado para la ingeniería de software y flujos de trabajo basados en agentes. Con una arquitectura de mezcla de expertos (mixture-of-experts) de 1,1 billones de parámetros, el modelo tiene como objetivo ejecutar tareas complejas y de larga duración de manera rápida y rentable con una ventana de contexto (context window) de 1 millón de tokens.",
+          "meta": "♥ 2.830 · 35.188 descargas",
+          "snapshot": {
+            "sourceId": "Amazon-FMR/Ergo",
+            "capturedAt": "2026-12-09T18:01:08.510Z",
+            "metadata": {
+              "popularity": 2830,
+              "engagementCount": 35188,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 893,
+                "pipelineTag": "text-generation",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "ergo",
+                  "text-generation",
+                  "conversational",
+                  "moe",
+                  "coding",
+                  "en",
+                  "base_model:Amazon-FMR/Ergo-bf16",
+                  "base_model:quantized:Amazon-FMR/Ergo-bf16",
+                  "license:other",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "mxfp4",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-generation model. Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window."
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF, presentado por ISTA-DASLab, es un modelo de inteligencia artificial que procesa entradas visuales y de texto para generar salidas de texto. El modelo presenta una arquitectura de mezcla de expertos (MoE) con 35 mil millones de parámetros y una estructura de atención híbrida (hybrid-attention) de 256 expertos, en formato GGUF comprimido mediante los métodos GSQ y RCO.",
+          "meta": "♥ 1.203 · 1.597.387 descargas",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-09T18:01:08.510Z",
+            "metadata": {
+              "popularity": 1203,
+              "engagementCount": 1597387,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 886,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+          "url": "https://huggingface.co/papers/2612.12957",
+          "summary": "QScientist es un agente de inteligencia artificial que descubre automáticamente métodos de cuantización (quantization) que reducen los requisitos de memoria y procesamiento en el proceso de inferencia (inference) de los modelos de lenguaje grandes (LLM). Este marco tiene como objetivo eliminar la necesidad de experiencia manual mediante el desarrollo de soluciones optimizadas específicamente para diferentes combinaciones de hardware y modelos.",
+          "meta": "2 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.12957",
+            "capturedAt": "2026-12-09T18:01:08.514Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.12957",
+                "publishedAt": "2026-12-08T00:00:00.000Z"
+              }
+            },
+            "description": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the "
+          }
+        },
+        {
+          "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
+          "url": "https://huggingface.co/papers/2612.12068",
+          "summary": "One-VIO es un sistema basado en aprendizaje capaz de realizar odometría visual-inercial (visual-inertial odometry) sin necesidad de parámetros intrínsecos y extrínsecos de la cámara. Este método, que puede trabajar con cualquier tipo de lente, procesa las imágenes en tiempo real y estima los parámetros necesarios por sí mismo.",
+          "meta": "0 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.12068",
+            "capturedAt": "2026-12-09T18:01:08.514Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.12068",
+                "publishedAt": "2026-12-07T00:00:00.000Z",
+                "githubRepo": "https://github.com/rvp-group/one-vio",
+                "githubStars": 4
+              }
+            },
+            "description": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated. Learned odometry usually assumes a calibrated pinhole camera, and classical systems need initial values for both. We present One-VIO, a learned visual-inertial odometry that starts without intrinsics or extrinsics and estimates them online, for any lens. It tracks the unrectified images through one camera model valid beyond 180 degrees. A lens pri"
+          }
+        },
+        {
+          "title": "A Simple World Action Model",
+          "url": "https://huggingface.co/papers/2612.07966",
+          "summary": "A Simple World Action Model, compartido por Hugging Face, tiene como objetivo predecir acciones robóticas utilizando métodos de modelado del mundo visual. El estudio presenta un método simple llamado regresión de característica a acción (feature-to-action regression) que utiliza características visuales preentrenadas en lugar de procesos complejos.",
+          "meta": "8 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.07966",
+            "capturedAt": "2026-12-09T18:01:08.514Z",
+            "metadata": {
+              "popularity": 8,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.07966",
+                "publishedAt": "2026-12-04T00:00:00.000Z",
+                "githubRepo": "https://github.com/adobe-research/ASimpleWAM",
+                "githubStars": 31
+              }
+            },
+            "description": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fas"
+          }
+        },
+        {
+          "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+          "url": "https://huggingface.co/papers/2612.11879",
+          "summary": "El artículo Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation ofrece una alternativa al costoso método de evaluación posterior al ajuste fino (fine-tuning) para evaluar los puntos de control en el proceso de preentrenamiento (pre-training) de los modelos. El estudio tiene como objetivo acelerar el proceso de evaluación transfiriendo vectores de tarea (task vectors) desde un punto de referencia a otros puntos en la misma trayectoria de entrenamiento.",
+          "meta": "9 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.11879",
+            "capturedAt": "2026-12-09T18:01:08.514Z",
+            "metadata": {
+              "popularity": 9,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.11879",
+                "publishedAt": "2026-12-07T00:00:00.000Z"
+              }
+            },
+            "description": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor checkpoint to other checkpoints along the same pre-training trajectory. Across four trajectories of diff"
+          }
+        },
+        {
+          "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+          "url": "https://huggingface.co/papers/2612.11416",
+          "summary": "VLX-Decide, compartido por Hugging Face, presenta un sistema que permite a los agentes multimodales (multimodal agents) en entornos digitales y físicos tomar decisiones rápidas entre opciones basadas en observaciones. El modelo, que funciona con el método de mezcla de lecturas (Mixture of Readouts), procesa las instrucciones dadas y los datos visuales en una sola pasada para crear una distribución de probabilidad entre los candidatos.",
+          "meta": "10 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.11416",
+            "capturedAt": "2026-12-09T18:01:08.514Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.11416",
+                "publishedAt": "2026-12-07T00:00:00.000Z",
+                "githubRepo": "https://github.com/om-ai-lab/VLX-Decide",
+                "githubStars": 134
+              }
+            },
+            "description": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate f"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Model Context Protocol",
+      "explanation": "Es un protocolo de conexión que permite a los modelos de inteligencia artificial comunicarse de forma estándar con diferentes fuentes de datos y herramientas."
+    },
+    {
+      "term": "inference engine",
+      "explanation": "Es el componente de software que permite a un modelo de inteligencia artificial entrenado procesar datos y generar resultados."
+    },
+    {
+      "term": "red team",
+      "explanation": "Son pruebas controladas de penetración y ataque realizadas con el objetivo de encontrar vulnerabilidades de seguridad en los sistemas."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Son modelos de inteligencia artificial entrenados con una cantidad masiva de datos, capaces de entender el lenguaje humano y generar texto."
+    },
+    {
+      "term": "diffusion models",
+      "explanation": "Son modelos de inteligencia artificial capaces de crear contenidos nuevos y originales, como imágenes, a partir de datos ruidosos."
+    },
+    {
+      "term": "RAG",
+      "explanation": "Es un método que permite a la inteligencia artificial escanear y utilizar datos actualizados y de fuentes externas al generar respuestas."
+    },
+    {
+      "term": "context window",
+      "explanation": "Es la cantidad total de información que un modelo de inteligencia artificial puede procesar y recordar de una sola vez."
+    },
+    {
+      "term": "side hustles",
+      "explanation": "Son trabajos a pequeña escala realizados con el fin de obtener ingresos adicionales fuera del trabajo principal."
+    },
+    {
+      "term": "open source",
+      "explanation": "Son programas cuyo código fuente está abierto para que cualquiera pueda acceder, examinar y desarrollar."
+    },
+    {
+      "term": "generative AI",
+      "explanation": "Es una tecnología de inteligencia artificial capaz de generar nuevos contenidos como texto, imágenes o código utilizando los datos que ha aprendido."
+    },
+    {
+      "term": "vector database",
+      "explanation": "Es un tipo de base de datos que permite a la inteligencia artificial realizar búsquedas rápidas y significativas almacenando datos en forma de vectores matemáticos."
+    },
+    {
+      "term": "multi-turn",
+      "explanation": "Es la continuación coherente de la interacción mutua en múltiples etapas durante una conversación o proceso."
+    },
+    {
+      "term": "agentic coding",
+      "explanation": "Es el uso de agentes de inteligencia artificial que toman decisiones y realizan tareas de forma autónoma en los procesos de desarrollo de software."
+    },
+    {
+      "term": "frontier models",
+      "explanation": "Son los modelos más avanzados, de mayor capacidad y con las capacidades más actuales en el campo de la inteligencia artificial."
+    },
+    {
+      "term": "formal verification",
+      "explanation": "Es el proceso de demostrar que un software está libre de errores utilizando métodos matemáticos."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Es la ejecución de un software en la propia computadora o servidor del usuario en lugar de utilizar servicios en la nube de terceros."
+    }
+  ]
+}
