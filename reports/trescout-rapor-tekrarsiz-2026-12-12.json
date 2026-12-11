@@ -1,0 +1,256 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-12",
+  "capturedAt": "2026-12-11T21:00:22.705Z",
+  "editorial": "Rapora dahil edilen içerikler 30 gün boyunca tekrarlanmaz. Bu sürenin sonunda gündemde kalmaya devam eden kayıtlar, \"yeniden gündemde\" etiketiyle tekrar listelenir.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://openface.co/",
+          "summary": "OpenFace, açık kaynaklı yapay zekâ modelleri ve veri setleri için sansüre dirençli bir arşivleme platformu sunuyor. BitTorrent v2 ve Hugging Face uyumluluğu sayesinde modellerin kalıcı olarak erişilebilir kalmasını hedefliyor.",
+          "meta": "754 oy · 155 yorum",
+          "snapshot": {
+            "sourceId": "50850418",
+            "capturedAt": "2026-12-11T21:00:27.361Z",
+            "metadata": {
+              "popularity": 754,
+              "engagementCount": 155,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50850418",
+                  "popularity": 754,
+                  "engagementCount": 155
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-11T08:57:01Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50850418",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50850418",
+              "popularity": 754,
+              "engagementCount": 155
+            }
+          ]
+        },
+        {
+          "title": "Stop the STOP CSAM Act",
+          "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+          "summary": "STOP CSAM Act tasarısının 2027 mali yılı ulusal savunma bütçesine dahil edilmesine yönelik girişimler, dijital gizlilik ve güvenlik savunucuları tarafından eleştiriliyor. Tasarının içeriği ve yasalaşma süreci, ifade özgürlüğü ile kişisel verilerin korunması üzerindeki olası etkileri nedeniyle tartışma konusu oluyor.",
+          "meta": "670 oy · 220 yorum",
+          "snapshot": {
+            "sourceId": "50854703",
+            "capturedAt": "2026-12-11T21:00:27.361Z",
+            "metadata": {
+              "popularity": 670,
+              "engagementCount": 220,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50854703",
+                  "popularity": 670,
+                  "engagementCount": 220
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-11T15:49:40Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50854703",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But while we were all distracted, representatives in Congress have managed to sneak the entire STOP CSAM bill into the FY2027 National&hellip;"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50854703",
+              "popularity": 670,
+              "engagementCount": 220
+            }
+          ]
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "summary": "OpenAI tarafından duyurulan GPT-6.3 Astra, yapay zekâ destekli etkileşimli bir model olarak sunuluyor. Bu yeni sürüm, kullanıcıların sistemle daha gelişmiş bir şekilde iletişim kurmasını sağlayan yetenekler içeriyor.",
+          "meta": "595 oy · 298 yorum",
+          "snapshot": {
+            "sourceId": "50857431",
+            "capturedAt": "2026-12-11T21:00:27.361Z",
+            "metadata": {
+              "popularity": 595,
+              "engagementCount": 298,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50857431",
+                  "popularity": 595,
+                  "engagementCount": 298
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-11T18:57:48Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50857431"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50857431",
+              "popularity": 595,
+              "engagementCount": 298
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "summary": "Ideogram-ai tarafından geliştirilen Ideogram-4.6-dev, mevcut görsellerden yeni çıktılar üretmeye odaklanan bir görselden görsele (image-to-image) yapay zekâ modelidir. Hugging Face platformu üzerinden erişilebilen bu model, görsel işleme süreçlerinde kullanıcıya esneklik sağlamayı amaçlar.",
+          "meta": "♥ 787 · 3.749 indirme",
+          "snapshot": {
+            "sourceId": "ideogram-ai/Ideogram-4.6-dev",
+            "capturedAt": "2026-12-11T21:00:22.840Z",
+            "metadata": {
+              "popularity": 787,
+              "engagementCount": 3749,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 626,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "image-to-image",
+                  "image-editing",
+                  "text-to-image",
+                  "image-generation",
+                  "diffusion",
+                  "flow-matching",
+                  "dit",
+                  "ideogram",
+                  "license:other",
+                  "diffusers:Ideogram46Pipeline",
+                  "region:us"
+                ]
+              }
+            },
+            "description": "image-to-image model"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+          "url": "https://huggingface.co/papers/2612.08451",
+          "summary": "EffiMem, çok modlu yapay zekâ ajanlarının uzun vadeli kararlar alırken ihtiyaç duyduğu görsel geçmişi yönetmek için geliştirilen bir çerçeve. Sistem, görsel verileri sıkıştırarak ve bellek kullanımını optimize ederek yüksek işlem maliyetlerini düşürmeyi amaçlıyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.08451",
+            "capturedAt": "2026-12-11T21:00:22.847Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.08451",
+                "publishedAt": "2026-12-05T00:00:00.000Z",
+                "githubRepo": "https://github.com/HolaYan/EffiMem_Code",
+                "githubStars": 0
+              }
+            },
+            "description": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem "
+          }
+        },
+        {
+          "title": "Preserving Task Principles in Recursive Self-Play",
+          "url": "https://huggingface.co/papers/2612.14114",
+          "summary": "Hugging Face tarafından paylaşılan makale, dil modellerinin yinelemeli öz-oyun (recursive self-play) ile gelişirken daha önce öğrendikleri mantık ve davranış ilkelerini unutma eğilimini inceliyor. Çalışma, performans artışı hedeflenirken temel ilkelerin korunmasını sağlayan yöntemlere odaklanıyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.14114",
+            "capturedAt": "2026-12-11T21:00:22.847Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.14114",
+                "publishedAt": "2026-12-09T00:00:00.000Z",
+                "githubRepo": "https://github.com/yurunsheng1/RGSP",
+                "githubStars": 1
+              }
+            },
+            "description": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We opera"
+          }
+        },
+        {
+          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+          "url": "https://huggingface.co/papers/2612.17284",
+          "summary": "Video ve dünya modellerinin zamanın akışını (Arrow of Time) anlama yeteneğini test eden yöntemler, video sıkıştırma biçimlerinden kaynaklanan yapay ipuçlarının sonuçları manipüle edebildiğini gösteriyor. Araştırmacılar, bu hatalı çıkarımları engellemek için video kodek bilgilerine duyarlılığı ölçen COCOCHAOS ve kodeklerden bağımsız bir değerlendirme yaklaşımı olan AoT Codec-Free yöntemlerini öneriyor.",
+          "meta": "4 beğeni · 2 yorum",
+          "snapshot": {
+            "sourceId": "2612.17284",
+            "capturedAt": "2026-12-11T21:00:22.847Z",
+            "metadata": {
+              "popularity": 4,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17284",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/gmum/aot-cheat",
+                "githubStars": 1
+              }
+            },
+            "description": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video c"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "CI",
+      "explanation": "Yazılım geliştirme sürecinde yapılan değişikliklerin otomatik olarak test edilip ana sisteme entegre edilmesini sağlayan yöntem."
+    },
+    {
+      "term": "agent",
+      "explanation": "Belirli bir hedefi gerçekleştirmek için kendi başına karar alıp işlem yapabilen otonom yazılım birimi."
+    }
+  ],
+  "githubStale": true
+}
