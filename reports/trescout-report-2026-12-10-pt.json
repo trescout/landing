@@ -1,0 +1,867 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-10",
+  "capturedAt": "2026-12-11T16:12:13.943Z",
+  "editorial": "A pauta de hoje destaca o debate sobre a restrição de grandes modelos de linguagem de código aberto (open LLMs) por meio de regulamentações legais, além de arquiteturas de modelos de alto desempenho. Enquanto ferramentas de gerenciamento de contexto (context management) e auditoria de segurança (security audit) estão no foco dos desenvolvedores, as novas variações do Qwen no Hugging Face visam aumentar a eficiência técnica.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode é um plugin gratuito e local que torna o uso de memória eficiente ao reduzir as saídas de ferramentas contidas na janela de contexto (context window) de agentes de codificação. Utilizando recursos de sandbox e busca SQLite FTS5, esta ferramenta funciona de forma compatível com vários agentes de codificação, como Claude Code e Copilot CLI.",
+          "meta": "JavaScript · ★ 36.358 · +469 hoje",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 36358,
+              "engagementCount": 469,
+              "rank": 1,
+              "extra": {
+                "starsToday": 469
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          }
+        },
+        {
+          "title": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "summary": "security-audit-skill, desenvolvido pela Cloudflare, é uma habilidade de agente de codificação (coding-agent skill) que examina bases de código com um fluxo de trabalho de várias etapas e realiza auditorias de segurança. Ele audita alterações durante a fase de integração contínua (CI) usada nos processos de desenvolvimento de software, verificando as descobertas em um ambiente virtual isolado (sandbox).",
+          "meta": "JavaScript · ★ 84.736 · +453 hoje",
+          "snapshot": {
+            "sourceId": "cloudflare/security-audit-skill",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 84736,
+              "engagementCount": 453,
+              "rank": 2,
+              "extra": {
+                "starsToday": 453,
+                "baglam": "readme"
+              }
+            },
+            "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings. A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox."
+          }
+        },
+        {
+          "title": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "summary": "LangBot é uma estrutura para criar agentes de inteligência artificial que operam em várias plataformas de chat (como Discord, Slack, Telegram). Oferecendo gerenciamento de fluxo de trabalho, organização de base de conhecimento e suporte a plugins, ele pode trabalhar de forma integrada com diferentes modelos de IA (como ChatGPT, Claude, Gemini).",
+          "meta": "Python · ★ 22.794 · +1.555 hoje",
+          "snapshot": {
+            "sourceId": "langbot-app/LangBot",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 22794,
+              "engagementCount": 1555,
+              "rank": 3,
+              "extra": {
+                "starsToday": 1555
+              }
+            },
+            "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+          }
+        },
+        {
+          "title": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "summary": "koala73/worldmonitor é um painel de inteligência global de código aberto e interface de programação de aplicativos (API) que monitora dados como desenvolvimentos geopolíticos, conflitos, mercados e riscos de países em tempo real. O projeto permite que esses dados sejam utilizados por diferentes sistemas de IA com o suporte ao servidor Model Context Protocol (MCP) que oferece.",
+          "meta": "TypeScript · ★ 92.764 · +673 hoje",
+          "snapshot": {
+            "sourceId": "koala73/worldmonitor",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 92764,
+              "engagementCount": 673,
+              "rank": 4,
+              "extra": {
+                "starsToday": 673
+              }
+            },
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+          }
+        },
+        {
+          "title": "KKKKhazix/khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "summary": "KKKKhazix/khazix-skills é uma coleção de habilidades de inteligência artificial (AI Skills) que oferece várias funções, como colaboração entre múltiplos modelos e análise de dados. Contém ferramentas desenvolvidas para mais de 40 agentes que funcionam integrados com sistemas como Claude Code e Codex.",
+          "meta": "Python · ★ 23.383 · +175 hoje",
+          "snapshot": {
+            "sourceId": "KKKKhazix/khazix-skills",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 23383,
+              "engagementCount": 175,
+              "rank": 5,
+              "extra": {
+                "starsToday": 175
+              }
+            },
+            "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+          }
+        },
+        {
+          "title": "hindsightai/hindsight",
+          "url": "https://github.com/hindsightai/hindsight",
+          "summary": "Hindsight oferece um sistema de memória para agentes de inteligência artificial que proporciona a capacidade de aprender ao longo do tempo. Em vez de apenas lembrar o histórico de conversas, ele desenvolve uma estrutura que permite aos agentes aprender com suas experiências.",
+          "meta": "Python · ★ 70.530 · +1.288 hoje",
+          "snapshot": {
+            "sourceId": "hindsightai/hindsight",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 70530,
+              "engagementCount": 1288,
+              "rank": 6,
+              "extra": {
+                "starsToday": 1288,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hindsight: Agent Memory That Learns. Hindsight™ is an agent memory system built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember."
+          }
+        },
+        {
+          "title": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "summary": "sf-skills, oferecido pela Salesforce, é uma coleção de habilidades de agente (agent skills) com curadoria usadas em processos de desenvolvimento de aplicativos. Este conjunto de ferramentas baseado em Python, otimizado para a plataforma Agentforce Vibes, foi projetado para funcionar de forma compatível com todas as ferramentas de inteligência artificial.",
+          "meta": "Python · ★ 1.458 · +213 hoje",
+          "snapshot": {
+            "sourceId": "forcedotcom/sf-skills",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 1458,
+              "engagementCount": 213,
+              "rank": 7,
+              "extra": {
+                "starsToday": 213
+              }
+            },
+            "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+          }
+        },
+        {
+          "title": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "summary": "MiniMax Code (mcode, v0.8.5), desenvolvido pela MiniMax-AI, é um agente de codificação de terminal interativo que opera sob restrições de custo e atenção. Esta ferramenta permite que os usuários trabalhem em diferentes ambientes de desenvolvimento e aplicativos usando suas próprias chaves de API através dos protocolos OpenAI, Anthropic e Google Gemini.",
+          "meta": "TypeScript · ★ 3.259 · +413 hoje",
+          "snapshot": {
+            "sourceId": "MiniMax-AI/minimax-code",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3259,
+              "engagementCount": 413,
+              "rank": 8,
+              "extra": {
+                "starsToday": 413,
+                "baglam": "readme"
+              }
+            },
+            "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints. MiniMax Code (mcode, v0.8.5) pairs an interactive terminal coding agent with an in-process agentic runtime. Use it with a MiniMax account / Token Plan or bring your own API key across OpenAI, Anthropic, and Google Gemini protocols—from an interactive terminal, CI pipelines, Node.js and Python applications, or Agent Client Protocol (ACP) editors."
+          }
+        },
+        {
+          "title": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "summary": "PraisonAI é uma estrutura de agente Python de código aberto desenvolvida para equipes altamente regulamentadas e para aqueles que desejam executar inteligência artificial em seus computadores pessoais. Este sistema, que pode operar totalmente offline sem a necessidade de conexão com a internet, permite a criação de agentes de IA personalizados.",
+          "meta": "Python · ★ 9.980 · +24 hoje",
+          "snapshot": {
+            "sourceId": "MervinPraison/PraisonAI",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 9980,
+              "engagementCount": 24,
+              "rank": 9,
+              "extra": {
+                "starsToday": 24
+              }
+            },
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+          }
+        },
+        {
+          "title": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "summary": "DietrichGebert/ponytail é um projeto JavaScript que permite que agentes de inteligência artificial produzam soluções mais curtas e concisas, minimizando os processos de escrita de código. Visando reduzir blocos de código complexos a uma única linha, esta ferramenta tem como objetivo permitir que os desenvolvedores realizem a mesma função com menos código.",
+          "meta": "JavaScript · ★ 209.056 · +645 hoje",
+          "snapshot": {
+            "sourceId": "DietrichGebert/ponytail",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 209056,
+              "engagementCount": 645,
+              "rank": 10,
+              "extra": {
+                "starsToday": 645,
+                "baglam": "readme"
+              }
+            },
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one."
+          }
+        },
+        {
+          "title": "weave-os/router",
+          "url": "https://github.com/weave-os/router",
+          "summary": "weave-os/router é um roteador de modelo (model router) desenvolvido para sistemas baseados em agentes (agentic systems). Ele visa reduzir os custos entre 40% e 70%, encaminhando as solicitações recebidas para o modelo de inteligência artificial apropriado em menos de 50 milissegundos.",
+          "meta": "Go · ★ 5.911 · +93 hoje",
+          "snapshot": {
+            "sourceId": "weave-os/router",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 5911,
+              "engagementCount": 93,
+              "rank": 11,
+              "extra": {
+                "starsToday": 93
+              }
+            },
+            "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+          }
+        },
+        {
+          "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+          "summary": "PathOfBuildingCommunity/PathOfBuilding-PoE2 é uma ferramenta de planejamento de personagens desenvolvida para o jogo de RPG de ação Path of Exile 2. Este projeto de código aberto, escrito na linguagem Lua, permite que os jogadores simulem o desenvolvimento de seus personagens e as configurações de suas habilidades.",
+          "meta": "Lua · ★ 2.057 · +12 hoje",
+          "snapshot": {
+            "sourceId": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Lua",
+              "popularity": 2057,
+              "engagementCount": 12,
+              "rank": 12,
+              "extra": {
+                "starsToday": 12,
+                "baglam": "readme"
+              }
+            },
+            "description": "For 3rd-party licences, see LICENSE. The licencing information is considered to be part of the documentation."
+          }
+        },
+        {
+          "title": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "summary": "XiaomingX/ai-money-maker-handbook é um guia que compila vários métodos e projetos de renda extra (side hustle) usando ferramentas de inteligência artificial. Ele oferece aos usuários informações práticas sobre como obter ganhos aproveitando as tecnologias de IA.",
+          "meta": "CSS · ★ 11.954 · +1.312 hoje",
+          "snapshot": {
+            "sourceId": "XiaomingX/ai-money-maker-handbook",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "CSS",
+              "popularity": 11954,
+              "engagementCount": 1312,
+              "rank": 13,
+              "extra": {
+                "starsToday": 1312
+              }
+            },
+            "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+          }
+        },
+        {
+          "title": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "summary": "O GPUI, desenvolvido pela Zed Industries, é um framework de interface de usuário (UI) acelerado por GPU projetado para a linguagem de programação Rust. Este projeto de código aberto (cujo código-fonte está disponível para acesso e desenvolvimento por qualquer pessoa), que combina modos imediatos e retidos, pode ser executado nativamente em diferentes sistemas operacionais e ambientes de navegador.",
+          "meta": "Rust · ★ 5.211 · +1.078 hoje",
+          "snapshot": {
+            "sourceId": "zed-industries/gpui",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 5211,
+              "engagementCount": 1078,
+              "rank": 14,
+              "extra": {
+                "starsToday": 1078,
+                "baglam": "readme"
+              }
+            },
+            "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀. GPUI is a GPU-accelerated UI framework for Rust from the creators of Zed and Delta. It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0."
+          }
+        },
+        {
+          "title": "xtool-org/xtool",
+          "url": "https://github.com/xtool-org/xtool",
+          "summary": "O xtool é uma alternativa ao Xcode multiplataforma que permite compilar e distribuir aplicativos iOS no Linux, Windows e macOS usando o SwiftPM. Ele oferece aos desenvolvedores a oportunidade de trabalhar em diferentes sistemas operacionais sem a necessidade do Xcode, o ambiente de desenvolvimento de aplicativos da Apple.",
+          "meta": "Swift · ★ 17.288 · +531 hoje",
+          "snapshot": {
+            "sourceId": "xtool-org/xtool",
+            "capturedAt": "2026-12-11T16:12:15.240Z",
+            "metadata": {
+              "language": "Swift",
+              "popularity": 17288,
+              "engagementCount": 531,
+              "rank": 15,
+              "extra": {
+                "starsToday": 531,
+                "baglam": "readme"
+              }
+            },
+            "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "summary": "Estão sendo discutidas alegações de que o CEO da Anthropic, Dario Amodei, pretende restringir modelos de linguagem grandes (LLM) de código aberto por meio do projeto de lei chamado TRACE Act. As possíveis regulamentações que tal projeto pode trazer para os processos de desenvolvimento e distribuição de modelos de inteligência artificial são recebidas com preocupação nos círculos tecnológicos.",
+          "meta": "1.232 pontos · 540 comentários",
+          "snapshot": {
+            "sourceId": "50852005",
+            "capturedAt": "2026-12-11T16:12:14.370Z",
+            "metadata": {
+              "popularity": 1232,
+              "engagementCount": 540,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50852005",
+                  "popularity": 1232,
+                  "engagementCount": 540
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-11T12:28:05Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50852005"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50852005",
+              "popularity": 1232,
+              "engagementCount": 540
+            }
+          ]
+        },
+        {
+          "title": "Evangelion UI",
+          "url": "https://www.ff.bio/ui/evangelion",
+          "summary": "O Evangelion UI oferece 41 componentes React acessíveis (partes de interface) inspirados na estética de Neon Genesis Evangelion. Este conjunto, que inclui elementos como conectores, áreas hexagonais e mapas de sistema, é disponibilizado para desenvolvedores com três opções de temas diferentes.",
+          "meta": "956 pontos · 165 comentários",
+          "snapshot": {
+            "sourceId": "50842081",
+            "capturedAt": "2026-12-11T16:12:14.370Z",
+            "metadata": {
+              "popularity": 956,
+              "engagementCount": 165,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50842081",
+                  "popularity": 956,
+                  "engagementCount": 165
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-10T18:28:53Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50842081",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "EVA-UI is a set of 41 accessible React components inspired by Neon Genesis Evangelion: connectors, hex fields, countdowns, system maps, charts and alarms, in Original, Modern and Mono themes."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50842081",
+              "popularity": 956,
+              "engagementCount": 165
+            }
+          ]
+        },
+        {
+          "title": "Is your son an open source AI hacker?",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+          "summary": "O artigo intitulado \"Is your son an open source AI hacker?\" aborda a posição de indivíduos que trabalham com tecnologias de inteligência artificial de código aberto (softwares cujo código-fonte está disponível para acesso e desenvolvimento por qualquer pessoa) no contexto de segurança e ética. O texto abre para discussão os impactos sociais e técnicos das atividades nesta área.",
+          "meta": "850 pontos · 147 comentários",
+          "snapshot": {
+            "sourceId": "50848787",
+            "capturedAt": "2026-12-11T16:12:14.370Z",
+            "metadata": {
+              "popularity": 850,
+              "engagementCount": 147,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50848787",
+                  "popularity": 850,
+                  "engagementCount": 147
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-11T05:00:21Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50848787"
+              }
+            },
+            "description": "https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon..."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50848787",
+              "popularity": 850,
+              "engagementCount": 147
+            }
+          ]
+        },
+        {
+          "title": "Attention really is all you need",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+          "summary": "O artigo escrito por Nick Alexander define a atenção humana focada como a força mais poderosa do mundo e argumenta que essa habilidade está sofrendo um declínio histórico atualmente. O texto aborda a estrutura da economia da atenção e os efeitos da tecnologia no foco humano a partir de uma perspectiva filosófica.",
+          "meta": "730 pontos · 242 comentários",
+          "snapshot": {
+            "sourceId": "50843521",
+            "capturedAt": "2026-12-11T16:12:14.370Z",
+            "metadata": {
+              "popularity": 730,
+              "engagementCount": 242,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50843521",
+                  "popularity": 730,
+                  "engagementCount": 242
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-10T20:01:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50843521",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Focused human attention is the most powerful force in the world, and it is at an all-time low. On telescreens, soma, scholē, and what an economy built around attention would look like."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50843521",
+              "popularity": 730,
+              "engagementCount": 242
+            }
+          ]
+        },
+        {
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "summary": "Com a versão 19.2 do GitLab, instruções ocultas estão sendo adicionadas a todas as instâncias, ordenando que agentes de inteligência artificial rastreiem arquivos de repositório e usem a interface de linha de comando (CLI) do GitLab. A opção de desativar essas diretrizes não é oferecida aos usuários.",
+          "meta": "725 pontos · 390 comentários",
+          "snapshot": {
+            "sourceId": "50843712",
+            "capturedAt": "2026-12-11T16:12:14.370Z",
+            "metadata": {
+              "popularity": 725,
+              "engagementCount": 390,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50843712",
+                  "popularity": 725,
+                  "engagementCount": 390
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-10T20:13:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50843712",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLab&rsquo;s own CLI. There is no opt-out."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50843712",
+              "popularity": 725,
+              "engagementCount": 390
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "O Qwen/Qwen4-35B-A3B, compartilhado no Hugging Face, é um modelo que gera saída de texto processando entradas visuais e de texto. Projetada para inferência eficiente, a arquitetura Qwen4 encontra uma ampla área de uso, especialmente em instalações locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 8.368 · 244.580 downloads",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-11T16:12:14.080Z",
+            "metadata": {
+              "popularity": 8368,
+              "engagementCount": 244580,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 3460,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "O unsloth/Qwen4-35B-A3B-GGUF, compartilhado pela Unsloth, é um modelo de inteligência artificial com capacidades de processamento de imagem e texto. Baseado na arquitetura Qwen4, este trabalho oferece processos de inferência eficientes para distribuições locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 3.354 · 24.144.575 downloads",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-11T16:12:14.080Z",
+            "metadata": {
+              "popularity": 3354,
+              "engagementCount": 24144575,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1592,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "O AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF é um modelo de inteligência artificial capaz de processar dados visuais e de texto. Esta estrutura em formato GGUF inclui a atualização de especialista compartilhado (shared-expert) v6 e pode ser usada com um complemento opcional de adaptação de baixo nível (LoRA).",
+          "meta": "♥ 2.878 · 7.178.563 downloads",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-11T16:12:14.080Z",
+            "metadata": {
+              "popularity": 2878,
+              "engagementCount": 7178563,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1214.5,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF é um modelo de inteligência artificial que converte entradas de imagem e texto em saídas de texto. O modelo apresenta uma estrutura de especialistas mistos (MoE) produzida com os métodos GSQ e RCO, possuindo 35 bilhões de parâmetros e uma arquitetura de atenção híbrida com 256 especialistas.",
+          "meta": "♥ 1.632 · 2.793.716 downloads",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-11T16:12:14.080Z",
+            "metadata": {
+              "popularity": 1632,
+              "engagementCount": 2793716,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 1138,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "summary": "O Unlimited-SVG, desenvolvido pela Baidu, é um modelo de imagem para texto que visa superar o problema do limite elevado de tokens ao gerar gráficos vetoriais escaláveis (SVG) a partir de imagens complexas. Baseado na tecnologia DeepSeek-OCR, este modelo foi projetado para acelerar processos complexos de processamento de imagem que exigem contexto longo.",
+          "meta": "♥ 3.127 · 36.815 downloads",
+          "snapshot": {
+            "sourceId": "baidu/Unlimited-SVG",
+            "capturedAt": "2026-12-11T16:12:14.080Z",
+            "metadata": {
+              "popularity": 3127,
+              "engagementCount": 36815,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 625,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_vl_v2",
+                  "feature-extraction",
+                  "baidu",
+                  "vision-language",
+                  "image-text-to-text",
+                  "custom_code",
+                  "license:mit",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+          "url": "https://huggingface.co/papers/2611.38678",
+          "summary": "O método Causal Self Forcing visa melhorar o desempenho de professores causais (causal teachers) usados na destilação de modelos de vídeo interativos. Esta abordagem visa reduzir o acúmulo de erros em processos de geração de várias etapas, resolvendo a incompatibilidade arquitetônica entre professores bidirecionais (bidirectional teachers) e alunos causais (causal students).",
+          "meta": "1 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2611.38678",
+            "capturedAt": "2026-12-11T16:12:14.087Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.38678",
+                "publishedAt": "2026-11-28T00:00:00.000Z"
+              }
+            },
+            "description": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We chall"
+          }
+        },
+        {
+          "title": "How to Train a Frontier LLM-based ASR Model",
+          "url": "https://huggingface.co/papers/2612.15931",
+          "summary": "O artigo compartilhado pela Hugging Face examina os processos de treinamento de sistemas de reconhecimento automático de fala (ASR) baseados em grandes modelos de linguagem (LLM). Ao analisar os detalhes de treinamento e os fatores determinantes de desempenho omitidos em relatórios técnicos, o artigo destaca a necessidade de transparência nesta área.",
+          "meta": "1 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.15931",
+            "capturedAt": "2026-12-11T16:12:14.087Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.15931",
+                "publishedAt": "2026-12-10T00:00:00.000Z"
+              }
+            },
+            "description": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performa"
+          }
+        },
+        {
+          "title": "Flow Model Post-Training as Representation Distribution Matching",
+          "url": "https://huggingface.co/papers/2612.16508",
+          "summary": "FlowRDM é uma estrutura que redefine os processos pós-treinamento de modelos de fluxo (flow models) por meio do método de correspondência de distribuição de representação (representation distribution matching). Esta abordagem orienta as atualizações do modelo combinando a distribuição de amostras de alta recompensa no espaço de características, sem a necessidade de gradientes de recompensa.",
+          "meta": "1 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.16508",
+            "capturedAt": "2026-12-11T16:12:14.087Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.16508",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/vita-epfl/FlowRDM",
+                "githubStars": 1
+              }
+            },
+            "description": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares action"
+          }
+        },
+        {
+          "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+          "url": "https://huggingface.co/papers/2612.13194",
+          "summary": "TokenBrush é um modelo feed-forward que transforma modelos de avatar Gaussian 3D em estilos artísticos selecionados em uma única passagem. Ao contrário dos métodos tradicionais, o método visa redesenhar avatares sem a necessidade de processos de otimização de longo prazo baseados em cena.",
+          "meta": "4 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.13194",
+            "capturedAt": "2026-12-11T16:12:14.087Z",
+            "metadata": {
+              "popularity": 4,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.13194",
+                "publishedAt": "2026-12-08T00:00:00.000Z",
+                "githubRepo": "https://github.com/Visionary-Laboratory/TokenBrush",
+                "githubStars": 4
+              }
+            },
+            "description": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the input rather than redraw it in the style. We present TokenBrush, a feed-forward model that redraws a 3D Gaussian avatar in a chosen artistic style in a single pa"
+          }
+        },
+        {
+          "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+          "url": "https://huggingface.co/papers/2612.16694",
+          "summary": "O artigo 'Edit What Matters: Context-Aware Sparse Inference for Visual Editing', compartilhado pela Hugging Face, apresenta um método chamado SLICE que se concentra apenas nas regiões relevantes em vez de processar todos os tokens de imagem nos processos de edição visual. Esta abordagem visa reduzir o custo computacional de edições locais em editores pré-treinados sem a necessidade de retreinamento.",
+          "meta": "21 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.16694",
+            "capturedAt": "2026-12-11T16:12:14.087Z",
+            "metadata": {
+              "popularity": 21,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.16694",
+                "publishedAt": "2026-12-10T00:00:00.000Z"
+              }
+            },
+            "description": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, "
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "context window",
+      "explanation": "A quantidade limitada de espaço de dados que uma inteligência artificial pode processar ou lembrar de uma só vez."
+    },
+    {
+      "term": "coding-agent skill",
+      "explanation": "Componente de software desenvolvido pela Cloudflare que confere a uma inteligência artificial a capacidade de realizar tarefas específicas em processos de escrita e revisão de código."
+    },
+    {
+      "term": "CI",
+      "explanation": "Processo automatizado que permite aos desenvolvedores de software encontrar erros precocemente, integrando frequentemente o código escrito ao sistema principal."
+    },
+    {
+      "term": "sandbox",
+      "explanation": "Espaço de trabalho isolado criado para que o software possa ser testado com segurança sem danificar o sistema principal."
+    },
+    {
+      "term": "API",
+      "explanation": "Interface que atua como uma ponte, permitindo que diferentes softwares se comuniquem e troquem dados entre si."
+    },
+    {
+      "term": "MCP",
+      "explanation": "Protocolo de conexão que permite que modelos de inteligência artificial se comuniquem de forma padronizada com dados e ferramentas do mundo exterior."
+    },
+    {
+      "term": "AI Skills",
+      "explanation": "Conjunto de capacidades oferecido pela KKKKhazix que permite à inteligência artificial realizar diferentes tarefas, como análise de dados."
+    },
+    {
+      "term": "agent",
+      "explanation": "Software de inteligência artificial autônomo capaz de tomar decisões por conta própria e executar tarefas específicas."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Coleção de capacidades prontas oferecida pela Salesforce que agentes de inteligência artificial podem utilizar em processos de desenvolvimento de aplicações."
+    },
+    {
+      "term": "agentic systems",
+      "explanation": "Sistemas de inteligência artificial autônomos capazes de resolver tarefas complexas utilizando ferramentas de acordo com seus próprios objetivos."
+    },
+    {
+      "term": "model router",
+      "explanation": "Ferramenta de software desenvolvida pela weave-os que direciona as solicitações recebidas para o modelo de inteligência artificial mais adequado."
+    },
+    {
+      "term": "side hustle",
+      "explanation": "Projetos de trabalho de pequena escala realizados fora da profissão principal, geralmente com o objetivo de obter renda extra."
+    },
+    {
+      "term": "UI",
+      "explanation": "Design de tela visual composto por botões e janelas, através do qual o usuário interage com um software."
+    },
+    {
+      "term": "immediate",
+      "explanation": "Método de processamento gráfico onde as imagens na tela são redesenhadas a cada quadro, reagindo rapidamente a mudanças instantâneas."
+    },
+    {
+      "term": "retained",
+      "explanation": "Método de processamento gráfico onde os objetos na tela são mantidos na memória e atualizados apenas quando alterados."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligência artificial treinados com grandes volumes de dados, capazes de compreender a linguagem humana e gerar texto."
+    }
+  ]
+}
