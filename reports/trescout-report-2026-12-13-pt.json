@@ -1,0 +1,811 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-13",
+  "capturedAt": "2026-12-13T13:36:28.684Z",
+  "editorial": "Hoje, os desenvolvedores estão focados em soluções voltadas para o gerenciamento de contexto (context management) e eficiência de memória (memory efficiency) em modelos de inteligência artificial. Enquanto o mundo acadêmico discute inconsistências visuais em pesquisas sobre Alzheimer, novos modelos multimodais (multimodal) de última geração ganham destaque no Hugging Face.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode é um plugin gratuito que gerencia localmente as saídas de ferramentas para manter a janela de contexto (context window) de agentes de codificação limpa. Utilizando um ambiente sandbox e recursos de busca SQLite FTS5, ele reduz a quantidade de dados processados pela IA e é compatível com vários agentes de codificação, como Claude Code e Copilot CLI.",
+          "meta": "JavaScript · ★ 38.484 · +1.067 hoje",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 38484,
+              "engagementCount": 1067,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1067
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          }
+        },
+        {
+          "title": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "summary": "DietrichGebert/ponytail é uma ferramenta JavaScript que permite que agentes de IA produzam soluções mais curtas e eficientes, minimizando o processo de escrita de código. Essa abordagem, que reduz blocos de código complexos a uma única linha, visa diminuir a geração de código desnecessário nos processos de desenvolvimento de software.",
+          "meta": "JavaScript · ★ 211.329 · +1.323 hoje",
+          "snapshot": {
+            "sourceId": "DietrichGebert/ponytail",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 211329,
+              "engagementCount": 1323,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1323,
+                "baglam": "readme"
+              }
+            },
+            "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. You know him. Long ponytail. Oval glasses. Has been at the company longer than the version control. You show him fifty lines; he looks at them, says nothing, and replaces them with one."
+          }
+        },
+        {
+          "title": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "summary": "Desenvolvido pela Cloudflare, o security-audit-skill é uma habilidade de agente de codificação (coding-agent skill) que submete bases de código a auditorias de segurança em várias etapas. Ele examina as alterações nas fases de integração contínua (CI) usadas nos processos de desenvolvimento de software e verifica as descobertas em um ambiente virtual isolado (sandbox).",
+          "meta": "JavaScript · ★ 86.680 · +835 hoje",
+          "snapshot": {
+            "sourceId": "cloudflare/security-audit-skill",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 86680,
+              "engagementCount": 835,
+              "rank": 3,
+              "extra": {
+                "starsToday": 835,
+                "baglam": "readme"
+              }
+            },
+            "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings. A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox."
+          }
+        },
+        {
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "summary": "Hentai-Park é um cliente multiplataforma que reúne conteúdos visuais, de vídeo, áudio (ASMR), romances e jogos voltados para o público adulto em uma única interface. Além de recursos como busca de conteúdo, classificação, download offline e acompanhamento de assinaturas, ele oferece proteção de privacidade aos usuários.",
+          "meta": "TypeScript · ★ 10.848 · +1.651 hoje",
+          "snapshot": {
+            "sourceId": "twobirdsfly/Hentai-Park",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 10848,
+              "engagementCount": 1651,
+              "rank": 4,
+              "extra": {
+                "starsToday": 1651
+              }
+            },
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          }
+        },
+        {
+          "title": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "summary": "koala73/worldmonitor é um painel de monitoramento e serviço de dados de código aberto (open source) que rastreia eventos globais em tempo real, como desenvolvimentos geopolíticos, conflitos, dados de mercado e riscos nacionais. O software permite que esses dados sejam integrados a diferentes aplicações por meio da API REST e do servidor MCP que oferece.",
+          "meta": "TypeScript · ★ 93.842 · +606 hoje",
+          "snapshot": {
+            "sourceId": "koala73/worldmonitor",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 93842,
+              "engagementCount": 606,
+              "rank": 5,
+              "extra": {
+                "starsToday": 606
+              }
+            },
+            "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+          }
+        },
+        {
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "summary": "KeygraphHQ/shannon é uma ferramenta de teste de intrusão (pentest) de IA desenvolvida para pontes digitais (APIs) que permitem a comunicação entre aplicações web e softwares. Ele analisa o código-fonte para identificar vetores de ataque e verifica vulnerabilidades de segurança com explorações reais antes que cheguem ao ambiente de produção.",
+          "meta": "TypeScript · ★ 53.141 · +78 hoje",
+          "snapshot": {
+            "sourceId": "KeygraphHQ/shannon",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 53141,
+              "engagementCount": 78,
+              "rank": 6,
+              "extra": {
+                "starsToday": 78
+              }
+            },
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+          }
+        },
+        {
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "summary": "Desenvolvido na linguagem Rust, o llmfit permite identificar grandes modelos de linguagem (LLM) de código aberto que podem rodar de forma eficiente no seu sistema, analisando as especificações do seu hardware. O software examina componentes como processador e placa de vídeo para recomendar modelos adequados com base em métodos populares de quantização (quantization) com um único comando.",
+          "meta": "Rust · ★ 40.008 · +193 hoje",
+          "snapshot": {
+            "sourceId": "AlexsJones/llmfit",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 40008,
+              "engagementCount": 193,
+              "rank": 7,
+              "extra": {
+                "starsToday": 193,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware. Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations."
+          }
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "O hermes-agent, desenvolvido pela Nous Research, é um agente de IA que aprende com suas experiências, aprimorando suas habilidades ao longo do tempo e conhecendo o usuário. Este software baseado em Python, que possui seu próprio ciclo de aprendizado, pode operar em diferentes infraestruturas, desde servidores virtuais (VPS) de baixo custo até clusters de alto desempenho.",
+          "meta": "Python · ★ 271.411 · +579 hoje",
+          "snapshot": {
+            "sourceId": "NousResearch/hermes-agent",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 271411,
+              "engagementCount": 579,
+              "rank": 8,
+              "extra": {
+                "starsToday": 579,
+                "baglam": "readme"
+              }
+            },
+            "description": "The agent that grows with you. The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle."
+          }
+        },
+        {
+          "title": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "summary": "Treinado em sequências de K-line, a linguagem dos mercados financeiros, o Kronos é uma família de modelos fundamentais (foundation model) projetada para processar dados de mercado com alto ruído. Diferente dos modelos de previsão de séries temporais de uso geral, ele utiliza uma estrutura de duas etapas para gerenciar as características únicas dos dados financeiros.",
+          "meta": "Python · ★ 48.909 · +65 hoje",
+          "snapshot": {
+            "sourceId": "shiyu-coder/Kronos",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 48909,
+              "engagementCount": 65,
+              "rank": 9,
+              "extra": {
+                "starsToday": 65,
+                "baglam": "readme"
+              }
+            },
+            "description": "Kronos: A Foundation Model for the Language of Financial Markets. Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequences. Unlike general-purpose TSFMs, Kronos is designed to handle the unique, high-noise characteristics of financial data. It leverages a novel two-stage framework: 1."
+          }
+        },
+        {
+          "title": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "summary": "PraisonAI é uma estrutura de agente de IA de código aberto desenvolvida para equipes altamente regulamentadas e usuários que desejam manter seus dados em seus computadores locais. Escrita em Python, esta ferramenta permite que todas as operações sejam executadas offline.",
+          "meta": "Python · ★ 10.171 · +27 hoje",
+          "snapshot": {
+            "sourceId": "MervinPraison/PraisonAI",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 10171,
+              "engagementCount": 27,
+              "rank": 10,
+              "extra": {
+                "starsToday": 27
+              }
+            },
+            "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+          }
+        },
+        {
+          "title": "antoniaci/blackbird",
+          "url": "https://github.com/antoniaci/blackbird",
+          "summary": "Blackbird, desenvolvido por Antoniaci, é uma ferramenta de inteligência de código aberto (OSINT) usada para pesquisar contas em redes sociais por meio de nome de usuário e endereço de e-mail. Escrito em Python, este software pode ser instalado através do OTinstaller, um instalador de terceiros.",
+          "meta": "Python · ★ 10.593 · +61 hoje",
+          "snapshot": {
+            "sourceId": "antoniaci/blackbird",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 10593,
+              "engagementCount": 61,
+              "rank": 11,
+              "extra": {
+                "starsToday": 61,
+                "baglam": "readme"
+              }
+            },
+            "description": "An OSINT tool to search for accounts by username and email in social networks. You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker."
+          }
+        },
+        {
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "summary": "Libredesk é uma plataforma de suporte ao cliente de código aberto que funciona como um único arquivo binário. Oferece uma alternativa leve que você pode hospedar em seu próprio servidor para serviços pagos (Intercom, Zendesk) e plataformas similares (Chatwoot) usados para gerenciar mensagens de clientes.",
+          "meta": "Go · ★ 3.864 · +169 hoje",
+          "snapshot": {
+            "sourceId": "abhinavxd/libredesk",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 3864,
+              "engagementCount": 169,
+              "rank": 12,
+              "extra": {
+                "starsToday": 169
+              }
+            },
+            "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "How Diplomats See the World",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "summary": "O artigo publicado na revista Asterisk examina os processos de verificação de informações na burocracia diplomática dos Estados Unidos e a forma como os diplomatas percebem o mundo. O estudo foca no funcionamento desses mecanismos, descritos como rotineiros e tediosos, nas relações internacionais.",
+          "meta": "793 pontos · 192 comentários",
+          "snapshot": {
+            "sourceId": "50861500",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 793,
+              "engagementCount": 192,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50861500",
+                  "popularity": 793,
+                  "engagementCount": 192
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-12T01:09:04Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50861500",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Inside the boring-by-design U.S. fact-checking machine."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50861500",
+              "popularity": 793,
+              "engagementCount": 192
+            }
+          ]
+        },
+        {
+          "title": "I found re-used images in Alzheimer's papers",
+          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "summary": "Em uma análise realizada com um motor de descoberta de erros científicos, foi detectado que imagens idênticas foram reutilizadas em artigos acadêmicos publicados sobre a doença de Alzheimer. Esta descoberta reacendeu as discussões sobre a confiabilidade dos dados e a originalidade nas pesquisas sobre Alzheimer, que já haviam sido alvo de vários escândalos anteriormente.",
+          "meta": "585 pontos · 267 comentários",
+          "snapshot": {
+            "sourceId": "50870018",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 585,
+              "engagementCount": 267,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50870018",
+                  "popularity": 585,
+                  "engagementCount": 267
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-12T21:44:48Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50870018",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50870018",
+              "popularity": 585,
+              "engagementCount": 267
+            }
+          ]
+        },
+        {
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "summary": "Este estudo compartilhado pela OpenAI foca na conjectura abc (abc conjecture), um dos problemas fundamentais da teoria dos números. Este documento, que trata da busca por uma prova matemática, tem a natureza de um preprint que contém os trabalhos da OpenAI na área de desenvolvimento matemático (math development).",
+          "meta": "580 pontos · 537 comentários",
+          "snapshot": {
+            "sourceId": "50867875",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 580,
+              "engagementCount": 537,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50867875",
+                  "popularity": 580,
+                  "engagementCount": 537
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-12T18:11:14Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50867875",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Contribute to openai/math development by creating an account on GitHub."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50867875",
+              "popularity": 580,
+              "engagementCount": 537
+            }
+          ]
+        },
+        {
+          "title": "The extended Riemann hypothesis",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "summary": "A hipótese de Riemann generalizada (extended Riemann hypothesis) é uma proposição matemática baseada na distribuição dos números primos. Este problema complexo no campo da teoria dos números aborda uma suposição fundamental sobre a localização dos zeros das funções L de Dirichlet.",
+          "meta": "406 pontos · 223 comentários",
+          "snapshot": {
+            "sourceId": "50870672",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 406,
+              "engagementCount": 223,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50870672",
+                  "popularity": 406,
+                  "engagementCount": 223
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-12T22:48:46Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50870672"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50870672",
+              "popularity": 406,
+              "engagementCount": 223
+            }
+          ]
+        },
+        {
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "summary": "As vulnerabilidades de segurança detectadas no driver do ponto de acesso (AP) da MediaTek permitem o bypass de autenticação nos protocolos WPA2 e WPA3, recuperação de chaves SAE e ataques de negação de serviço (DoS). Essas vulnerabilidades representam riscos críticos que afetam diretamente a segurança dos dispositivos de rede sem fio.",
+          "meta": "362 pontos · 110 comentários",
+          "snapshot": {
+            "sourceId": "50867581",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 362,
+              "engagementCount": 110,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50867581",
+                  "popularity": 362,
+                  "engagementCount": 110
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-12T17:42:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50867581"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50867581",
+              "popularity": 362,
+              "engagementCount": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "O Qwen/Qwen4-35B-A3B, compartilhado no Hugging Face, é um modelo de inteligência artificial capaz de converter entradas visuais e de texto em texto. Projetada para operações de inferência eficientes, esta arquitetura é preferida especialmente em instalações locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 9.090 · 290.818 downloads",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-13T13:36:28.779Z",
+            "metadata": {
+              "popularity": 9090,
+              "engagementCount": 290818,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 2287,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "O ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF é um modelo de inteligência artificial que processa entradas visuais e de texto para produzir saídas de texto. O modelo apresenta uma arquitetura de mistura de especialistas (MoE) com 35 bilhões de parâmetros e uma estrutura de atenção híbrida (hybrid-attention) com 256 especialistas, oferecida no formato GGUF compactado com as técnicas GSQ e RCO.",
+          "meta": "♥ 1.997 · 4.099.129 downloads",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-13T13:36:28.779Z",
+            "metadata": {
+              "popularity": 1997,
+              "engagementCount": 4099129,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1241,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "O unsloth/Qwen4-35B-A3B-GGUF, compartilhado no Hugging Face, é um modelo de conversão de imagem-texto-para-texto capaz de processar dados visuais e de texto. Projetada para inferência eficiente, a arquitetura Qwen4 encontra uma ampla área de uso, especialmente em instalações locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 3.666 · 28.462.711 downloads",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-13T13:36:28.779Z",
+            "metadata": {
+              "popularity": 3666,
+              "engagementCount": 28462711,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1091,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "O AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF, como um modelo de inteligência artificial capaz de processar dados visuais e de texto, inclui a atualização de especialista compartilhado (shared-expert) v6. Os usuários podem baixar e executar diferentes versões de quantização do modelo e, opcionalmente, adicionar um adaptador de adaptação de baixo nível (LoRA).",
+          "meta": "♥ 3.363 · 10.046.735 downloads",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-13T13:36:28.779Z",
+            "metadata": {
+              "popularity": 3363,
+              "engagementCount": 10046735,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 1065.3999999999999,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          }
+        },
+        {
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "summary": "O Ideogram-4.6-dev, desenvolvido pela Ideogram-ai, é um modelo de inteligência artificial que permite a conversão de imagem para imagem. Este modelo oferece a capacidade de gerar novas saídas visuais tomando imagens existentes como entrada.",
+          "meta": "♥ 951 · 6.432 downloads",
+          "snapshot": {
+            "sourceId": "ideogram-ai/Ideogram-4.6-dev",
+            "capturedAt": "2026-12-13T13:36:28.779Z",
+            "metadata": {
+              "popularity": 951,
+              "engagementCount": 6432,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 729,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "image-to-image",
+                  "image-editing",
+                  "text-to-image",
+                  "image-generation",
+                  "diffusion",
+                  "flow-matching",
+                  "dit",
+                  "ideogram",
+                  "license:other",
+                  "diffusers:Ideogram46Pipeline",
+                  "region:us"
+                ]
+              }
+            },
+            "description": "image-to-image model"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+          "url": "https://huggingface.co/papers/2612.09231",
+          "summary": "O OmniDiMM é um modelo fundamental multimodal capaz de transitar entre tipos de dados de texto, imagem e tridimensionais (mesh, Gaussian splat, voxel, NeRF). Desenvolvido para compreender a realidade física de forma mais abrangente, este modelo oferece a capacidade de conversão de qualquer dado para qualquer dado (any-to-any), podendo processar dados unidimensionais, bidimensionais e tridimensionais simultaneamente.",
+          "meta": "0 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.09231",
+            "capturedAt": "2026-12-13T13:36:28.790Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 2,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.09231",
+                "publishedAt": "2026-12-05T00:00:00.000Z",
+                "githubRepo": "https://github.com/EPFL-VILAB/omnidimm",
+                "githubStars": 6
+              }
+            },
+            "description": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We"
+          }
+        },
+        {
+          "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+          "url": "https://huggingface.co/papers/2612.08451",
+          "summary": "EffiMem é uma estrutura que visa reduzir os altos custos de memória e processamento enfrentados por agentes de inteligência artificial multimodais ao processar dados visuais históricos. Este sistema permite o armazenamento eficiente de informações necessárias para decisões de longo prazo, comprimindo dados visuais e otimizando o uso de cache.",
+          "meta": "2 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.08451",
+            "capturedAt": "2026-12-13T13:36:28.790Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.08451",
+                "publishedAt": "2026-12-05T00:00:00.000Z",
+                "githubRepo": "https://github.com/HolaYan/EffiMem_Code",
+                "githubStars": 1
+              }
+            },
+            "description": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem "
+          }
+        },
+        {
+          "title": "Preserving Task Principles in Recursive Self-Play",
+          "url": "https://huggingface.co/papers/2612.14114",
+          "summary": "O artigo compartilhado pela Hugging Face examina a tendência de modelos de linguagem esquecerem princípios fundamentais enquanto evoluem através do método de auto-jogo recursivo (recursive self-play). O estudo foca no fenômeno do esquecimento de princípios (principle forgetting), que visa garantir que os modelos mantenham a capacidade de aderir a regras lógicas e comportamentais enquanto alcançam melhorias de desempenho.",
+          "meta": "2 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.14114",
+            "capturedAt": "2026-12-13T13:36:28.790Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.14114",
+                "publishedAt": "2026-12-09T00:00:00.000Z",
+                "githubRepo": "https://github.com/yurunsheng1/RGSP",
+                "githubStars": 2
+              }
+            },
+            "description": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We opera"
+          }
+        },
+        {
+          "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+          "url": "https://huggingface.co/papers/2612.17284",
+          "summary": "Estudos que testam a capacidade de modelos de vídeo e de mundo de compreenderem a seta do tempo (Arrow of Time) mostram que os modelos podem resolver essa tarefa através de artefatos do codec de vídeo em vez do conteúdo. Os pesquisadores estão desenvolvendo métodos de avaliação independentes do codec para evitar que os modelos utilizem esses atalhos.",
+          "meta": "5 curtidas · 3 comentários",
+          "snapshot": {
+            "sourceId": "2612.17284",
+            "capturedAt": "2026-12-13T13:36:28.790Z",
+            "metadata": {
+              "popularity": 5,
+              "engagementCount": 3,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17284",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/gmum/aot-cheat",
+                "githubStars": 1
+              }
+            },
+            "description": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video c"
+          }
+        },
+        {
+          "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+          "url": "https://huggingface.co/papers/2611.38678",
+          "summary": "O método Causal Self Forcing examina as vantagens dos professores causais (causal teachers) em relação aos professores bidirecionais na destilação de modelos de vídeo interativos. O estudo visa resolver o problema do acúmulo de erros causado por incompatibilidades arquiteturais em modelos de vídeo autorregressivos.",
+          "meta": "29 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2611.38678",
+            "capturedAt": "2026-12-13T13:36:28.790Z",
+            "metadata": {
+              "popularity": 29,
+              "engagementCount": 2,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2611.38678",
+                "publishedAt": "2026-11-28T00:00:00.000Z"
+              }
+            },
+            "description": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We chall"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "context window",
+      "explanation": "O limite da quantidade de texto e dados que a inteligência artificial pode processar ou lembrar de uma só vez."
+    },
+    {
+      "term": "coding-agent skill",
+      "explanation": "Uma capacidade de software desenvolvida pela Cloudflare, especializada em analisar bases de código sob a perspectiva de segurança."
+    },
+    {
+      "term": "CI",
+      "explanation": "Sistema de integração contínua onde as alterações feitas no processo de desenvolvimento de software são automaticamente mescladas e testadas."
+    },
+    {
+      "term": "sandbox",
+      "explanation": "Ambiente de trabalho seguro e isolado usado para testar erros de software ou vulnerabilidades de segurança sem danificar o sistema principal."
+    },
+    {
+      "term": "ASMR",
+      "explanation": "Tipo de conteúdo auditivo, geralmente contendo sussurros ou sons suaves, gravado com o objetivo de induzir uma sensação de relaxamento em humanos."
+    },
+    {
+      "term": "open source",
+      "explanation": "Tipo de software cujo código-fonte está aberto para que qualquer pessoa possa examinar, modificar e compartilhar."
+    },
+    {
+      "term": "API",
+      "explanation": "Interface digital que permite que diferentes softwares troquem dados e se comuniquem entre si."
+    },
+    {
+      "term": "pentest",
+      "explanation": "Tentativa controlada de invasão e ataque realizada com o objetivo de testar a segurança de um sistema ou aplicação."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligência artificial treinados com grandes volumes de dados, capazes de compreender a linguagem humana e gerar texto."
+    },
+    {
+      "term": "quantization",
+      "explanation": "Processo de redução do tamanho dos dados para que os modelos de inteligência artificial consumam menos memória e operem mais rapidamente."
+    },
+    {
+      "term": "VPS",
+      "explanation": "Divisão de um servidor físico em partes via software, oferecendo-o aos usuários como um servidor virtual dedicado."
+    },
+    {
+      "term": "K-line",
+      "explanation": "Dados de gráfico de velas (candlestick) que mostram os movimentos de preços em um determinado período nos mercados financeiros."
+    },
+    {
+      "term": "foundation model",
+      "explanation": "Modelo de inteligência artificial fundamental utilizado pela Kronos, treinado em conjuntos de dados muito amplos e capaz de realizar diversas tarefas diferentes."
+    },
+    {
+      "term": "offline",
+      "explanation": "Processamento realizado utilizando apenas recursos locais do computador, sem a necessidade de conexão com a internet."
+    },
+    {
+      "term": "OSINT",
+      "explanation": "Método de obtenção de informações através da coleta e análise de dados de fontes públicas na internet."
+    },
+    {
+      "term": "binary",
+      "explanation": "Arquivo compilado em peça única que o computador pode executar diretamente, sem necessidade de instalação."
+    }
+  ]
+}

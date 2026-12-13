@@ -1,0 +1,431 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-13",
+  "capturedAt": "2026-12-13T13:36:28.684Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de retour à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "summary": "Hentai-Park est un client multiplateforme qui rassemble des contenus visuels, vidéo, audio (ASMR), romans et jeux destinés aux adultes dans une interface unique. Il offre aux utilisateurs des fonctionnalités telles que la recherche de contenu, le tri, le téléchargement hors ligne et le suivi des abonnements, ainsi qu'une protection de la vie privée.",
+          "meta": "TypeScript · ★ 10 848 · +1 651 aujourd'hui",
+          "snapshot": {
+            "sourceId": "twobirdsfly/Hentai-Park",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 10848,
+              "engagementCount": 1651,
+              "rank": 4,
+              "extra": {
+                "starsToday": 1651
+              }
+            },
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          }
+        },
+        {
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "summary": "KeygraphHQ/shannon est un outil de test d'intrusion (pentest) par IA développé pour les ponts numériques (API) qui permettent aux applications web et aux logiciels de communiquer entre eux. Il analyse le code source pour identifier les vecteurs d'attaque et vérifie les vulnérabilités de sécurité avec des exploits réels avant qu'ils n'atteignent l'environnement de production.",
+          "meta": "TypeScript · ★ 53 141 · +78 aujourd'hui",
+          "snapshot": {
+            "sourceId": "KeygraphHQ/shannon",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 53141,
+              "engagementCount": 78,
+              "rank": 6,
+              "extra": {
+                "starsToday": 78
+              }
+            },
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+          }
+        },
+        {
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "summary": "Développé en langage Rust, llmfit vous permet d'identifier les grands modèles de langage (LLM) open source capables de fonctionner efficacement sur votre système en analysant vos spécifications matérielles. Le logiciel examine vos composants tels que le processeur et la carte graphique pour recommander des modèles adaptés selon les méthodes de quantification populaires, le tout avec une seule commande.",
+          "meta": "Rust · ★ 40 008 · +193 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "AlexsJones/llmfit",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 40008,
+              "engagementCount": 193,
+              "rank": 7,
+              "extra": {
+                "starsToday": 193,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware. Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations."
+          }
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "Développé par Nous Research, hermes-agent est un agent d'IA qui apprend de ses expériences pour améliorer ses capacités au fil du temps et apprend à connaître l'utilisateur. Doté de son propre cycle d'apprentissage, ce logiciel basé sur Python peut fonctionner sur différentes infrastructures, des serveurs virtuels (VPS) à faible coût aux clusters haute performance.",
+          "meta": "Python · ★ 271 411 · +579 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "NousResearch/hermes-agent",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 271411,
+              "engagementCount": 579,
+              "rank": 8,
+              "extra": {
+                "starsToday": 579,
+                "baglam": "readme"
+              }
+            },
+            "description": "The agent that grows with you. The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle."
+          }
+        },
+        {
+          "title": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "summary": "Entraîné sur les séquences de lignes K (K-line), le langage des marchés financiers, Kronos est une famille de modèles de base (foundation model) conçue pour traiter des données de marché à fort bruit. Contrairement aux modèles de prévision de séries temporelles à usage général, il utilise un cadre en deux étapes pour gérer les caractéristiques uniques des données financières.",
+          "meta": "Python · ★ 48 909 · +65 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "shiyu-coder/Kronos",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 48909,
+              "engagementCount": 65,
+              "rank": 9,
+              "extra": {
+                "starsToday": 65,
+                "baglam": "readme"
+              }
+            },
+            "description": "Kronos: A Foundation Model for the Language of Financial Markets. Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequences. Unlike general-purpose TSFMs, Kronos is designed to handle the unique, high-noise characteristics of financial data. It leverages a novel two-stage framework: 1."
+          }
+        },
+        {
+          "title": "antoniaci/blackbird",
+          "url": "https://github.com/antoniaci/blackbird",
+          "summary": "Développé par Antoniaci, Blackbird est un outil de renseignement open source (OSINT) utilisé pour rechercher des comptes sur les réseaux sociaux via un nom d'utilisateur et une adresse e-mail. Écrit en Python, ce logiciel peut être installé via OTinstaller, un installateur tiers.",
+          "meta": "Python · ★ 10 593 · +61 aujourd'hui",
+          "snapshot": {
+            "sourceId": "antoniaci/blackbird",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 10593,
+              "engagementCount": 61,
+              "rank": 11,
+              "extra": {
+                "starsToday": 61,
+                "baglam": "readme"
+              }
+            },
+            "description": "An OSINT tool to search for accounts by username and email in social networks. You can also install Blackbird with OTinstaller, a third-party installer. Report install problems on its issue tracker."
+          }
+        },
+        {
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "summary": "Libredesk est une plateforme de support client open source qui fonctionne comme un seul fichier binaire. Elle offre une alternative légère et auto-hébergeable aux services payants (Intercom, Zendesk) et aux plateformes similaires (Chatwoot) utilisés pour gérer les messages des clients.",
+          "meta": "Go · ★ 3 864 · +169 aujourd'hui",
+          "snapshot": {
+            "sourceId": "abhinavxd/libredesk",
+            "capturedAt": "2026-12-13T13:36:29.689Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 3864,
+              "engagementCount": 169,
+              "rank": 12,
+              "extra": {
+                "starsToday": 169
+              }
+            },
+            "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "How Diplomats See the World",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "summary": "L'article publié dans la revue Asterisk examine les processus de vérification des informations au sein de la bureaucratie diplomatique des États-Unis et la manière dont les diplomates perçoivent le monde. L'étude se concentre sur le fonctionnement de ces mécanismes, décrits comme routiniers et fastidieux, dans les relations internationales.",
+          "meta": "793 votes · 192 commentaires",
+          "snapshot": {
+            "sourceId": "50861500",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 793,
+              "engagementCount": 192,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50861500",
+                  "popularity": 793,
+                  "engagementCount": 192
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-12T01:09:04Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50861500",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Inside the boring-by-design U.S. fact-checking machine."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50861500",
+              "popularity": 793,
+              "engagementCount": 192
+            }
+          ]
+        },
+        {
+          "title": "I found re-used images in Alzheimer's papers",
+          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "summary": "Une enquête menée à l'aide d'un moteur de détection d'erreurs scientifiques a révélé que des images identiques étaient réutilisées dans des articles universitaires publiés sur la maladie d'Alzheimer. Cette découverte a relancé les débats sur la fiabilité des données et l'originalité dans la recherche sur Alzheimer, qui avait déjà fait l'objet de divers scandales.",
+          "meta": "585 votes · 267 commentaires",
+          "snapshot": {
+            "sourceId": "50870018",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 585,
+              "engagementCount": 267,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50870018",
+                  "popularity": 585,
+                  "engagementCount": 267
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-12T21:44:48Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50870018",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50870018",
+              "popularity": 585,
+              "engagementCount": 267
+            }
+          ]
+        },
+        {
+          "title": "The abc conjecture [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "summary": "Cette étude partagée par OpenAI se concentre sur la conjecture abc, l'un des problèmes fondamentaux de la théorie des nombres. Ce document, qui traite de la recherche d'une preuve mathématique, constitue une prépublication (preprint) incluant les travaux d'OpenAI dans le domaine de la recherche mathématique (math development).",
+          "meta": "580 votes · 537 commentaires",
+          "snapshot": {
+            "sourceId": "50867875",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 580,
+              "engagementCount": 537,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50867875",
+                  "popularity": 580,
+                  "engagementCount": 537
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-12T18:11:14Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50867875",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Contribute to openai/math development by creating an account on GitHub."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50867875",
+              "popularity": 580,
+              "engagementCount": 537
+            }
+          ]
+        },
+        {
+          "title": "The extended Riemann hypothesis",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "summary": "L'hypothèse de Riemann généralisée (extended Riemann hypothesis) est une proposition mathématique fondée sur la distribution des nombres premiers. Ce problème complexe dans le domaine de la théorie des nombres traite d'une hypothèse fondamentale concernant la position des zéros des fonctions L de Dirichlet.",
+          "meta": "406 votes · 223 commentaires",
+          "snapshot": {
+            "sourceId": "50870672",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 406,
+              "engagementCount": 223,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50870672",
+                  "popularity": 406,
+                  "engagementCount": 223
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-12T22:48:46Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50870672"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50870672",
+              "popularity": 406,
+              "engagementCount": 223
+            }
+          ]
+        },
+        {
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "summary": "Les vulnérabilités détectées dans le pilote de point d'accès (AP) MediaTek permettent le contournement de l'authentification dans les protocoles WPA2 et WPA3, la récupération de clés SAE et des attaques par déni de service (DoS). Ces failles constituent des risques critiques affectant directement la sécurité des appareils réseau sans fil.",
+          "meta": "362 votes · 110 commentaires",
+          "snapshot": {
+            "sourceId": "50867581",
+            "capturedAt": "2026-12-13T13:36:28.950Z",
+            "metadata": {
+              "popularity": 362,
+              "engagementCount": 110,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50867581",
+                  "popularity": 362,
+                  "engagementCount": 110
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-12T17:42:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50867581"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50867581",
+              "popularity": 362,
+              "engagementCount": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+          "url": "https://huggingface.co/papers/2612.09231",
+          "summary": "OmniDiMM est un modèle de base (foundation model) multimodal capable de passer entre des types de données textuelles, visuelles et tridimensionnelles (mesh, Gaussian splat, voxel, NeRF). Développé pour mieux comprendre la réalité physique, ce modèle offre une capacité de conversion de n'importe quelle donnée vers n'importe quelle donnée (any-to-any), capable de traiter simultanément des données unidimensionnelles, bidimensionnelles et tridimensionnelles.",
+          "meta": "0 j'aime · 2 commentaires",
+          "snapshot": {
+            "sourceId": "2612.09231",
+            "capturedAt": "2026-12-13T13:36:28.790Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 2,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.09231",
+                "publishedAt": "2026-12-05T00:00:00.000Z",
+                "githubRepo": "https://github.com/EPFL-VILAB/omnidimm",
+                "githubStars": 6
+              }
+            },
+            "description": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "CI",
+      "explanation": "Un système d'intégration continue où les modifications apportées au cours du processus de développement logiciel sont automatiquement fusionnées et testées."
+    },
+    {
+      "term": "ASMR",
+      "explanation": "Un type de contenu audio enregistré pour susciter un sentiment de relaxation chez les humains, contenant généralement des chuchotements ou des sons légers."
+    },
+    {
+      "term": "API",
+      "explanation": "Une interface numérique permettant à différents logiciels d'échanger des données et de communiquer entre eux."
+    },
+    {
+      "term": "pentest",
+      "explanation": "Une tentative d'intrusion et d'attaque contrôlée effectuée pour tester la sécurité d'un système ou d'une application."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "quantization",
+      "explanation": "Processus de réduction de la taille des données pour permettre aux modèles d'intelligence artificielle de consommer moins de mémoire et de fonctionner plus rapidement."
+    },
+    {
+      "term": "VPS",
+      "explanation": "Technique consistant à diviser un serveur physique en plusieurs parties logicielles pour les présenter aux utilisateurs comme des serveurs virtuels dédiés."
+    },
+    {
+      "term": "K-line",
+      "explanation": "Données de graphique en chandeliers montrant les mouvements de prix sur une période donnée dans les marchés financiers."
+    },
+    {
+      "term": "foundation model",
+      "explanation": "Modèle d'intelligence artificielle fondamental utilisé par Kronos, entraîné sur de très vastes ensembles de données et capable d'accomplir de nombreuses tâches différentes."
+    },
+    {
+      "term": "OSINT",
+      "explanation": "Méthode d'acquisition d'informations consistant à collecter et analyser des données provenant de sources accessibles au public sur Internet."
+    },
+    {
+      "term": "binary",
+      "explanation": "Fichier compilé en une seule pièce, ne nécessitant aucune installation et pouvant être exécuté directement par l'ordinateur."
+    }
+  ]
+}
