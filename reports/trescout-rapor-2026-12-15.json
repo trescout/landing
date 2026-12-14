@@ -1,0 +1,849 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-15",
+  "capturedAt": "2026-12-14T21:01:40.423Z",
+  "editorial": "Bugünün gündeminde DeepSeek ve Qwen gibi modellerin yeni sürümleriyle birlikte dört boyutlu ağ oluşturma (4D mesh generation) teknolojileri öne çıkıyor. Açık kaynak geliştiricilerin ödeme sistemleriyle yaşadığı sorunlar ise topluluk platformlarında teknik gelişmelerin ötesinde bir tartışma alanı yaratıyor.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "HeyGen tarafından geliştirilen açık kaynaklı (open source) bir yapay zekâ video düzenleyici olan hyperframes, HTML kullanarak video oluşturmanıza ve mevcut görüntüleri düzenlemenize olanak tanıyor. Kullanıcılar Claude Code veya Codex gibi araçlarla videolarını oluşturup bunları MP4 formatında dışa aktarabiliyor.",
+          "meta": "TypeScript · ★ 103.884 · +1.923 bugün",
+          "snapshot": {
+            "sourceId": "heygen-com/hyperframes",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 103884,
+              "engagementCount": 1923,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1923
+              }
+            },
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode, kodlama ajanlarının bağlam penceresini (context window) temiz tutmak için araç çıktılarını yerel ortamda yöneten ücretsiz bir eklentidir. Sandbox ve SQLite FTS5 arama özelliklerini kullanarak veri boyutunu azaltan bu araç, Claude Code ve Copilot CLI gibi çeşitli kodlama ajanlarıyla uyumlu çalışır.",
+          "meta": "JavaScript · ★ 40.220 · +1.524 bugün",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 40220,
+              "engagementCount": 1524,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1524
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          },
+          "streakDays": 7
+        },
+        {
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "summary": "abhinavxd/libredesk, tek bir ikili dosya (binary) olarak çalışan açık kaynaklı bir müşteri destek masasıdır. Müşteri mesajlarını yönetmeye yarayan ücretli servisler (Intercom, Zendesk) ve benzeri platformlar (Chatwoot) için hafif bir alternatif sunar.",
+          "meta": "Go · ★ 4.881 · +773 bugün",
+          "snapshot": {
+            "sourceId": "abhinavxd/libredesk",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 4881,
+              "engagementCount": 773,
+              "rank": 3,
+              "extra": {
+                "starsToday": 773
+              }
+            },
+            "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+          },
+          "streakDays": 3
+        },
+        {
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "summary": "Rust programlama diliyle yeniden yazılan horizon, popüler blok tabanlı oyun Minecraft 26.3 sürümünün bir uyarlamasıdır. Proje, oyunun temel mekaniklerini Rust dilinin sağladığı bellek güvenliği ve performans avantajlarıyla sunmayı hedefler.",
+          "meta": "Rust · ★ 12.769 · +131 bugün",
+          "snapshot": {
+            "sourceId": "horizon-rust/horizon",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 12769,
+              "engagementCount": 131,
+              "rank": 4,
+              "extra": {
+                "starsToday": 131
+              }
+            },
+            "description": "Minecraft 26.3 rewritten in Rust."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "summary": "OpenAI tarafından geliştirilen skills, yapay zekâ ajanlarının belirli görevleri yerine getirmek için kullanabileceği talimatlar, betikler ve kaynaklardan oluşan bir yetenek kataloğu sunuyor. Bu yapı, geliştiricilerin bir kez oluşturduğu iş akışlarını farklı ortamlarda yeniden kullanabilmesini sağlıyor.",
+          "meta": "Python · ★ 29.808 · +185 bugün",
+          "snapshot": {
+            "sourceId": "openai/skills",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 29808,
+              "engagementCount": 185,
+              "rank": 5,
+              "extra": {
+                "starsToday": 185,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills Catalog for Codex. Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "summary": "Alishahryar1/free-claude-code, Claude Code ve OpenCode gibi çeşitli kodlama araçlarını (harnesses) terminal, uygulama, IDE veya tarayıcı üzerinden ücretsiz kullanmanıza olanak tanıyan bir Python projesidir. Kullanıcılara 1,3 milyardan fazla ücretsiz token desteği sunarak çoklu model ve çoklu araç kullanımını destekler.",
+          "meta": "Python · ★ 79.940 · +500 bugün",
+          "snapshot": {
+            "sourceId": "Alishahryar1/free-claude-code",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 79940,
+              "engagementCount": 500,
+              "rank": 6,
+              "extra": {
+                "starsToday": 500
+              }
+            },
+            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "summary": "Hentai-Park, yetişkin içeriklerini tek bir arayüzde toplayan ve farklı platformlardan görsel, video, sesli içerik, roman ile oyun kaynaklarını bir araya getiren bir istemcidir. Kullanıcılara içerik arama, abonelik takibi, çevrim dışı indirme ve gizlilik koruması gibi özellikler sunar.",
+          "meta": "TypeScript · ★ 14.831 · +3.388 bugün",
+          "snapshot": {
+            "sourceId": "twobirdsfly/Hentai-Park",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 14831,
+              "engagementCount": 3388,
+              "rank": 7,
+              "extra": {
+                "starsToday": 3388
+              }
+            },
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          },
+          "streakDays": 3
+        },
+        {
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "summary": "Rust diliyle yazılan llmfit, donanım özelliklerinizi inceleyerek cihazınızın hangi açık kaynaklı büyük dil modellerini (LLM) verimli bir şekilde çalıştırabileceğini belirleyen bir araçtır. Sistem bileşenlerinizi analiz ederek popüler niceleme (quantization) yöntemlerine göre uygun modelleri tek komutla önerir.",
+          "meta": "Rust · ★ 40.699 · +553 bugün",
+          "snapshot": {
+            "sourceId": "AlexsJones/llmfit",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 40699,
+              "engagementCount": 553,
+              "rank": 8,
+              "extra": {
+                "starsToday": 553,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware. Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations."
+          },
+          "streakDays": 3
+        },
+        {
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "summary": "KeygraphHQ/shannon, web uygulamaları ve dijital köprüler (API) için geliştirilmiş bir yapay zekâ sızma testi (pentest) aracıdır. Kaynak kodunu analiz ederek saldırı vektörlerini belirler ve güvenlik açıklarını üretim ortamına ulaşmadan önce gerçek istismarlar ile doğrular.",
+          "meta": "TypeScript · ★ 53.996 · +672 bugün",
+          "snapshot": {
+            "sourceId": "KeygraphHQ/shannon",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 53996,
+              "engagementCount": 672,
+              "rank": 9,
+              "extra": {
+                "starsToday": 672
+              }
+            },
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+          },
+          "streakDays": 3
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "NousResearch tarafından geliştirilen hermes-agent, deneyimlerinden öğrenerek yeteneklerini zamanla geliştiren ve kullanıcıyı tanıyan bir yapay zekâ ajanıdır. Kendi kendine öğrenme döngüsüne sahip olan bu Python tabanlı araç, düşük maliyetli sunuculardan güçlü kümelere kadar çeşitli altyapılarda çalışabilir.",
+          "meta": "Python · ★ 272.231 · +676 bugün",
+          "snapshot": {
+            "sourceId": "NousResearch/hermes-agent",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 272231,
+              "engagementCount": 676,
+              "rank": 10,
+              "extra": {
+                "starsToday": 676,
+                "baglam": "readme"
+              }
+            },
+            "description": "The agent that grows with you. The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle."
+          },
+          "streakDays": 3
+        },
+        {
+          "title": "qbittorrent/qBittorrent",
+          "url": "https://github.com/qbittorrent/qBittorrent",
+          "summary": "qBittorrent, C++ ve Qt ile geliştirilmiş açık kaynaklı bir BitTorrent istemcisidir. Dosya paylaşım protokolü olan BitTorrent üzerinden veri aktarımı yapmak için libtorrent kütüphanesini kullanır.",
+          "meta": "C++ · ★ 42.567 · +110 bugün",
+          "snapshot": {
+            "sourceId": "qbittorrent/qBittorrent",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 42567,
+              "engagementCount": 110,
+              "rank": 11,
+              "extra": {
+                "starsToday": 110,
+                "baglam": "readme"
+              }
+            },
+            "description": "qBittorrent BitTorrent client. qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "summary": "OpenAI tarafından sunulan openai-cookbook, geliştiricilerin yapay zekâ modellerini kullanmasını sağlayan uygulama programlama arayüzü (API) için rehberler ve örnek kodlar barındırıyor. Jupyter Notebook formatında hazırlanan bu kaynak, yaygın görevlerin nasıl gerçekleştirileceğine dair pratik bilgiler sunuyor.",
+          "meta": "Jupyter Notebook · ★ 78.074 · +70 bugün",
+          "snapshot": {
+            "sourceId": "openai/openai-cookbook",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Jupyter Notebook",
+              "popularity": 78074,
+              "engagementCount": 70,
+              "rank": 12,
+              "extra": {
+                "starsToday": 70,
+                "baglam": "readme"
+              }
+            },
+            "description": "Examples and guides for using the OpenAI API. Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called OPENAIAPIKEY with your API key."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "summary": "Genymobile/scrcpy, Android cihazların ekranını bilgisayara yansıtarak klavye ve fare ile kontrol edilmesini sağlayan bir yazılımdır. USB veya TCP/IP bağlantısı üzerinden çalışan uygulama, cihazda kök dizin erişimi (root access) gerektirmeden Linux, Windows ve macOS üzerinde kullanılabilir.",
+          "meta": "C · ★ 157.719 · +310 bugün",
+          "snapshot": {
+            "sourceId": "Genymobile/scrcpy",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 157719,
+              "engagementCount": 310,
+              "rank": 13,
+              "extra": {
+                "starsToday": 310,
+                "baglam": "readme"
+              }
+            },
+            "description": "Display and control your Android device. This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS."
+          },
+          "streakDays": 2
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "summary": "DeepSeek-v4.1-Flash-1214, geliştirici DeepSeek tarafından sunulan güncel bir yapay zekâ modelidir. Söz konusu sürüm, şirketin uygulama programlama arayüzü (API) üzerinden erişilebilen yeni yetenekler ve güncellemeler içerir.",
+          "meta": "1.592 oy · 700 yorum",
+          "snapshot": {
+            "sourceId": "50889013",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 1592,
+              "engagementCount": 700,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889013",
+                  "popularity": 1592,
+                  "engagementCount": 700
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-14T12:40:17Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889013"
+              }
+            }
+          },
+          "streakDays": 2,
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889013",
+              "popularity": 1592,
+              "engagementCount": 700
+            }
+          ]
+        },
+        {
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "summary": "GitHub Sponsors platformunun, kaynak kodları herkesin erişimine ve geliştirmesine açık olan yazılımlar (open source) üreten binlerce geliştiriciye ödeme yapmadığı belirtiliyor. Yazılım geliştirme platformu GitHub bünyesindeki bu sistemin finansal süreçlerinde yaşanan aksaklıklar, topluluk üyeleri tarafından gündeme getiriliyor.",
+          "meta": "1.542 oy · 236 yorum",
+          "snapshot": {
+            "sourceId": "50888574",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 1542,
+              "engagementCount": 236,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50888574",
+                  "popularity": 1542,
+                  "engagementCount": 236
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-14T11:52:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50888574"
+              }
+            }
+          },
+          "streakDays": 2,
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50888574",
+              "popularity": 1542,
+              "engagementCount": 236
+            }
+          ]
+        },
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "summary": "OpenAI tarafından geliştirilen Skydive, ChatGPT'nin Mac bilgisayarınız üzerinde gerçek zamanlı olarak işlem yapmasına ve ekranı görmesine olanak tanıyor. Kullanıcılar, yazılı veya sesli komutlar vererek yapay zekânın bilgisayar üzerindeki görevleri yerine getirmesini sağlayabiliyor.",
+          "meta": "526 oy · 474 yorum",
+          "snapshot": {
+            "sourceId": "50895017",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 526,
+              "engagementCount": 474,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50895017",
+                  "popularity": 526,
+                  "engagementCount": 474
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-14T19:02:44Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50895017",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50895017",
+              "popularity": 526,
+              "engagementCount": 474
+            }
+          ]
+        },
+        {
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "summary": "Armv8-A ve Armv9-A mimarilerine yönelik dokümantasyon sağlayan topluluk kaynağı, Arm firmasından siteyi yayında tutmak için gerekli izni aldığını duyurdu. Bu gelişme, söz konusu mimarilerle ilgilenen kullanıcıların teknik belgelere erişiminin devam edeceğini gösteriyor.",
+          "meta": "461 oy · 64 yorum",
+          "snapshot": {
+            "sourceId": "50894458",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 461,
+              "engagementCount": 64,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50894458",
+                  "popularity": 461,
+                  "engagementCount": 64
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-14T18:28:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50894458",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50894458",
+              "popularity": 461,
+              "engagementCount": 64
+            }
+          ]
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com/",
+          "summary": "Altyapı yönetimi aracı HashiCorp HCP Terraform, hafta sonundan bu yana devam eden bir kesinti yaşıyor. Şirketin durum sayfasında paylaşılan bilgiler, hizmetin henüz tam olarak erişilebilir olmadığını gösteriyor.",
+          "meta": "448 oy · 286 yorum",
+          "snapshot": {
+            "sourceId": "50889233",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 448,
+              "engagementCount": 286,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889233",
+                  "popularity": 448,
+                  "engagementCount": 286
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-14T12:58:59Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889233"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889233",
+              "popularity": 448,
+              "engagementCount": 286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Hugging Face üzerinde paylaşılan Qwen/Qwen4-35B-A3B, görsel ve metin girdilerini metne dönüştüren bir yapay zekâ modelidir. Verimli çıkarım (inference) için tasarlanan Qwen4 mimarisi, topluluk odaklı çalışmalarla özellikle yerel ve kendi sunucunuzda barındırılan (self-hosted) kurulumlarda yaygınlaşmaktadır.",
+          "meta": "♥ 9.553 · 313.071 indirme",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 9553,
+              "engagementCount": 313071,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1982,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "Hugging Face üzerinde yayımlanan deepseek-ai/DeepSeek-V4.1-Flash-1214, görsel ve metin verilerini işleyebilen bir görüntüden metne (image-to-text) dönüştürme yapay zekâ modeli. Önceki sürümlerin kısıtlamalarını gideren bu model, kendi boyutundaki açık kaynaklı (open source) modellerle benzer bir performans sergiliyor.",
+          "meta": "♥ 1.764 · 0 indirme",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 1764,
+              "engagementCount": 0,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1635,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF, görsel ve metin verilerini işleyebilen bir yapay zekâ modelidir. Modelin GGUF formatındaki yapıları, v6 paylaşımlı uzman (shared-expert) güncellemesini içerir ve isteğe bağlı bir çıktı adaptörü (output adapter) ile birlikte kullanılabilir.",
+          "meta": "♥ 3.582 · 11.152.849 indirme",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 3582,
+              "engagementCount": 11152849,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 931.6999999999999,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          },
+          "streakDays": 9
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "Hugging Face üzerinde paylaşılan unsloth/Qwen4-35B-A3B-GGUF, görüntü ve metin işleme yeteneklerine sahip bir yapay zekâ modeli olarak sunuluyor. Qwen4 mimarisi üzerine inşa edilen bu model, özellikle yerel ve kendi sunucusunda barındırılan (self-hosted) kurulumlarda verimli çıkarım (inference) yapmak amacıyla geliştiriliyor.",
+          "meta": "♥ 3.848 · 30.442.817 indirme",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 3848,
+              "engagementCount": 30442817,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 922,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          },
+          "streakDays": 12
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, görsel ve metin girdilerini metne dönüştüren bir yapay zekâ modelidir. 35 milyar parametreli ve 256 uzmanlı hibrit dikkat (hybrid-attention) yapısına sahip model, GSQ ve RCO yöntemleriyle oluşturulan düzensiz GGUF nicemleme (quantization) formatlarını kullanır.",
+          "meta": "♥ 2.146 · 4.500.767 indirme",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 2146,
+              "engagementCount": 4500767,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 910,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          },
+          "streakDays": 8
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+          "url": "https://huggingface.co/papers/2612.18685",
+          "summary": "Mosaic4D, videolardan yüksek kaliteli 4 boyutlu ağ (mesh) modelleri oluşturmak için geliştirilen bir yöntemdir. Her kareyi kendi kamera ışınlarına sabitlenmiş özel kutular içinde işleyerek, büyük hareket ve deformasyonlarda görüntü kalitesini artırmayı hedefler.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.18685",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18685",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/robinborth/Mosaic4D",
+                "githubStars": 14
+              }
+            },
+            "description": "Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame's image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and quality under large translations and deformations. We introduce Mosaic4D, which generates every frame in its own tight box anchored on the frame's camera rays and solves for the placement of all boxes join"
+          }
+        },
+        {
+          "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+          "url": "https://huggingface.co/papers/2612.02471",
+          "summary": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs, bir kanıt asistanının (proof assistant) hatalı raporlar sunduğu durumlarda dil modellerinin (language models) nasıl tepki verdiğini inceliyor. Araştırma, modellerin sunulan yanlış raporlar karşısında kanıtları koruma, düzeltme veya reddetme kararlarını 14 farklı ifade üzerinden değerlendiriyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.02471",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02471",
+                "publishedAt": "2026-11-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/yugeshsarikonda/mathai-false-lean-reports",
+                "githubStars": 0
+              }
+            },
+            "description": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps"
+          }
+        },
+        {
+          "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+          "url": "https://huggingface.co/papers/2612.18451",
+          "summary": "Hugging Face üzerinde paylaşılan Config2Weights, mimari yapılandırmalardan doğrudan büyük dil modeli (LLM) ağırlıkları üretmeyi amaçlayan bir çerçeve sunuyor. Bu yöntem, geleneksel eğitim süreçlerinin yüksek maliyetine karşı parametre sentezi yoluyla alternatif bir başlangıç modeli oluşturmayı hedefliyor.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.18451",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18451",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns"
+          }
+        },
+        {
+          "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+          "url": "https://huggingface.co/papers/2612.16826",
+          "summary": "EvidenceQuest, web ajanlarının performansını ölçmek için geliştirilen, tekrarlanabilir değerlendirmelere odaklanan bir kıyaslama (benchmark) aracıdır. Brezilya Portekizcesi dilindeki 120 görev üzerinden yetenek izolasyonu, doğrulanabilirlik ve çevresel tutarlılık gibi kriterleri temel alarak ajanların görev başarısını ölçmeyi hedefler.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.16826",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.16826",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/Polygl0t/EvidenceQuest",
+                "githubStars": 1
+              }
+            },
+            "description": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a type"
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+          "url": "https://huggingface.co/papers/2612.17597",
+          "summary": "EfficientJev, büyük dil modelleri (LLM) tabanlı ajanların dinamik ortamlarda hızlı karar vermesini sağlayan yöntemlerdeki sıralama yanlılığını azaltmayı amaçlıyor. Veri gerektirmeyen ikili dengeli permütasyonlar kullanarak, seçeneklerin sıralanmasından kaynaklanan hataları hesaplama maliyetini artırmadan gidermeye çalışıyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.17597",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17597",
+                "publishedAt": "2026-12-10T00:00:00.000Z"
+              }
+            },
+            "description": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost grows in proportion to the number of Layouts, up to K! for K options, so making i"
+          },
+          "streakDays": 2
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "open source",
+      "explanation": "Kaynak kodları herkesin incelemesine, değiştirmesine ve geliştirmesine açık olan yazılım türü."
+    },
+    {
+      "term": "context window",
+      "explanation": "Yapay zekânın bir seferde hatırlayabildiği ve üzerinde işlem yapabildiği metin veya veri miktarı."
+    },
+    {
+      "term": "binary",
+      "explanation": "Bilgisayarın doğrudan çalıştırabileceği, kurulum gerektirmeyen tek parça halindeki program dosyası."
+    },
+    {
+      "term": "Chatwoot",
+      "explanation": "Müşteri destek mesajlarını tek bir panel üzerinden yönetmenizi sağlayan açık kaynaklı bir iletişim platformu."
+    },
+    {
+      "term": "harnesses",
+      "explanation": "Farklı yazılım araçlarını bir araya getirerek onları tek bir merkezden yönetmeyi sağlayan arayüzler."
+    },
+    {
+      "term": "LLM",
+      "explanation": "İnsan dilini anlayıp metin üretebilen, çok büyük veriyle eğitilmiş yapay zekâ modelleri."
+    },
+    {
+      "term": "quantization",
+      "explanation": "Yapay zekâ modellerinin boyutunu küçülterek daha az bellek harcamasını ve daha hızlı çalışmasını sağlayan bir sıkıştırma yöntemi."
+    },
+    {
+      "term": "API",
+      "explanation": "İki farklı yazılımın birbirleriyle veri alışverişi yapmasını sağlayan dijital bağlantı noktası."
+    },
+    {
+      "term": "pentest",
+      "explanation": "Bir sistemin güvenliğini test etmek için yapılan kontrollü sızma ve açık arama çalışması."
+    },
+    {
+      "term": "root access",
+      "explanation": "Bir cihazın veya işletim sisteminin tüm dosyalarına ve ayarlarına tam yetkiyle erişim sağlama durumu."
+    },
+    {
+      "term": "inference",
+      "explanation": "Eğitilmiş bir yapay zekâ modelinin kendisine verilen yeni verileri işleyerek bir sonuç veya tahmin üretmesi süreci."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Bir yazılımın üçüncü taraf sunucular yerine kullanıcının kendi bilgisayarında veya sunucusunda barındırılması."
+    },
+    {
+      "term": "image-to-text",
+      "explanation": "Görsel içerikleri analiz edip bunları tanımlayan veya açıklayan metinlere dönüştüren yapay zekâ teknolojisi."
+    },
+    {
+      "term": "shared-expert",
+      "explanation": "Yapay zekâ modelinin farklı bölümlerinin belirli görevleri yerine getirmek için ortaklaşa çalıştığı bir mimari yapı."
+    },
+    {
+      "term": "output adapter",
+      "explanation": "Yapay zekâ modelinden çıkan ham verileri, kullanıcının istediği özel bir formata veya yapıya dönüştüren yardımcı bileşen."
+    },
+    {
+      "term": "hybrid-attention",
+      "explanation": "Yapay zekânın veriler arasındaki ilişkileri daha hızlı ve verimli kurmasını sağlayan gelişmiş bir işlem mekanizması."
+    }
+  ]
+}

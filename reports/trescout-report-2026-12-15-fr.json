@@ -1,0 +1,827 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-15",
+  "capturedAt": "2026-12-14T21:01:40.423Z",
+  "editorial": "À l'ordre du jour aujourd'hui, les nouvelles versions de modèles comme DeepSeek et Qwen, ainsi que les technologies de génération de maillage 4D (4D mesh generation), sont à l'honneur. Les problèmes rencontrés par les développeurs open source avec les systèmes de paiement créent un espace de discussion sur les plateformes communautaires qui dépasse le cadre des simples développements techniques.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "Hyperframes, un éditeur vidéo IA open source développé par HeyGen, vous permet de créer des vidéos en utilisant du HTML et de modifier des images existantes. Les utilisateurs peuvent créer leurs vidéos avec des outils comme Claude Code ou Codex et les exporter au format MP4.",
+          "meta": "TypeScript · ★ 103 884 · +1 923 aujourd'hui",
+          "snapshot": {
+            "sourceId": "heygen-com/hyperframes",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 103884,
+              "engagementCount": 1923,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1923
+              }
+            },
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+          }
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode est une extension gratuite qui gère les sorties d'outils dans l'environnement local pour garder la fenêtre de contexte (context window) des agents de codage propre. Utilisant les fonctionnalités de recherche Sandbox et SQLite FTS5 pour réduire la taille des données, cet outil est compatible avec divers agents de codage tels que Claude Code et Copilot CLI.",
+          "meta": "JavaScript · ★ 40 220 · +1 524 aujourd'hui",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 40220,
+              "engagementCount": 1524,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1524
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          }
+        },
+        {
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "summary": "abhinavxd/libredesk est un service d'assistance client open source qui fonctionne comme un fichier binaire unique. Il offre une alternative légère aux services payants (Intercom, Zendesk) et aux plateformes similaires (Chatwoot) utilisés pour gérer les messages des clients.",
+          "meta": "Go · ★ 4 881 · +773 aujourd'hui",
+          "snapshot": {
+            "sourceId": "abhinavxd/libredesk",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 4881,
+              "engagementCount": 773,
+              "rank": 3,
+              "extra": {
+                "starsToday": 773
+              }
+            },
+            "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+          }
+        },
+        {
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "summary": "Réécrit avec le langage de programmation Rust, horizon est une adaptation du jeu populaire basé sur des blocs, Minecraft version 26.3. Le projet vise à offrir les mécanismes de base du jeu avec les avantages de sécurité mémoire et de performance fournis par le langage Rust.",
+          "meta": "Rust · ★ 12 769 · +131 aujourd'hui",
+          "snapshot": {
+            "sourceId": "horizon-rust/horizon",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 12769,
+              "engagementCount": 131,
+              "rank": 4,
+              "extra": {
+                "starsToday": 131
+              }
+            },
+            "description": "Minecraft 26.3 rewritten in Rust."
+          }
+        },
+        {
+          "title": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "summary": "Skills, développé par OpenAI, propose un catalogue de compétences composé d'instructions, de scripts et de ressources que les agents IA peuvent utiliser pour accomplir des tâches spécifiques. Cette structure permet aux développeurs de réutiliser les flux de travail créés une fois dans différents environnements.",
+          "meta": "Python · ★ 29 808 · +185 aujourd'hui",
+          "snapshot": {
+            "sourceId": "openai/skills",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 29808,
+              "engagementCount": 185,
+              "rank": 5,
+              "extra": {
+                "starsToday": 185,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills Catalog for Codex. Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere."
+          }
+        },
+        {
+          "title": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "summary": "Alishahryar1/free-claude-code est un projet Python qui vous permet d'utiliser gratuitement divers outils de codage (harnesses) tels que Claude Code et OpenCode via un terminal, une application, un IDE ou un navigateur. Il offre aux utilisateurs un support de plus de 1,3 milliard de jetons gratuits et prend en charge l'utilisation de modèles et d'outils multiples.",
+          "meta": "Python · ★ 79 940 · +500 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Alishahryar1/free-claude-code",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 79940,
+              "engagementCount": 500,
+              "rank": 6,
+              "extra": {
+                "starsToday": 500
+              }
+            },
+            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+          }
+        },
+        {
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "summary": "Hentai-Park est un client qui rassemble des contenus pour adultes dans une interface unique et regroupe des ressources d'images, de vidéos, de contenus audio, de romans et de jeux provenant de différentes plateformes. Il offre aux utilisateurs des fonctionnalités telles que la recherche de contenu, le suivi des abonnements, le téléchargement hors ligne et la protection de la vie privée.",
+          "meta": "TypeScript · ★ 14 831 · +3 388 aujourd'hui",
+          "snapshot": {
+            "sourceId": "twobirdsfly/Hentai-Park",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 14831,
+              "engagementCount": 3388,
+              "rank": 7,
+              "extra": {
+                "starsToday": 3388
+              }
+            },
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          }
+        },
+        {
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "summary": "Écrit en Rust, llmfit est un outil qui examine les spécifications de votre matériel pour déterminer quels grands modèles de langage (LLM) open source votre appareil peut exécuter efficacement. En analysant vos composants système, il recommande des modèles appropriés selon les méthodes de quantification populaires en une seule commande.",
+          "meta": "Rust · ★ 40 699 · +553 aujourd'hui",
+          "snapshot": {
+            "sourceId": "AlexsJones/llmfit",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 40699,
+              "engagementCount": 553,
+              "rank": 8,
+              "extra": {
+                "starsToday": 553,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware. Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations."
+          }
+        },
+        {
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "summary": "KeygraphHQ/shannon est un outil de test d'intrusion (pentest) par IA développé pour les applications web et les ponts numériques (API). Il analyse le code source pour identifier les vecteurs d'attaque et vérifie les vulnérabilités de sécurité avec des exploits réels avant qu'ils n'atteignent l'environnement de production.",
+          "meta": "TypeScript · ★ 53 996 · +672 aujourd'hui",
+          "snapshot": {
+            "sourceId": "KeygraphHQ/shannon",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 53996,
+              "engagementCount": 672,
+              "rank": 9,
+              "extra": {
+                "starsToday": 672
+              }
+            },
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+          }
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "Hermes-agent, développé par NousResearch, est un agent IA qui apprend de ses expériences, améliore ses capacités au fil du temps et apprend à connaître l'utilisateur. Doté d'une boucle d'auto-apprentissage, cet outil basé sur Python peut fonctionner sur diverses infrastructures, des serveurs à faible coût aux clusters puissants.",
+          "meta": "Python · ★ 272 231 · +676 aujourd'hui",
+          "snapshot": {
+            "sourceId": "NousResearch/hermes-agent",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 272231,
+              "engagementCount": 676,
+              "rank": 10,
+              "extra": {
+                "starsToday": 676,
+                "baglam": "readme"
+              }
+            },
+            "description": "The agent that grows with you. The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle."
+          }
+        },
+        {
+          "title": "qbittorrent/qBittorrent",
+          "url": "https://github.com/qbittorrent/qBittorrent",
+          "summary": "qBittorrent est un client BitTorrent open source développé avec C++ et Qt. Il utilise la bibliothèque libtorrent pour transférer des données via le protocole de partage de fichiers BitTorrent.",
+          "meta": "C++ · ★ 42 567 · +110 aujourd'hui",
+          "snapshot": {
+            "sourceId": "qbittorrent/qBittorrent",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 42567,
+              "engagementCount": 110,
+              "rank": 11,
+              "extra": {
+                "starsToday": 110,
+                "baglam": "readme"
+              }
+            },
+            "description": "qBittorrent BitTorrent client. qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg."
+          }
+        },
+        {
+          "title": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "summary": "L'openai-cookbook, proposé par OpenAI, contient des guides et des exemples de code pour l'interface de programmation d'applications (API) qui permet aux développeurs d'utiliser des modèles d'intelligence artificielle. Cette ressource, préparée au format Jupyter Notebook, offre des informations pratiques sur la manière d'effectuer des tâches courantes.",
+          "meta": "Jupyter Notebook · ★ 78 074 · +70 aujourd'hui",
+          "snapshot": {
+            "sourceId": "openai/openai-cookbook",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "Jupyter Notebook",
+              "popularity": 78074,
+              "engagementCount": 70,
+              "rank": 12,
+              "extra": {
+                "starsToday": 70,
+                "baglam": "readme"
+              }
+            },
+            "description": "Examples and guides for using the OpenAI API. Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called OPENAIAPIKEY with your API key."
+          }
+        },
+        {
+          "title": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "summary": "Genymobile/scrcpy est un logiciel qui permet de refléter l'écran des appareils Android sur un ordinateur et de les contrôler avec un clavier et une souris. Fonctionnant via une connexion USB ou TCP/IP, l'application peut être utilisée sous Linux, Windows et macOS sans nécessiter d'accès root sur l'appareil.",
+          "meta": "C · ★ 157 719 · +310 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Genymobile/scrcpy",
+            "capturedAt": "2026-12-14T21:16:44.291Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 157719,
+              "engagementCount": 310,
+              "rank": 13,
+              "extra": {
+                "starsToday": 310,
+                "baglam": "readme"
+              }
+            },
+            "description": "Display and control your Android device. This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "summary": "DeepSeek-v4.1-Flash-1214 est un modèle d'intelligence artificielle actuel proposé par le développeur DeepSeek. Cette version inclut de nouvelles capacités et des mises à jour accessibles via l'interface de programmation d'applications (API) de l'entreprise.",
+          "meta": "1 592 votes · 700 commentaires",
+          "snapshot": {
+            "sourceId": "50889013",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 1592,
+              "engagementCount": 700,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889013",
+                  "popularity": 1592,
+                  "engagementCount": 700
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-14T12:40:17Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889013"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889013",
+              "popularity": 1592,
+              "engagementCount": 700
+            }
+          ]
+        },
+        {
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "summary": "Il est rapporté que la plateforme GitHub Sponsors ne rémunère pas des milliers de développeurs produisant des logiciels dont le code source est ouvert à l'accès et au développement de tous (open source). Les dysfonctionnements rencontrés dans les processus financiers de ce système au sein de la plateforme de développement logiciel GitHub sont soulevés par les membres de la communauté.",
+          "meta": "1 542 votes · 236 commentaires",
+          "snapshot": {
+            "sourceId": "50888574",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 1542,
+              "engagementCount": 236,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50888574",
+                  "popularity": 1542,
+                  "engagementCount": 236
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-14T11:52:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50888574"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50888574",
+              "popularity": 1542,
+              "engagementCount": 236
+            }
+          ]
+        },
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "summary": "Développé par OpenAI, Skydive permet à ChatGPT d'effectuer des opérations en temps réel sur votre ordinateur Mac et de voir l'écran. Les utilisateurs peuvent faire en sorte que l'intelligence artificielle accomplisse des tâches sur l'ordinateur en donnant des commandes écrites ou vocales.",
+          "meta": "526 votes · 474 commentaires",
+          "snapshot": {
+            "sourceId": "50895017",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 526,
+              "engagementCount": 474,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50895017",
+                  "popularity": 526,
+                  "engagementCount": 474
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-14T19:02:44Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50895017",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50895017",
+              "popularity": 526,
+              "engagementCount": 474
+            }
+          ]
+        },
+        {
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "summary": "Une ressource communautaire fournissant de la documentation pour les architectures Armv8-A et Armv9-A a annoncé avoir reçu l'autorisation de la société Arm pour maintenir le site en ligne. Ce développement indique que les utilisateurs intéressés par ces architectures continueront d'avoir accès aux documents techniques.",
+          "meta": "461 votes · 64 commentaires",
+          "snapshot": {
+            "sourceId": "50894458",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 461,
+              "engagementCount": 64,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50894458",
+                  "popularity": 461,
+                  "engagementCount": 64
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-14T18:28:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50894458",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50894458",
+              "popularity": 461,
+              "engagementCount": 64
+            }
+          ]
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com/",
+          "summary": "L'outil de gestion d'infrastructure HashiCorp HCP Terraform subit une interruption qui dure depuis le week-end. Les informations partagées sur la page d'état de l'entreprise montrent que le service n'est pas encore totalement accessible.",
+          "meta": "448 votes · 286 commentaires",
+          "snapshot": {
+            "sourceId": "50889233",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 448,
+              "engagementCount": 286,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889233",
+                  "popularity": 448,
+                  "engagementCount": 286
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-14T12:58:59Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889233"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889233",
+              "popularity": 448,
+              "engagementCount": 286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Partagé sur Hugging Face, Qwen/Qwen4-35B-A3B est un modèle d'intelligence artificielle qui convertit les entrées visuelles et textuelles en texte. Conçue pour une inférence efficace, l'architecture Qwen4 se généralise grâce à des travaux axés sur la communauté, en particulier dans les installations locales et auto-hébergées (self-hosted).",
+          "meta": "♥ 9 553 · 313 071 téléchargements",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 9553,
+              "engagementCount": 313071,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 1982,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "Publié sur Hugging Face, deepseek-ai/DeepSeek-V4.1-Flash-1214 est un modèle d'intelligence artificielle de conversion image-vers-texte capable de traiter des données visuelles et textuelles. Résolvant les limitations des versions précédentes, ce modèle affiche des performances similaires à celles des modèles open source de sa taille.",
+          "meta": "♥ 1 764 · 0 téléchargements",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 1764,
+              "engagementCount": 0,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1635,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF est un modèle d'intelligence artificielle capable de traiter des données visuelles et textuelles. Les structures du modèle au format GGUF incluent la mise à jour v6 d'expert partagé (shared-expert) et peuvent être utilisées avec un adaptateur de sortie (output adapter) optionnel.",
+          "meta": "♥ 3 582 · 11 152 849 téléchargements",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 3582,
+              "engagementCount": 11152849,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 931.6999999999999,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "Partagé sur Hugging Face, unsloth/Qwen4-35B-A3B-GGUF est présenté comme un modèle d'intelligence artificielle doté de capacités de traitement d'images et de texte. Construit sur l'architecture Qwen4, ce modèle est développé dans le but d'effectuer une inférence efficace, notamment dans les installations locales et auto-hébergées (self-hosted).",
+          "meta": "♥ 3 848 · 30 442 817 téléchargements",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 3848,
+              "engagementCount": 30442817,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 922,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF est un modèle d'intelligence artificielle qui convertit les entrées visuelles et textuelles en texte. Doté de 35 milliards de paramètres et d'une structure d'attention hybride (hybrid-attention) à 256 experts, le modèle utilise des formats de quantification GGUF irréguliers créés par les méthodes GSQ et RCO.",
+          "meta": "♥ 2 146 · 4 500 767 téléchargements",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-14T21:01:40.562Z",
+            "metadata": {
+              "popularity": 2146,
+              "engagementCount": 4500767,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 910,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+          "url": "https://huggingface.co/papers/2612.18685",
+          "summary": "Mosaic4D est une méthode développée pour créer des modèles de maillage 4D de haute qualité à partir de vidéos. En traitant chaque image dans des boîtes dédiées fixées à ses propres rayons de caméra, elle vise à améliorer la qualité de l'image lors de mouvements et de déformations importants.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.18685",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18685",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/robinborth/Mosaic4D",
+                "githubStars": 14
+              }
+            },
+            "description": "Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame's image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and quality under large translations and deformations. We introduce Mosaic4D, which generates every frame in its own tight box anchored on the frame's camera rays and solves for the placement of all boxes join"
+          }
+        },
+        {
+          "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+          "url": "https://huggingface.co/papers/2612.02471",
+          "summary": "« Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs » examine comment les modèles de langage réagissent lorsque des assistants de preuve fournissent des rapports erronés. La recherche évalue les décisions des modèles de conserver, corriger ou rejeter les preuves face à des rapports incorrects à travers 14 énoncés différents.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.02471",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02471",
+                "publishedAt": "2026-11-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/yugeshsarikonda/mathai-false-lean-reports",
+                "githubStars": 0
+              }
+            },
+            "description": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps"
+          }
+        },
+        {
+          "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+          "url": "https://huggingface.co/papers/2612.18451",
+          "summary": "Config2Weights, partagé sur Hugging Face, propose un cadre visant à générer directement des poids de grands modèles de langage (LLM) à partir de configurations architecturales. Cette méthode cherche à créer un modèle de départ alternatif par synthèse de paramètres, afin de contrer le coût élevé des processus d'entraînement traditionnels.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.18451",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18451",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns"
+          }
+        },
+        {
+          "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+          "url": "https://huggingface.co/papers/2612.16826",
+          "summary": "EvidenceQuest est un outil de référence (benchmark) développé pour mesurer la performance des agents web, axé sur des évaluations reproductibles. Il vise à mesurer le succès des agents sur la base de critères tels que l'isolation des capacités, la vérifiabilité et la cohérence environnementale, à travers 120 tâches en portugais brésilien.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.16826",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.16826",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/Polygl0t/EvidenceQuest",
+                "githubStars": 1
+              }
+            },
+            "description": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a type"
+          }
+        },
+        {
+          "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+          "url": "https://huggingface.co/papers/2612.17597",
+          "summary": "EfficientJev vise à réduire le biais de classement dans les méthodes permettant aux agents basés sur les grands modèles de langage (LLM) de prendre des décisions rapides dans des environnements dynamiques. En utilisant des permutations binaires équilibrées sans nécessiter de données, il tente d'éliminer les erreurs causées par le classement des options sans augmenter le coût de calcul.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.17597",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17597",
+                "publishedAt": "2026-12-10T00:00:00.000Z"
+              }
+            },
+            "description": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost grows in proportion to the number of Layouts, up to K! for K options, so making i"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "open source",
+      "explanation": "Type de logiciel dont le code source est ouvert à tous pour examen, modification et amélioration."
+    },
+    {
+      "term": "context window",
+      "explanation": "Quantité de texte ou de données que l'intelligence artificielle peut mémoriser et traiter en une seule fois."
+    },
+    {
+      "term": "binary",
+      "explanation": "Fichier de programme unique, ne nécessitant aucune installation, que l'ordinateur peut exécuter directement."
+    },
+    {
+      "term": "Chatwoot",
+      "explanation": "Plateforme de communication open source qui vous permet de gérer les messages du support client via un panneau unique."
+    },
+    {
+      "term": "harnesses",
+      "explanation": "Interfaces permettant de regrouper différents outils logiciels pour les gérer depuis un centre unique."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "quantization",
+      "explanation": "Méthode de compression qui réduit la taille des modèles d'intelligence artificielle, leur permettant de consommer moins de mémoire et de fonctionner plus rapidement."
+    },
+    {
+      "term": "API",
+      "explanation": "Un point de connexion numérique permettant à deux logiciels différents d'échanger des données entre eux."
+    },
+    {
+      "term": "pentest",
+      "explanation": "Un test d'intrusion contrôlé et une recherche de vulnérabilités effectués pour tester la sécurité d'un système."
+    },
+    {
+      "term": "root access",
+      "explanation": "L'état d'accès complet avec des privilèges totaux à tous les fichiers et paramètres d'un appareil ou d'un système d'exploitation."
+    },
+    {
+      "term": "inference",
+      "explanation": "Le processus par lequel un modèle d'intelligence artificielle entraîné traite de nouvelles données pour produire un résultat ou une prédiction."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "L'hébergement d'un logiciel sur l'ordinateur ou le serveur de l'utilisateur plutôt que sur des serveurs tiers."
+    },
+    {
+      "term": "image-to-text",
+      "explanation": "Une technologie d'intelligence artificielle qui analyse les contenus visuels et les convertit en textes descriptifs ou explicatifs."
+    },
+    {
+      "term": "shared-expert",
+      "explanation": "Une structure architecturale où différentes parties d'un modèle d'intelligence artificielle travaillent ensemble pour accomplir des tâches spécifiques."
+    },
+    {
+      "term": "output adapter",
+      "explanation": "Un composant auxiliaire qui transforme les données brutes issues d'un modèle d'intelligence artificielle en un format ou une structure spécifique souhaité par l'utilisateur."
+    },
+    {
+      "term": "hybrid-attention",
+      "explanation": "Un mécanisme de traitement avancé qui permet à l'intelligence artificielle d'établir des relations entre les données de manière plus rapide et plus efficace."
+    }
+  ]
+}

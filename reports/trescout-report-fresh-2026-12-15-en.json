@@ -1,0 +1,213 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-15",
+  "capturedAt": "2026-12-14T21:01:40.423Z",
+  "editorial": "Content included in the report will not be repeated for 30 days. At the end of this period, records that remain on the agenda will be listed again with the \"back on the agenda\" label.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": []
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "summary": "Skydive, developed by OpenAI, allows ChatGPT to process and see your screen in real-time on your Mac computer. Users can provide written or voice commands to enable the artificial intelligence to perform tasks on the computer.",
+          "meta": "526 points · 474 comments",
+          "snapshot": {
+            "sourceId": "50895017",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 526,
+              "engagementCount": 474,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50895017",
+                  "popularity": 526,
+                  "engagementCount": 474
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-14T19:02:44Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50895017",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50895017",
+              "popularity": 526,
+              "engagementCount": 474
+            }
+          ]
+        },
+        {
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "summary": "A community resource providing documentation for Armv8-A and Armv9-A architectures announced that it has received the necessary permission from the company Arm to keep the site online. This development indicates that users interested in these architectures will continue to have access to technical documents.",
+          "meta": "461 points · 64 comments",
+          "snapshot": {
+            "sourceId": "50894458",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 461,
+              "engagementCount": 64,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50894458",
+                  "popularity": 461,
+                  "engagementCount": 64
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-14T18:28:49Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50894458",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50894458",
+              "popularity": 461,
+              "engagementCount": 64
+            }
+          ]
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com/",
+          "summary": "Infrastructure management tool HashiCorp HCP Terraform has been experiencing an outage that has been ongoing since the weekend. Information shared on the company's status page indicates that the service is not yet fully accessible.",
+          "meta": "448 points · 286 comments",
+          "snapshot": {
+            "sourceId": "50889233",
+            "capturedAt": "2026-12-14T21:01:43.048Z",
+            "metadata": {
+              "popularity": 448,
+              "engagementCount": 286,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889233",
+                  "popularity": 448,
+                  "engagementCount": 286
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-14T12:58:59Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889233"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889233",
+              "popularity": 448,
+              "engagementCount": 286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Mosaic4D: Ray-Anchored 4D Mesh Generation",
+          "url": "https://huggingface.co/papers/2612.18685",
+          "summary": "Mosaic4D is a method developed to create high-quality 4D mesh models from videos. By processing each frame within custom boxes anchored to its own camera rays, it aims to improve image quality during large movements and deformations.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.18685",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18685",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/robinborth/Mosaic4D",
+                "githubStars": 14
+              }
+            },
+            "description": "Generating high-quality 4D meshes from video, a key step toward building dynamic virtual worlds, requires a precise correspondence between each frame's image evidence and the generated geometry. Existing 4D generators generate the whole sequence in one canonical box, which costs resolution and quality under large translations and deformations. We introduce Mosaic4D, which generates every frame in its own tight box anchored on the frame's camera rays and solves for the placement of all boxes join"
+          }
+        },
+        {
+          "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+          "url": "https://huggingface.co/papers/2612.02471",
+          "summary": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs examines how language models react when a proof assistant provides erroneous reports. The research evaluates the models' decisions to maintain, correct, or reject proofs in the face of presented false reports across 14 different expressions.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.02471",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.02471",
+                "publishedAt": "2026-11-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/yugeshsarikonda/mathai-false-lean-reports",
+                "githubStars": 0
+              }
+            },
+            "description": "A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a candidate proof and a report, then chooses whether to keep, revise or reject the candidate. We measure the first decision separately from the correctness of the final submission. In the original Claude batch, fabricated errors reduced correct keeps"
+          }
+        },
+        {
+          "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+          "url": "https://huggingface.co/papers/2612.18451",
+          "summary": "Config2Weights, shared on Hugging Face, offers a framework aimed at generating large language model (LLM) weights directly from architectural configurations. This method aims to create an alternative starting model through parameter synthesis as a counter to the high costs of traditional training processes.",
+          "meta": "0 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.18451",
+            "capturedAt": "2026-12-14T21:01:40.575Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18451",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "LLM",
+      "explanation": "Artificial intelligence models trained on massive amounts of data that can understand human language and generate text."
+    }
+  ]
+}
