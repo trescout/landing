@@ -1,0 +1,822 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-14",
+  "capturedAt": "2026-12-14T18:08:50.728Z",
+  "editorial": "New versions from DeepSeek and Qwen regarding high-performance large language models bring updates focused on processing efficiency and scalability. The financial uncertainties experienced by open-source developers regarding payment systems hold an important place in the community's sustainability discussions.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "Hyperframes, developed by HeyGen, is an open-source AI video editor that allows users to edit their own images or create videos with different tools. This tool, which enables outputting in MP4 format by writing HTML, supports video production processes with code-based methods.",
+          "meta": "TypeScript · ★ 103,633 · +1,923 today",
+          "snapshot": {
+            "sourceId": "heygen-com/hyperframes",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 103633,
+              "engagementCount": 1923,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1923
+              }
+            },
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+          }
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode is a free and local plugin that keeps tool outputs out of the context window to preserve the capacity of coding agents. Reducing data load by using a sandbox environment and SQLite FTS5 search features, this tool works compatibly with various coding agents such as Claude Code and Copilot CLI.",
+          "meta": "JavaScript · ★ 40,119 · +1,524 today",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 40119,
+              "engagementCount": 1524,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1524
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          }
+        },
+        {
+          "title": "abhinavxd/libredesk",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "summary": "Libredesk, developed by Abhinavxd, is an open-source customer support platform that runs via a single binary file. It offers a lightweight alternative to support software services like Intercom, Zendesk, and Chatwoot used for managing customer messages.",
+          "meta": "Go · ★ 4,810 · +773 today",
+          "snapshot": {
+            "sourceId": "abhinavxd/libredesk",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 4810,
+              "engagementCount": 773,
+              "rank": 3,
+              "extra": {
+                "starsToday": 773
+              }
+            },
+            "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+          }
+        },
+        {
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "summary": "Horizon, a version of Minecraft 26.3 rewritten in the Rust programming language, aims to optimize the game's core structure in a different language. This project modernizes the source code of the popular block-based game Minecraft with Rust, which offers more performant and secure memory management.",
+          "meta": "Rust · ★ 12,647 · +131 today",
+          "snapshot": {
+            "sourceId": "horizon-rust/horizon",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 12647,
+              "engagementCount": 131,
+              "rank": 4,
+              "extra": {
+                "starsToday": 131
+              }
+            },
+            "description": "Minecraft 26.3 rewritten in Rust."
+          }
+        },
+        {
+          "title": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "summary": "Skills, developed by OpenAI, offers a catalog of capabilities consisting of instructions, scripts, and resources that AI agents can use to perform specific tasks. This structure, which software developers can create once and use in different areas, aims to increase the functionality of Codex-based agents.",
+          "meta": "Python · ★ 29,764 · +185 today",
+          "snapshot": {
+            "sourceId": "openai/skills",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 29764,
+              "engagementCount": 185,
+              "rank": 5,
+              "extra": {
+                "starsToday": 185,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills Catalog for Codex. Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere."
+          }
+        },
+        {
+          "title": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "summary": "Alishahryar1/free-claude-code offers the opportunity to use Claude Code and various similar AI tools for free via terminal, application, or browser. Developed with the Python language, this project provides a wide range of usage across different platforms with multi-model and interface support.",
+          "meta": "Python · ★ 79,862 · +500 today",
+          "snapshot": {
+            "sourceId": "Alishahryar1/free-claude-code",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 79862,
+              "engagementCount": 500,
+              "rank": 6,
+              "extra": {
+                "starsToday": 500
+              }
+            },
+            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+          }
+        },
+        {
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "summary": "Hentai-Park is a cross-platform client that gathers adult-oriented visual, video, audio (ASMR), novel, and game content in a single interface. In addition to content search and sorting features, the application offers functions such as offline downloading, subscription tracking, and privacy protection.",
+          "meta": "TypeScript · ★ 14,740 · +3,388 today",
+          "snapshot": {
+            "sourceId": "twobirdsfly/Hentai-Park",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 14740,
+              "engagementCount": 3388,
+              "rank": 7,
+              "extra": {
+                "starsToday": 3388
+              }
+            },
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          }
+        },
+        {
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "summary": "Developed with the Rust language, llmfit allows you to identify open-source large language models (LLM) that can run efficiently on your computer by examining your hardware specifications. The software analyzes system components such as the processor and graphics card, and recommends suitable models and quantization options with a single command.",
+          "meta": "Rust · ★ 40,655 · +553 today",
+          "snapshot": {
+            "sourceId": "AlexsJones/llmfit",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 40655,
+              "engagementCount": 553,
+              "rank": 8,
+              "extra": {
+                "starsToday": 553,
+                "baglam": "readme"
+              }
+            },
+            "description": "Hundreds of models & providers. One command to find what runs on your hardware. Find out which open-source Large Language Models (LLMs) your hardware can comfortably run. llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations."
+          }
+        },
+        {
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "summary": "KeygraphHQ/shannon is an AI penetration testing (pentest) tool developed for web applications and digital bridges (APIs). It analyzes source code to identify attack vectors and verifies security vulnerabilities with real exploits before they reach the production environment.",
+          "meta": "TypeScript · ★ 53,935 · +672 today",
+          "snapshot": {
+            "sourceId": "KeygraphHQ/shannon",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 53935,
+              "engagementCount": 672,
+              "rank": 9,
+              "extra": {
+                "starsToday": 672
+              }
+            },
+            "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+          }
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "Hermes-agent, developed by Nous Research, is an AI agent that improves its own capabilities by learning from its experiences. By keeping past interactions in its memory, this system gets to know the user better over time and can run on different infrastructures, from low-cost servers to powerful clusters.",
+          "meta": "Python · ★ 272,154 · +676 today",
+          "snapshot": {
+            "sourceId": "NousResearch/hermes-agent",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 272154,
+              "engagementCount": 676,
+              "rank": 10,
+              "extra": {
+                "starsToday": 676,
+                "baglam": "readme"
+              }
+            },
+            "description": "The agent that grows with you. The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle."
+          }
+        },
+        {
+          "title": "qbittorrent/qBittorrent",
+          "url": "https://github.com/qbittorrent/qBittorrent",
+          "summary": "qBittorrent is an open-source BitTorrent client developed with C++ and Qt. It uses the libtorrent library prepared by Arvid Norberg to manage file sharing protocols.",
+          "meta": "C++ · ★ 42,545 · +40 today",
+          "snapshot": {
+            "sourceId": "qbittorrent/qBittorrent",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 42545,
+              "engagementCount": 40,
+              "rank": 11,
+              "extra": {
+                "starsToday": 40,
+                "baglam": "readme"
+              }
+            },
+            "description": "qBittorrent BitTorrent client. qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg."
+          }
+        },
+        {
+          "title": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "summary": "The openai/openai-cookbook provided by OpenAI contains guides and sample code for using the digital bridge (API) that allows developers to access artificial intelligence models. This resource, in Jupyter Notebook format, offers practical application methods for completing common tasks.",
+          "meta": "Jupyter Notebook · ★ 78,032 · +70 today",
+          "snapshot": {
+            "sourceId": "openai/openai-cookbook",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Jupyter Notebook",
+              "popularity": 78032,
+              "engagementCount": 70,
+              "rank": 12,
+              "extra": {
+                "starsToday": 70,
+                "baglam": "readme"
+              }
+            },
+            "description": "Examples and guides for using the OpenAI API. Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called OPENAIAPIKEY with your API key."
+          }
+        },
+        {
+          "title": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "summary": "Genymobile/scrcpy is software that allows Android devices to be controlled with a keyboard and mouse by mirroring their screen to a computer via USB or TCP/IP. This application, which does not require root access on the device, runs on Linux, Windows, and macOS operating systems.",
+          "meta": "C · ★ 157,656 · +310 today",
+          "snapshot": {
+            "sourceId": "Genymobile/scrcpy",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 157656,
+              "engagementCount": 310,
+              "rank": 13,
+              "extra": {
+                "starsToday": 310,
+                "baglam": "readme"
+              }
+            },
+            "description": "Display and control your Android device. This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "summary": "It is alleged that the GitHub Sponsors platform has not made thousands of dollars in payments to open source software developers. Disruptions in the payment processes of this platform, which provides financial support to software projects, are causing grievances among developers.",
+          "meta": "1,381 points · 212 comments",
+          "snapshot": {
+            "sourceId": "50888574",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 1381,
+              "engagementCount": 212,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50888574",
+                  "popularity": 1381,
+                  "engagementCount": 212
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-14T11:52:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50888574"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50888574",
+              "popularity": 1381,
+              "engagementCount": 212
+            }
+          ]
+        },
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "summary": "DeepSeek-v4.1-Flash-1214 is a current artificial intelligence model version released by DeepSeek. Technical updates and usage details for the model have been made available through the company's official API documentation page.",
+          "meta": "1,294 points · 588 comments",
+          "snapshot": {
+            "sourceId": "50889013",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 1294,
+              "engagementCount": 588,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889013",
+                  "popularity": 1294,
+                  "engagementCount": 588
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-14T12:40:17Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889013"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889013",
+              "popularity": 1294,
+              "engagementCount": 588
+            }
+          ]
+        },
+        {
+          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "summary": "The Google antigravity-cli tool is experiencing performance issues by writing 287 GB of data in 3.5 hours for a 25 MB background task log. This indicates that an unexpectedly high level of disk writing is occurring on the command line interface (CLI).",
+          "meta": "362 points · 161 comments",
+          "snapshot": {
+            "sourceId": "50888073",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 362,
+              "engagementCount": 161,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50888073",
+                  "popularity": 362,
+                  "engagementCount": 161
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-14T10:40:24Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50888073"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50888073",
+              "popularity": 362,
+              "engagementCount": 161
+            }
+          ]
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com/",
+          "summary": "The infrastructure management tool HashiCorp HCP Terraform has continued to experience access issues since the weekend. The service, which allows users to configure cloud resources, is unable to provide service due to technical glitches.",
+          "meta": "315 points · 189 comments",
+          "snapshot": {
+            "sourceId": "50889233",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 315,
+              "engagementCount": 189,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889233",
+                  "popularity": 315,
+                  "engagementCount": 189
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-14T12:58:59Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889233"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889233",
+              "popularity": 315,
+              "engagementCount": 189
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "url": "https://news.ycombinator.com/item?id=50890747",
+          "summary": "Users on the Hacker News platform are discussing methods for coping with the anxiety caused by the rapid development of artificial intelligence technologies and the intense expectations in the sector. The discussion focuses on the psychological effects of exaggerated rhetoric and large-scale investments in the field of artificial intelligence on individuals.",
+          "meta": "312 points · 366 comments",
+          "snapshot": {
+            "sourceId": "50890747",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 312,
+              "engagementCount": 366,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50890747",
+                  "popularity": 312,
+                  "engagementCount": 366
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-14T14:50:12Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50890747"
+              }
+            },
+            "description": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm i"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50890747",
+              "popularity": 312,
+              "engagementCount": 366
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Shared on Hugging Face, Qwen/Qwen4-35B-A3B is an artificial intelligence model that processes visual and text inputs to produce text output. Designed for efficient inference, the Qwen4 architecture finds a wide range of use, especially in local and self-hosted installations.",
+          "meta": "♥ 9,505 · 313,071 downloads",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-14T18:08:50.917Z",
+            "metadata": {
+              "popularity": 9505,
+              "engagementCount": 313071,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 2004,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "DeepSeek-V4.1-Flash-1214 is an artificial intelligence model that processes visual and text inputs to produce text output. Addressing the limitations of previous versions, this model performs similarly to open-source (source code accessible to everyone) models of its size.",
+          "meta": "♥ 1,563 · 0 downloads",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-14T18:08:50.917Z",
+            "metadata": {
+              "popularity": 1563,
+              "engagementCount": 0,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1453,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "Qwen4-35B-A3B-GGUF, shared by Unsloth, is an artificial intelligence model capable of processing visual and text-based data. Optimized to run on local servers, the model leverages the efficient inference capabilities of the Qwen4 architecture.",
+          "meta": "♥ 3,825 · 30,442,817 downloads",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-14T18:08:50.917Z",
+            "metadata": {
+              "popularity": 3825,
+              "engagementCount": 30442817,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 937,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF is an artificial intelligence model capable of processing visual and text data. This model in GGUF format includes the v6 shared-expert update and can be used with an optional Low-Rank Adaptation (LoRA) adapter.",
+          "meta": "♥ 3,554 · 11,152,849 downloads",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-14T18:08:50.917Z",
+            "metadata": {
+              "popularity": 3554,
+              "engagementCount": 11152849,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 936.5999999999999,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF, provided by ISTA-DASLab, is an artificial intelligence model that processes visual and text inputs to produce text output. The model presents a Mixture of Experts (MoE) architecture with 35 billion parameters and a 256-expert hybrid-attention structure in a GGUF format compressed with GSQ and RCO methods.",
+          "meta": "♥ 2,133 · 4,500,767 downloads",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-14T18:08:50.917Z",
+            "metadata": {
+              "popularity": 2133,
+              "engagementCount": 4500767,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 924,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+          "url": "https://huggingface.co/papers/2612.16826",
+          "summary": "EvidenceQuest is a benchmarking tool developed to measure the performance of web agents, focusing on reproducible evaluations. It offers an objective scoring system based on criteria such as capability isolation, verifiability, and environmental consistency across 120 tasks in Portuguese.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.16826",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.16826",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/Polygl0t/EvidenceQuest",
+                "githubStars": 1
+              }
+            },
+            "description": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a type"
+          }
+        },
+        {
+          "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+          "url": "https://huggingface.co/papers/2612.17597",
+          "summary": "EfficientJev aims to reduce ranking bias in methods that enable large language model (LLM)-based agents to make quick decisions in dynamic environments. By using data-free pairwise balanced permutations, it focuses on eliminating errors caused by the ordering of options without increasing computational cost.",
+          "meta": "0 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.17597",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17597",
+                "publishedAt": "2026-12-10T00:00:00.000Z"
+              }
+            },
+            "description": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost grows in proportion to the number of Layouts, up to K! for K options, so making i"
+          }
+        },
+        {
+          "title": "Self-Awareness in Frontier Language Models",
+          "url": "https://huggingface.co/papers/2612.18003",
+          "summary": "The article shared by Hugging Face proposes self-awareness—the ability of frontier language models to predict their own behavior—as an evaluation criterion. This study introduces a new measurement framework called the Self-Awareness Index, developed to measure the reliability of models.",
+          "meta": "3 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.18003",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18003",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index"
+          }
+        },
+        {
+          "title": "Can AI Agents Repair Patient World Models?",
+          "url": "https://huggingface.co/papers/2612.13763",
+          "summary": "The article shared by Hugging Face examines how AI agents can correct erroneous drug effect predictions in patient world models using weight-space programming. It analyzes how models like Claude and Codex can improve insulin and norepinephrine dosage effects in intensive care simulations without needing real data or gradients.",
+          "meta": "0 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.13763",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.13763",
+                "publishedAt": "2026-11-27T00:00:00.000Z",
+                "githubRepo": "https://github.com/Yangxinyee/patient-wm-agent-repair",
+                "githubStars": 1
+              }
+            },
+            "description": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insu"
+          }
+        },
+        {
+          "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+          "url": "https://huggingface.co/papers/2612.15199",
+          "summary": "DejaWorld uses an in-context dynamics grounding method to scale action-conditioned world models across different robotic systems and environments. This framework aims to resolve visual outcome discrepancies that make it difficult to learn from diverse robotic data and adapt to unknown setups.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.15199",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.15199",
+                "publishedAt": "2026-12-09T00:00:00.000Z"
+              }
+            },
+            "description": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. Duri"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "open source",
+      "explanation": "A type of software whose source code is open for anyone to inspect, modify, and improve."
+    },
+    {
+      "term": "context window",
+      "explanation": "The amount of text and data that artificial intelligence can process or remember at one time."
+    },
+    {
+      "term": "binary",
+      "explanation": "A single-piece program file that a computer can run directly without requiring installation."
+    },
+    {
+      "term": "ASMR",
+      "explanation": "A type of auditory content that induces a feeling of relaxation in a person through stimuli such as whispering or soft sounds."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Artificial intelligence models trained on massive amounts of data that can understand human language and generate text."
+    },
+    {
+      "term": "quantization",
+      "explanation": "The process of compressing artificial intelligence models by reducing their precision so that they consume less memory."
+    },
+    {
+      "term": "API",
+      "explanation": "A digital connection point that allows different software applications to exchange data with each other."
+    },
+    {
+      "term": "pentest",
+      "explanation": "A controlled penetration and vulnerability scanning exercise conducted to test the security of a system."
+    },
+    {
+      "term": "root access",
+      "explanation": "The highest-level administrative access that grants the authority to modify all files and settings on an operating system."
+    },
+    {
+      "term": "CLI",
+      "explanation": "A text-based interface that runs programs using written commands instead of a mouse."
+    },
+    {
+      "term": "inference",
+      "explanation": "The process of a trained artificial intelligence model generating predictions or results on new data."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Software hosted on your own computer or local network instead of a third-party server."
+    },
+    {
+      "term": "shared-expert",
+      "explanation": "An architectural structure where different expert layers in an artificial intelligence model process data collaboratively."
+    },
+    {
+      "term": "LoRA",
+      "explanation": "A method of customizing a large artificial intelligence model for a specific task using a small additional file without modifying the entire model."
+    },
+    {
+      "term": "hybrid-attention",
+      "explanation": "An attention mechanism where artificial intelligence uses different methods in combination to select important information within text."
+    },
+    {
+      "term": "MoE",
+      "explanation": "An artificial intelligence architecture that operates by activating only the relevant expert sections for a specific topic instead of running the entire model."
+    }
+  ]
+}

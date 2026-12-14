@@ -1,0 +1,524 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-14",
+  "capturedAt": "2026-12-14T18:08:50.728Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "Développé par HeyGen, hyperframes est un éditeur vidéo IA open source qui permet aux utilisateurs de modifier leurs propres images ou de créer des vidéos avec différents outils. Cet outil, qui permet d'obtenir une sortie au format MP4 en écrivant du HTML, prend en charge les processus de production vidéo avec des méthodes basées sur le code.",
+          "meta": "TypeScript · ★ 103 633 · +1 923 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "heygen-com/hyperframes",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 103633,
+              "engagementCount": 1923,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1923
+              }
+            },
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+          }
+        },
+        {
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "summary": "horizon, une version de Minecraft 26.3 réécrite avec le langage de programmation Rust, vise à optimiser la structure de base du jeu dans un langage différent. Ce projet modernise le code source du célèbre jeu basé sur des blocs, Minecraft, avec Rust, qui offre une gestion de la mémoire plus performante et sécurisée.",
+          "meta": "Rust · ★ 12 647 · +131 aujourd'hui",
+          "snapshot": {
+            "sourceId": "horizon-rust/horizon",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 12647,
+              "engagementCount": 131,
+              "rank": 4,
+              "extra": {
+                "starsToday": 131
+              }
+            },
+            "description": "Minecraft 26.3 rewritten in Rust."
+          }
+        },
+        {
+          "title": "openai/skills",
+          "url": "https://github.com/openai/skills",
+          "summary": "Développé par OpenAI, skills propose un catalogue de compétences composé d'instructions, de scripts et de ressources que les agents IA peuvent utiliser pour accomplir des tâches spécifiques. Cette structure, que les développeurs de logiciels peuvent créer une fois et utiliser dans différents domaines, vise à accroître la fonctionnalité des agents basés sur Codex.",
+          "meta": "Python · ★ 29 764 · +185 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "openai/skills",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 29764,
+              "engagementCount": 185,
+              "rank": 5,
+              "extra": {
+                "starsToday": 185,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills Catalog for Codex. Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere."
+          }
+        },
+        {
+          "title": "Alishahryar1/free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "summary": "Alishahryar1/free-claude-code offre la possibilité d'utiliser gratuitement Claude Code et divers outils d'IA similaires via le terminal, une application ou un navigateur. Développé en Python, ce projet offre un large éventail d'utilisations sur différentes plateformes grâce à la prise en charge de modèles multiples et d'interfaces.",
+          "meta": "Python · ★ 79 862 · +500 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "Alishahryar1/free-claude-code",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 79862,
+              "engagementCount": 500,
+              "rank": 6,
+              "extra": {
+                "starsToday": 500
+              }
+            },
+            "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+          }
+        },
+        {
+          "title": "qbittorrent/qBittorrent",
+          "url": "https://github.com/qbittorrent/qBittorrent",
+          "summary": "qBittorrent est un client BitTorrent open source développé en C++ et Qt. Il utilise la bibliothèque libtorrent préparée par Arvid Norberg pour gérer les protocoles de partage de fichiers.",
+          "meta": "C++ · ★ 42 545 · +40 aujourd'hui",
+          "snapshot": {
+            "sourceId": "qbittorrent/qBittorrent",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "C++",
+              "popularity": 42545,
+              "engagementCount": 40,
+              "rank": 11,
+              "extra": {
+                "starsToday": 40,
+                "baglam": "readme"
+              }
+            },
+            "description": "qBittorrent BitTorrent client. qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg."
+          }
+        },
+        {
+          "title": "openai/openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook",
+          "summary": "Le projet openai/openai-cookbook, proposé par OpenAI, contient des guides et des exemples de code pour l'utilisation de l'interface de programmation d'application (API), qui sert de pont numérique permettant aux développeurs d'accéder aux modèles d'intelligence artificielle. Cette ressource, au format Jupyter Notebook, propose des méthodes d'application pratiques pour l'exécution de tâches courantes.",
+          "meta": "Jupyter Notebook · ★ 78 032 · +70 aujourd'hui",
+          "snapshot": {
+            "sourceId": "openai/openai-cookbook",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "Jupyter Notebook",
+              "popularity": 78032,
+              "engagementCount": 70,
+              "rank": 12,
+              "extra": {
+                "starsToday": 70,
+                "baglam": "readme"
+              }
+            },
+            "description": "Examples and guides for using the OpenAI API. Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an OpenAI account and associated API key (create a free account here). Set an environment variable called OPENAIAPIKEY with your API key."
+          }
+        },
+        {
+          "title": "Genymobile/scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "summary": "Genymobile/scrcpy est un logiciel qui permet de refléter l'écran des appareils Android sur un ordinateur via USB ou TCP/IP, et de les contrôler avec un clavier et une souris. Cette application, qui ne nécessite pas d'accès root sur l'appareil, fonctionne sur les systèmes d'exploitation Linux, Windows et macOS.",
+          "meta": "C · ★ 157 656 · +310 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Genymobile/scrcpy",
+            "capturedAt": "2026-12-14T18:08:52.098Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 157656,
+              "engagementCount": 310,
+              "rank": 13,
+              "extra": {
+                "starsToday": 310,
+                "baglam": "readme"
+              }
+            },
+            "description": "Display and control your Android device. This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "summary": "Il est allégué que la plateforme GitHub Sponsors ne verse pas des milliers de dollars de paiements aux développeurs de logiciels open source. Les dysfonctionnements dans les processus de paiement de cette plateforme, qui fournit un soutien financier aux projets logiciels, créent des préjudices parmi les développeurs.",
+          "meta": "1 381 votes · 212 commentaires",
+          "snapshot": {
+            "sourceId": "50888574",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 1381,
+              "engagementCount": 212,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50888574",
+                  "popularity": 1381,
+                  "engagementCount": 212
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-14T11:52:31Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50888574"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50888574",
+              "popularity": 1381,
+              "engagementCount": 212
+            }
+          ]
+        },
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "summary": "DeepSeek-v4.1-Flash-1214 est une version récente d'un modèle d'intelligence artificielle mise à disposition par DeepSeek. Les mises à jour techniques et les détails d'utilisation du modèle sont accessibles via la page de documentation officielle de l'API de l'entreprise.",
+          "meta": "1 294 votes · 588 commentaires",
+          "snapshot": {
+            "sourceId": "50889013",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 1294,
+              "engagementCount": 588,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889013",
+                  "popularity": 1294,
+                  "engagementCount": 588
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-14T12:40:17Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889013"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889013",
+              "popularity": 1294,
+              "engagementCount": 588
+            }
+          ]
+        },
+        {
+          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "summary": "L'outil Google antigravity-cli pose un problème de performance en écrivant 287 Go de données en 3,5 heures pour un journal de tâches en arrière-plan de 25 Mo. Cela indique qu'un niveau d'écriture sur disque anormalement élevé se produit sur l'interface de ligne de commande (CLI).",
+          "meta": "362 votes · 161 commentaires",
+          "snapshot": {
+            "sourceId": "50888073",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 362,
+              "engagementCount": 161,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50888073",
+                  "popularity": 362,
+                  "engagementCount": 161
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-14T10:40:24Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50888073"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50888073",
+              "popularity": 362,
+              "engagementCount": 161
+            }
+          ]
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "url": "https://status.hashicorp.com/",
+          "summary": "L'outil de gestion d'infrastructure HashiCorp HCP Terraform continue de rencontrer des problèmes d'accès depuis le week-end. Le service, qui permet aux utilisateurs de configurer leurs ressources cloud, est indisponible en raison de défaillances techniques.",
+          "meta": "315 votes · 189 commentaires",
+          "snapshot": {
+            "sourceId": "50889233",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 315,
+              "engagementCount": 189,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50889233",
+                  "popularity": 315,
+                  "engagementCount": 189
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-14T12:58:59Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50889233"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50889233",
+              "popularity": 315,
+              "engagementCount": 189
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "url": "https://news.ycombinator.com/item?id=50890747",
+          "summary": "Les utilisateurs de la plateforme Hacker News discutent des méthodes pour faire face à l'anxiété générée par le développement rapide des technologies d'intelligence artificielle et les attentes intenses du secteur. La discussion se concentre sur les effets psychologiques des discours exagérés et des investissements à grande échelle dans le domaine de l'IA sur les individus.",
+          "meta": "312 votes · 366 commentaires",
+          "snapshot": {
+            "sourceId": "50890747",
+            "capturedAt": "2026-12-14T18:08:51.089Z",
+            "metadata": {
+              "popularity": 312,
+              "engagementCount": 366,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50890747",
+                  "popularity": 312,
+                  "engagementCount": 366
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-14T14:50:12Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50890747"
+              }
+            },
+            "description": "The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm i"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50890747",
+              "popularity": 312,
+              "engagementCount": 366
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "DeepSeek-V4.1-Flash-1214 est un modèle d'intelligence artificielle qui traite des entrées visuelles et textuelles pour produire des sorties textuelles. Résolvant les limitations des versions précédentes, ce modèle affiche des performances similaires à celles des modèles open source (dont le code source est accessible à tous) de sa taille.",
+          "meta": "♥ 1 563 · 0 téléchargements",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-14T18:08:50.917Z",
+            "metadata": {
+              "popularity": 1563,
+              "engagementCount": 0,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1453,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+          "url": "https://huggingface.co/papers/2612.16826",
+          "summary": "EvidenceQuest est un outil de benchmarking développé pour mesurer la performance des agents web, axé sur des évaluations reproductibles. Il propose un système de notation objectif basé sur 120 tâches en portugais, utilisant des critères tels que l'isolation des capacités, la vérifiabilité et la cohérence environnementale.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.16826",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.16826",
+                "publishedAt": "2026-12-10T00:00:00.000Z",
+                "githubRepo": "https://github.com/Polygl0t/EvidenceQuest",
+                "githubStars": 1
+              }
+            },
+            "description": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a type"
+          }
+        },
+        {
+          "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+          "url": "https://huggingface.co/papers/2612.17597",
+          "summary": "EfficientJev vise à réduire le biais de classement dans les méthodes permettant aux agents basés sur les grands modèles de langage (LLM) de prendre des décisions rapides dans des environnements dynamiques. En utilisant des permutations binaires équilibrées sans nécessiter de données, il se concentre sur l'élimination des erreurs dues au classement des options sans augmenter le coût de calcul.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.17597",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17597",
+                "publishedAt": "2026-12-10T00:00:00.000Z"
+              }
+            },
+            "description": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its computational cost grows in proportion to the number of Layouts, up to K! for K options, so making i"
+          }
+        },
+        {
+          "title": "Self-Awareness in Frontier Language Models",
+          "url": "https://huggingface.co/papers/2612.18003",
+          "summary": "L'article partagé par Hugging Face propose l'auto-conscience (self-awareness), c'est-à-dire la capacité des modèles de langage de pointe (frontier language models) à prédire leurs propres comportements, comme critère d'évaluation. Cette étude introduit un nouveau cadre de mesure appelé Self-Awareness Index, développé pour évaluer la fiabilité des modèles.",
+          "meta": "3 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.18003",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18003",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index"
+          }
+        },
+        {
+          "title": "Can AI Agents Repair Patient World Models?",
+          "url": "https://huggingface.co/papers/2612.13763",
+          "summary": "L'article partagé par Hugging Face examine comment les agents d'intelligence artificielle peuvent corriger les prédictions erronées des effets des médicaments dans les modèles de monde imparfaits grâce à la programmation dans l'espace des poids (weight-space programming). Il analyse comment des modèles comme Claude et Codex peuvent améliorer les effets du dosage d'insuline et de norépinéphrine dans des simulations de soins intensifs sans avoir besoin de données réelles ou de gradients.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.13763",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.13763",
+                "publishedAt": "2026-11-27T00:00:00.000Z",
+                "githubRepo": "https://github.com/Yangxinyee/patient-wm-agent-repair",
+                "githubStars": 1
+              }
+            },
+            "description": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insu"
+          }
+        },
+        {
+          "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+          "url": "https://huggingface.co/papers/2612.15199",
+          "summary": "DejaWorld utilise la méthode de mise à la terre dynamique en contexte (in-context dynamics grounding) pour mettre à l'échelle les modèles de monde conditionnés par l'action (action-conditioned world models) à travers différents systèmes robotiques et environnements. Ce cadre vise à résoudre les différences de résultats visuels qui rendent difficile l'apprentissage de données robotiques variées et l'adaptation à des configurations inconnues.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.15199",
+            "capturedAt": "2026-12-14T18:08:50.925Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.15199",
+                "publishedAt": "2026-12-09T00:00:00.000Z"
+              }
+            },
+            "description": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. Duri"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "open source",
+      "explanation": "Type de logiciel dont le code source est ouvert à tous pour examen, modification et amélioration."
+    },
+    {
+      "term": "binary",
+      "explanation": "Fichier de programme unique, ne nécessitant aucune installation, que l'ordinateur peut exécuter directement."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modèles d'intelligence artificielle entraînés sur de très grandes quantités de données, capables de comprendre le langage humain et de générer du texte."
+    },
+    {
+      "term": "API",
+      "explanation": "Point de connexion numérique permettant à différents logiciels d'échanger des données entre eux."
+    },
+    {
+      "term": "root access",
+      "explanation": "Un accès administrateur de haut niveau qui donne l'autorisation d'intervenir sur tous les fichiers et paramètres d'un système d'exploitation."
+    },
+    {
+      "term": "CLI",
+      "explanation": "Une interface textuelle qui exécute les programmes via des commandes écrites plutôt qu'à la souris."
+    }
+  ]
+}
