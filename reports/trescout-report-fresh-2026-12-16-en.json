@@ -1,0 +1,390 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-16",
+  "capturedAt": "2026-12-16T00:29:44.347Z",
+  "editorial": "Content included in the report will not be repeated for 30 days. At the end of this period, records that remain on the agenda will be listed again with the \"back on the agenda\" label.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "summary": "Developed in Rust, rusty-teams offers a fast and native chat client for Microsoft Teams. Running on Windows, Linux, and macOS operating systems, this application allows users to log into their accounts and communicate directly.",
+          "meta": "Rust · ★ 1,858 · +621 today",
+          "snapshot": {
+            "sourceId": "danieldaeschle/rusty-teams",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 1858,
+              "engagementCount": 621,
+              "rank": 10,
+              "extra": {
+                "starsToday": 621,
+                "baglam": "readme"
+              }
+            },
+            "description": "A fast, native Microsoft Teams chat client. A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in."
+          }
+        },
+        {
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "summary": "openai/plugins, offered by OpenAI, is a repository containing sample plugins developed for the coding tool Codex. Prepared in JavaScript, this resource brings together examples that guide developers through the plugin creation process.",
+          "meta": "JavaScript · ★ 9,191 · +106 today",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "openai/plugins",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 9191,
+              "engagementCount": 106,
+              "rank": 11,
+              "extra": {
+                "starsToday": 106,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenAI Plugins. This repository contains a curated collection of Codex plugin examples."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "summary": "A researcher shared a zero-day vulnerability they found for the iOS operating system on GitHub after failing to receive any response from Apple. This vulnerability was made accessible on the developer platform as part of a project named hotd0g.",
+          "meta": "1,691 points · 853 comments",
+          "snapshot": {
+            "sourceId": "50906571",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 1691,
+              "engagementCount": 853,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50906571",
+                  "popularity": 1691,
+                  "engagementCount": 853
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-15T16:03:32Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50906571",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Contribute to lostfnm/hotd0g development by creating an account on GitHub."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50906571",
+              "popularity": 1691,
+              "engagementCount": 853
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "summary": "With the increasing use of artificial intelligence tools in software development processes, junior developers are discussing how to protect their own learning processes and technical competencies. Users are looking for ways to maintain their professional development and acquire fundamental skills without becoming dependent on AI agents.",
+          "meta": "557 points · 405 comments",
+          "snapshot": {
+            "sourceId": "50906074",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 557,
+              "engagementCount": 405,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50906074",
+                  "popularity": 557,
+                  "engagementCount": 405
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-15T15:26:14Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50906074"
+              }
+            },
+            "description": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50906074",
+              "popularity": 557,
+              "engagementCount": 405
+            }
+          ]
+        },
+        {
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "summary": "OpenPilot 1.0, a driving assistance system developed by Comma.ai, has been released after a ten-year development process. The system manages steering, throttle, and brake controls through a single end-to-end driving model.",
+          "meta": "520 points · 193 comments",
+          "snapshot": {
+            "sourceId": "50909348",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 520,
+              "engagementCount": 193,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50909348",
+                  "popularity": 520,
+                  "engagementCount": 193
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-15T19:14:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50909348",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50909348",
+              "popularity": 520,
+              "engagementCount": 193
+            }
+          ]
+        },
+        {
+          "title": "Principles of Loop Engineering",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/",
+          "summary": "Principles of Loop Engineering covers nine fundamental principles applied when creating and testing agent loops for artificial intelligence. This approach aims to ensure continuous improvement of processes and to stop or correct the system in inefficient situations.",
+          "meta": "512 points · 332 comments",
+          "snapshot": {
+            "sourceId": "50903585",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 512,
+              "engagementCount": 332,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50903585",
+                  "popularity": 512,
+                  "engagementCount": 332
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-15T11:35:41Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50903585",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Nine principles I apply when building and testing agent loops, so they keep incrementing towards better and get paused or corrected when they don't."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50903585",
+              "popularity": 512,
+              "engagementCount": 332
+            }
+          ]
+        },
+        {
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "summary": "The Go programming language team has shared their expectations and policies regarding contributions created with large language models (LLMs). This statement aims to set standards for the processes of incorporating AI-generated code into the project.",
+          "meta": "302 points · 99 comments",
+          "snapshot": {
+            "sourceId": "50905666",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 302,
+              "engagementCount": 99,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50905666",
+                  "popularity": 302,
+                  "engagementCount": 99
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-15T14:53:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50905666",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Expectations of and policy for LLM-generated contributions to Go."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50905666",
+              "popularity": 302,
+              "engagementCount": 99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": []
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+          "url": "https://huggingface.co/papers/2612.04978",
+          "summary": "The article shared by Hugging Face discusses formal verification methods to increase the reliability of outputs produced by coding agents. The study defines time-to-solution as the primary performance metric in this process, which is based on proving that the code complies with pre-determined contracts.",
+          "meta": "0 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.04978",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04978",
+                "publishedAt": "2026-12-03T00:00:00.000Z"
+              }
+            },
+            "description": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes "
+          }
+        },
+        {
+          "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+          "url": "https://huggingface.co/papers/2612.10446",
+          "summary": "Coarse-to-Sparse Diffusion aims to reduce the computational cost created by the self-attention mechanism in diffusion models used for visual content generation in high-resolution and long videos. The method makes attention processes more efficient by starting from the observation that low-frequency structures in image and video data are resolved at an early stage.",
+          "meta": "2 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.10446",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.10446",
+                "publishedAt": "2026-12-07T00:00:00.000Z"
+              }
+            },
+            "description": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve coarse low-frequency structure early in denoising, with attention increasingly localized as high-frequency details emerge. We propose Coarse-to-Sparse (C2S) Dif"
+          }
+        },
+        {
+          "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+          "url": "https://huggingface.co/papers/2612.17933",
+          "summary": "MinCPSD aims to transfer the reasoning processes of black-box artificial intelligence models to smaller models by focusing on the model's own erroneous attempts. Unlike fine-tuning processes performed with externally provided data, this approach helps preserve the model's ability to think step-by-step.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.17933",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17933",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/jimmylihui/MinCPSD",
+                "githubStars": 1
+              }
+            },
+            "description": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far from the student's own failed attempt. We propose MinCPSD, which turns the black-box teacher into a tr"
+          }
+        },
+        {
+          "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+          "url": "https://huggingface.co/papers/2612.22806",
+          "summary": "Operator Language Model is a world model developed for partial differential equations (PDEs) that can generate solutions directly from written descriptions across 30 different equation families. This model aims to provide results with the precision of numerical solvers without the need for expert intervention or custom code writing with large language models (LLMs).",
+          "meta": "3 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.22806",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.22806",
+                "publishedAt": "2026-12-14T00:00:00.000Z"
+              }
+            },
+            "description": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, spars"
+          }
+        },
+        {
+          "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+          "url": "https://huggingface.co/papers/2612.18291",
+          "summary": "The article 'Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL' demonstrates that large language models (LLMs) can be trained with end-to-end reinforcement learning in low-precision formats. The study presents a method that allows for the direct use of low-precision weights, such as 4-bit and 8-bit, in training processes.",
+          "meta": "1 likes · 1 comments",
+          "snapshot": {
+            "sourceId": "2612.18291",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18291",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "Large language models are increasingly trained and deployed in lower-precision formats such as 4-bit and 8-bit floating point. Yet most public recipes for reinforcement-learning (RL) post-training convert such a model to 16-bit or train adapters on its frozen quantised weights. We show that a model released in a low-precision format can be post-trained with RL end to end in that format: the rollout engines and the trainer's forward and backward passes use the low-precision weights, and the resul"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "native",
+      "explanation": "Software designed to run directly on an operating system or platform without the need for another intermediary."
+    },
+    {
+      "term": "plugins",
+      "explanation": "Small pieces of software used to extend the features of the main software or add new capabilities to it."
+    },
+    {
+      "term": "zero-day",
+      "explanation": "A critical security vulnerability discovered by attackers that software developers have not yet noticed or released a patch for."
+    },
+    {
+      "term": "end-to-end driving model",
+      "explanation": "A system that converts sensor data directly into driving commands, managing the entire process with a single artificial intelligence model."
+    },
+    {
+      "term": "agent loops",
+      "explanation": "A cyclical process in which artificial intelligence agents continuously observe, decide, and take action to complete a task."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Artificial intelligence models trained on vast amounts of data that can understand human language and generate text."
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-16",
+  "capturedAt": "2026-12-16T00:29:44.347Z",
+  "editorial": "A pauta de hoje gira em torno de sistemas de defesa baseados em engano (deception systems) no lado da cibersegurança e melhorias arquitetônicas focadas em eficiência em grandes modelos de linguagem. Relatórios de vulnerabilidades no ecossistema Apple e estudos acadêmicos sobre leis de escala de memória de modelos de inteligência artificial estão no centro das discussões técnicas.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "BitterSecurity/Decepticon é um agente de ataque autônomo desenvolvido para trabalhos de equipe vermelha (red team) usados em testes de cibersegurança. Anteriormente oferecida como uma aplicação web paga, esta ferramenta agora está disponível como uma imagem Docker gratuita que você pode executar em seu próprio servidor.",
+          "meta": "Python · ★ 16.020 · +1.685 hoje",
+          "snapshot": {
+            "sourceId": "BitterSecurity/Decepticon",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 16020,
+              "engagementCount": 1685,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1685,
+                "baglam": "readme"
+              }
+            },
+            "description": "Autonomous Hacking Agent for Red Team. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image."
+          }
+        },
+        {
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "summary": "O hyperframes, uma ferramenta de edição de vídeo de código aberto (open source) desenvolvida pela HeyGen, permite criar vídeos em formato MP4 ou editar imagens existentes escrevendo códigos HTML. Os usuários podem usar esta ferramenta para preparar ou reeditar vídeos através do Claude Code, Codex ou do aplicativo gratuito Studio.",
+          "meta": "TypeScript · ★ 106.712 · +3.193 hoje",
+          "snapshot": {
+            "sourceId": "heygen-com/hyperframes",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 106712,
+              "engagementCount": 3193,
+              "rank": 2,
+              "extra": {
+                "starsToday": 3193
+              }
+            },
+            "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+          }
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "summary": "O hermes-agent, desenvolvido pela Nous Research, é um agente de inteligência artificial que aprende com suas experiências para aprimorar suas próprias habilidades e mantém na memória suas interações com o usuário. Escrito na linguagem Python, este sistema pode operar em diferentes ambientes, desde servidores virtuais (VPS) de baixo custo até infraestruturas sem servidor (serverless).",
+          "meta": "Python · ★ 273.018 · +672 hoje",
+          "snapshot": {
+            "sourceId": "NousResearch/hermes-agent",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 273018,
+              "engagementCount": 672,
+              "rank": 3,
+              "extra": {
+                "starsToday": 672,
+                "baglam": "readme"
+              }
+            },
+            "description": "The agent that grows with you. The self-improving AI agent built by Nous Research. It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions. Run it on a $5 VPS, a GPU cluster, or serverless infrastructure that costs nearly nothing when idle."
+          }
+        },
+        {
+          "title": "horizon-rust/horizon",
+          "url": "https://github.com/horizon-rust/horizon",
+          "summary": "Horizon é uma reescrita na linguagem de programação Rust da versão 26.3 do popular jogo de construção e sobrevivência em blocos, Minecraft. O projeto visa modernizar a infraestrutura atual do jogo com Rust, oferecendo uma experiência focada em desempenho.",
+          "meta": "Rust · ★ 13.979 · +1.216 hoje",
+          "snapshot": {
+            "sourceId": "horizon-rust/horizon",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 13979,
+              "engagementCount": 1216,
+              "rank": 4,
+              "extra": {
+                "starsToday": 1216
+              }
+            },
+            "description": "Minecraft 26.3 rewritten in Rust."
+          }
+        },
+        {
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "summary": "Hentai-Park é um cliente multiplataforma que reúne conteúdos voltados para o público adulto, como visuais, vídeos, áudio, romances e jogos, em uma única plataforma. Oferece aos usuários diversas ferramentas de gerenciamento, como busca, acompanhamento de assinaturas, download offline e proteção de privacidade.",
+          "meta": "TypeScript · ★ 17.289 · +2.654 hoje",
+          "snapshot": {
+            "sourceId": "twobirdsfly/Hentai-Park",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 17289,
+              "engagementCount": 2654,
+              "rank": 5,
+              "extra": {
+                "starsToday": 2654
+              }
+            },
+            "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers é uma estrutura de habilidades (framework) e metodologia de desenvolvimento de software desenvolvida para agentes de inteligência artificial que programam. Visa padronizar os processos de software dos agentes por meio de habilidades combináveis e instruções de direcionamento.",
+          "meta": "Shell · ★ 338.504 · +588 hoje",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 338504,
+              "engagementCount": 588,
+              "rank": 6,
+              "extra": {
+                "starsToday": 588,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        },
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "summary": "mksglu/context-mode é um plugin gratuito e local que armazena saídas de ferramentas em um banco de dados externo para manter a janela de contexto (context window) dos agentes de codificação limpa. Compatível com várias ferramentas de codificação, como Claude Code e Copilot CLI, este software reduz o tráfego de dados, permitindo que a inteligência artificial utilize sua capacidade de processamento de forma eficiente.",
+          "meta": "JavaScript · ★ 41.171 · +968 hoje",
+          "snapshot": {
+            "sourceId": "mksglu/context-mode",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 41171,
+              "engagementCount": 968,
+              "rank": 7,
+              "extra": {
+                "starsToday": 968
+              }
+            },
+            "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+          }
+        },
+        {
+          "title": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "summary": "Kronos, treinado especificamente para sequências de K-line, que são a linguagem dos mercados financeiros, é uma família de modelos fundamentais (foundation models) projetada para processar dados de mercado com alto ruído. Diferente dos modelos de séries temporais de propósito geral, utiliza uma estrutura de duas etapas para gerenciar as características únicas dos dados financeiros.",
+          "meta": "Python · ★ 49.448 · +76 hoje",
+          "snapshot": {
+            "sourceId": "shiyu-coder/Kronos",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 49448,
+              "engagementCount": 76,
+              "rank": 8,
+              "extra": {
+                "starsToday": 76,
+                "baglam": "readme"
+              }
+            },
+            "description": "Kronos: A Foundation Model for the Language of Financial Markets. Kronos is a family of decoder-only foundation models, pre-trained specifically for the \"language\" of financial markets—K-line sequences. Unlike general-purpose TSFMs, Kronos is designed to handle the unique, high-noise characteristics of financial data. It leverages a novel two-stage framework: 1."
+          }
+        },
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "mattpocock/skills é uma coleção de habilidades de agentes de inteligência artificial (agent skills) usadas em processos de desenvolvimento de software e úteis para automatizar tarefas diárias de engenharia. O projeto foca em fluxos de trabalho de engenharia reais, visando oferecer soluções práticas nos processos de codificação.",
+          "meta": "Shell · ★ 348.272 · +953 hoje",
+          "snapshot": {
+            "sourceId": "mattpocock/skills",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 348272,
+              "engagementCount": 953,
+              "rank": 9,
+              "extra": {
+                "starsToday": 953,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for Real Engineers. Straight from my .agents directory. My agent skills that I use every day to do real engineering - not vibe coding."
+          }
+        },
+        {
+          "title": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "summary": "Desenvolvido com a linguagem Rust, o rusty-teams oferece um cliente de chat rápido e nativo para o Microsoft Teams. Este aplicativo, que funciona nos sistemas operacionais Windows, Linux e macOS, permite que os usuários façam login em suas contas e se comuniquem diretamente.",
+          "meta": "Rust · ★ 1.858 · +621 hoje",
+          "snapshot": {
+            "sourceId": "danieldaeschle/rusty-teams",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 1858,
+              "engagementCount": 621,
+              "rank": 10,
+              "extra": {
+                "starsToday": 621,
+                "baglam": "readme"
+              }
+            },
+            "description": "A fast, native Microsoft Teams chat client. A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in."
+          }
+        },
+        {
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "summary": "openai/plugins, oferecido pela OpenAI, é um repositório que contém exemplos de plugins desenvolvidos para a ferramenta de escrita de código Codex. Preparado com a linguagem JavaScript, este recurso reúne exemplos que orientam os desenvolvedores nos processos de criação de plugins.",
+          "meta": "JavaScript · ★ 9.191 · +106 hoje",
+          "snapshot": {
+            "sourceId": "openai/plugins",
+            "capturedAt": "2026-12-16T00:29:45.399Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 9191,
+              "engagementCount": 106,
+              "rank": 11,
+              "extra": {
+                "starsToday": 106,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenAI Plugins. This repository contains a curated collection of Codex plugin examples."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "summary": "Um pesquisador, após não receber nenhuma resposta por parte da Apple, compartilhou no GitHub uma vulnerabilidade zero-day que encontrou para o sistema operacional iOS. Esta vulnerabilidade foi disponibilizada na plataforma de desenvolvedores como parte de um projeto chamado hotd0g.",
+          "meta": "1.691 pontos · 853 comentários",
+          "snapshot": {
+            "sourceId": "50906571",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 1691,
+              "engagementCount": 853,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50906571",
+                  "popularity": 1691,
+                  "engagementCount": 853
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-15T16:03:32Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50906571",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Contribute to lostfnm/hotd0g development by creating an account on GitHub."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50906571",
+              "popularity": 1691,
+              "engagementCount": 853
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "summary": "Com o aumento do uso de ferramentas de inteligência artificial nos processos de desenvolvimento de software, os desenvolvedores júnior discutem como proteger seus próprios processos de aprendizagem e competências técnicas. Os usuários buscam maneiras de manter seu desenvolvimento profissional e adquirir habilidades fundamentais sem depender de agentes de inteligência artificial.",
+          "meta": "557 pontos · 405 comentários",
+          "snapshot": {
+            "sourceId": "50906074",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 557,
+              "engagementCount": 405,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50906074",
+                  "popularity": 557,
+                  "engagementCount": 405
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-15T15:26:14Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50906074"
+              }
+            },
+            "description": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50906074",
+              "popularity": 557,
+              "engagementCount": 405
+            }
+          ]
+        },
+        {
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "summary": "O OpenPilot 1.0, sistema de assistência à condução desenvolvido pela Comma.ai, foi disponibilizado após um processo de desenvolvimento de dez anos. O sistema gerencia os controles de direção, aceleração e frenagem através de um único modelo de condução de ponta a ponta (end-to-end driving model).",
+          "meta": "520 pontos · 193 comentários",
+          "snapshot": {
+            "sourceId": "50909348",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 520,
+              "engagementCount": 193,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50909348",
+                  "popularity": 520,
+                  "engagementCount": 193
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-15T19:14:36Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50909348",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50909348",
+              "popularity": 520,
+              "engagementCount": 193
+            }
+          ]
+        },
+        {
+          "title": "Principles of Loop Engineering",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/",
+          "summary": "Principles of Loop Engineering aborda nove princípios fundamentais aplicados na criação e teste de loops de agentes (agent loops) de inteligência artificial. Esta abordagem visa garantir a melhoria contínua dos processos e o objetivo de interromper ou corrigir o sistema em situações de ineficiência.",
+          "meta": "512 pontos · 332 comentários",
+          "snapshot": {
+            "sourceId": "50903585",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 512,
+              "engagementCount": 332,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50903585",
+                  "popularity": 512,
+                  "engagementCount": 332
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-15T11:35:41Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50903585",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Nine principles I apply when building and testing agent loops, so they keep incrementing towards better and get paused or corrected when they don't."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50903585",
+              "popularity": 512,
+              "engagementCount": 332
+            }
+          ]
+        },
+        {
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "summary": "A equipe da linguagem de programação Go compartilhou suas expectativas e as políticas a serem seguidas em relação às contribuições criadas com grandes modelos de linguagem (LLM). Este anúncio visa definir padrões para os processos de inclusão de códigos gerados por inteligência artificial no projeto.",
+          "meta": "302 pontos · 99 comentários",
+          "snapshot": {
+            "sourceId": "50905666",
+            "capturedAt": "2026-12-16T00:29:44.642Z",
+            "metadata": {
+              "popularity": 302,
+              "engagementCount": 99,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50905666",
+                  "popularity": 302,
+                  "engagementCount": 99
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-15T14:53:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50905666",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Expectations of and policy for LLM-generated contributions to Go."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50905666",
+              "popularity": 302,
+              "engagementCount": 99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "Publicado no Hugging Face, o deepseek-ai/DeepSeek-V4.1-Flash-1214 é um modelo de inteligência artificial que converte entradas visuais e de texto em texto. Visando eliminar as limitações das versões anteriores, este modelo apresenta um desempenho semelhante ao de modelos de código aberto (open source) de seu porte.",
+          "meta": "♥ 2.841 · 22.018 downloads",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-16T00:29:45.958Z",
+            "metadata": {
+              "popularity": 2841,
+              "engagementCount": 22018,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 2477,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        },
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Compartilhado no Hugging Face, o Qwen/Qwen4-35B-A3B é um modelo de inteligência artificial que converte entradas visuais e de texto em texto. Projetada para uma inferência eficiente, a arquitetura Qwen4 encontra uma ampla área de uso, especialmente em instalações locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 9.927 · 331.870 downloads",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-16T00:29:45.958Z",
+            "metadata": {
+              "popularity": 9927,
+              "engagementCount": 331870,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1769,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "O AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF é um modelo de inteligência artificial capaz de processar entradas visuais e baseadas em texto. O modelo é apresentado com estruturas no formato GGUF que incluem a atualização de especialista compartilhado (shared-expert) v6 e pode ser suportado opcionalmente com adaptação de baixo nível (LoRA).",
+          "meta": "♥ 3.827 · 12.116.254 downloads",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-16T00:29:45.958Z",
+            "metadata": {
+              "popularity": 3827,
+              "engagementCount": 12116254,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 886.9,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          }
+        },
+        {
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "summary": "Publicado no Hugging Face, o ideogram-ai/Ideogram-4.6-dev é apresentado como um modelo de inteligência artificial que realiza a conversão de imagem para imagem (image-to-image). Ele desenvolve uma tecnologia que permite aos usuários gerar novas saídas com base em imagens existentes.",
+          "meta": "♥ 1.209 · 7.989 downloads",
+          "snapshot": {
+            "sourceId": "ideogram-ai/Ideogram-4.6-dev",
+            "capturedAt": "2026-12-16T00:29:45.958Z",
+            "metadata": {
+              "popularity": 1209,
+              "engagementCount": 7989,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 860,
+                "pipelineTag": "image-to-image",
+                "tags": [
+                  "diffusers",
+                  "safetensors",
+                  "image-to-image",
+                  "image-editing",
+                  "text-to-image",
+                  "image-generation",
+                  "diffusion",
+                  "flow-matching",
+                  "dit",
+                  "ideogram",
+                  "license:other",
+                  "diffusers:Ideogram46Pipeline",
+                  "region:us"
+                ]
+              }
+            },
+            "description": "image-to-image model"
+          }
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "summary": "Compartilhado no Hugging Face, o unsloth/Qwen4-35B-A3B-GGUF é um modelo de inteligência artificial que converte entradas visuais e baseadas em texto em texto. Construído sobre a arquitetura Qwen4, este modelo foi desenvolvido especificamente para realizar inferências eficientes em instalações locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 4.020 · 31.858.394 downloads",
+          "snapshot": {
+            "sourceId": "unsloth/Qwen4-35B-A3B-GGUF",
+            "capturedAt": "2026-12-16T00:29:45.958Z",
+            "metadata": {
+              "popularity": 4020,
+              "engagementCount": 31858394,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 791,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "unsloth",
+                  "qwen",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us",
+                  "conversational"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+          "url": "https://huggingface.co/papers/2612.04978",
+          "summary": "O artigo compartilhado pelo Hugging Face aborda métodos de verificação formal (formal verification) para aumentar a confiabilidade das saídas produzidas por agentes de inteligência artificial que escrevem código (coding agents). O estudo define o tempo de solução (time-to-solution) como a métrica de desempenho fundamental neste processo, que se baseia em provar a conformidade do código com contratos pré-determinados.",
+          "meta": "0 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.04978",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.04978",
+                "publishedAt": "2026-12-03T00:00:00.000Z"
+              }
+            },
+            "description": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes "
+          }
+        },
+        {
+          "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+          "url": "https://huggingface.co/papers/2612.10446",
+          "summary": "O Coarse-to-Sparse Diffusion visa reduzir o custo computacional gerado pelo mecanismo de autoatenção (self-attention) em modelos de difusão (diffusion models) usados na produção de conteúdo visual em vídeos de alta resolução e longa duração. O método torna os processos de atenção mais eficientes, partindo da observação de que as estruturas de baixa frequência em dados de imagem e vídeo são resolvidas em um estágio inicial.",
+          "meta": "2 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.10446",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 2,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.10446",
+                "publishedAt": "2026-12-07T00:00:00.000Z"
+              }
+            },
+            "description": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve coarse low-frequency structure early in denoising, with attention increasingly localized as high-frequency details emerge. We propose Coarse-to-Sparse (C2S) Dif"
+          }
+        },
+        {
+          "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+          "url": "https://huggingface.co/papers/2612.17933",
+          "summary": "O MinCPSD visa transferir os processos de raciocínio de modelos de inteligência artificial de caixa-preta (black-box) para modelos menores, utilizando um método que se concentra nas próprias tentativas erradas do modelo. Ao contrário dos processos de ajuste fino (fine-tuning) realizados com dados fornecidos externamente, essa abordagem ajuda a preservar a capacidade do modelo de raciocinar passo a passo.",
+          "meta": "1 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.17933",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.17933",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/jimmylihui/MinCPSD",
+                "githubStars": 1
+              }
+            },
+            "description": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far from the student's own failed attempt. We propose MinCPSD, which turns the black-box teacher into a tr"
+          }
+        },
+        {
+          "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+          "url": "https://huggingface.co/papers/2612.22806",
+          "summary": "O Operator Language Model é um modelo de mundo desenvolvido para equações diferenciais parciais (PDEs), capaz de gerar soluções a partir de descrições escritas diretamente em 30 famílias de equações diferentes. Este modelo visa fornecer resultados com a precisão de solucionadores numéricos, sem a necessidade de intervenção especializada ou de escrita de código personalizado com grandes modelos de linguagem (LLM).",
+          "meta": "3 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.22806",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.22806",
+                "publishedAt": "2026-12-14T00:00:00.000Z"
+              }
+            },
+            "description": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, spars"
+          }
+        },
+        {
+          "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+          "url": "https://huggingface.co/papers/2612.18291",
+          "summary": "O artigo 'Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL' demonstra que grandes modelos de linguagem (LLM) podem ser treinados com aprendizagem por reforço (reinforcement learning) de ponta a ponta em formatos de baixa precisão. O estudo apresenta um método que permite o uso direto de pesos de baixa precisão, como 4-bit e 8-bit, nos processos de treinamento.",
+          "meta": "1 curtidas · 1 comentários",
+          "snapshot": {
+            "sourceId": "2612.18291",
+            "capturedAt": "2026-12-16T00:29:45.926Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.18291",
+                "publishedAt": "2026-12-11T00:00:00.000Z"
+              }
+            },
+            "description": "Large language models are increasingly trained and deployed in lower-precision formats such as 4-bit and 8-bit floating point. Yet most public recipes for reinforcement-learning (RL) post-training convert such a model to 16-bit or train adapters on its frozen quantised weights. We show that a model released in a low-precision format can be post-trained with RL end to end in that format: the rollout engines and the trainer's forward and backward passes use the low-precision weights, and the resul"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "red team",
+      "explanation": "Equipe especializada que ataca um sistema como um invasor real com o objetivo de encontrar vulnerabilidades de segurança cibernética."
+    },
+    {
+      "term": "open source",
+      "explanation": "Tipo de software cujo código-fonte está aberto para que qualquer pessoa possa examinar, modificar e melhorar."
+    },
+    {
+      "term": "VPS",
+      "explanation": "O particionamento de um servidor físico potente para ser alugado aos usuários como um computador independente e dedicado."
+    },
+    {
+      "term": "serverless",
+      "explanation": "Modelo de computação em nuvem onde o desenvolvedor executa seu código sem se preocupar com o gerenciamento do servidor e os recursos são gerenciados automaticamente."
+    },
+    {
+      "term": "framework",
+      "explanation": "Um ambiente de trabalho que oferece um conjunto de estruturas e regras prontas, facilitando as tarefas durante o desenvolvimento de software."
+    },
+    {
+      "term": "context window",
+      "explanation": "O limite da quantidade de informações que um modelo de inteligência artificial pode processar ou lembrar de uma só vez."
+    },
+    {
+      "term": "foundation model",
+      "explanation": "Estrutura fundamental de inteligência artificial treinada com conjuntos de dados muito amplos, capaz de realizar muitas tarefas diferentes."
+    },
+    {
+      "term": "agent skills",
+      "explanation": "Conjunto de habilidades especializadas que agentes de inteligência artificial possuem para realizar tarefas específicas."
+    },
+    {
+      "term": "native",
+      "explanation": "Software projetado para ser executado diretamente em um sistema operacional ou plataforma, sem a necessidade de outro intermediário."
+    },
+    {
+      "term": "plugins",
+      "explanation": "Pequenas partes de software usadas para expandir as funcionalidades do software principal ou adicionar novas capacidades a ele."
+    },
+    {
+      "term": "zero-day",
+      "explanation": "Uma vulnerabilidade de segurança crítica descoberta por atacantes que os desenvolvedores de software ainda não notaram ou para a qual ainda não lançaram um patch."
+    },
+    {
+      "term": "end-to-end driving model",
+      "explanation": "Um sistema que converte dados de sensores diretamente em comandos de direção, gerenciando todo o processo com um único modelo de inteligência artificial."
+    },
+    {
+      "term": "agent loops",
+      "explanation": "O processo cíclico no qual agentes de inteligência artificial observam, decidem e agem continuamente para completar uma tarefa."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligência artificial treinados com volumes massivos de dados, capazes de compreender a linguagem humana e gerar texto."
+    },
+    {
+      "term": "inference",
+      "explanation": "O processo pelo qual um modelo de inteligência artificial treinado utiliza novos dados para gerar previsões ou resultados."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "A hospedagem de um software nos próprios servidores do usuário, em vez de utilizar serviços de nuvem de terceiros."
+    }
+  ]
+}
