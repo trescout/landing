@@ -1,0 +1,825 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-17",
+  "capturedAt": "2026-12-17T11:02:40.689Z",
+  "editorial": "Les architectures axées sur l'efficacité dans les modèles d'intelligence artificielle et les nouvelles méthodes de représentation pour les grands modèles de langage (large language models) sont au cœur de l'actualité technologique aujourd'hui. L'avenir des archives numériques et les répercussions sectorielles des lois sur la confidentialité des données sont devenus un sujet de débat sérieux au sein de la communauté des développeurs.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "summary": "Le dépôt openai/plugins proposé par OpenAI contient divers exemples d'extensions développées pour le modèle Codex, qui aide à l'écriture de code. Ce dépôt basé sur JavaScript offre une ressource permettant aux utilisateurs d'étendre les modèles d'intelligence artificielle avec différentes fonctionnalités.",
+          "meta": "JavaScript · ★ 10 656 · +620 aujourd'hui",
+          "snapshot": {
+            "sourceId": "openai/plugins",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 10656,
+              "engagementCount": 620,
+              "rank": 1,
+              "extra": {
+                "starsToday": 620,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenAI Plugins. This repository contains a curated collection of Codex plugin examples."
+          }
+        },
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "Mattpocock/skills contient des capacités d'agents d'intelligence artificielle (agent skills) utilisées dans des processus d'ingénierie réels et développées pour soutenir les flux de travail quotidiens. Le projet propose une boîte à outils axée sur l'automatisation des tâches d'ingénierie pratiques plutôt que sur des applications théoriques.",
+          "meta": "Shell · ★ 350 213 · +1 313 aujourd'hui",
+          "snapshot": {
+            "sourceId": "mattpocock/skills",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 350213,
+              "engagementCount": 1313,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1313,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for Real Engineers. Straight from my .agents directory. My agent skills that I use every day to do real engineering - not vibe coding."
+          }
+        },
+        {
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "summary": "shanraisshan/claude-code-best-practice est un guide visant à faire passer les processus de codage assistés par l'intelligence artificielle d'une approche axée sur les loisirs à une ingénierie professionnelle basée sur les agents. Il propose des méthodes d'application sur la manière d'organiser les flux de travail via une architecture de commandes, d'agents et de compétences (skill).",
+          "meta": "HTML · ★ 71 873 · +753 aujourd'hui",
+          "snapshot": {
+            "sourceId": "shanraisshan/claude-code-best-practice",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 71873,
+              "engagementCount": 753,
+              "rank": 3,
+              "extra": {
+                "starsToday": 753,
+                "baglam": "readme"
+              }
+            },
+            "description": "from vibe coding to agentic engineering - practice makes claude perfect. See orchestration-workflow for implementation details of Command → Agent → Skill pattern."
+          }
+        },
+        {
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "summary": "gemini-skills, proposé par Google, est une bibliothèque de compétences utilisée pour interagir avec l'API Gemini et le kit de développement logiciel (SDK). Cette ressource rassemble diverses capacités fonctionnelles (skills) pour les modèles et agents d'intelligence artificielle.",
+          "meta": "Python · ★ 5 600 · +242 aujourd'hui",
+          "snapshot": {
+            "sourceId": "google-gemini/gemini-skills",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 5600,
+              "engagementCount": 242,
+              "rank": 4,
+              "extra": {
+                "starsToday": 242,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for the Gemini API, SDK and model/agent interactions. A library of skills for the Gemini API, SDK and model interactions."
+          }
+        },
+        {
+          "title": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "summary": "Développé avec le langage de programmation Rust, rusty-teams propose un client rapide et natif pour la plateforme de messagerie Microsoft Teams. Fonctionnant sur les systèmes d'exploitation Windows, Linux et macOS, ce logiciel permet aux utilisateurs de se connecter à leurs comptes et de communiquer directement.",
+          "meta": "Rust · ★ 2 866 · +825 aujourd'hui",
+          "snapshot": {
+            "sourceId": "danieldaeschle/rusty-teams",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 2866,
+              "engagementCount": 825,
+              "rank": 5,
+              "extra": {
+                "starsToday": 825,
+                "baglam": "readme"
+              }
+            },
+            "description": "A fast, native Microsoft Teams chat client. A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in."
+          }
+        },
+        {
+          "title": "gofiber/fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "summary": "Fiber est un framework web développé en langage Go, inspiré par la structure du framework web Express. Cet outil, qui permet aux développeurs de logiciels de créer des applications web rapides et évolutives, nécessite Go 1.26 ou une version ultérieure.",
+          "meta": "Go · ★ 40 831 · +33 aujourd'hui",
+          "snapshot": {
+            "sourceId": "gofiber/fiber",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40831,
+              "engagementCount": 33,
+              "rank": 6,
+              "extra": {
+                "starsToday": 33,
+                "baglam": "readme"
+              }
+            },
+            "description": "⚡️ Express inspired web framework written in Go. Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:"
+          }
+        },
+        {
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "summary": "commaai/openpilot est un système d'exploitation basé sur la robotique qui améliore les systèmes d'aide à la conduite dans plus de 300 voitures. Développé en langage Python, ce logiciel vise à améliorer les fonctionnalités d'aide à la conduite des véhicules existants.",
+          "meta": "Python · ★ 64 904 · +359 aujourd'hui",
+          "snapshot": {
+            "sourceId": "commaai/openpilot",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 64904,
+              "engagementCount": 359,
+              "rank": 7,
+              "extra": {
+                "starsToday": 359
+              }
+            },
+            "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+          }
+        },
+        {
+          "title": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "summary": "Trivy est un scanner de sécurité qui détecte les vulnérabilités, les mauvaises configurations et les clés secrètes dans les conteneurs, les clusters Kubernetes, les dépôts de code et les environnements cloud. Capable de générer une liste de composants logiciels (SBOM), cet outil est développé en langage Go.",
+          "meta": "Go · ★ 40 652 · +48 aujourd'hui",
+          "snapshot": {
+            "sourceId": "aquasecurity/trivy",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40652,
+              "engagementCount": 48,
+              "rank": 8,
+              "extra": {
+                "starsToday": 48
+              }
+            },
+            "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+          }
+        },
+        {
+          "title": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "summary": "Zaneris/passenger est un environnement de développement intégré (IDE) open source développé pour les langages C# et .NET, fonctionnant sous Windows, macOS et Linux. Le projet offre une expérience de développement logiciel complète grâce à son éditeur basé sur Roslyn, son débogueur, ses outils d'analyse de performance et son serveur MCP proposé pour les agents de codage.",
+          "meta": "C# · ★ 2 034 · +523 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Zaneris/passenger",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "C#",
+              "popularity": 2034,
+              "engagementCount": 523,
+              "rank": 9,
+              "extra": {
+                "starsToday": 523
+              }
+            },
+            "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+          }
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "Decepticon, développé par BitterSecurity, est un agent de cyberattaque autonome conçu pour les opérations d'équipe rouge (red team). Écrit en Python, cet outil met à disposition une image Docker gratuite que vous pouvez exécuter sur votre propre serveur, remplaçant l'application web précédemment proposée sous forme payante.",
+          "meta": "Python · ★ 18 526 · +2 614 aujourd'hui",
+          "snapshot": {
+            "sourceId": "BitterSecurity/Decepticon",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 18526,
+              "engagementCount": 2614,
+              "rank": 10,
+              "extra": {
+                "starsToday": 2614,
+                "baglam": "readme"
+              }
+            },
+            "description": "Autonomous Hacking Agent for Red Team. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image."
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers est une méthodologie de développement logiciel et un cadre de travail (framework) développés pour les agents d'intelligence artificielle qui écrivent du code. Il vise à ce que les agents travaillent plus efficacement dans les processus de développement logiciel grâce à des compétences composables (composable skills) et des instructions de guidage.",
+          "meta": "Shell · ★ 339 430 · +850 aujourd'hui",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 339430,
+              "engagementCount": 850,
+              "rank": 11,
+              "extra": {
+                "starsToday": 850,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "summary": "Anna's Archive est un projet de bibliothèque fantôme (shadow library) offrant une vaste archive de livres et d'articles académiques. Les débats sur l'accessibilité de la plateforme et son statut futur reflètent les développements actuels concernant la préservation des contenus numériques et les droits d'auteur.",
+          "meta": "3 301 votes · 789 commentaires",
+          "snapshot": {
+            "sourceId": "50924202",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 3301,
+              "engagementCount": 789,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50924202",
+                  "popularity": 3301,
+                  "engagementCount": 789
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-16T18:58:40Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50924202"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50924202",
+              "popularity": 3301,
+              "engagementCount": 789
+            }
+          ]
+        },
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "summary": "La loi Bill C-22, adoptée par le Canada, donne au gouvernement le pouvoir d'intégrer des outils de surveillance aux services numériques sans autorisation judiciaire. Cette réglementation, critiquée par l'Association canadienne des libertés civiles (Canadian Civil Liberties Association), pousse les entreprises à quitter le pays en raison de préoccupations liées à la confidentialité des données.",
+          "meta": "1 652 votes · 634 commentaires",
+          "snapshot": {
+            "sourceId": "50927980",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 1652,
+              "engagementCount": 634,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50927980",
+                  "popularity": 1652,
+                  "engagementCount": 634
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-16T23:44:46Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50927980"
+              }
+            },
+            "description": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50927980",
+              "popularity": 1652,
+              "engagementCount": 634
+            }
+          ]
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "summary": "Own Your Phone est une initiative qui s'oppose aux applications, telles que celles liées aux services bancaires et à l'authentification d'identité, qui restreignent les systèmes d'exploitation non fournis d'usine. Elle vise à protéger le droit des utilisateurs à contrôler leurs propres appareils.",
+          "meta": "1 295 votes · 346 commentaires",
+          "snapshot": {
+            "sourceId": "50925154",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 1295,
+              "engagementCount": 346,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50925154",
+                  "popularity": 1295,
+                  "engagementCount": 346
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-16T19:58:25Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50925154",
+              "popularity": 1295,
+              "engagementCount": 346
+            }
+          ]
+        },
+        {
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "summary": "Gemini Titanium, annoncé par Google, a été développé comme un nouveau modèle d'intelligence artificielle axé sur la cyberdéfense (cyber defense). Ce modèle est conçu pour analyser les menaces numériques complexes et renforcer les processus de sécurité aux frontières (frontier cyber defense).",
+          "meta": "710 votes · 323 commentaires",
+          "snapshot": {
+            "sourceId": "50921547",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 710,
+              "engagementCount": 323,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50921547",
+                  "popularity": 710,
+                  "engagementCount": 323
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-16T16:03:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50921547"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50921547",
+              "popularity": 710,
+              "engagementCount": 323
+            }
+          ]
+        },
+        {
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/saadkamal/opensky",
+          "summary": "Opensky propose une alternative open source développée pour OpenAI Skydive, fonctionnant sur les systèmes d'exploitation macOS, Windows et Linux. Les utilisateurs peuvent contrôler leurs ordinateurs de bureau via des commandes vocales ou textuelles grâce à ChatGPT, Gemini Live ou aux modèles hors ligne Ollama et Whisper.",
+          "meta": "526 votes · 136 commentaires",
+          "snapshot": {
+            "sourceId": "50920909",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 526,
+              "engagementCount": 136,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50920909",
+                  "popularity": 526,
+                  "engagementCount": 136
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-16T15:19:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50920909",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkamal/opensky"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50920909",
+              "popularity": 526,
+              "engagementCount": 136
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "DeepSeek-V4.1-Flash-1214 est un modèle d'intelligence artificielle qui traite des entrées visuelles et textuelles pour produire une sortie textuelle. Résolvant les limitations des versions précédentes, ce modèle affiche des performances similaires à celles des modèles open source de taille équivalente.",
+          "meta": "♥ 3 404 · 44 508 téléchargements",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 3404,
+              "engagementCount": 44508,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 2856,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        },
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Partagé sur Hugging Face, Qwen/Qwen4-35B-A3B est un modèle d'intelligence artificielle capable de convertir des entrées visuelles et textuelles en sortie textuelle. Conçue pour une inférence efficace, l'architecture Qwen4 trouve un large champ d'application, notamment dans les installations locales et auto-hébergées (self-hosted).",
+          "meta": "♥ 10 271 · 355 962 téléchargements",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 10271,
+              "engagementCount": 355962,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1552,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF est un modèle d'intelligence artificielle qui transforme les entrées visuelles et textuelles en texte. Cette structure au format GGUF inclut la mise à jour v6 des experts partagés (shared-expert) et peut être utilisée avec un adaptateur de bas rang (LoRA) optionnel.",
+          "meta": "♥ 4 106 · 13 017 502 téléchargements",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 4106,
+              "engagementCount": 13017502,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 819,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          }
+        },
+        {
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "summary": "ACE-Music/ACE-Music-V1-Flash est un modèle d'intelligence artificielle effectuant de la conversion texte-audio (text-to-audio) et optimisé pour l'inférence locale (local inference). Alliant rapidité d'exécution, qualité musicale et respect des instructions, ce modèle vise à offrir des performances élevées parmi les modèles à poids ouverts (open-weight).",
+          "meta": "♥ 1 026 · 7 849 téléchargements",
+          "snapshot": {
+            "sourceId": "ACE-Music/ACE-Music-V1-Flash",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 1026,
+              "engagementCount": 7849,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 764,
+                "pipelineTag": "text-to-audio",
+                "tags": [
+                  "ace-music",
+                  "safetensors",
+                  "music",
+                  "music-generation",
+                  "song-generation",
+                  "text-to-music",
+                  "looped-transformer",
+                  "text-to-audio",
+                  "en",
+                  "zh",
+                  "ja",
+                  "ko",
+                  "es",
+                  "pt",
+                  "fr",
+                  "de",
+                  "ru",
+                  "it",
+                  "th",
+                  "vi",
+                  "id",
+                  "sv",
+                  "pl",
+                  "ms",
+                  "uk",
+                  "ro",
+                  "tl",
+                  "hu",
+                  "tr",
+                  "da",
+                  "cs",
+                  "hi",
+                  "nl",
+                  "sr",
+                  "af",
+                  "bg",
+                  "no",
+                  "el",
+                  "base_model:Qwen/Qwen3.5-2B-Base",
+                  "base_model:finetune:Qwen/Qwen3.5-2B-Base",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-to-audio model. ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB."
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF est un modèle image-vers-texte (image-to-text) capable de traiter des données visuelles et textuelles. Ce modèle présente une architecture de mélange d'experts (MoE) avec 35 milliards de paramètres et une structure d'attention hybride (hybrid-attention) à 256 experts, le tout dans un format GGUF compressé par les méthodes GSQ et RCO.",
+          "meta": "♥ 2 400 · 5 044 120 téléchargements",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 2400,
+              "engagementCount": 5044120,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 733,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "NanoRelive: Interactive Video Replay in Real Time",
+          "url": "https://huggingface.co/papers/2612.27224",
+          "summary": "NanoRelive est un cadre fournissant un retour visuel en temps réel dans les vidéos où les utilisateurs modifient les angles de caméra ou éditent des objets. En conservant les données du monde dans un proxy de scène éditable (scene proxy) et des jetons de scène compressés (scene tokens), il réalise des relectures vidéo de haute fidélité avec un processus de raffinement léger.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.27224",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27224",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/fanegg/NanoRelive",
+                "githubStars": 4
+              }
+            },
+            "description": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates s"
+          }
+        },
+        {
+          "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+          "url": "https://huggingface.co/papers/2612.09835",
+          "summary": "L'article « Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases » propose un système de coordonnées appelé Counterfactual Lexical Basis (CLB) pour remplacer les auto-encodeurs parcimonieux (sparse autoencoders). Cette méthode permet d'orienter causalement les prédictions dans des modèles entraînés (GPT-2 Small, Gemma-2-2B, Llama-3.1-8B) en utilisant des directions basées sur les mots sans nécessiter d'entraînement supplémentaire.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.09835",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.09835",
+                "publishedAt": "2026-12-06T00:00:00.000Z",
+                "githubRepo": "https://github.com/k-Jayus/CLB",
+                "githubStars": 1
+              }
+            },
+            "description": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat"
+          }
+        },
+        {
+          "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+          "url": "https://huggingface.co/papers/2612.19034",
+          "summary": "PLAMI est un cadre d'agent développé pour surmonter les contraintes de raisonnement et de débogage dans les missions robotiques à long terme. Il fonctionne en coordination avec un modèle vision-langage-action fixe pour gérer les processus de planification, de surveillance et d'intervention des flux de travail robotiques.",
+          "meta": "1 j'aime · 2 commentaires",
+          "snapshot": {
+            "sourceId": "2612.19034",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.19034",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/sarapieri/plami",
+                "githubStars": 3
+              }
+            },
+            "description": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. "
+          }
+        },
+        {
+          "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+          "url": "https://huggingface.co/papers/2612.26249",
+          "summary": "Lorikeet est présenté comme un modèle d'intelligence artificielle multimodal qui combine la photographie panoramique, la détection et l'édition sous un même toit. Contrairement aux méthodes existantes, il vise à résoudre directement les distorsions géométriques et les problèmes de continuité dans les prises de vue panoramiques en intégrant l'étape d'assemblage (stitching) directement dans le modèle.",
+          "meta": "10 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.26249",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.26249",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/iuiuJaon/Lorikeet",
+                "githubStars": 0
+              }
+            },
+            "description": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and c"
+          }
+        },
+        {
+          "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+          "url": "https://huggingface.co/papers/2612.27229",
+          "summary": "Cardea propose une méthode qui apprend dans quelle mesure les politiques robotiques (robot policies) doivent se fier au futur imaginé dans chaque situation. Grâce à une porte d'imagination (imagination gate), il met à l'échelle l'attention des jetons d'action (action tokens) sur le futur, visant ainsi une performance plus équilibrée dans différentes tâches.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.27229",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27229",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/UMass-Embodied-AGI/Cardea",
+                "githubStars": 4
+              }
+            },
+            "description": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fi"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent skills",
+      "explanation": "Compétences techniques possédées par les agents d'intelligence artificielle pour accomplir des tâches spécifiques dans des processus d'ingénierie réels."
+    },
+    {
+      "term": "skill",
+      "explanation": "Unité de capacité spécialisée utilisée par les agents d'intelligence artificielle pour gérer les flux de travail et effectuer des opérations spécifiques."
+    },
+    {
+      "term": "SDK",
+      "explanation": "Ensemble d'outils et de bibliothèques de code qui facilitent le développement d'applications par les développeurs pour une plateforme ou un service spécifique."
+    },
+    {
+      "term": "skills",
+      "explanation": "Collection de capacités fonctionnelles permettant aux modèles et agents d'intelligence artificielle d'accomplir différentes tâches."
+    },
+    {
+      "term": "native",
+      "explanation": "Logiciel fonctionnant directement sur un système d'exploitation ou une plateforme sans avoir besoin d'une couche supplémentaire externe."
+    },
+    {
+      "term": "web framework",
+      "explanation": "Infrastructure logicielle qui accélère le développement de sites web et d'applications en offrant des structures et des règles prêtes à l'emploi."
+    },
+    {
+      "term": "SBOM",
+      "explanation": "Document d'inventaire répertoriant tous les composants, bibliothèques et dépendances utilisés au sein d'un logiciel."
+    },
+    {
+      "term": "open source",
+      "explanation": "Type de logiciel dont le code source est ouvert à tous pour consultation, examen et amélioration."
+    },
+    {
+      "term": "IDE",
+      "explanation": "Environnement de développement complet qui facilite l'écriture, l'édition et le débogage du code pour les développeurs."
+    },
+    {
+      "term": "red team",
+      "explanation": "Équipe de sécurité spécialisée qui organise des cyberattaques réalistes afin de tester la sécurité des systèmes."
+    },
+    {
+      "term": "framework",
+      "explanation": "Structure ou méthodologie fondamentale utilisée pour assurer un ordre et des normes spécifiques dans le processus de développement logiciel."
+    },
+    {
+      "term": "composable skills",
+      "explanation": "Capacités modulaires pouvant être ajoutées les unes aux autres ou combinées pour être utilisées dans différents flux de travail."
+    },
+    {
+      "term": "shadow library",
+      "explanation": "Projet d'archive numérique offrant un accès gratuit aux ressources académiques et aux livres en contournant les restrictions de droits d'auteur."
+    },
+    {
+      "term": "Canadian Civil Liberties Association",
+      "explanation": "Organisation non gouvernementale opérant au Canada dans le but de protéger les droits et libertés individuels."
+    },
+    {
+      "term": "cyber defense",
+      "explanation": "Travaux de sécurité visant à protéger les systèmes numériques, les réseaux et les données contre les cyberattaques."
+    },
+    {
+      "term": "frontier cyber defense",
+      "explanation": "Ligne de défense avancée créée contre les cybermenaces en utilisant les technologies les plus récentes et les plus sophistiquées."
+    }
+  ]
+}

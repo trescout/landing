@@ -1,0 +1,571 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-17",
+  "capturedAt": "2026-12-17T11:02:40.689Z",
+  "editorial": "Die in den Bericht aufgenommenen Inhalte werden 30 Tage lang nicht wiederholt. Nach Ablauf dieses Zeitraums werden Einträge, die weiterhin aktuell bleiben, erneut mit dem Label \"wieder aktuell\" aufgelistet.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "summary": "shanraisshan/claude-code-best-practice ist ein Leitfaden, der darauf abzielt, KI-gestützte Codierungsprozesse von einem hobbyorientierten Ansatz hin zu professionellem, agentenbasiertem Engineering zu führen. Er bietet Anwendungsmethoden zur Organisation von Arbeitsabläufen über eine Befehls-, Agenten- und Skill-Architektur.",
+          "meta": "HTML · ★ 71.873 · +753 heute",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "shanraisshan/claude-code-best-practice",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 71873,
+              "engagementCount": 753,
+              "rank": 3,
+              "extra": {
+                "starsToday": 753,
+                "baglam": "readme"
+              }
+            },
+            "description": "from vibe coding to agentic engineering - practice makes claude perfect. See orchestration-workflow for implementation details of Command → Agent → Skill pattern."
+          }
+        },
+        {
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "summary": "Das von Google bereitgestellte gemini-skills ist eine Skill-Bibliothek für die Interaktion mit der Gemini API und dem Software Development Kit (SDK). Diese Ressource bündelt verschiedene funktionale Fähigkeiten (Skills) für KI-Modelle und Agenten.",
+          "meta": "Python · ★ 5.600 · +242 heute",
+          "snapshot": {
+            "sourceId": "google-gemini/gemini-skills",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 5600,
+              "engagementCount": 242,
+              "rank": 4,
+              "extra": {
+                "starsToday": 242,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for the Gemini API, SDK and model/agent interactions. A library of skills for the Gemini API, SDK and model interactions."
+          }
+        },
+        {
+          "title": "gofiber/fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "summary": "Fiber ist ein in der Sprache Go entwickeltes Web-Framework, das von der Struktur des Express-basierten Web-Frameworks inspiriert ist. Dieses Tool, das es Softwareentwicklern ermöglicht, schnelle und skalierbare Webanwendungen zu erstellen, erfordert Go 1.26 oder eine höhere Version.",
+          "meta": "Go · ★ 40.831 · +33 heute",
+          "snapshot": {
+            "sourceId": "gofiber/fiber",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40831,
+              "engagementCount": 33,
+              "rank": 6,
+              "extra": {
+                "starsToday": 33,
+                "baglam": "readme"
+              }
+            },
+            "description": "⚡️ Express inspired web framework written in Go. Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:"
+          }
+        },
+        {
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "summary": "commaai/openpilot ist ein robotikbasiertes Betriebssystem, das Fahrerassistenzsysteme in über 300 Automodellen verbessert. Diese in Python entwickelte Software zielt darauf ab, die Fahrassistenzfunktionen bestehender Fahrzeuge aufzurüsten.",
+          "meta": "Python · ★ 64.904 · +359 heute",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "commaai/openpilot",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 64904,
+              "engagementCount": 359,
+              "rank": 7,
+              "extra": {
+                "starsToday": 359
+              }
+            },
+            "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+          }
+        },
+        {
+          "title": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "summary": "Trivy ist ein Sicherheitsscanner, der Sicherheitslücken, Fehlkonfigurationen und geheime Schlüssel in Containern, Kubernetes-Clustern, Code-Repositories und Cloud-Umgebungen erkennt. Das Tool, das in der Lage ist, eine Software-Stückliste (SBOM) zu erstellen, wurde in der Sprache Go entwickelt.",
+          "meta": "Go · ★ 40.652 · +48 heute",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "aquasecurity/trivy",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40652,
+              "engagementCount": 48,
+              "rank": 8,
+              "extra": {
+                "starsToday": 48
+              }
+            },
+            "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+          }
+        },
+        {
+          "title": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "summary": "Zaneris/passenger ist eine Open-Source-integrierte Entwicklungsumgebung (IDE), die für C# und .NET entwickelt wurde und unter Windows, macOS und Linux läuft. Das Projekt bietet eine umfassende Softwareentwicklungserfahrung mit seinem Roslyn-basierten Editor, Debugger, Performance-Analysetools und einem MCP-Server für Coding-Agenten.",
+          "meta": "C# · ★ 2.034 · +523 heute",
+          "snapshot": {
+            "sourceId": "Zaneris/passenger",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "C#",
+              "popularity": 2034,
+              "engagementCount": 523,
+              "rank": 9,
+              "extra": {
+                "starsToday": 523
+              }
+            },
+            "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "summary": "Anna's Archive ist ein Shadow-Library-Projekt, das ein umfangreiches Archiv für Bücher und akademische Artikel bietet. Die Debatten über die Zugänglichkeit und den zukünftigen Status der Plattform spiegeln die aktuellen Entwicklungen im Bereich des Schutzes digitaler Inhalte und des Urheberrechts wider.",
+          "meta": "3.301 Punkte · 789 Kommentare",
+          "snapshot": {
+            "sourceId": "50924202",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 3301,
+              "engagementCount": 789,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50924202",
+                  "popularity": 3301,
+                  "engagementCount": 789
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-16T18:58:40Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50924202"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50924202",
+              "popularity": 3301,
+              "engagementCount": 789
+            }
+          ]
+        },
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "summary": "Das von Kanada verabschiedete Gesetz Bill C-22 gibt der Regierung die Befugnis, Überwachungstools ohne richterliche Genehmigung in digitale Dienste zu integrieren. Diese Regelung, die von der Canadian Civil Liberties Association kritisiert wird, führt dazu, dass Unternehmen aufgrund von Bedenken hinsichtlich des Datenschutzes das Land verlassen.",
+          "meta": "1.652 Punkte · 634 Kommentare",
+          "snapshot": {
+            "sourceId": "50927980",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 1652,
+              "engagementCount": 634,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50927980",
+                  "popularity": 1652,
+                  "engagementCount": 634
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-16T23:44:46Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50927980"
+              }
+            },
+            "description": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50927980",
+              "popularity": 1652,
+              "engagementCount": 634
+            }
+          ]
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "summary": "Own Your Phone ist eine Initiative, die sich dagegen wehrt, dass Anwendungen wie Banking und Identitätsprüfung Betriebssysteme einschränken, die nicht ab Werk installiert sind. Ziel ist es, das Recht der Nutzer auf Kontrolle über ihre eigenen Geräte zu schützen.",
+          "meta": "1.295 Punkte · 346 Kommentare",
+          "snapshot": {
+            "sourceId": "50925154",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 1295,
+              "engagementCount": 346,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50925154",
+                  "popularity": 1295,
+                  "engagementCount": 346
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-16T19:58:25Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50925154",
+              "popularity": 1295,
+              "engagementCount": 346
+            }
+          ]
+        },
+        {
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "summary": "Das von Google angekündigte Gemini Titanium wurde als neues KI-Modell mit Fokus auf Cyber-Defense entwickelt. Dieses Modell wurde konzipiert, um komplexe digitale Bedrohungen zu analysieren und Prozesse der Grenzsicherheit (Frontier Cyber Defense) zu stärken.",
+          "meta": "710 Punkte · 323 Kommentare",
+          "snapshot": {
+            "sourceId": "50921547",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 710,
+              "engagementCount": 323,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50921547",
+                  "popularity": 710,
+                  "engagementCount": 323
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-16T16:03:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50921547"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50921547",
+              "popularity": 710,
+              "engagementCount": 323
+            }
+          ]
+        },
+        {
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/saadkamal/opensky",
+          "summary": "Opensky ist eine Open-Source-Alternative für OpenAI Skydive, die unter macOS, Windows und Linux läuft. Nutzer können ihre Desktop-Computer per Sprach- oder Textbefehl über ChatGPT, Gemini Live oder lokal ausgeführte Ollama- und Whisper-Modelle steuern.",
+          "meta": "526 Punkte · 136 Kommentare",
+          "snapshot": {
+            "sourceId": "50920909",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 526,
+              "engagementCount": 136,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50920909",
+                  "popularity": 526,
+                  "engagementCount": 136
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-16T15:19:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50920909",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkamal/opensky"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50920909",
+              "popularity": 526,
+              "engagementCount": 136
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "summary": "ACE-Music/ACE-Music-V1-Flash ist ein KI-Modell für Text-to-Audio, das für lokale Inferenz optimiert wurde. Durch die Kombination von schneller Laufzeit mit Songqualität und Befehlstreue zielt dieses Modell darauf ab, eine hohe Leistung unter den Open-Weight-Modellen zu bieten.",
+          "meta": "♥ 1.026 · 7.849 Downloads",
+          "snapshot": {
+            "sourceId": "ACE-Music/ACE-Music-V1-Flash",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 1026,
+              "engagementCount": 7849,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 764,
+                "pipelineTag": "text-to-audio",
+                "tags": [
+                  "ace-music",
+                  "safetensors",
+                  "music",
+                  "music-generation",
+                  "song-generation",
+                  "text-to-music",
+                  "looped-transformer",
+                  "text-to-audio",
+                  "en",
+                  "zh",
+                  "ja",
+                  "ko",
+                  "es",
+                  "pt",
+                  "fr",
+                  "de",
+                  "ru",
+                  "it",
+                  "th",
+                  "vi",
+                  "id",
+                  "sv",
+                  "pl",
+                  "ms",
+                  "uk",
+                  "ro",
+                  "tl",
+                  "hu",
+                  "tr",
+                  "da",
+                  "cs",
+                  "hi",
+                  "nl",
+                  "sr",
+                  "af",
+                  "bg",
+                  "no",
+                  "el",
+                  "base_model:Qwen/Qwen3.5-2B-Base",
+                  "base_model:finetune:Qwen/Qwen3.5-2B-Base",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-to-audio model. ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "NanoRelive: Interactive Video Replay in Real Time",
+          "url": "https://huggingface.co/papers/2612.27224",
+          "summary": "NanoRelive ist ein Framework, das Echtzeit-visuelles Feedback in Videos bietet, in denen Benutzer Kamerawinkel ändern oder Objekte bearbeiten. Durch das Speichern von Weltdaten in einem editierbaren Szenen-Proxy und komprimierten Szenen-Tokens ermöglicht es hochpräzise Videowiedergaben mit einem leichten Verfeinerungsprozess.",
+          "meta": "1 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2612.27224",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27224",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/fanegg/NanoRelive",
+                "githubStars": 4
+              }
+            },
+            "description": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates s"
+          }
+        },
+        {
+          "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+          "url": "https://huggingface.co/papers/2612.09835",
+          "summary": "Der Artikel „Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases“ schlägt ein Koordinatensystem namens Counterfactual Lexical Basis (CLB) vor, das Sparse Autoencoder ersetzen kann. Diese Methode ermöglicht es, Vorhersagen in trainierten Modellen (GPT-2 Small, Gemma-2-2B, Llama-3.1-8B) kausal durch wortbasierte Richtungen zu steuern, ohne dass ein Training erforderlich ist.",
+          "meta": "0 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2612.09835",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.09835",
+                "publishedAt": "2026-12-06T00:00:00.000Z",
+                "githubRepo": "https://github.com/k-Jayus/CLB",
+                "githubStars": 1
+              }
+            },
+            "description": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat"
+          }
+        },
+        {
+          "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+          "url": "https://huggingface.co/papers/2612.19034",
+          "summary": "PLAMI ist ein Agenten-Framework, das entwickelt wurde, um die Einschränkungen bei der logischen Schlussfolgerung und Fehlerbehebung in langfristigen Robotik-Missionen zu überwinden. Es arbeitet koordiniert mit einem festen Vision-Language-Action-Modell zusammen, um die Prozesse der Planung, Überwachung und Intervention von Robotik-Workflows zu steuern.",
+          "meta": "1 Likes · 2 Kommentare",
+          "snapshot": {
+            "sourceId": "2612.19034",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.19034",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/sarapieri/plami",
+                "githubStars": 3
+              }
+            },
+            "description": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. "
+          }
+        },
+        {
+          "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+          "url": "https://huggingface.co/papers/2612.26249",
+          "summary": "Lorikeet wird als multimodales KI-Modell präsentiert, das die Prozesse der Panoramafotografie, Wahrnehmung und Bearbeitung unter einem Dach vereint. Im Gegensatz zu bestehenden Methoden integriert es die Phase des Bildzusammenfügens (Stitching) direkt in das Modell, um geometrische Verzerrungen und Kontinuitätsprobleme bei Panoramaaufnahmen direkt zu lösen.",
+          "meta": "10 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2612.26249",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.26249",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/iuiuJaon/Lorikeet",
+                "githubStars": 0
+              }
+            },
+            "description": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and c"
+          }
+        },
+        {
+          "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+          "url": "https://huggingface.co/papers/2612.27229",
+          "summary": "Cardea stellt eine Methode vor, die lernt, wie sehr Roboter-Richtlinien (Robot Policies) in jeder Situation der imaginierten Zukunft vertrauen sollten. Durch ein „Imagination Gate“ skaliert es die Aufmerksamkeit von Aktions-Token auf die Zukunft, um eine ausgewogenere Leistung bei verschiedenen Aufgaben zu erzielen.",
+          "meta": "1 Likes · 1 Kommentare",
+          "snapshot": {
+            "sourceId": "2612.27229",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27229",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/UMass-Embodied-AGI/Cardea",
+                "githubStars": 4
+              }
+            },
+            "description": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fi"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "skill",
+      "explanation": "Eine spezialisierte Fähigkeitseinheit, die KI-Agenten zur Verwaltung von Workflows und zur Durchführung bestimmter Vorgänge nutzen."
+    },
+    {
+      "term": "SDK",
+      "explanation": "Eine Gesamtheit von Werkzeugen und Code-Bibliotheken, die es Entwicklern erleichtert, Anwendungen für eine bestimmte Plattform oder einen Dienst zu entwickeln."
+    },
+    {
+      "term": "skills",
+      "explanation": "Eine Sammlung funktionaler Fähigkeiten, die es KI-Modellen und Agenten ermöglichen, verschiedene Aufgaben zu erfüllen."
+    },
+    {
+      "term": "native",
+      "explanation": "Software, die direkt auf einem Betriebssystem oder einer Plattform läuft, ohne dass eine zusätzliche externe Schicht erforderlich ist."
+    },
+    {
+      "term": "web framework",
+      "explanation": "Eine Software-Infrastruktur, die vorgefertigte Strukturen und Regeln bietet, um die Entwicklung von Websites und Anwendungen zu beschleunigen."
+    },
+    {
+      "term": "SBOM",
+      "explanation": "Ein Inventardokument, in dem alle Komponenten, Bibliotheken und Abhängigkeiten aufgelistet sind, die innerhalb einer Software verwendet werden."
+    },
+    {
+      "term": "open source",
+      "explanation": "Eine Art von Software, deren Quellcode für jeden zugänglich, einsehbar und entwickelbar ist."
+    },
+    {
+      "term": "IDE",
+      "explanation": "Eine umfassende Entwicklungsumgebung, die es Entwicklern erleichtert, Code zu schreiben, zu bearbeiten und Fehler zu beheben."
+    },
+    {
+      "term": "framework",
+      "explanation": "Ein grundlegendes Framework oder eine Methodik, die verwendet wird, um eine bestimmte Ordnung und Standards im Softwareentwicklungsprozess zu gewährleisten."
+    },
+    {
+      "term": "shadow library",
+      "explanation": "Ein digitales Archivprojekt, das durch die Umgehung von Urheberrechtsbeschränkungen kostenlosen Zugang zu akademischen Ressourcen und Büchern bietet."
+    },
+    {
+      "term": "Canadian Civil Liberties Association",
+      "explanation": "Eine Nichtregierungsorganisation in Kanada, die sich für den Schutz individueller Rechte und Freiheiten einsetzt."
+    },
+    {
+      "term": "cyber defense",
+      "explanation": "Sicherheitsmaßnahmen, die darauf abzielen, digitale Systeme, Netzwerke und Daten vor Cyberangriffen zu schützen."
+    },
+    {
+      "term": "frontier cyber defense",
+      "explanation": "Eine fortschrittliche Verteidigungslinie, die unter Verwendung neuester und hochentwickelter Technologien gegen Cyberbedrohungen aufgebaut wurde."
+    }
+  ]
+}

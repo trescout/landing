@@ -1,0 +1,833 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-17",
+  "capturedAt": "2026-12-17T11:02:40.689Z",
+  "editorial": "Yapay zekâ modellerinde verimlilik odaklı mimariler ve geniş dil modelleri (large language models) için yeni temsil yöntemleri bugün teknoloji gündeminin merkezinde yer alıyor. Dijital arşivlerin geleceği ve veri gizliliği yasalarının sektörel yansımaları ise geliştirici topluluğunda ciddi bir tartışma konusu haline geldi.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "summary": "OpenAI tarafından sunulan openai/plugins, kod yazımına yardımcı olan Codex modeli için geliştirilmiş çeşitli eklenti örneklerini içeriyor. JavaScript tabanlı bu depo, kullanıcıların yapay zekâ modellerini farklı işlevlerle genişletmelerine olanak tanıyan bir kaynak sunuyor.",
+          "meta": "JavaScript · ★ 10.656 · +620 bugün",
+          "snapshot": {
+            "sourceId": "openai/plugins",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 10656,
+              "engagementCount": 620,
+              "rank": 1,
+              "extra": {
+                "starsToday": 620,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenAI Plugins. This repository contains a curated collection of Codex plugin examples."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "Mattpocock/skills, gerçek mühendislik süreçlerinde kullanılan ve günlük iş akışlarını desteklemek amacıyla geliştirilen yapay zekâ ajanı yeteneklerini (agent skills) içeriyor. Proje, teorik uygulamalardan ziyade pratik mühendislik görevlerini otomatikleştirmeye odaklanan bir araç seti sunuyor.",
+          "meta": "Shell · ★ 350.213 · +1.313 bugün",
+          "snapshot": {
+            "sourceId": "mattpocock/skills",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 350213,
+              "engagementCount": 1313,
+              "rank": 2,
+              "extra": {
+                "starsToday": 1313,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for Real Engineers. Straight from my .agents directory. My agent skills that I use every day to do real engineering - not vibe coding."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "summary": "shanraisshan/claude-code-best-practice, yapay zekâ destekli kodlama süreçlerini hobi odaklı yaklaşımdan profesyonel ajan tabanlı mühendisliğe taşımayı amaçlayan bir rehberdir. Komut, ajan ve yetenek (skill) mimarisi üzerinden iş akışlarının nasıl düzenleneceğine dair uygulama yöntemleri sunar.",
+          "meta": "HTML · ★ 71.873 · +753 bugün",
+          "snapshot": {
+            "sourceId": "shanraisshan/claude-code-best-practice",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 71873,
+              "engagementCount": 753,
+              "rank": 3,
+              "extra": {
+                "starsToday": 753,
+                "baglam": "readme"
+              }
+            },
+            "description": "from vibe coding to agentic engineering - practice makes claude perfect. See orchestration-workflow for implementation details of Command → Agent → Skill pattern."
+          }
+        },
+        {
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "summary": "Google tarafından sunulan gemini-skills, Gemini API ve yazılım geliştirme kiti (SDK) ile etkileşim kurmak için kullanılan bir yetenek kütüphanesidir. Bu kaynak, yapay zekâ modelleri ve ajanları için çeşitli işlevsel yetenekleri (skills) bir araya getirir.",
+          "meta": "Python · ★ 5.600 · +242 bugün",
+          "snapshot": {
+            "sourceId": "google-gemini/gemini-skills",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 5600,
+              "engagementCount": 242,
+              "rank": 4,
+              "extra": {
+                "starsToday": 242,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for the Gemini API, SDK and model/agent interactions. A library of skills for the Gemini API, SDK and model interactions."
+          }
+        },
+        {
+          "title": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "summary": "Rust programlama diliyle geliştirilen rusty-teams, Microsoft Teams mesajlaşma platformu için hızlı ve yerel (native) bir istemci sunuyor. Windows, Linux ve macOS işletim sistemlerinde çalışan bu yazılım, kullanıcıların hesaplarına giriş yaparak doğrudan iletişim kurmalarına olanak tanıyor.",
+          "meta": "Rust · ★ 2.866 · +825 bugün",
+          "snapshot": {
+            "sourceId": "danieldaeschle/rusty-teams",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 2866,
+              "engagementCount": 825,
+              "rank": 5,
+              "extra": {
+                "starsToday": 825,
+                "baglam": "readme"
+              }
+            },
+            "description": "A fast, native Microsoft Teams chat client. A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "gofiber/fiber",
+          "url": "https://github.com/gofiber/fiber",
+          "summary": "Fiber, Express tabanlı web çatısı (web framework) yapısından esinlenen ve Go diliyle geliştirilmiş bir web çatısıdır. Yazılım geliştiricilerin hızlı ve ölçeklenebilir web uygulamaları oluşturmasına olanak tanıyan bu araç, Go 1.26 veya daha yüksek bir sürüm gerektirir.",
+          "meta": "Go · ★ 40.831 · +33 bugün",
+          "snapshot": {
+            "sourceId": "gofiber/fiber",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40831,
+              "engagementCount": 33,
+              "rank": 6,
+              "extra": {
+                "starsToday": 33,
+                "baglam": "readme"
+              }
+            },
+            "description": "⚡️ Express inspired web framework written in Go. Fiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:"
+          }
+        },
+        {
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "summary": "commaai/openpilot, 300'den fazla otomobilde sürücü destek sistemlerini geliştiren robotik tabanlı bir işletim sistemidir. Python diliyle geliştirilen bu yazılım, mevcut araçların sürüş destek özelliklerini yükseltmeyi amaçlar.",
+          "meta": "Python · ★ 64.904 · +359 bugün",
+          "snapshot": {
+            "sourceId": "commaai/openpilot",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 64904,
+              "engagementCount": 359,
+              "rank": 7,
+              "extra": {
+                "starsToday": 359
+              }
+            },
+            "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+          }
+        },
+        {
+          "title": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "summary": "Trivy, konteynerler, Kubernetes kümeleri, kod depoları ve bulut ortamlarındaki güvenlik açıklarını, yanlış yapılandırmaları ve gizli anahtarları tespit eden bir güvenlik tarayıcısıdır. Yazılım bileşen listesi (SBOM) oluşturma yeteneğine sahip olan bu araç, Go diliyle geliştirilmiştir.",
+          "meta": "Go · ★ 40.652 · +48 bugün",
+          "snapshot": {
+            "sourceId": "aquasecurity/trivy",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40652,
+              "engagementCount": 48,
+              "rank": 8,
+              "extra": {
+                "starsToday": 48
+              }
+            },
+            "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+          }
+        },
+        {
+          "title": "Zaneris/passenger",
+          "url": "https://github.com/Zaneris/passenger",
+          "summary": "Zaneris/passenger, Windows, macOS ve Linux üzerinde çalışan, C# ve .NET dilleri için geliştirilmiş açık kaynaklı (open source) bir tümleşik geliştirme ortamıdır (IDE). Proje; Roslyn tabanlı düzenleyicisi, hata ayıklayıcısı, performans analiz araçları ve kodlama ajanları için sunduğu MCP sunucusuyla kapsamlı bir yazılım geliştirme deneyimi sağlar.",
+          "meta": "C# · ★ 2.034 · +523 bugün",
+          "snapshot": {
+            "sourceId": "Zaneris/passenger",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "C#",
+              "popularity": 2034,
+              "engagementCount": 523,
+              "rank": 9,
+              "extra": {
+                "starsToday": 523
+              }
+            },
+            "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+          }
+        },
+        {
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "summary": "BitterSecurity tarafından geliştirilen Decepticon, kırmızı takım (red team) operasyonları için tasarlanmış otonom bir siber saldırı ajanıdır. Python ile yazılan bu araç, daha önce ücretli olarak sunulan web uygulamasını kendi sunucunuzda çalıştırabileceğiniz ücretsiz bir Docker imajı olarak kullanıma açıyor.",
+          "meta": "Python · ★ 18.526 · +2.614 bugün",
+          "snapshot": {
+            "sourceId": "BitterSecurity/Decepticon",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 18526,
+              "engagementCount": 2614,
+              "rank": 10,
+              "extra": {
+                "starsToday": 2614,
+                "baglam": "readme"
+              }
+            },
+            "description": "Autonomous Hacking Agent for Red Team. The desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image."
+          },
+          "streakDays": 2
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers, kodlama yapan yapay zekâ ajanları için geliştirilmiş bir yazılım geliştirme metodolojisi ve yetenek çerçevesidir (framework). Birleştirilebilir yetenekler (composable skills) ve yönlendirme talimatları aracılığıyla ajanların yazılım geliştirme süreçlerinde daha etkili çalışmasını hedefler.",
+          "meta": "Shell · ★ 339.430 · +850 bugün",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-17T11:02:41.730Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 339430,
+              "engagementCount": 850,
+              "rank": 11,
+              "extra": {
+                "starsToday": 850,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          },
+          "streakDays": 2
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "summary": "Anna's Archive, kitaplar ve akademik makaleler için geniş bir arşiv sunan bir gölge kütüphane (shadow library) projesidir. Platformun erişilebilirliği ve gelecekteki durumu hakkındaki tartışmalar, dijital içeriklerin korunması ve telif hakları konusundaki güncel gelişmeleri yansıtmaktadır.",
+          "meta": "3.301 oy · 789 yorum",
+          "snapshot": {
+            "sourceId": "50924202",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 3301,
+              "engagementCount": 789,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50924202",
+                  "popularity": 3301,
+                  "engagementCount": 789
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-16T18:58:40Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50924202"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50924202",
+              "popularity": 3301,
+              "engagementCount": 789
+            }
+          ]
+        },
+        {
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "summary": "Kanada tarafından kabul edilen Bill C-22 yasası, hükümete dijital servislere yargı izni olmaksızın gözetim araçları entegre ettirme yetkisi veriyor. Kanada Sivil Özgürlükler Derneği'nin (Canadian Civil Liberties Association) eleştirdiği bu düzenleme, şirketlerin veri gizliliği endişeleriyle ülkeden ayrılmasına yol açıyor.",
+          "meta": "1.652 oy · 634 yorum",
+          "snapshot": {
+            "sourceId": "50927980",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 1652,
+              "engagementCount": 634,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50927980",
+                  "popularity": 1652,
+                  "engagementCount": 634
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-16T23:44:46Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50927980"
+              }
+            },
+            "description": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50927980",
+              "popularity": 1652,
+              "engagementCount": 634
+            }
+          ]
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "summary": "Own Your Phone, bankacılık ve kimlik doğrulama gibi uygulamaların fabrika çıkışı olmayan işletim sistemlerini kısıtlamasına karşı çıkan bir girişimdir. Kullanıcıların kendi cihazları üzerindeki denetim haklarını korumayı amaçlar.",
+          "meta": "1.295 oy · 346 yorum",
+          "snapshot": {
+            "sourceId": "50925154",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 1295,
+              "engagementCount": 346,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50925154",
+                  "popularity": 1295,
+                  "engagementCount": 346
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-16T19:58:25Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50925154",
+              "popularity": 1295,
+              "engagementCount": 346
+            }
+          ]
+        },
+        {
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "summary": "Google tarafından duyurulan Gemini Titanium, siber güvenlik savunması (cyber defense) odaklı yeni bir yapay zekâ modeli olarak geliştirildi. Bu model, karmaşık dijital tehditleri analiz etmek ve sınır güvenliği (frontier cyber defense) süreçlerini güçlendirmek amacıyla tasarlandı.",
+          "meta": "710 oy · 323 yorum",
+          "snapshot": {
+            "sourceId": "50921547",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 710,
+              "engagementCount": 323,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50921547",
+                  "popularity": 710,
+                  "engagementCount": 323
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-16T16:03:28Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50921547"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50921547",
+              "popularity": 710,
+              "engagementCount": 323
+            }
+          ]
+        },
+        {
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "url": "https://github.com/saadkamal/opensky",
+          "summary": "Opensky, OpenAI Skydive için geliştirilen ve macOS, Windows ile Linux işletim sistemlerinde çalışan açık kaynaklı bir alternatif sunuyor. Kullanıcılar masaüstü bilgisayarlarını sesli veya yazılı komutlarla ChatGPT, Gemini Live veya çevrim dışı çalışan Ollama ve Whisper modelleri aracılığıyla kontrol edebiliyor.",
+          "meta": "526 oy · 136 yorum",
+          "snapshot": {
+            "sourceId": "50920909",
+            "capturedAt": "2026-12-17T11:02:40.987Z",
+            "metadata": {
+              "popularity": 526,
+              "engagementCount": 136,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50920909",
+                  "popularity": 526,
+                  "engagementCount": 136
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-16T15:19:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50920909",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkamal/opensky"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50920909",
+              "popularity": 526,
+              "engagementCount": 136
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "DeepSeek-V4.1-Flash-1214, görsel ve metin girdilerini işleyerek metin çıktısı üreten bir yapay zekâ modelidir. Önceki sürümlerin kısıtlamalarını gideren bu model, kendi boyutundaki açık kaynaklı (open source) modellerle benzer bir performans sergilemektedir.",
+          "meta": "♥ 3.404 · 44.508 indirme",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 3404,
+              "engagementCount": 44508,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 2856,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          },
+          "streakDays": 4
+        },
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Hugging Face üzerinde paylaşılan Qwen/Qwen4-35B-A3B, görsel ve metin girdilerini metin çıktısına dönüştürebilen bir yapay zekâ modeli. Verimli çıkarım (inference) için tasarlanan Qwen4 mimarisi, özellikle yerel ve kendi sunucusunda barındırılan (self-hosted) kurulumlarda geniş bir kullanım alanı buluyor.",
+          "meta": "♥ 10.271 · 355.962 indirme",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 10271,
+              "engagementCount": 355962,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1552,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          },
+          "streakDays": 14
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "summary": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF, görsel ve metin girdilerini metne dönüştüren bir yapay zekâ modeli. GGUF formatındaki bu yapı, v6 ortak uzman (shared-expert) güncellemesini içeriyor ve isteğe bağlı bir düşük dereceli uyarlayıcı (LoRA) ile birlikte kullanılabiliyor.",
+          "meta": "♥ 4.106 · 13.017.502 indirme",
+          "snapshot": {
+            "sourceId": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 4106,
+              "engagementCount": 13017502,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 819,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "safetensors",
+                  "llama.cpp",
+                  "qwen4",
+                  "uncensored",
+                  "abliteration",
+                  "imatrix",
+                  "atomic-chat",
+                  "image-text-to-text",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. The eight root GGUF builds now include the v6 shared-expert update. Download both shards for your chosen quantization into one directory and open shard 1. To enable the optional rank-8 output adapter, also download Qwen4-35B-A3B-Uncensored-Repair-LoRA.gguf and pass its path at launch. For example, with AD-IQ4XS:"
+          },
+          "streakDays": 11
+        },
+        {
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "summary": "ACE-Music/ACE-Music-V1-Flash, metinden sese dönüştürme (text-to-audio) yapan ve yerel çıkarım (local inference) için optimize edilmiş bir yapay zekâ modelidir. Hızlı çalışma süresini şarkı kalitesi ve komut uyumu ile birleştiren bu model, açık ağırlıklı (open-weight) modeller arasında yüksek performans sunmayı hedefler.",
+          "meta": "♥ 1.026 · 7.849 indirme",
+          "snapshot": {
+            "sourceId": "ACE-Music/ACE-Music-V1-Flash",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 1026,
+              "engagementCount": 7849,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 764,
+                "pipelineTag": "text-to-audio",
+                "tags": [
+                  "ace-music",
+                  "safetensors",
+                  "music",
+                  "music-generation",
+                  "song-generation",
+                  "text-to-music",
+                  "looped-transformer",
+                  "text-to-audio",
+                  "en",
+                  "zh",
+                  "ja",
+                  "ko",
+                  "es",
+                  "pt",
+                  "fr",
+                  "de",
+                  "ru",
+                  "it",
+                  "th",
+                  "vi",
+                  "id",
+                  "sv",
+                  "pl",
+                  "ms",
+                  "uk",
+                  "ro",
+                  "tl",
+                  "hu",
+                  "tr",
+                  "da",
+                  "cs",
+                  "hi",
+                  "nl",
+                  "sr",
+                  "af",
+                  "bg",
+                  "no",
+                  "el",
+                  "base_model:Qwen/Qwen3.5-2B-Base",
+                  "base_model:finetune:Qwen/Qwen3.5-2B-Base",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-to-audio model. ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB."
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, görsel ve metin verilerini işleyebilen bir görüntüden metne (image-to-text) modelidir. Bu model, 35 milyar parametreli ve 256 uzmanlı karma dikkat (hybrid-attention) yapısına sahip bir uzmanlar karışımı (MoE) mimarisini, GSQ ve RCO yöntemleriyle sıkıştırılmış GGUF formatında sunar.",
+          "meta": "♥ 2.400 · 5.044.120 indirme",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-17T11:02:40.783Z",
+            "metadata": {
+              "popularity": 2400,
+              "engagementCount": 5044120,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 733,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "NanoRelive: Interactive Video Replay in Real Time",
+          "url": "https://huggingface.co/papers/2612.27224",
+          "summary": "NanoRelive, kullanıcıların kamera açılarını değiştirdiği veya nesneleri düzenlediği videolarda gerçek zamanlı görsel geri bildirim sağlayan bir çerçeve. Dünya verisini düzenlenebilir bir sahne vekili (scene proxy) ve sıkıştırılmış sahne belirteçleri (scene tokens) içinde tutarak yüksek doğruluklu video tekrarlarını hafif bir iyileştirme süreciyle gerçekleştiriyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.27224",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27224",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/fanegg/NanoRelive",
+                "githubStars": 4
+              }
+            },
+            "description": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates s"
+          }
+        },
+        {
+          "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+          "url": "https://huggingface.co/papers/2612.09835",
+          "summary": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases makalesi, seyrek özdevinimli kodlayıcılar (sparse autoencoders) yerine geçebilecek Counterfactual Lexical Basis (CLB) adlı bir koordinat sistemi öneriyor. Bu yöntem, eğitilmiş modellerde (GPT-2 Small, Gemma-2-2B, Llama-3.1-8B) eğitim gerektirmeden kelime tabanlı yönleri kullanarak tahminleri nedensel olarak yönlendirmeyi sağlıyor.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.09835",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.09835",
+                "publishedAt": "2026-12-06T00:00:00.000Z",
+                "githubRepo": "https://github.com/k-Jayus/CLB",
+                "githubStars": 1
+              }
+            },
+            "description": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical Basis (CLB), a zero-training, natively named coordinate system replacing train-then-label Sparse Autoencoders (SAEs). Using a frozen Transformer strictly in forward mode, a CLB separat"
+          }
+        },
+        {
+          "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+          "url": "https://huggingface.co/papers/2612.19034",
+          "summary": "PLAMI, uzun vadeli robotik görevlerdeki mantık yürütme ve hata giderme kısıtlarını aşmak için geliştirilmiş bir ajan çerçevesidir. Sabit bir görsel-dil-eylem modeli (vision-language-action model) ile koordineli şekilde çalışarak robotik iş akışlarını planlama, izleme ve müdahale etme süreçlerini yönetir.",
+          "meta": "1 beğeni · 2 yorum",
+          "snapshot": {
+            "sourceId": "2612.19034",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.19034",
+                "publishedAt": "2026-12-11T00:00:00.000Z",
+                "githubRepo": "https://github.com/sarapieri/plami",
+                "githubStars": 3
+              }
+            },
+            "description": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. "
+          }
+        },
+        {
+          "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+          "url": "https://huggingface.co/papers/2612.26249",
+          "summary": "Lorikeet, panoramik fotoğrafçılık, algılama ve düzenleme süreçlerini tek bir çatı altında birleştiren çok modlu (multimodal) bir yapay zekâ modeli olarak sunuluyor. Mevcut yöntemlerin aksine görüntü birleştirme (stitching) aşamasını modelin içine entegre ederek panoramik çekimlerdeki geometrik bozulmaları ve süreklilik sorunlarını doğrudan çözmeyi hedefliyor.",
+          "meta": "10 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.26249",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.26249",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/iuiuJaon/Lorikeet",
+                "githubStars": 0
+              }
+            },
+            "description": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and c"
+          }
+        },
+        {
+          "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+          "url": "https://huggingface.co/papers/2612.27229",
+          "summary": "Cardea, robot politikalarının (robot policies) her durumda hayal edilen geleceğe ne kadar güvenmesi gerektiğini öğrenen bir yöntem sunuyor. Hayal gücü kapısı (imagination gate) aracılığıyla eylem belirteçlerinin (action tokens) geleceğe olan dikkatini ölçeklendirerek farklı görevlerde daha dengeli bir performans hedefliyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.27229",
+            "capturedAt": "2026-12-17T11:02:40.791Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27229",
+                "publishedAt": "2026-12-16T00:00:00.000Z",
+                "githubRepo": "https://github.com/UMass-Embodied-AGI/Cardea",
+                "githubStars": 4
+              }
+            },
+            "description": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fi"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent skills",
+      "explanation": "Yapay zekâ ajanlarının gerçek mühendislik süreçlerinde belirli görevleri yerine getirebilmesi için sahip olduğu teknik beceriler."
+    },
+    {
+      "term": "skill",
+      "explanation": "Yapay zekâ ajanlarının iş akışlarını yönetmek ve belirli işlemleri gerçekleştirmek için kullandığı özelleşmiş yetenek birimi."
+    },
+    {
+      "term": "SDK",
+      "explanation": "Yazılımcıların belirli bir platform veya hizmetle uygulama geliştirmesini kolaylaştıran araçlar ve kod kütüphaneleri bütünü."
+    },
+    {
+      "term": "skills",
+      "explanation": "Yapay zekâ modellerinin ve ajanlarının farklı görevleri yerine getirmesini sağlayan işlevsel yetenekler koleksiyonu."
+    },
+    {
+      "term": "native",
+      "explanation": "Bir işletim sistemi veya platform üzerinde, dışarıdan ek bir katmana ihtiyaç duymadan doğrudan çalışan yazılım."
+    },
+    {
+      "term": "web framework",
+      "explanation": "Web siteleri ve uygulamaları geliştirmeyi hızlandıran, hazır yapılar ve kurallar sunan yazılım altyapısı."
+    },
+    {
+      "term": "SBOM",
+      "explanation": "Bir yazılımın içinde kullanılan tüm bileşenlerin, kütüphanelerin ve bağımlılıkların listelendiği envanter belgesi."
+    },
+    {
+      "term": "open source",
+      "explanation": "Kaynak kodları herkesin erişimine, incelemesine ve geliştirmesine açık olan yazılım türü."
+    },
+    {
+      "term": "IDE",
+      "explanation": "Yazılımcıların kod yazmasını, düzenlemesini ve hataları ayıklamasını kolaylaştıran kapsamlı geliştirme ortamı."
+    },
+    {
+      "term": "red team",
+      "explanation": "Sistemlerin güvenliğini test etmek amacıyla gerçekçi siber saldırılar düzenleyen uzman güvenlik ekibi."
+    },
+    {
+      "term": "framework",
+      "explanation": "Yazılım geliştirme sürecinde belirli bir düzen ve standart sağlamak için kullanılan temel yapı veya metodoloji."
+    },
+    {
+      "term": "composable skills",
+      "explanation": "Birbirine eklenebilen veya farklı iş akışlarında birleştirilerek kullanılabilen modüler yetenekler."
+    },
+    {
+      "term": "shadow library",
+      "explanation": "Telif hakkı kısıtlamalarını aşarak akademik kaynaklara ve kitaplara ücretsiz erişim sağlayan dijital arşiv projesi."
+    },
+    {
+      "term": "Canadian Civil Liberties Association",
+      "explanation": "Kanada'da bireysel hak ve özgürlükleri korumak amacıyla faaliyet gösteren sivil toplum kuruluşu."
+    },
+    {
+      "term": "cyber defense",
+      "explanation": "Dijital sistemleri, ağları ve verileri siber saldırılara karşı korumayı amaçlayan güvenlik çalışmaları."
+    },
+    {
+      "term": "frontier cyber defense",
+      "explanation": "En yeni ve gelişmiş teknolojiler kullanılarak siber tehditlere karşı oluşturulan ileri seviye savunma hattı."
+    }
+  ]
+}
