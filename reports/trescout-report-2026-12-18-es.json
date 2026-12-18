@@ -1,0 +1,905 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-18",
+  "capturedAt": "2026-12-18T10:38:22.015Z",
+  "editorial": "En el ecosistema de la inteligencia artificial, hoy llaman la atención tanto los modelos de lenguaje de gran tamaño (large language models) como los nuevos modelos fundamentales (foundation models) centrados en la causalidad. Los debates sobre los conjuntos de habilidades (skills) en GitHub y la propiedad de dispositivos móviles muestran que los procesos de desarrollo de software están evolucionando hacia una estructura más modular e independiente.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "summary": "Mattpocock/skills es una colección de capacidades de agentes de inteligencia artificial (agent skills) utilizadas en procesos de ingeniería reales y centradas directamente en las prácticas de desarrollo de software. El proyecto ofrece herramientas funcionales para automatizar tareas de ingeniería diarias en lugar de enfoques teóricos.",
+          "meta": "Shell · ★ 351.398 · +1.347 hoy",
+          "snapshot": {
+            "sourceId": "mattpocock/skills",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 351398,
+              "engagementCount": 1347,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1347,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for Real Engineers. Straight from my .agents directory. My agent skills that I use every day to do real engineering - not vibe coding."
+          }
+        },
+        {
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "summary": "Leonxlnx/cinetic es un paquete de habilidades que permite a los agentes de codificación crear avances cinematográficos y gráficos en movimiento (motion design). La herramienta Cinetic Studio ayuda a los agentes a gestionar procesos como la escritura de guiones, la preparación de animaciones y la edición de música, ofreciendo al usuario tanto el vídeo terminado como la estructura de código editable.",
+          "meta": "TypeScript · ★ 3.232 · +812 hoy",
+          "snapshot": {
+            "sourceId": "Leonxlnx/cinetic",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3232,
+              "engagementCount": 812,
+              "rank": 2,
+              "extra": {
+                "starsToday": 812,
+                "baglam": "readme"
+              }
+            },
+            "description": "Cinematic launch films and motion design from code, directed by your coding agent. Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it."
+          }
+        },
+        {
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "summary": "openai/plugins, desarrollado por OpenAI, es un repositorio que contiene ejemplos de complementos (plugins) preparados para el modelo de inteligencia artificial Codex. Esta colección, escrita en lenguaje JavaScript, ofrece a los desarrolladores ejemplos de referencia para ampliar las capacidades del sistema.",
+          "meta": "JavaScript · ★ 11.762 · +1.248 hoy",
+          "snapshot": {
+            "sourceId": "openai/plugins",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 11762,
+              "engagementCount": 1248,
+              "rank": 3,
+              "extra": {
+                "starsToday": 1248,
+                "baglam": "readme"
+              }
+            },
+            "description": "OpenAI Plugins. This repository contains a curated collection of Codex plugin examples."
+          }
+        },
+        {
+          "title": "php/php-src",
+          "url": "https://github.com/php/php-src",
+          "summary": "PHP es un lenguaje de script de propósito general utilizado especialmente en procesos de desarrollo web. El intérprete de PHP, escrito en lenguaje C, ofrece una estructura rápida y flexible que impulsa una gran parte de los sitios web en todo el mundo.",
+          "meta": "C · ★ 41.931 · +17 hoy",
+          "snapshot": {
+            "sourceId": "php/php-src",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 41931,
+              "engagementCount": 17,
+              "rank": 4,
+              "extra": {
+                "starsToday": 17,
+                "baglam": "readme"
+              }
+            },
+            "description": "The PHP Interpreter. PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world."
+          }
+        },
+        {
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "summary": "gemini-skills, ofrecido por Google, presenta una biblioteca de habilidades para modelos de inteligencia artificial que interactúan con la API de Gemini y el kit de desarrollo de software (SDK). Estas herramientas basadas en Python ayudan a los desarrolladores a estandarizar las interacciones entre modelos y agentes a través de la interfaz de programación de aplicaciones (API).",
+          "meta": "Python · ★ 6.305 · +265 hoy",
+          "snapshot": {
+            "sourceId": "google-gemini/gemini-skills",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 6305,
+              "engagementCount": 265,
+              "rank": 5,
+              "extra": {
+                "starsToday": 265,
+                "baglam": "readme"
+              }
+            },
+            "description": "Skills for the Gemini API, SDK and model/agent interactions. A library of skills for the Gemini API, SDK and model interactions."
+          }
+        },
+        {
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "summary": "openpilot, desarrollado por commaai, es un sistema operativo diseñado para sistemas robóticos. Actualmente, funciona para actualizar el sistema de asistencia al conductor (driver assistance system) en más de trescientos vehículos compatibles.",
+          "meta": "Python · ★ 65.610 · +218 hoy",
+          "snapshot": {
+            "sourceId": "commaai/openpilot",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 65610,
+              "engagementCount": 218,
+              "rank": 6,
+              "extra": {
+                "starsToday": 218
+              }
+            },
+            "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+          }
+        },
+        {
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "summary": "shanraisshan/claude-code-best-practice ofrece una guía que tiene como objetivo llevar los procesos de codificación asistidos por inteligencia artificial desde un uso recreativo hasta un nivel de ingeniería profesional. Propone un método de organización que estandariza los flujos de trabajo utilizando la estructura Comando → Agente → Habilidad (Command → Agent → Skill).",
+          "meta": "HTML · ★ 73.031 · +1.265 hoy",
+          "snapshot": {
+            "sourceId": "shanraisshan/claude-code-best-practice",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "HTML",
+              "popularity": 73031,
+              "engagementCount": 1265,
+              "rank": 7,
+              "extra": {
+                "starsToday": 1265,
+                "baglam": "readme"
+              }
+            },
+            "description": "from vibe coding to agentic engineering - practice makes claude perfect. See orchestration-workflow for implementation details of Command → Agent → Skill pattern."
+          }
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "summary": "obra/superpowers es un marco de trabajo (framework) de habilidades y una metodología de desarrollo de software diseñada para agentes de inteligencia artificial que escriben código. Su objetivo es estandarizar los procesos de desarrollo de software de los agentes a través de habilidades combinables e instrucciones de guía.",
+          "meta": "Shell · ★ 340.092 · +571 hoy",
+          "snapshot": {
+            "sourceId": "obra/superpowers",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Shell",
+              "popularity": 340092,
+              "engagementCount": 571,
+              "rank": 8,
+              "extra": {
+                "starsToday": 571,
+                "baglam": "readme"
+              }
+            },
+            "description": "An agentic skills framework & software development methodology that works. Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them."
+          }
+        },
+        {
+          "title": "unitycatalog/unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "summary": "unitycatalog ofrece una plataforma de gestión multimodal y de código abierto para activos de datos e inteligencia artificial. Proporciona una infraestructura de gobernanza y ontología universal para datos, modelos de inteligencia artificial y agentes.",
+          "meta": "Java · ★ 3.785 · +137 hoy",
+          "snapshot": {
+            "sourceId": "unitycatalog/unitycatalog",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Java",
+              "popularity": 3785,
+              "engagementCount": 137,
+              "rank": 9,
+              "extra": {
+                "starsToday": 137,
+                "baglam": "readme"
+              }
+            },
+            "description": "Open, Multi-modal Catalog for Data & AI. Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents."
+          }
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "summary": "fastrepl/anarlog es un bloc de notas de inteligencia artificial de código abierto y con prioridad local (local-first) diseñado para reuniones privadas. Esta aplicación, que no utiliza bots, almacena los datos en una base de datos SQLite local y ofrece una alternativa similar a Granola para gestionar las notas de las reuniones.",
+          "meta": "Rust · ★ 10.210 · +16 hoy",
+          "snapshot": {
+            "sourceId": "fastrepl/anarlog",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 10210,
+              "engagementCount": 16,
+              "rank": 10,
+              "extra": {
+                "starsToday": 16
+              }
+            },
+            "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+          }
+        },
+        {
+          "title": "aquasecurity/trivy",
+          "url": "https://github.com/aquasecurity/trivy",
+          "summary": "Trivy es un escáner de seguridad integral que detecta vulnerabilidades, configuraciones incorrectas y datos confidenciales en diversas áreas como contenedores, clústeres de Kubernetes y entornos en la nube. Esta herramienta, desarrollada en lenguaje Go, ayuda a auditar la seguridad de la infraestructura mediante la creación de listas de materiales de software (SBOM).",
+          "meta": "Go · ★ 40.966 · +369 hoy",
+          "snapshot": {
+            "sourceId": "aquasecurity/trivy",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Go",
+              "popularity": 40966,
+              "engagementCount": 369,
+              "rank": 11,
+              "extra": {
+                "starsToday": 369
+              }
+            },
+            "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+          }
+        },
+        {
+          "title": "vllm-project/vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "summary": "vllm-ascend es un complemento de hardware respaldado por la comunidad que permite que el motor de inferencia de alto rendimiento vLLM funcione en la NPU Huawei Ascend. Este proyecto tiene como objetivo hacer que las capacidades ofrecidas por vLLM sean compatibles con los aceleradores de inteligencia artificial de Huawei.",
+          "meta": "Python · ★ 3.462 · +136 hoy",
+          "snapshot": {
+            "sourceId": "vllm-project/vllm-ascend",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3462,
+              "engagementCount": 136,
+              "rank": 12,
+              "extra": {
+                "starsToday": 136,
+                "baglam": "readme"
+              }
+            },
+            "description": "Community maintained hardware plugin for vLLM on Huawei Ascend. vLLM Ascend (vllm-ascend) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Ascend NPU."
+          }
+        },
+        {
+          "title": "NVIDIA/physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "summary": "PhysicsNeMo, desarrollado por NVIDIA, es un marco de código abierto utilizado para investigar, entrenar y desplegar modelos de inteligencia artificial basados en la física. Esta herramienta, preparada con el lenguaje Python, ofrece una infraestructura dirigida a investigadores y desarrolladores que desean modelar procesos físicos complejos.",
+          "meta": "Python · ★ 3.630 · +37 hoy",
+          "snapshot": {
+            "sourceId": "NVIDIA/physicsnemo",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3630,
+              "engagementCount": 37,
+              "rank": 13,
+              "extra": {
+                "starsToday": 37
+              }
+            },
+            "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "summary": "Internet Friends, publicado por xkcd, trata sobre la naturaleza de las amistades en línea y el impacto de las interacciones digitales en las relaciones humanas. Los usuarios de la plataforma Hacker News realizan diversas evaluaciones sobre la realidad de los vínculos establecidos en el entorno de Internet a través de este cómic.",
+          "meta": "2.899 puntos · 591 comentarios",
+          "snapshot": {
+            "sourceId": "50924121",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 2899,
+              "engagementCount": 591,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50924121",
+                  "popularity": 2899,
+                  "engagementCount": 591
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-16T18:53:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50924121"
+              }
+            },
+            "description": "Related: Reflections on xkcd&#x27;s “Internet Friends” - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50924121",
+              "popularity": 2899,
+              "engagementCount": 591
+            }
+          ]
+        },
+        {
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "summary": "Own Your Phone es una iniciativa que se opone a que aplicaciones como la banca y la verificación de identidad restrinjan los sistemas operativos que no vienen de fábrica. Su objetivo es proteger el control de los usuarios sobre el software de sus propios dispositivos y defender la libertad de acceso a los servicios digitales.",
+          "meta": "1.836 puntos · 519 comentarios",
+          "snapshot": {
+            "sourceId": "50925154",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1836,
+              "engagementCount": 519,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50925154",
+                  "popularity": 1836,
+                  "engagementCount": 519
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-16T19:58:25Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50925154",
+              "popularity": 1836,
+              "engagementCount": 519
+            }
+          ]
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "summary": "El proyecto de ley C-22, convertido en ley en Canadá, es objeto de críticas generalizadas por violar los derechos de privacidad. Con la entrada en vigor de la normativa, algunas empresas han decidido retirar sus operaciones del país.",
+          "meta": "1.503 puntos · 421 comentarios",
+          "snapshot": {
+            "sourceId": "50936183",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1503,
+              "engagementCount": 421,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50936183",
+                  "popularity": 1503,
+                  "engagementCount": 421
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-17T14:24:52Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50936183"
+              }
+            },
+            "description": "See also https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980Windscribe Is Leaving Canada - https:"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50936183",
+              "popularity": 1503,
+              "engagementCount": 421
+            }
+          ]
+        },
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "summary": "Mistral 5 Nano y Flash, anunciados por Mistral AI, ofrecen modelos de inteligencia artificial multimodales y personalizables para necesidades corporativas. La plataforma permite a los usuarios entrenar, ajustar (fine-tuning) y desplegar sus propios asistentes de inteligencia artificial y agentes autónomos.",
+          "meta": "1.382 puntos · 346 comentarios",
+          "snapshot": {
+            "sourceId": "50940325",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1382,
+              "engagementCount": 346,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50940325",
+                  "popularity": 1382,
+                  "engagementCount": 346
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-17T18:33:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50940325",
+              "popularity": 1382,
+              "engagementCount": 346
+            }
+          ]
+        },
+        {
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "summary": "Rune promete un rendimiento más rápido y un menor consumo de recursos al utilizar el lenguaje Rust en lugar de Electron para desarrollar aplicaciones de escritorio. Con este cambio, se busca reducir el tamaño de los archivos de instalación y aumentar la eficiencia de los recursos del sistema.",
+          "meta": "938 puntos · 546 comentarios",
+          "snapshot": {
+            "sourceId": "50936753",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 938,
+              "engagementCount": 546,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50936753",
+                  "popularity": 938,
+                  "engagementCount": 546
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-17T15:01:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50936753",
+              "popularity": 938,
+              "engagementCount": 546
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "DeepSeek-V4.1-Flash-1214 es un modelo de inteligencia artificial de imagen-texto-a-texto capaz de procesar datos visuales y textuales. Este modelo, que tiene como objetivo eliminar las limitaciones de las versiones anteriores, muestra un rendimiento similar al de los modelos de código abierto de su mismo tamaño.",
+          "meta": "♥ 3.718 · 66.827 descargas",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 3718,
+              "engagementCount": 66827,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 3061,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        },
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Qwen/Qwen4-35B-A3B, publicado en Hugging Face, es un modelo de inteligencia artificial que genera texto a partir del procesamiento de entradas visuales y textuales. Diseñada para una inferencia eficiente, la arquitectura Qwen4 encuentra un amplio campo de uso, especialmente en instalaciones locales y autohospedadas (self-hosted).",
+          "meta": "♥ 10.528 · 378.565 descargas",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 10528,
+              "engagementCount": 378565,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1395,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "region:us",
+                  "deploy:azure"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "Mistralai/NemoChonk-Nano-95B-A7B-Preview es un modelo de mezcla de expertos (mixture-of-experts) que, a pesar de tener un total de 95,2 mil millones de parámetros, puede ejecutarse en una sola unidad de procesamiento gráfico (GPU) con 6,7 mil millones de parámetros activos. Esta versión preliminar, parte de la familia NemoChonk, tiene como objetivo alcanzar los niveles de rendimiento de los modelos de código abierto.",
+          "meta": "♥ 1.144 · 0 descargas",
+          "snapshot": {
+            "sourceId": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 1144,
+              "engagementCount": 0,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1068,
+                "tags": [
+                  "vLLM",
+                  "en",
+                  "fr",
+                  "de",
+                  "es",
+                  "pt",
+                  "it",
+                  "ja",
+                  "ko",
+                  "ru",
+                  "zh",
+                  "ar",
+                  "fa",
+                  "id",
+                  "ms",
+                  "ne",
+                  "pl",
+                  "ro",
+                  "sr",
+                  "sv",
+                  "tr",
+                  "uk",
+                  "vi",
+                  "hi",
+                  "bn",
+                  "bg",
+                  "hr",
+                  "cs",
+                  "da",
+                  "nl",
+                  "et",
+                  "fi",
+                  "el",
+                  "hu",
+                  "ga",
+                  "lv",
+                  "lt",
+                  "mt",
+                  "sk",
+                  "sl",
+                  "th",
+                  "he",
+                  "ta",
+                  "te",
+                  "kn",
+                  "ml",
+                  "mr",
+                  "gu",
+                  "ur",
+                  "or",
+                  "license:other",
+                  "eval-results",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU."
+          }
+        },
+        {
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "summary": "ACE-Music/ACE-Music-V1-Flash es un modelo de inteligencia artificial desarrollado para procesos de conversión de texto a audio (text-to-audio). Optimizada para la inferencia local, esta versión combina un rendimiento de ejecución rápido con una alta calidad de canción y cumplimiento de comandos.",
+          "meta": "♥ 1.116 · 9.008 descargas",
+          "snapshot": {
+            "sourceId": "ACE-Music/ACE-Music-V1-Flash",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 1116,
+              "engagementCount": 9008,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 827,
+                "pipelineTag": "text-to-audio",
+                "tags": [
+                  "ace-music",
+                  "safetensors",
+                  "music",
+                  "music-generation",
+                  "song-generation",
+                  "text-to-music",
+                  "looped-transformer",
+                  "text-to-audio",
+                  "en",
+                  "zh",
+                  "ja",
+                  "ko",
+                  "es",
+                  "pt",
+                  "fr",
+                  "de",
+                  "ru",
+                  "it",
+                  "th",
+                  "vi",
+                  "id",
+                  "sv",
+                  "pl",
+                  "ms",
+                  "uk",
+                  "ro",
+                  "tl",
+                  "hu",
+                  "tr",
+                  "da",
+                  "cs",
+                  "hi",
+                  "nl",
+                  "sr",
+                  "af",
+                  "bg",
+                  "no",
+                  "el",
+                  "base_model:Qwen/Qwen3.5-2B-Base",
+                  "base_model:finetune:Qwen/Qwen3.5-2B-Base",
+                  "license:other",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "text-to-audio model. ACE Music v1 Flash is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on AA. Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on WSB and ASB."
+          }
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "summary": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF es un modelo de conversión de imagen a texto capaz de procesar entradas visuales y textuales. Este modelo, que cuenta con 35 mil millones de parámetros y una estructura de atención híbrida (hybrid-attention) de 256 expertos, se presenta en formato GGUF comprimido mediante los métodos GSQ y RCO.",
+          "meta": "♥ 2.483 · 5.480.647 descargas",
+          "snapshot": {
+            "sourceId": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 2483,
+              "engagementCount": 5480647,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 657,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "gguf",
+                  "gsq",
+                  "rco",
+                  "quantization",
+                  "mixed-precision",
+                  "ist-daslab",
+                  "moe",
+                  "qwen4",
+                  "image-text-to-text",
+                  "arxiv:2604.18556",
+                  "arxiv:2605.00649",
+                  "base_model:Qwen/Qwen4-35B-A3B",
+                  "base_model:quantized:Qwen/Qwen4-35B-A3B",
+                  "license:apache-2.0",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+          "url": "https://huggingface.co/papers/2612.27545",
+          "summary": "ULoC es un modelo base disperso (sparse foundation model) desarrollado para responder preguntas de asociación, intervención y contrafactuales sobre datos tabulares. El modelo ha sido entrenado utilizando modelos de causalidad estructural sintéticos y conjuntos de datos públicos.",
+          "meta": "1 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.27545",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27545",
+                "publishedAt": "2026-12-16T21:20:47.000Z"
+              }
+            },
+            "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC su"
+          }
+        },
+        {
+          "title": "AMoMo: The Future as a Query for World Motion Models",
+          "url": "https://huggingface.co/papers/2612.29449",
+          "summary": "AMoMo es un modelo de movimiento mundial (world motion model) que predice puntos de contacto y movimientos en 3D a partir de una única imagen RGB y una instrucción de lenguaje. Utilizando un transformador de difusión de video preentrenado, realiza la predicción de movimiento sobre los datos observados sin necesidad de generar imágenes futuras.",
+          "meta": "1 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.29449",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29449",
+                "publishedAt": "2026-12-17T18:59:59.000Z",
+                "githubRepo": "https://github.com/Inception3D/aMoMo",
+                "githubStars": 4
+              }
+            },
+            "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to p"
+          }
+        },
+        {
+          "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+          "url": "https://huggingface.co/papers/2612.23820",
+          "summary": "RotSTHN es un estimador de homografía profunda que permite a los vehículos aéreos no tripulados (UAV) realizar la localización mediante imágenes térmicas sin necesidad de un sistema de posicionamiento global (GNSS). Este método, que tolera errores de orientación en terrenos de bajo contraste y sin textura, utiliza un mecanismo de búsqueda de encabezado basado en la incertidumbre durante el proceso de emparejamiento con imágenes satelitales.",
+          "meta": "0 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.23820",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23820",
+                "publishedAt": "2026-12-15T06:08:04.000Z"
+              }
+            },
+            "description": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods. We further introduce Rotation-Aware Test-Time Augment"
+          }
+        },
+        {
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "url": "https://huggingface.co/papers/2612.23279",
+          "summary": "AASIST4 es una herramienta de detección de deepfake de voz que tiene como objetivo ofrecer un rendimiento generalizable frente a diferentes idiomas y generadores de audio. Con una estructura frontal W2V-BERT 2.0 y una arquitectura de fondo basada en grafos extendida, ha sido entrenado en conjuntos de datos multilingües y diversos.",
+          "meta": "124 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.23279",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 124,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23279",
+                "publishedAt": "2026-12-14T00:00:00.000Z",
+                "githubRepo": "https://github.com/lab260ai/AASIST4",
+                "githubStars": 0
+              }
+            },
+            "description": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a po"
+          }
+        },
+        {
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "url": "https://huggingface.co/papers/2612.29327",
+          "summary": "WellLogBench es el primer conjunto de referencia (benchmark) validado por expertos desarrollado para analizar mediciones indexadas por profundidad en la industria del petróleo y el gas. Este trabajo se creó con más de mil horas de revisión por expertos para evaluar el rendimiento de los modelos de lenguaje grandes (LLM) en los procesos de interpretación de registros de pozos.",
+          "meta": "0 me gusta · 1 comentarios",
+          "snapshot": {
+            "sourceId": "2612.29327",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29327",
+                "publishedAt": "2026-12-17T18:27:25.000Z",
+                "githubRepo": "https://github.com/sambalshikhar/WelllLogBench",
+                "githubStars": 0
+              }
+            },
+            "description": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophy"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "agent skills",
+      "explanation": "Habilidades especializadas utilizadas para que los agentes de inteligencia artificial puedan realizar tareas específicas en los procesos de desarrollo de software."
+    },
+    {
+      "term": "motion design",
+      "explanation": "El proceso de crear una narrativa visual mediante la animación de gráficos y objetos en un entorno digital."
+    },
+    {
+      "term": "plugins",
+      "explanation": "Pequeñas piezas de software añadidas posteriormente para ampliar las características existentes de un software o modelo de inteligencia artificial."
+    },
+    {
+      "term": "SDK",
+      "explanation": "Conjunto de herramientas y bibliotecas de código que facilitan a los desarrolladores de software la creación de aplicaciones para una plataforma o servicio específico."
+    },
+    {
+      "term": "API",
+      "explanation": "Interfaz que actúa como puente, permitiendo que dos softwares diferentes intercambien datos y se comuniquen entre sí."
+    },
+    {
+      "term": "driver assistance system",
+      "explanation": "Sistema de hardware y software electrónico diseñado para ayudar al conductor, haciendo que la conducción del vehículo sea más segura y fácil."
+    },
+    {
+      "term": "framework",
+      "explanation": "Marco de código listo para usar que forma la estructura básica, establece los estándares y acelera el trabajo durante el desarrollo de software."
+    },
+    {
+      "term": "local-first",
+      "explanation": "Enfoque de software en el que los datos se almacenan principalmente en el propio dispositivo del usuario y que puede funcionar incluso sin conexión a Internet."
+    },
+    {
+      "term": "SBOM",
+      "explanation": "Documento de inventario donde se enumeran todos los componentes, bibliotecas y dependencias utilizados dentro de un software."
+    },
+    {
+      "term": "multimodal",
+      "explanation": "Modelo de inteligencia artificial capaz de procesar simultáneamente diferentes tipos de datos, no solo texto, sino también imágenes, audio o video."
+    },
+    {
+      "term": "fine-tuning",
+      "explanation": "Reentrenamiento de un modelo de inteligencia artificial previamente entrenado con un conjunto de datos más pequeño y específico para que sea más eficaz en una tarea determinada."
+    },
+    {
+      "term": "image-text-to-text",
+      "explanation": "Modelo de inteligencia artificial capaz de analizar entradas visuales y de texto para generar respuestas basadas en texto adecuadas para ellas."
+    },
+    {
+      "term": "open source",
+      "explanation": "Tipo de software cuyo código fuente está abierto para que cualquiera pueda examinarlo, modificarlo y mejorarlo."
+    },
+    {
+      "term": "inference",
+      "explanation": "Proceso mediante el cual un modelo de inteligencia artificial entrenado genera resultados realizando predicciones o análisis sobre nuevos datos."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Alojamiento de un software en el propio servidor o computadora del usuario sin recibir un servicio externo."
+    },
+    {
+      "term": "GPU",
+      "explanation": "Unidad de procesamiento gráfico especializada capaz de realizar cálculos matemáticos complejos de modelos de inteligencia artificial a gran velocidad."
+    }
+  ]
+}

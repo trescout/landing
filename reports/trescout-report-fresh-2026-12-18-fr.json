@@ -1,0 +1,514 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-18",
+  "capturedAt": "2026-12-18T10:38:22.015Z",
+  "editorial": "Les contenus inclus dans le rapport ne sont pas répétés pendant 30 jours. À la fin de cette période, les enregistrements qui restent d'actualité sont à nouveau listés avec l'étiquette \"de nouveau à l'ordre du jour\".",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "summary": "Leonxlnx/cinetic est un pack de compétences permettant aux agents de codage de créer des bandes-annonces cinématographiques et des graphiques animés (motion design). L'outil Cinetic Studio aide les agents à gérer des processus tels que l'écriture de scénarios, la préparation d'animations et le montage musical, offrant à l'utilisateur à la fois la vidéo terminée et la structure de code modifiable.",
+          "meta": "TypeScript · ★ 3 232 · +812 aujourd'hui",
+          "snapshot": {
+            "sourceId": "Leonxlnx/cinetic",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3232,
+              "engagementCount": 812,
+              "rank": 2,
+              "extra": {
+                "starsToday": 812,
+                "baglam": "readme"
+              }
+            },
+            "description": "Cinematic launch films and motion design from code, directed by your coding agent. Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it."
+          }
+        },
+        {
+          "title": "php/php-src",
+          "url": "https://github.com/php/php-src",
+          "summary": "PHP est un langage de script à usage général utilisé notamment dans les processus de développement web. L'interpréteur PHP, écrit en langage C, offre une structure rapide et flexible qui alimente une grande partie des sites web dans le monde.",
+          "meta": "C · ★ 41 931 · +17 aujourd'hui",
+          "returning": true,
+          "snapshot": {
+            "sourceId": "php/php-src",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 41931,
+              "engagementCount": 17,
+              "rank": 4,
+              "extra": {
+                "starsToday": 17,
+                "baglam": "readme"
+              }
+            },
+            "description": "The PHP Interpreter. PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world."
+          }
+        },
+        {
+          "title": "unitycatalog/unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "summary": "Unitycatalog propose une plateforme de gestion open source et multimodale pour les données et les actifs d'intelligence artificielle. Il fournit une infrastructure de gouvernance et d'ontologie universelle pour les données, les modèles d'IA et les agents.",
+          "meta": "Java · ★ 3 785 · +137 aujourd'hui",
+          "snapshot": {
+            "sourceId": "unitycatalog/unitycatalog",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Java",
+              "popularity": 3785,
+              "engagementCount": 137,
+              "rank": 9,
+              "extra": {
+                "starsToday": 137,
+                "baglam": "readme"
+              }
+            },
+            "description": "Open, Multi-modal Catalog for Data & AI. Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents."
+          }
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "summary": "Fastrepl/anarlog est un carnet de notes d'intelligence artificielle open source et axé sur le local (local-first), conçu pour les réunions privées. Cette application sans bot stocke les données dans une base de données SQLite locale et offre une alternative similaire à Granola pour gérer les notes de réunion.",
+          "meta": "Rust · ★ 10 210 · +16 aujourd'hui",
+          "snapshot": {
+            "sourceId": "fastrepl/anarlog",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 10210,
+              "engagementCount": 16,
+              "rank": 10,
+              "extra": {
+                "starsToday": 16
+              }
+            },
+            "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+          }
+        },
+        {
+          "title": "vllm-project/vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "summary": "vllm-ascend est un plugin matériel soutenu par la communauté qui permet au moteur d'inférence haute performance vLLM de fonctionner sur les NPU Huawei Ascend. Ce projet vise à rendre les capacités offertes par vLLM compatibles avec les accélérateurs d'intelligence artificielle de Huawei.",
+          "meta": "Python · ★ 3 462 · +136 aujourd'hui",
+          "snapshot": {
+            "sourceId": "vllm-project/vllm-ascend",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3462,
+              "engagementCount": 136,
+              "rank": 12,
+              "extra": {
+                "starsToday": 136,
+                "baglam": "readme"
+              }
+            },
+            "description": "Community maintained hardware plugin for vLLM on Huawei Ascend. vLLM Ascend (vllm-ascend) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Ascend NPU."
+          }
+        },
+        {
+          "title": "NVIDIA/physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "summary": "Développé par NVIDIA, PhysicsNeMo est un framework open source utilisé pour rechercher, entraîner et déployer des modèles d'intelligence artificielle basés sur la physique. Préparé avec le langage Python, cet outil offre une infrastructure destinée aux chercheurs et aux développeurs souhaitant modéliser des processus physiques complexes.",
+          "meta": "Python · ★ 3 630 · +37 aujourd'hui",
+          "snapshot": {
+            "sourceId": "NVIDIA/physicsnemo",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3630,
+              "engagementCount": 37,
+              "rank": 13,
+              "extra": {
+                "starsToday": 37
+              }
+            },
+            "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "summary": "Internet Friends, publié par xkcd, traite de la nature des amitiés en ligne et de l'impact des interactions numériques sur les relations humaines. Les utilisateurs de la plateforme Hacker News font diverses évaluations sur la réalité des liens établis dans l'environnement Internet à travers cette bande dessinée.",
+          "meta": "2 899 votes · 591 commentaires",
+          "snapshot": {
+            "sourceId": "50924121",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 2899,
+              "engagementCount": 591,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50924121",
+                  "popularity": 2899,
+                  "engagementCount": 591
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-16T18:53:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50924121"
+              }
+            },
+            "description": "Related: Reflections on xkcd&#x27;s “Internet Friends” - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50924121",
+              "popularity": 2899,
+              "engagementCount": 591
+            }
+          ]
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "summary": "Le projet de loi C-22, promulgué au Canada, fait l'objet de critiques généralisées au motif qu'il viole les droits à la vie privée. Avec l'entrée en vigueur de cette réglementation, certaines entreprises décident de retirer leurs activités du pays.",
+          "meta": "1 503 votes · 421 commentaires",
+          "snapshot": {
+            "sourceId": "50936183",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1503,
+              "engagementCount": 421,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50936183",
+                  "popularity": 1503,
+                  "engagementCount": 421
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-17T14:24:52Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50936183"
+              }
+            },
+            "description": "See also https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980Windscribe Is Leaving Canada - https:"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50936183",
+              "popularity": 1503,
+              "engagementCount": 421
+            }
+          ]
+        },
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "summary": "Annoncés par Mistral AI, Mistral 5 Nano et Flash proposent des modèles d'intelligence artificielle multimodaux personnalisables pour les besoins des entreprises. La plateforme permet aux utilisateurs d'entraîner et d'affiner (fine-tuning) leurs propres assistants IA et agents autonomes pour les déployer.",
+          "meta": "1 382 votes · 346 commentaires",
+          "snapshot": {
+            "sourceId": "50940325",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1382,
+              "engagementCount": 346,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50940325",
+                  "popularity": 1382,
+                  "engagementCount": 346
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-17T18:33:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50940325",
+              "popularity": 1382,
+              "engagementCount": 346
+            }
+          ]
+        },
+        {
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "summary": "Rune promet des performances plus rapides et une consommation de ressources réduite en utilisant le langage Rust au lieu d'Electron pour développer des applications de bureau. Avec cette transition, l'objectif est de réduire la taille des fichiers d'installation et d'augmenter l'efficacité des ressources système.",
+          "meta": "938 votes · 546 commentaires",
+          "snapshot": {
+            "sourceId": "50936753",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 938,
+              "engagementCount": 546,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50936753",
+                  "popularity": 938,
+                  "engagementCount": 546
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-17T15:01:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50936753",
+              "popularity": 938,
+              "engagementCount": 546
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "Mistralai/NemoChonk-Nano-95B-A7B-Preview est un modèle de mélange d'experts (mixture-of-experts) qui, bien qu'ayant un total de 95,2 milliards de paramètres, peut fonctionner sur une seule unité de traitement graphique (GPU) avec 6,7 milliards de paramètres actifs. Faisant partie de la famille NemoChonk, cette version préliminaire vise à atteindre les niveaux de performance des modèles open source.",
+          "meta": "♥ 1 144 · 0 téléchargements",
+          "snapshot": {
+            "sourceId": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 1144,
+              "engagementCount": 0,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1068,
+                "tags": [
+                  "vLLM",
+                  "en",
+                  "fr",
+                  "de",
+                  "es",
+                  "pt",
+                  "it",
+                  "ja",
+                  "ko",
+                  "ru",
+                  "zh",
+                  "ar",
+                  "fa",
+                  "id",
+                  "ms",
+                  "ne",
+                  "pl",
+                  "ro",
+                  "sr",
+                  "sv",
+                  "tr",
+                  "uk",
+                  "vi",
+                  "hi",
+                  "bn",
+                  "bg",
+                  "hr",
+                  "cs",
+                  "da",
+                  "nl",
+                  "et",
+                  "fi",
+                  "el",
+                  "hu",
+                  "ga",
+                  "lv",
+                  "lt",
+                  "mt",
+                  "sk",
+                  "sl",
+                  "th",
+                  "he",
+                  "ta",
+                  "te",
+                  "kn",
+                  "ml",
+                  "mr",
+                  "gu",
+                  "ur",
+                  "or",
+                  "license:other",
+                  "eval-results",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+          "url": "https://huggingface.co/papers/2612.27545",
+          "summary": "ULoC est un modèle de base (foundation model) clairsemé (sparse) développé pour répondre à des questions d'association, d'intervention et contrefactuelles sur des données tabulaires. Le modèle a été entraîné en utilisant des modèles de causalité structurelle synthétiques et des jeux de données publics.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.27545",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27545",
+                "publishedAt": "2026-12-16T21:20:47.000Z"
+              }
+            },
+            "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC su"
+          }
+        },
+        {
+          "title": "AMoMo: The Future as a Query for World Motion Models",
+          "url": "https://huggingface.co/papers/2612.29449",
+          "summary": "AMoMo est un modèle de mouvement mondial (world motion model) qui prédit les points de contact et les mouvements 3D à partir d'une seule image RVB et d'une instruction textuelle. En utilisant un transformateur de diffusion vidéo pré-entraîné, il effectue une prédiction de mouvement basée sur les données observées sans avoir besoin de générer des images futures.",
+          "meta": "1 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.29449",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29449",
+                "publishedAt": "2026-12-17T18:59:59.000Z",
+                "githubRepo": "https://github.com/Inception3D/aMoMo",
+                "githubStars": 4
+              }
+            },
+            "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to p"
+          }
+        },
+        {
+          "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+          "url": "https://huggingface.co/papers/2612.23820",
+          "summary": "RotSTHN est un estimateur d'homographie profonde qui permet aux véhicules aériens sans pilote (UAV) d'effectuer une localisation basée sur des images thermiques sans système de positionnement global (GNSS). Cette méthode, qui tolère les erreurs d'orientation sur les terrains à faible contraste et sans texture, utilise un mécanisme de recherche de cap axé sur l'incertitude lors du processus de mise en correspondance avec des images satellites.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.23820",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23820",
+                "publishedAt": "2026-12-15T06:08:04.000Z"
+              }
+            },
+            "description": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods. We further introduce Rotation-Aware Test-Time Augment"
+          }
+        },
+        {
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "url": "https://huggingface.co/papers/2612.23279",
+          "summary": "AASIST4 est un outil de détection de deepfake vocal visant à offrir des performances généralisables face à différentes langues et générateurs audio. Avec une structure frontale W2V-BERT 2.0 et une architecture dorsale basée sur des graphes étendue, il a été entraîné sur des jeux de données multilingues et variés.",
+          "meta": "124 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.23279",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 124,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23279",
+                "publishedAt": "2026-12-14T00:00:00.000Z",
+                "githubRepo": "https://github.com/lab260ai/AASIST4",
+                "githubStars": 0
+              }
+            },
+            "description": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a po"
+          }
+        },
+        {
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "url": "https://huggingface.co/papers/2612.29327",
+          "summary": "WellLogBench est le premier jeu de référence (benchmark) validé par des experts, développé pour analyser les mesures indexées par la profondeur dans l'industrie pétrolière et gazière. Cette étude a été créée avec plus de mille heures d'examen par des experts afin d'évaluer les performances des grands modèles de langage (LLM) dans les processus d'interprétation des diagraphies de puits.",
+          "meta": "0 j'aime · 1 commentaires",
+          "snapshot": {
+            "sourceId": "2612.29327",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29327",
+                "publishedAt": "2026-12-17T18:27:25.000Z",
+                "githubRepo": "https://github.com/sambalshikhar/WelllLogBench",
+                "githubStars": 0
+              }
+            },
+            "description": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophy"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "motion design",
+      "explanation": "Processus de création d'une narration visuelle par l'animation de graphiques et d'objets dans un environnement numérique."
+    },
+    {
+      "term": "local-first",
+      "explanation": "Approche logicielle où les données sont principalement stockées sur l'appareil de l'utilisateur et qui peut fonctionner même sans connexion Internet."
+    },
+    {
+      "term": "multimodal",
+      "explanation": "Modèle d'intelligence artificielle capable de traiter simultanément différents types de données, non seulement du texte, mais aussi des images, du son ou de la vidéo."
+    },
+    {
+      "term": "fine-tuning",
+      "explanation": "Réentraînement d'un modèle d'intelligence artificielle pré-entraîné avec un jeu de données plus petit et spécifique afin d'améliorer ses performances sur une tâche donnée."
+    },
+    {
+      "term": "open source",
+      "explanation": "Type de logiciel dont le code source est ouvert à tous pour examen, modification et amélioration."
+    },
+    {
+      "term": "GPU",
+      "explanation": "Unité de traitement graphique spécialisée capable d'effectuer très rapidement les calculs mathématiques complexes des modèles d'intelligence artificielle."
+    }
+  ]
+}

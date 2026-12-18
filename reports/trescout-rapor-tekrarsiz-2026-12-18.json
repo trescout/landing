@@ -1,0 +1,514 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-18",
+  "capturedAt": "2026-12-18T10:38:22.015Z",
+  "editorial": "Rapora dahil edilen içerikler 30 gün boyunca tekrarlanmaz. Bu sürenin sonunda gündemde kalmaya devam eden kayıtlar, \"yeniden gündemde\" etiketiyle tekrar listelenir.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "summary": "Leonxlnx/cinetic, kodlama ajanlarının sinematik tanıtım filmleri ve hareketli grafikler (motion design) oluşturmasını sağlayan bir yetenek paketidir. Cinetic Studio aracı, ajanların senaryo yazma, animasyon hazırlama ve müzik kurgusu gibi süreçleri yönetmesine yardımcı olarak kullanıcıya hem tamamlanmış videoyu hem de düzenlenebilir kod yapısını sunar.",
+          "meta": "TypeScript · ★ 3.232 · +812 bugün",
+          "snapshot": {
+            "sourceId": "Leonxlnx/cinetic",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 3232,
+              "engagementCount": 812,
+              "rank": 2,
+              "extra": {
+                "starsToday": 812,
+                "baglam": "readme"
+              }
+            },
+            "description": "Cinematic launch films and motion design from code, directed by your coding agent. Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it."
+          }
+        },
+        {
+          "title": "php/php-src",
+          "url": "https://github.com/php/php-src",
+          "summary": "PHP, özellikle web geliştirme süreçlerinde kullanılan genel amaçlı bir betik dilidir. C diliyle yazılan PHP yorumlayıcısı, dünya genelindeki web sitelerinin büyük bir kısmına güç sağlayan hızlı ve esnek bir yapı sunar.",
+          "meta": "C · ★ 41.931 · +17 bugün",
+          "snapshot": {
+            "sourceId": "php/php-src",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 41931,
+              "engagementCount": 17,
+              "rank": 4,
+              "extra": {
+                "starsToday": 17,
+                "baglam": "readme"
+              }
+            },
+            "description": "The PHP Interpreter. PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world."
+          },
+          "returning": true
+        },
+        {
+          "title": "unitycatalog/unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "summary": "unitycatalog, veri ve yapay zekâ varlıkları için açık kaynaklı ve çok modlu bir yönetim platformu sunuyor. Veri, yapay zekâ modelleri ve ajanlar için evrensel bir yönetişim ve ontoloji altyapısı sağlıyor.",
+          "meta": "Java · ★ 3.785 · +137 bugün",
+          "snapshot": {
+            "sourceId": "unitycatalog/unitycatalog",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Java",
+              "popularity": 3785,
+              "engagementCount": 137,
+              "rank": 9,
+              "extra": {
+                "starsToday": 137,
+                "baglam": "readme"
+              }
+            },
+            "description": "Open, Multi-modal Catalog for Data & AI. Unity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents."
+          }
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "summary": "fastrepl/anarlog, özel toplantılar için tasarlanmış yerel öncelikli (local-first) ve açık kaynaklı bir yapay zekâ not defteridir. Bot içermeyen bu uygulama, verileri yerel SQLite veritabanında saklayarak toplantı notlarını yönetmek için Granola benzeri bir alternatif sunar.",
+          "meta": "Rust · ★ 10.210 · +16 bugün",
+          "snapshot": {
+            "sourceId": "fastrepl/anarlog",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 10210,
+              "engagementCount": 16,
+              "rank": 10,
+              "extra": {
+                "starsToday": 16
+              }
+            },
+            "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+          }
+        },
+        {
+          "title": "vllm-project/vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "summary": "vllm-ascend, Huawei Ascend NPU üzerinde yüksek performanslı çıkarım motoru vLLM'in çalışmasını sağlayan topluluk destekli bir donanım eklentisidir. Bu proje, vLLM'in sunduğu yetenekleri Huawei'nin yapay zekâ hızlandırıcı donanımlarıyla uyumlu hale getirmeyi amaçlar.",
+          "meta": "Python · ★ 3.462 · +136 bugün",
+          "snapshot": {
+            "sourceId": "vllm-project/vllm-ascend",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3462,
+              "engagementCount": 136,
+              "rank": 12,
+              "extra": {
+                "starsToday": 136,
+                "baglam": "readme"
+              }
+            },
+            "description": "Community maintained hardware plugin for vLLM on Huawei Ascend. vLLM Ascend (vllm-ascend) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Ascend NPU."
+          }
+        },
+        {
+          "title": "NVIDIA/physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "summary": "NVIDIA tarafından geliştirilen PhysicsNeMo, fizik tabanlı yapay zekâ modellerini araştırmak, eğitmek ve dağıtmak için kullanılan açık kaynaklı bir çerçevedir. Python diliyle hazırlanan bu araç, karmaşık fiziksel süreçleri modellemek isteyen araştırmacılara ve geliştiricilere yönelik bir altyapı sunar.",
+          "meta": "Python · ★ 3.630 · +37 bugün",
+          "snapshot": {
+            "sourceId": "NVIDIA/physicsnemo",
+            "capturedAt": "2026-12-18T10:53:24.469Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3630,
+              "engagementCount": 37,
+              "rank": 13,
+              "extra": {
+                "starsToday": 37
+              }
+            },
+            "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "summary": "xkcd tarafından yayımlanan Internet Friends, çevrim içi arkadaşlıkların doğasını ve dijital etkileşimlerin insan ilişkileri üzerindeki etkisini konu alıyor. Hacker News platformundaki kullanıcılar, bu çizgi roman üzerinden internet ortamında kurulan bağların gerçekliği üzerine çeşitli değerlendirmelerde bulunuyor.",
+          "meta": "2.899 oy · 591 yorum",
+          "snapshot": {
+            "sourceId": "50924121",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 2899,
+              "engagementCount": 591,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50924121",
+                  "popularity": 2899,
+                  "engagementCount": 591
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-16T18:53:47Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50924121"
+              }
+            },
+            "description": "Related: Reflections on xkcd&#x27;s “Internet Friends” - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50924121",
+              "popularity": 2899,
+              "engagementCount": 591
+            }
+          ]
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "summary": "Kanada'da yasalaşan Bill C-22, gizlilik haklarını ihlal ettiği gerekçesiyle geniş çaplı eleştirilere konu oluyor. Düzenlemenin yürürlüğe girmesiyle birlikte bazı şirketler faaliyetlerini ülkeden çekme kararı alıyor.",
+          "meta": "1.503 oy · 421 yorum",
+          "snapshot": {
+            "sourceId": "50936183",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1503,
+              "engagementCount": 421,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50936183",
+                  "popularity": 1503,
+                  "engagementCount": 421
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-17T14:24:52Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50936183"
+              }
+            },
+            "description": "See also https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...Related ongoing threads:Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980Windscribe Is Leaving Canada - https:"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50936183",
+              "popularity": 1503,
+              "engagementCount": 421
+            }
+          ]
+        },
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "summary": "Mistral AI tarafından duyurulan Mistral 5 Nano ve Flash, kurumsal ihtiyaçlara yönelik özelleştirilebilir ve çok modlu (multimodal) yapay zekâ modelleri sunuyor. Platform, kullanıcıların kendi yapay zekâ asistanlarını ve otonom ajanlarını eğitip ince ayar (fine-tuning) yaparak dağıtmasına olanak tanıyor.",
+          "meta": "1.382 oy · 346 yorum",
+          "snapshot": {
+            "sourceId": "50940325",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 1382,
+              "engagementCount": 346,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50940325",
+                  "popularity": 1382,
+                  "engagementCount": 346
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-17T18:33:57Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50940325",
+              "popularity": 1382,
+              "engagementCount": 346
+            }
+          ]
+        },
+        {
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "summary": "Rune, masaüstü uygulamaları geliştirmek için Electron yerine Rust dilini kullanarak daha hızlı performans ve düşük kaynak tüketimi vadediyor. Bu geçişle birlikte kurulum dosyalarının boyutunda küçülme ve sistem kaynaklarında verimlilik artışı hedefleniyor.",
+          "meta": "938 oy · 546 yorum",
+          "snapshot": {
+            "sourceId": "50936753",
+            "capturedAt": "2026-12-18T10:38:22.516Z",
+            "metadata": {
+              "popularity": 938,
+              "engagementCount": 546,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50936753",
+                  "popularity": 938,
+                  "engagementCount": 546
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-17T15:01:06Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50936753",
+              "popularity": 938,
+              "engagementCount": 546
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "Mistralai/NemoChonk-Nano-95B-A7B-Preview, toplam 95,2 milyar parametreye sahip olmasına rağmen 6,7 milyar aktif parametre ile tek bir grafik işlem birimi (GPU) üzerinde çalışabilen bir uzmanlar karışımı (mixture-of-experts) modelidir. NemoChonk ailesinin bir parçası olan bu ön izleme sürümü, açık kaynaklı (open source) modellerin performans seviyelerini yakalamayı hedefler.",
+          "meta": "♥ 1.144 · 0 indirme",
+          "snapshot": {
+            "sourceId": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "capturedAt": "2026-12-18T10:38:22.095Z",
+            "metadata": {
+              "popularity": 1144,
+              "engagementCount": 0,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1068,
+                "tags": [
+                  "vLLM",
+                  "en",
+                  "fr",
+                  "de",
+                  "es",
+                  "pt",
+                  "it",
+                  "ja",
+                  "ko",
+                  "ru",
+                  "zh",
+                  "ar",
+                  "fa",
+                  "id",
+                  "ms",
+                  "ne",
+                  "pl",
+                  "ro",
+                  "sr",
+                  "sv",
+                  "tr",
+                  "uk",
+                  "vi",
+                  "hi",
+                  "bn",
+                  "bg",
+                  "hr",
+                  "cs",
+                  "da",
+                  "nl",
+                  "et",
+                  "fi",
+                  "el",
+                  "hu",
+                  "ga",
+                  "lv",
+                  "lt",
+                  "mt",
+                  "sk",
+                  "sl",
+                  "th",
+                  "he",
+                  "ta",
+                  "te",
+                  "kn",
+                  "ml",
+                  "mr",
+                  "gu",
+                  "ur",
+                  "or",
+                  "license:other",
+                  "eval-results",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+          "url": "https://huggingface.co/papers/2612.27545",
+          "summary": "ULoC, tablosal veriler üzerinden ilişkilendirme, müdahale ve karşı olgusal (counterfactual) soruları yanıtlamak için geliştirilmiş seyrek (sparse) bir temel modeldir (foundation model). Model, sentetik yapısal nedensellik modelleri ve halka açık veri setleri kullanılarak eğitilmiştir.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.27545",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27545",
+                "publishedAt": "2026-12-16T21:20:47.000Z"
+              }
+            },
+            "description": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC su"
+          }
+        },
+        {
+          "title": "AMoMo: The Future as a Query for World Motion Models",
+          "url": "https://huggingface.co/papers/2612.29449",
+          "summary": "AMoMo, tek bir RGB görüntü ve dil komutundan yola çıkarak temas noktalarını ve 3D hareketleri tahmin eden bir dünya hareket modeli (world motion model). Önceden eğitilmiş bir video yayılım transformatörü (video diffusion transformer) kullanarak, gelecekteki görüntüleri oluşturmaya gerek kalmadan gözlemlenen veriler üzerinden hareket tahmini yapıyor.",
+          "meta": "1 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.29449",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 1,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29449",
+                "publishedAt": "2026-12-17T18:59:59.000Z",
+                "githubRepo": "https://github.com/Inception3D/aMoMo",
+                "githubStars": 4
+              }
+            },
+            "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to p"
+          }
+        },
+        {
+          "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+          "url": "https://huggingface.co/papers/2612.23820",
+          "summary": "RotSTHN, insansız hava araçlarının (UAV) küresel konumlama sistemi (GNSS) olmadan termal görüntüler üzerinden yer tespiti yapmasını sağlayan bir derin homografi kestiricisidir. Düşük kontrastlı ve dokusuz arazilerde yönelim hatalarını tolere eden bu yöntem, uydu görüntüleriyle eşleştirme sürecinde belirsizlik odaklı bir başlık arama mekanizması kullanır.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.23820",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23820",
+                "publishedAt": "2026-12-15T06:08:04.000Z"
+              }
+            },
+            "description": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods. We further introduce Rotation-Aware Test-Time Augment"
+          }
+        },
+        {
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "url": "https://huggingface.co/papers/2612.23279",
+          "summary": "AASIST4, farklı diller ve ses üreteçleri karşısında genelleyebilir bir performans sunmayı amaçlayan bir konuşma derin sahte (speech deepfake) tespit aracıdır. W2V-BERT 2.0 ön uç yapısı ve genişletilmiş grafik tabanlı arka uç mimarisiyle, çok dilli ve çeşitli veri setleri üzerinde eğitilmiştir.",
+          "meta": "124 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.23279",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 124,
+              "engagementCount": 1,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23279",
+                "publishedAt": "2026-12-14T00:00:00.000Z",
+                "githubRepo": "https://github.com/lab260ai/AASIST4",
+                "githubStars": 0
+              }
+            },
+            "description": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a po"
+          }
+        },
+        {
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "url": "https://huggingface.co/papers/2612.29327",
+          "summary": "WellLogBench, petrol ve gaz endüstrisinde derinlik endeksli ölçümleri analiz etmek için geliştirilen uzman onaylı ilk kıyaslama (benchmark) setidir. Bu çalışma, büyük dil modellerinin (LLM) kuyu günlüğü yorumlama süreçlerindeki performansını değerlendirmek amacıyla bin saatten fazla uzman incelemesiyle oluşturulmuştur.",
+          "meta": "0 beğeni · 1 yorum",
+          "snapshot": {
+            "sourceId": "2612.29327",
+            "capturedAt": "2026-12-18T10:38:22.103Z",
+            "metadata": {
+              "popularity": 0,
+              "engagementCount": 1,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29327",
+                "publishedAt": "2026-12-17T18:27:25.000Z",
+                "githubRepo": "https://github.com/sambalshikhar/WelllLogBench",
+                "githubStars": 0
+              }
+            },
+            "description": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophy"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "motion design",
+      "explanation": "Dijital ortamda grafiklerin ve nesnelerin hareketlendirilerek görsel bir anlatım oluşturulması süreci."
+    },
+    {
+      "term": "local-first",
+      "explanation": "Verilerin öncelikle kullanıcının kendi cihazında saklandığı ve internet bağlantısı olmasa bile çalışabilen yazılım yaklaşımı."
+    },
+    {
+      "term": "multimodal",
+      "explanation": "Sadece metin değil, aynı zamanda görüntü, ses veya video gibi farklı veri türlerini aynı anda işleyebilen yapay zekâ modeli."
+    },
+    {
+      "term": "fine-tuning",
+      "explanation": "Önceden eğitilmiş bir yapay zekâ modelinin, belirli bir görevde daha başarılı olması için daha küçük ve özel bir veri setiyle yeniden eğitilmesi."
+    },
+    {
+      "term": "open source",
+      "explanation": "Kaynak kodları herkesin incelemesine, değiştirmesine ve geliştirmesine açık olan yazılım türü."
+    },
+    {
+      "term": "GPU",
+      "explanation": "Yapay zekâ modellerinin karmaşık matematiksel hesaplamalarını çok hızlı bir şekilde yapabilen özel grafik işlem birimi."
+    }
+  ]
+}
