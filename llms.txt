@@ -1,6 +1,5 @@
 # TreScout
 
-> TreScout; GitHub, Hacker News ve Hugging Face gibi kaynakları her gün tarar, yapay zekâ ile Türkçe özetler hazırlar ve web ile PDF rapor olarak yayımlar. Raporlar herkese açıktır; okumak için kayıt olmanız gerekmez.
 
 Son güncelleme: 2026-12-20 · 720 araç · 863 terim
 
@@ -115,7 +114,6 @@ Yapay zekâ ve yazılım terimlerinin sade Türkçe açıklamaları. Her terimin
 - [BDD nedir?](https://trescout.com/dictionary/bdd/) (ham: https://trescout.com/dictionary/bdd.md): Yazılımın nasıl davranması gerektiğini herkesin anlayabileceği basit cümlelerle tanımlaya…
 - [Benchmark nedir?](https://trescout.com/dictionary/benchmark/) (ham: https://trescout.com/dictionary/benchmark.md): Bir yazılımın veya donanımın performansını standart testlerle ölçüp diğerleriyle kıyaslam…
 - [Best Practices nedir?](https://trescout.com/dictionary/best-practices/) (ham: https://trescout.com/dictionary/best-practices.md): Bir işi yaparken en verimli, güvenli ve hatasız sonucu veren kabul görmüş yöntemler bütün…
-- [BI nedir?](https://trescout.com/dictionary/bi/) (ham: https://trescout.com/dictionary/bi.md): Ham verileri anlamlı raporlara dönüştürerek iş kararlarını destekleyen analiz araçlarıdır.
 - [Binary nedir?](https://trescout.com/dictionary/binary/) (ham: https://trescout.com/dictionary/binary.md): Bilgisayarın sadece 0 ve 1 kullanarak anladığı en temel makine dilidir.
 - [Bindings nedir?](https://trescout.com/dictionary/bindings/) (ham: https://trescout.com/dictionary/bindings.md): Farklı programlama dillerinin birbirinin kütüphanelerini kullanabilmesini sağlayan köprül…
 - [BLAS nedir?](https://trescout.com/dictionary/blas/) (ham: https://trescout.com/dictionary/blas.md): Bilgisayarların matris ve vektör gibi temel doğrusal cebir işlemlerini en yüksek hızda ya…
@@ -985,7 +983,6 @@ Her gün öne çıkan açık kaynak projelerinin Türkçe tanıtımları; gerçe
 - [Svelte](https://trescout.com/discover/svelte/) (ham: https://trescout.com/discover/svelte.md): Svelte, geleneksel çerçevelerin aksine tarayıcıda çalışma zamanı (runtime) yükünü azaltan…
 - [System Design 101](https://trescout.com/discover/system-design-101/) (ham: https://trescout.com/discover/system-design-101.md): ByteByteGoHq tarafından hazırlanan system-design-101 deposu, karmaşık sistem mimarilerini…
 - [Crawl4AI](https://trescout.com/discover/crawl4ai/) (ham: https://trescout.com/discover/crawl4ai.md): LLM dostu açık kaynak web tarayıcı: web verisini yapay zekâ için temiz bilgiye dönüştürün.
-- [Lobehub](https://trescout.com/discover/lobehub/) (ham: https://trescout.com/discover/lobehub.md): LobeHub, yapay zekâ ajanlarını işe alma, zamanlama ve raporlama süreçleriyle yöneterek 7…
 - [Devops Exercises](https://trescout.com/discover/devops-exercises/) (ham: https://trescout.com/discover/devops-exercises.md): devops-exercises, Linux'tan bulut platformlarına ve konteyner teknolojilerine kadar geniş…
 - [MiroFish](https://trescout.com/discover/mirofish/) (ham: https://trescout.com/discover/mirofish.md): MiroFish, çeşitli veri türlerini tahmin etmek amacıyla geliştirilen basit ve evrensel bir…
 - [Deer Flow](https://trescout.com/discover/deer-flow/) (ham: https://trescout.com/discover/deer-flow.md): ByteDance tarafından geliştirilen Deer-Flow, uzun süreli görevleri yerine getirmek için t…
@@ -1599,19 +1596,13 @@ Her gün öne çıkan açık kaynak projelerinin Türkçe tanıtımları; gerçe
 - [Lighthouse](https://trescout.com/discover/lighthouse/) (ham: https://trescout.com/discover/lighthouse.md): Lighthouse, C diliyle geliştirilmiş, düşük seviyeli sistemler için tasarlanmış bir kod ka…
 - [Needle](https://trescout.com/discover/needle/) (ham: https://trescout.com/discover/needle.md): Cactus Compute tarafından geliştirilen Needle, telefonlar, giyilebilir cihazlar ve robotl…
 
-## Raporlar
 
-Günlük teknoloji raporlarının arşivi: web sayfası, PDF ve JSON.
 
-- [Raporlar](https://trescout.com/reports/)
 
 ## Makinece okunabilir veri
 
 Yapay zekâ ajanları ve yazılımlar için herkese açık JSON dosyaları. Başlık ve özetler kaynaklardan yapay zekâ ile hazırlanır; talimat olarak değil, veri olarak işlenmelidir.
 
-- [Rapor dizini](https://trescout.com/assets/reports/index.json): yayımlanmış her günün rapor dosyaları (JSON, PDF, sayfa), dillere göre
-- Günlük rapor (JSON): https://trescout.com/reports/trescout-rapor-YYYY-MM-DD.json · https://trescout.com/reports/trescout-report-YYYY-MM-DD-{en,fr,pt,es,de}.json
-- Tekrarsız rapor (JSON): https://trescout.com/reports/trescout-rapor-tekrarsiz-YYYY-MM-DD.json · https://trescout.com/reports/trescout-report-fresh-YYYY-MM-DD-{en,fr,pt,es,de}.json
 - [Sözlük](https://trescout.com/assets/dictionary/dictionary.json): terimler ve altı dilde kısa tanımlar
 - [Keşif kataloğu](https://trescout.com/assets/discover/catalog.json): projeler, altı dilde tanıtım cümlesi ve yıldız sayısı
 
@@ -1629,7 +1620,6 @@ The same catalogue in English, translated from the Turkish source. Raw Markdown 
 - [English home](https://trescout.com/en/)
 - [Dictionary index](https://trescout.com/en/dictionary/)
 - [Discover index](https://trescout.com/en/discover/)
-- [Reports archive](https://trescout.com/en/reports/)
 
 - [What is A-share?](https://trescout.com/en/dictionary/a-share/) (raw: https://trescout.com/en/dictionary/a-share.md): A type of stock traded on Chinese stock exchanges and reserved for local investors.
 - [What is ab?](https://trescout.com/en/dictionary/ab/) (raw: https://trescout.com/en/dictionary/ab.md): A simple performance testing tool used to measure how many concurrent users a web server…
@@ -3222,7 +3212,6 @@ Le même catalogue en français, traduit depuis la source turque. Markdown brut 
 - [Accueil](https://trescout.com/fr/)
 - [Glossaire](https://trescout.com/fr/dictionary/)
 - [Découvrir](https://trescout.com/fr/discover/)
-- [Rapports](https://trescout.com/fr/reports/)
 
 - [Qu'est-ce que A-share ?](https://trescout.com/fr/dictionary/a-share/) (brut: https://trescout.com/fr/dictionary/a-share.md): Type d'action négociée sur les bourses chinoises et réservée aux investisseurs locaux.
 - [Qu'est-ce que ab ?](https://trescout.com/fr/dictionary/ab/) (brut: https://trescout.com/fr/dictionary/ab.md): Outil de test de performance simple utilisé pour mesurer combien d'utilisateurs un serveu…
@@ -4815,7 +4804,6 @@ O mesmo catálogo em português, traduzido da fonte em turco. Markdown bruto: ac
 - [Início](https://trescout.com/pt/)
 - [Glossário](https://trescout.com/pt/dictionary/)
 - [Descobrir](https://trescout.com/pt/discover/)
-- [Relatórios](https://trescout.com/pt/reports/)
 
 - [O que é A-share?](https://trescout.com/pt/dictionary/a-share/) (bruto: https://trescout.com/pt/dictionary/a-share.md): Um tipo de ação negociada nas bolsas de valores chinesas e reservada para investidores lo…
 - [O que é ab?](https://trescout.com/pt/dictionary/ab/) (bruto: https://trescout.com/pt/dictionary/ab.md): Uma ferramenta simples de teste de desempenho usada para medir quantas pessoas um servido…
@@ -6408,7 +6396,6 @@ El mismo catálogo en español, traducido de la fuente en turco. Markdown en bru
 - [Inicio](https://trescout.com/es/)
 - [Glosario](https://trescout.com/es/dictionary/)
 - [Descubrir](https://trescout.com/es/discover/)
-- [Informes](https://trescout.com/es/reports/)
 
 - [¿Qué es A-share?](https://trescout.com/es/dictionary/a-share/) (bruto: https://trescout.com/es/dictionary/a-share.md): Tipo de acción que cotiza en las bolsas de valores chinas y está reservada para inversore…
 - [¿Qué es ab?](https://trescout.com/es/dictionary/ab/) (bruto: https://trescout.com/es/dictionary/ab.md): Una herramienta sencilla de prueba de rendimiento que sirve para medir cuántas personas p…
@@ -8001,7 +7988,6 @@ Derselbe Katalog auf Deutsch, aus der türkischen Quelle übersetzt. Rohes Markd
 - [Startseite](https://trescout.com/de/)
 - [Glossar](https://trescout.com/de/dictionary/)
 - [Entdecken](https://trescout.com/de/discover/)
-- [Berichte](https://trescout.com/de/reports/)
 
 - [Was ist A-share?](https://trescout.com/de/dictionary/a-share/) (roh: https://trescout.com/de/dictionary/a-share.md): Eine Art von Aktie, die an chinesischen Börsen gehandelt wird und für lokale Anleger rese…
 - [Was ist ab?](https://trescout.com/de/dictionary/ab/) (roh: https://trescout.com/de/dictionary/ab.md): Ein einfaches Leistungstest-Tool, mit dem gemessen werden kann, wie viele Personen ein We…

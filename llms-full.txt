@@ -1,6 +1,5 @@
 # TreScout Full Knowledge Base (llms-full.txt)
 
-> TreScout; GitHub, Hacker News ve Hugging Face gibi kaynakları her gün tarar, yapay zekâ ile Türkçe özetler hazırlar ve web ile PDF rapor olarak yayımlar. Raporlar herkese açıktır; okumak için kayıt olmanız gerekmez.
 
 Son güncelleme: 2026-12-20 · 720 araç · 863 terim
 
@@ -73,7 +72,6 @@ ab, web sunucularınızın dayanıklılığını test etmek için kullanılan kl
 
 ## Nasıl çalışır?
 
-Terminal ekranını açıp test etmek istediğiniz web adresini ve göndermek istediğiniz istek sayısını yazarak çalıştırırsınız. Araç, test bittiğinde size saniyede kaç istek karşılandığını raporlar.
 
 ## Nerede kullanılır?
 
@@ -764,7 +762,6 @@ Kendi başına karar verip hedeflenen görevi yerine getirmek için araçları k
 
 Bir yapay zekâ ajanı, sadece sizin yazdıklarınıza cevap vermekle kalmaz; sizin yerinize internette arama yapabilir, dosya düzenleyebilir veya diğer yazılımları kontrol edebilir. Bu yapılar, karmaşık hedefleri küçük parçalara bölerek adım adım ilerler. Kendi kararlarını alabilme yeteneği sayesinde, siz başında beklemeseniz bile işleri sonuca ulaştırabilir.
 
-*Sıradan bir yapay zekâ modeli, sadece soru sorabileceğiniz bir ansiklopedi gibidir. Ajan ise o ansiklopediyi okuyup, sizin için kütüphaneye gidip araştırma yapan ve raporu masanıza bırakan bir asistan gibidir.*
 
 ## Nasıl çalışır?
 
@@ -2126,7 +2123,6 @@ Yapay zekâ araçlarının insan müdahalesi olmadan kendi kararlarını verip b
 
 ## Tanım
 
-Sıradan yapay zekâ modelleri sadece bir soruya cevap verir. Agentic workflow ise bir hedefe ulaşmak için planlama yapar, araçları kullanır, hataları düzeltir ve iş bitene kadar çalışır. Sanki bir asistana 'bana şu raporu hazırla' demişsiniz gibi, o da gidip verileri toplar, analiz eder ve size sunar.
 
 *Sadece bir malzemeyi getiren robot yerine, mutfağa girip tarifi okuyan, malzemeleri hazırlayan ve yemeği pişiren bir şef robot gibidir.*
 
@@ -2306,7 +2302,6 @@ Sohbet robotu soruyu yanıtlar, ajan işi bitirir. Hedef verilir, adımları pla
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
 **E-posta:** Gelen kutusunu toplayıp özet çıkarma.
-**Araştırma:** Kaynak tarayıp rapor yazma.
 **Kod:** Depoda gezip yama önerme.
 
 ## Teknik Derinlik ve Mimari
@@ -2449,7 +2444,6 @@ Yapay zekâ modellerinin mantık yürütme, kod üretme, dil kavrama veya matema
 
 ## Nerede kullanılır?
 
-Yeni bir temel model yayımlandığında teknik raporlarda, açık kaynak modellerin sıralandığı Hugging Face liderlik tablolarında ve kurumsal model seçim süreçlerinde kullanılır.
 
 ## Sık karıştırılanlar
 
@@ -3028,7 +3022,6 @@ Yapay zekâ bir 'kara kutu' gibi çalışabilir; yani bir cevabı neden verdiği
 
 ## Nasıl çalışır?
 
-Modelin giriş ve çıkışları izlenir, işlem süreleri ölçülür ve sonuçların doğruluğu sürekli kontrol edilir. Bu veriler özel panellerde raporlanır.
 
 ## Nerede kullanılır?
 
@@ -3728,7 +3721,6 @@ Web sunucularının aynı anda gelen yoğun istek trafiği altındaki performans
 
 ## Tanım
 
-ApacheBench (ab), web sunucularının belirli bir süre içinde kaç istek karşılayabildiğini test etmek için kullanılan hafif ve popüler bir performans ölçüm aracıdır. Komut satırından tek bir komutla yüzlerce eş zamanlı bağlantı başlatarak sistemin yanıt hızını raporlar. Geliştiricilerin sunucu yapılandırmalarını ve kod optimizasyonlarını doğrulamalarına yardımcı olur.
 
 *Bir mağazanın kapısına aynı anda 500 müşteri gönderip kasiyerlerin dakikada kaç kişiye fiş kesebildiğini ve kuyruğun ne kadar uzadığını kronometreyle ölçmeye benzer.*
 
@@ -5241,7 +5233,6 @@ Sıradan bir yapay zekâ ajanı ile karıştırılabilir; ancak otonom ajanlar i
 
 **Otonom ajanlar hata yaparsa ne olur?**
 
-Kaliteli otonom sistemler, hata yaptıklarını fark edip geri dönebilir veya kullanıcıya durumu raporlayarak rehberlik isteyebilir.
 
 **Her şeyi kendi başına mı yapar?**
 
@@ -5504,7 +5495,6 @@ Backtesting, 'Eğer bu stratejiyi 2 yıl önce kullansaydım ne kadar kazanırd�
 
 ## Nasıl çalışır?
 
-Yatırım kurallarınızı belirlersiniz, ardından bu kuralları geçmiş verilerin olduğu bir yazılıma yüklersiniz. Yazılım, o dönemde stratejinizin ne kadar kâr veya zarar edeceğini size raporlar.
 
 ## Nerede kullanılır?
 
@@ -5755,7 +5745,6 @@ Sistemi yormamak ve maliyetleri düşürmek için daha verimli bir yöntemdir.
 
 **Hata payı nedir?**
 
-Bir grup içinde hata oluşursa, sistem genellikle hangi verinin hata verdiğini raporlar ve geri kalanını işlemeye devam eder.
 
 ## İlgili terimler
 
@@ -5998,7 +5987,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 > Business Intelligence
 
-BI (**Business Intelligence**, iş zekâsı), ham veriyi karar destekleyen raporlara dönüştüren disiplindir.
 
 ## Tanım ve Kelime Kökeni
 
@@ -6006,7 +5994,6 @@ Karmaşık veri yığınları grafik ve özetlere çevrilir. Geçmişin muhasebe
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
-**Finans:** Aylık kapanış raporları.
 **Satış:** Bölge ve ürün kırılımı.
 **Operasyon:** Stok ve teslimat takibi.
 
@@ -6026,11 +6013,9 @@ SELECT bolge, SUM(tutar) FROM satislar
 GROUP BY bolge ORDER BY 2 DESC;
 ```
 
-Self-service araçlarla iş birimi kendi raporunu kurar, teknik ekip altyapıyı tutar.
 
 ## Sık Karıştırılanlar
 
-Veri analitiği sanılır. Analitik soru sorar, BI düzenli cevap verir. Biri keşif, diğeri rapor düzenidir.
 
 ## Farklı Disiplinlerde Kullanımı
 
@@ -6048,7 +6033,6 @@ Tahmin yerine veriye dayalı karar verdirir. Geçmişi görünür, geleceği pla
 
 **Herkes BI kullanabilir mi?**
 
-Evet. Sürükle-bırak araçlarla iş birimleri kendi raporunu kurar.
 
 **Hangi araçlar kullanılır?**
 
@@ -6056,7 +6040,6 @@ Power BI, Tableau, Metabase ve Looker yaygındır. Seçim veri kaynağı ve büt
 
 **Küçük şirkete gerekli mi?**
 
-Basit haliyle evet. Tek e-tablo raporu bile BI başlangıcıdır.
 
 ## İlgili terimler
 
@@ -6891,13 +6874,11 @@ Bir sistemin veya hizmetin ne kadar yoğun kullanıldığını gösteren tüketi
 
 ## Tanım
 
-Özellikle bulut sistemlerinde, bir yazılımın işlemci, hafıza veya diğer kaynakları ne kadar tükettiğini ölçen bir metrik veya raporlama türüdür.
 
 *Evinizdeki elektrik sayacının ay sonunda ne kadar enerji harcadığınızı göstermesi gibi, sistemin de ne kadar 'enerji' harcadığını gösterir.*
 
 ## Nasıl çalışır?
 
-Sistem arka planda sürekli kaynak kullanımını izler ve bunu bir tüketim raporuna dönüştürür.
 
 ## Nerede kullanılır?
 
@@ -7014,7 +6995,6 @@ Kurumun kaptanıdır: Hedefi belirler, büyük kararın sorumluluğunu üstlenir
 **Strateji:** Nereye oynanacağı.
 **Sermaye:** Paranın hangi işe ayrılacağı.
 **Kadro:** Üst ekibin kurulması.
-**Kurul ilişkisi:** Raporlama ve onay akışı.
 **Paydaş:** Yatırımcı, çalışan ve müşteri dengesi.
 
 Kural: CEO her işe karışmaz, karışması gereken işi seçer. Operasyon departmanlardadır, yön kendisindedir.
@@ -7224,7 +7204,6 @@ Data Visualization kavramı veri görselleştirmenin genel disiplinini ifade ede
 
 **Charting işlemleri tarayıcıda mı yoksa sunucuda mı yapılmalıdır?**
 
-Kullanıcı etkileşimi ve dinamik grafikler için genellikle tarayıcı tarafı istemci kütüphaneleri tercih edilir ancak ağır istatistiksel raporlarda sunucu taraflı çizim de yapılabilir.
 
 **Charting için en popüler grafik türleri nelerdir?**
 
@@ -8609,11 +8588,9 @@ Bir yazılım projesinde yazdığınız kodların her satırının hatasız çal
 
 ## Nasıl çalışır?
 
-Yazılım geliştirme sürecinde otomatik test araçları çalıştırılır. Bu araçlar kodunuzun her satırını izler ve testin üzerinden geçtiği satırları işaretler. Sonunda size 'kodun %85'i test edildi' gibi bir rapor sunar.
 
 ## Nerede kullanılır?
 
-Yazılım geliştirme süreçlerinde, CI/CD hatlarında ve kalite kontrol raporlarında kullanılır.
 
 ## Sorular ve yanıtlar
 
@@ -8861,7 +8838,6 @@ Kod inceleme araçları, bir yazılımcının yazdığı kodun kalitesini, güve
 
 ## Nasıl çalışır?
 
-Yazılımcı kodunu sisteme yüklediğinde, araç kodu satır satır tarar. Önceden belirlenmiş kurallara göre koddaki zayıf noktaları veya standart dışı yazımları işaretler. Sonuçları raporlayarak yazılımcıya düzeltmesi gereken yerleri gösterir.
 
 ## Nerede kullanılır?
 
@@ -9582,7 +9558,6 @@ Bu araç, insanların şifre oluştururken yaptığı hataları (örneğin '1234
 
 ## Nasıl çalışır?
 
-Sistemdeki şifreleri bu yaygın liste ile karşılaştırır. Eğer eşleşme varsa, sistemin zayıf olduğu raporlanır.
 
 ## Nerede kullanılır?
 
@@ -11507,11 +11482,9 @@ Güvenlik açığının sistem sahibi önlem alana kadar gizli tutulup ardından
 
 Koordineli güvenlik açığı ifşası (coordinated disclosure), siber güvenlik araştırmacıları ile yazılım üreticileri arasındaki iş birliği modelidir. Araştırmacı bulduğu kritik açığı doğrudan herkese duyurmak yerine önce geliştiriciye bildirir ve yama hazırlanması için makul bir süre tanır. Düzeltme yayınlandıktan sonra açık kamuoyuyla paylaşılarak kullanıcıların sistemlerini güncellemeleri teşvik edilir.
 
-*Bir binanın kapı kilidinde kusur bulan çilingirin, bunu sokaktaki hırsızlara bağırmak yerine önce bina yöneticisine bildirip kilit değiştikten sonra raporlamasına benzer.*
 
 ## Nasıl çalışır?
 
-Araştırmacı açığı tespit eder ve üreticinin güvenlik ekibine teknik ayrıntıları içeren özel bir rapor iletir. Taraflar çözüm için belirli bir zaman takvimi üzerinde anlaşır. Üretici yamayı hazırlayıp yayınladığı anda veya kararlaştırılan sürenin sonunda bulgu resmi olarak açıklanır.
 
 ## Nerede kullanılır?
 
@@ -11822,7 +11795,6 @@ Sistemin nesneleri:
 **Bilet:** Destek talebi ve çözüm süresi.
 **Pipeline:** Fırsatların aşama aşama ilerlediği huni.
 **Otomasyon:** Kural olunca tetiklenen iş (ör. 3 gündür yanıtlanmayan bilete hatırlatma).
-**Raporlama:** Kapanış oranı, ortalama çözüm süresi, kampanya dönüşü.
 
 E-posta, telefon ve e-ticaret entegrasyonlarıyla veri ele girmeden akar. Temizlik kuralı: Yinelenen kayıt birleştirilir, sahipsiz fırsat atanır.
 
@@ -11988,7 +11960,6 @@ Güvenlik dünyasında kritik şifreleme sistemleri üzerinde çalışan ekipler
 
 ## Nasıl çalışır?
 
-Güvenlik ekiplerinden gelen raporları detaylıca masaya yatırır, şifreleme açıklarının kök nedenini araştırır ve gelecekte alınacak önlemleri belirler.
 
 ## Nerede kullanılır?
 
@@ -12348,7 +12319,6 @@ Genellikle verilerin toplandığı bir kaynaktan beslenir. Yazılım geliştiric
 
 ## Sık karıştırılanlar
 
-Raporlama ile karıştırılabilir, ancak dashboard canlı ve etkileşimli veriler sunar.
 
 ## Sorular ve yanıtlar
 
@@ -12498,7 +12468,6 @@ Veri önce toplanır, hatalı kısımlar temizlenir, ihtiyaç duyulan formatta d
 
 ## Nerede kullanılır?
 
-Yapay zekâyı eğitmek için büyük miktarda verinin hazırlanmasında veya günlük satış raporlarının oluşturulmasında kullanılır.
 
 ## Sık karıştırılanlar
 
@@ -12589,7 +12558,6 @@ Dünyada her an tonlarca ham veri üretilir. Bu veriler tek başlarına bir anla
 
 ## Nasıl çalışır?
 
-Veri önce toplanır, hatalı kısımlar temizlenir, sınıflandırılır ve sonunda rapor veya grafik gibi okunabilir bir çıktıya dönüştürülür.
 
 ## Nerede kullanılır?
 
@@ -14772,11 +14740,9 @@ Disclosure, bir güvenlik açığı keşfedildiğinde bunun nasıl ve kime duyur
 
 ## Nasıl çalışır?
 
-Güvenlik açığı bulunduğunda, bu açık gizli tutulur ve üreticiye raporlanır. Üretici yamayı hazırladıktan sonra durum kamuoyuna duyurulur.
 
 ## Nerede kullanılır?
 
-Siber güvenlik raporlarında, yasal patent süreçlerinde ve yazılım geliştirme döngülerinde yer alır.
 
 ## Sık karıştırılanlar
 
@@ -15148,7 +15114,6 @@ Yazılım belgeyi tarar, başlıkları, paragrafları ve tabloları birbirinden 
 
 ## Nerede kullanılır?
 
-Faturaların otomatik işlenmesinde, sözleşmelerin analiz edilmesinde veya uzun raporların yapay zekâya özetletilmesinde kullanılır.
 
 ## Sık karıştırılanlar
 
@@ -16783,7 +16748,6 @@ Bilgisayarları ve sunucuları siber saldırılara karşı koruyan, şüpheli ha
 
 ## Tanım
 
-EDR, ağa bağlı cihazları (uç noktaları) sürekli takip ederek normal dışı davranışları belirler. Bir virüs veya saldırı girişimi fark ettiğinde, bunu raporlar ve otomatik olarak engelleyebilir. Geleneksel antivirüslerden farkı, sadece dosya taramakla kalmayıp sistemdeki tüm hareketleri analiz etmesidir.
 
 *Binanın kapısındaki güvenlik görevlisinin sadece gelenleri değil, binanın içindeki herkesin hareketlerini kameralardan izleyip şüpheli bir durumda alarm çalması gibidir.*
 
@@ -17043,7 +17007,6 @@ Tüm sistem olaylarını kronolojik olarak depolayan loglama (logging) kavramın
 
 Doğru yapılandırılmış sistemler, şifre veya kredi kartı gibi kişisel verileri sunucuya göndermeden önce otomatik olarak filtreler ve gizler.
 
-**Uygulama aniden kapandığında hata raporu kaybolur mu?**
 
 Hayır, çökme anında toplanan bilgiler cihazın yerel hafızasına yazılır ve uygulama tekrar açıldığında merkeze iletilir.
 
@@ -20237,7 +20200,6 @@ Dünyanın farklı noktalarından gelen verileri merkezi bir noktada toplayıp g
 
 ## Tanım
 
-Global Intelligence Dashboard, karmaşık ve dağınık veri kaynaklarını tek bir görsel arayüzde bir araya getiren bir yönetim panelidir. Bu panel, büyük ölçekli verilerin anlamlı grafiklere ve raporlara dönüştürülmesini sağlar. Böylece kullanıcılar, dünyanın farklı yerlerinde neler olup bittiğini gerçek zamanlı olarak takip edebilir.
 
 *Bir uçağın kokpitindeki göstergeler gibidir; uçağın hızı, yüksekliği ve yakıtı gibi kritik bilgileri tek bir bakışta görmenizi sağlar.*
 
@@ -20987,7 +20949,6 @@ Grounded summary, yapay zekânın kendi genel bilgi dağarcığı yerine, kullan
 
 ## Nerede kullanılır?
 
-Hukuk bürolarında dava dosyalarının özetlenmesinde, kurumsal şirketlerde uzun raporların analizinde ve akademik araştırmalarda kullanılır.
 
 ## Sık karıştırılanlar
 
@@ -21304,7 +21265,6 @@ Parçalar:
 **Test senaryosu:** Beklenen davranış tanımı.
 **Fixture:** Hazır test verisi.
 **Mock:** Dış servisin taklidi.
-**Rapor:** Geçen ve kalan listesi.
 
 Örnek:
 
@@ -21434,7 +21394,6 @@ Headless browser (Türkçe karşılığıyla **başsız tarayıcı**), ekransız
 
 **Test:** Sayfa regresyon denetimi.
 **Veri:** Site tarama.
-**Rapor:** Ekran görüntüsü üretimi.
 
 ## Teknik Derinlik ve Mimari
 
@@ -22482,7 +22441,6 @@ Hem görsel hem de metin girdilerini birlikte analiz ederek yeni bir metin yanı
 
 Image-text-to-text modelleri, kullanıcıların hem görsel hem de beraberindeki yazılı komutları girdi olarak sunmasına olanak tanıyan çok modlu sistemlerdir. Model görseldeki pikselleri anlamsal vektörlere dönüştürürken eş zamanlı olarak metin sorgusunu kavrar ve bu iki bilgiyi harmanlayarak mantıksal bir metin çıktısı üretir. Görsel soru yanıtlama, karmaşık grafik analizi ve ekran görüntüsü yorumlama gibi ileri düzey görevlerin omurgasını oluşturur.
 
-*Bir doktorun röntgen filmine bakarken aynı anda hastanın şikayet formunu okuyup ardından yazılı bir tanı raporu hazırlamasına benzer.*
 
 ## Nasıl çalışır?
 
@@ -22490,7 +22448,6 @@ Bir görüntü kodlayıcı görseli parçalara ayırıp öznitelik haritası ç�
 
 ## Nerede kullanılır?
 
-Müşteri destek sistemlerinde ekran görüntüsü üzerinden sorun çözmede, belge ve makbuz analizinde yaygın biçimde tercih edilir. Görme engelliler için çevre tasviri yapan akıllı asistanlarda ve otonom araç raporlamalarında da rol alır.
 
 ## Sık karıştırılanlar
 
@@ -26259,7 +26216,6 @@ Yazılım projeleriniz canlıya çıkmadan önce binlerce kişinin aynı anda si
 
 ## Nasıl çalışır?
 
-Hedef web sitesine veya sunucuya kısa süre içinde anormal miktarda tıklama, veri gönderme veya istek yapma komutu vererek çalışır. Alınan yanıtları ve sunucunun bu baskı altındaki tepkisini raporlar.
 
 ## Nerede kullanılır?
 
@@ -26914,7 +26870,6 @@ Log (Türkçe karşılığıyla **kayıt**), sistem olaylarının zaman damgalı
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
 **Sunucu:** Hata ayıklama.
-**Uygulama:** Çökme raporu.
 **Güvenlik:** Olay izi.
 
 ## Teknik Derinlik ve Mimari
@@ -27634,7 +27589,6 @@ Her uygulama için ayrı bağlantı yazmak yerine tek standart kullanılır. Pro
 
 **Asistanlar:** Yapay zekâ uygulamasının takviminizi ve dosyalarınızı okuması.
 **Geliştirme:** Kod editörünün depo ve dokümantasyona bağlanması.
-**Raporlama:** Canlı veritabanından özet çıkarılması.
 
 ## Teknik Derinlik ve Mimari
 
@@ -28076,7 +28030,6 @@ Mermaid, metin yazarak diyagram çizen açık kaynak JavaScript kütüphanesidir
 
 **Dokümantasyon:** README içinde mimari şeması.
 **Planlama:** Gantt ile takvim görünümü.
-**Rapor:** Akış ve sıra şemaları.
 
 ## Teknik Derinlik ve Mimari
 
@@ -28585,7 +28538,6 @@ Akıllı telefonlarda casus yazılım olup olmadığını kontrol etmek için ku
 
 ## Nasıl çalışır?
 
-Telefonunuzun bir yedeğini alır ve bilinen zararlı yazılım imzalarıyla veya anormal dosya hareketleriyle karşılaştırarak rapor sunar.
 
 ## Nerede kullanılır?
 
@@ -29024,7 +28976,6 @@ Multi-agent orchestration, karmaşık görevleri daha küçük alt adımlara bö
 
 ## Nasıl çalışır?
 
-Merkezi veya dağıtık bir orkestratör katmanı, gelen görevi analiz eder ve uygun ajanlara iş atar. Ajanlar çalışma esnasında durum bilgilerini orkestratöre raporlar ve çıkan sonuçlar birleştirilerek nihai yanıt oluşturulur. Hata durumlarında orkestratör görevi başka bir ajana yönlendirebilir.
 
 ## Nerede kullanılır?
 
@@ -30253,7 +30204,6 @@ Bu kurum, küresel ağ trafiğini dinleyerek veya analiz ederek veri toplar. Top
 
 ## Nerede kullanılır?
 
-Siber güvenlik analizlerinde, veri gizliliği tartışmalarında ve uluslararası ağ güvenliği raporlarında karşınıza çıkar.
 
 ## Sık karıştırılanlar
 
@@ -30483,7 +30433,6 @@ Sistemlerin açıklarını bulmak için saldırgan gibi düşünerek güvenlik t
 
 ## Tanım
 
-Saldırgan güvenlik becerileri, bir yazılımın veya ağın zayıf noktalarını, kötü niyetli kişiler keşfetmeden önce bulmayı hedefler. Bu süreçte sistemin savunma duvarlarını aşmaya çalışarak güvenlik açıklarını raporlarsınız. Bu yaklaşım, sadece savunma yapmak yerine saldırı yöntemlerini öğrenerek daha güçlü koruma kalkanları oluşturmanızı sağlar.
 
 *Bir kaleyi korumakla görevli bir muhafızın, kalenin duvarlarına gizlice tırmanmaya çalışarak zayıf noktaları tespit etmesine benzer.*
 
@@ -30540,7 +30489,6 @@ Office suite (Türkçe karşılığıyla **ofis paketi**), belge, tablo ve sunum
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
-**İş:** Rapor ve bütçe tabloları.
 **Eğitim:** Ödev ve sunum.
 **Kişisel:** Mektup ve liste.
 
@@ -30555,7 +30503,6 @@ Parçalar:
 Uyumluluk notu: Açık format (ODF) ile kapalı format (OOXML) arası geçişte biçim kayabilir. Toplu dönüştürme örneği:
 
 ```
-soffice --headless --convert-to pdf rapor.docx
 ```
 
 Bulut sürümler kurulum istemez, çevrimdışı çalışma sınırlıdır.
@@ -31482,11 +31429,9 @@ OpenExecutive, kurumsal süreçleri otomatikleştiren açık kaynak yönetim kat
 
 ## Tanım ve Kelime Kökeni
 
-"Open" **açık**, "executive" ise **yönetici** demektir. Karar, raporlama ve operasyon akışlarını kurallara bağlar. Rutin yükü alır, stratejik kararı insana bırakır.
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
-**Rapor:** Otomatik özet ve dağıtım.
 **Onay:** Kurala göre yönlendirme.
 **İzleme:** Sapma uyarısı.
 
@@ -32740,7 +32685,6 @@ Bir PDF Inspector aracı sadece metin okumaz; belgenin teknik sağlığını şu
 |---|---|---|---|
 | **Amaç** | Belgeyi ekrana çizmek | Metin ve tabloları çekmek | Yapısal bütünlüğü ve güvenliği denetlemek |
 | **Hedef Kitle** | Son kullanıcılar | Veri analistleri, LLM/RAG geliştiricileri | Güvenlik araştırmacıları, yayıncılar, mühendisler |
-| **Çıktı** | Pikseller / Görsel çıktı | JSON, CSV, ham metin | Nesne ağacı, hata raporu, güvenlik skoru |
 | **Tipik Araçlar** | Adobe Acrobat Reader, Chrome | PyPDF, pdfplumber, Tika | veraPDF, qpdf, pdf-parser |
 
 ## 4. Geliştiriciler ve Sistem Yöneticileri İçin Popüler Araçlar
@@ -32859,7 +32803,6 @@ Sızma testi olarak da bilinen bu yöntem, bir bilgisayar sistemindeki zayıf no
 
 ## Nasıl çalışır?
 
-Uzmanlar önce sistemin haritasını çıkarır, ardından zayıf noktaları belirler ve bunları istismar etmeye çalışarak güvenlik açıklarını raporlar.
 
 ## Nerede kullanılır?
 
@@ -34091,7 +34034,6 @@ Program 1987 yılında Forethought şirketinden doğdu, kısa süre sonra Micros
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
-**İş toplantıları:** Çeyrek raporları ve proje durum sunumları.
 **Okul:** Ödev ve tez savunmaları.
 **Konferanslar:** Açılış konuşmaları ve paneller.
 **Eğitim:** Ders anlatım setleri.
@@ -34208,7 +34150,6 @@ Microsoft PowerPoint olmadan da PPTX dosyalarını görüntülemek, düzenlemek 
 
 - **PPTX to PDF:** Sunumu başka cihazlarda açarken yazı tiplerinin kaymasını veya mizanpajın bozulmasını önlemek için en güvenli yol PDF formatına dönüştürmektir.
 - **Programlama ile PPTX Üretimi:**
-  - **Python (`python-pptx`):** Veritabanı raporlarını, analiz grafiklerini veya otomatik brifingleri doğrudan kod üzerinden slaytlara dökebilir.
   - **Node.js (`pptxgenjs`):** Web uygulamalarından dinamik sunum dosyaları üretmek için kullanılır.
   - **Yapay Zekâ ile Üretim:** Gamma, Beautiful.ai gibi üretken yapay zekâ araçları, metin komutlarından dakikalar içinde profesyonel PPTX dosyaları oluşturabilmektedir.
 
@@ -34970,7 +34911,6 @@ Yapay zekâdan en iyi sonucu almak için verilen komutları optimize etme sanat�
 
 Prompt mühendisliği, yapay zekâdan en doğru, yaratıcı veya spesifik yanıtı alabilmek için komutları yapılandırma becerisidir. İyi bir komut, yapay zekânın bağlamı doğru anlamasını ve hedeflenen çıktıyı üretmesini sağlar.
 
-*Şöyle düşünün: Bir asistana talimat vermek gibidir. 'Bana bir rapor yaz' demek yerine, 'Sen bir pazarlama uzmanısın, şu verileri kullanarak 300 kelimelik, profesyonel ve ikna edici bir özet yaz' demek çok daha kaliteli bir sonuç verir.*
 
 ## Nasıl çalışır?
 
@@ -36301,7 +36241,6 @@ Red Team, organizasyonların savunma kapasitelerini ölçmek için gerçek bir s
 
 ## Nasıl çalışır?
 
-Saldırı yüzeyini analiz ederek işe başlar ve sosyal mühendislikten yazılım açıklarının istismarına kadar birçok yöntem kullanır. Gerçek tehdit aktörlerinin güncel taktiklerini taklit ederek savunmayı zorlar. Çalışma tamamlandığında tespit edilen zafiyetleri ve çözüm önerilerini raporlar.
 
 ## Nerede kullanılır?
 
@@ -36360,7 +36299,6 @@ Test düzeni:
 
 **Kapsam:** Neyin test edilip neyin yasak olduğu yazılır.
 **Senaryo:** Kimlik avı, yetki aşımı, zararlı girdi.
-**Kayıt:** Her adım kanıtıyla raporlanır.
 **Kapanış:** Açıklar kapatılıp test tekrarlanır.
 
 Örnek kontrol listesi:
@@ -36393,7 +36331,6 @@ Standart testler yaratıcı saldırıyı yakalayamaz. İnsan aklı makinenin gö
 
 **Yapay zekâda nasıl uygulanır?**
 
-Modele kural çiğnetmeye çalışan sorular sorulur, geçen ve kalan yanıtlar raporlanır.
 
 **Kim yapar?**
 
@@ -36486,7 +36423,6 @@ Yapay zekâ algoritmaları veya kural tabanlı sistemler, doküman içindeki has
 
 ## Nerede kullanılır?
 
-Hukuk davalarında delil dosyaları paylaşılırken, sağlık kayıtları anonimleştirilirken ve kamuya açık raporlar yayımlanırken kullanılır.
 
 ## Sık karıştırılanlar
 
@@ -36979,7 +36915,6 @@ Remote runtime, bir uygulamanın ihtiyaç duyduğu işlemci, bellek ve kütüpha
 
 ## Nasıl çalışır?
 
-Yerel istemciniz veya kod editörünüz, ağ üzerinden uzak sunucuya bağlanır ve çalıştırılacak kod parçalarını aktarır. Uzak ortamda bulunan konteyner veya sanal makine, bu komutları kendi yalıtılmış ortamında işler. Ortaya çıkan konsol çıktıları, hata raporları veya veri sonuçları anlık olarak yerel ekranınıza geri iletilir.
 
 ## Nerede kullanılır?
 
@@ -37181,13 +37116,11 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ## Tanım
 
-Bu yazılımlar sadece bir soruya cevap vermekle kalmaz; birden fazla kaynağı tarar, bilgileri karşılaştırır ve sonunda size düzenli bir rapor sunar. Bir konuyu öğrenmek için saatlerce sekme açıp okumak yerine, bu ajanlara görevi verirsiniz ve onlar süreci yönetir.
 
 *Sizin yerinize kütüphaneye gidip, onlarca kitabı okuyup, en önemli kısımları not alıp size özetleyen çalışkan bir asistan gibidir.*
 
 ## Nasıl çalışır?
 
-Bir araştırma konusu girersiniz, ajan internette arama yapar, bulduğu sayfaları okur ve elde ettiği verileri bir rapor haline getirir.
 
 ## Nerede kullanılır?
 
@@ -37501,7 +37434,6 @@ Yapay zekâyı insan geri bildirimleriyle eğiten bir iyileştirme sürecidir.
 
 RLHF, yapay zekânın verdiği yanıtların insanlar tarafından puanlanarak modelin daha güvenli ve yardımcı hale getirilmesidir. Bu süreç, modelin sadece bilgili değil aynı zamanda insan tercihlerine uygun davranmasını sağlar.
 
-*Şöyle düşünün: Bir stajyere işi öğretmek gibidir. Stajyer bir rapor hazırlar, siz de 'bu kısım çok iyi ama şu üslubu değiştir' diyerek onu eğitirsiniz. Zamanla stajyer sizin neyi beğeneceğinizi öğrenir.*
 
 ## Nasıl çalışır?
 
@@ -38552,7 +38484,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 ## Nerede kullanılır?
 
-Fiyat karşılaştırma sitelerinde, haber derleme platformlarında, veri bilimi projelerinde ve pazar araştırması raporlarında sıklıkla kullanılır.
 
 ## Sık karıştırılanlar
 
@@ -38899,7 +38830,6 @@ Yazılım veya ağ sistemlerindeki güvenlik açıklarını otomatik olarak tesp
 
 ## Tanım
 
-Bir güvenlik tarayıcısı, dijital sistemlerinizi bir dedektif gibi inceler. Sisteminizdeki kapıları veya pencereleri açık bırakıp bırakmadığınızı kontrol eder ve olası siber saldırılara karşı zayıf noktalarınızı size raporlar. Bu araçlar, karmaşık yazılım kodlarını veya ağ trafiğini tarayarak insan gözünün kaçırabileceği hataları bulur.
 
 *Sanki evinize girmeden önce tüm kapı kilitlerini ve camları kontrol eden profesyonel bir güvenlik uzmanı gibidir.*
 
@@ -40875,7 +40805,6 @@ Elektrik veya su tüketimini anlık olarak ölçüp verileri merkeze dijital yol
 
 ## Tanım
 
-Eski tip sayaçların üzerini okumak için görevlilerin kapı kapı gezdiği dönemi hatırlarsınız. Akıllı sayaçlar ise bu süreci tamamen dijitalleştirir. Kaynak kullanımınızı saatlik hatta dakikalık bazda takip edip ilgili kuruma kablosuz olarak raporlar.
 
 *Evdeki su borularına takılmış, ne kadar su harcadığınızı sürekli merkeze fısıldayan mini bir muhabir gibidir.*
 
@@ -41794,7 +41723,6 @@ SQL, **Structured Query Language** (Yapılandırılmış Sorgu Dili) ifadesinin 
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
-**Veri analisti:** Satış tablosundan son ayın raporunu çeker.
 **Geliştirici:** Uygulamasının okuduğu kayıtları gözle denetler.
 **Veritabanı yöneticisi:** Yedekleri, kullanıcıları ve izinleri yönetir.
 
@@ -42629,7 +42557,6 @@ Ana bir yapay zekâ sisteminin yönetimi altında, daha küçük ve özel görev
 
 ## Tanım
 
-Alt-ajanlar, karmaşık bir sorunu çözmek için büyük bir yapay zekâ sisteminin görevleri parçalara bölüp delegasyon yapmasıyla ortaya çıkar. Her alt-ajan, sadece kendi uzmanlık alanına odaklanır ve ana ajana rapor verir. Bu yapı, yapay zekânın çok daha karmaşık işleri hata yapmadan yönetmesini sağlar.
 
 *Bir orkestra şefinin, keman grubunu veya nefesli çalgıları ayrı ayrı yönetip sonunda uyumlu bir senfoni ortaya çıkarması gibidir.*
 
@@ -44078,11 +44005,9 @@ Telemetry (Türkçe karşılığıyla **uzaktan ölçüm**), yazılım ve cihazl
 
 ## Tanım ve Kelime Kökeni
 
-Sözcük, Yunanca **tele** (uzak) ve **metron** (ölçü) köklerinden gelir. Uygulamalar, yazılımın nasıl çalıştığına dair raporları geliştiriciye gönderir: Hangi özellik çok kullanılıyor, uygulama nerede çöküyor. Kullanıcı için genellikle arka planda sessizce akan bir veri akışıdır.
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
-**Hata ayıklama:** Çökme raporlarının otomatik toplanması.
 **Ürün kararı:** Az kullanılan düğmenin sadeleştirilmesi.
 **Performans:** Açılış süresinin sürüm sürüm izlenmesi.
 
@@ -44440,7 +44365,6 @@ Testing framework (Türkçe karşılığıyla **test çatısı**), test yazıp k
 
 ## Tanım ve Kelime Kökeni
 
-"Framework" **çatı** demektir. Tek tek komut yazmak yerine kurallar ve koşucu hazır gelir. Sonuç raporlanır, hata işaretlenir. Test düzeni standartlaşır.
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
@@ -44454,7 +44378,6 @@ Parçalar:
 
 **Koşucu (Runner):** Testleri bulup çalıştırır.
 **İddia (Assertion):** Beklenenle gerçek kıyaslanır.
-**Rapor:** Geçen ve kalan listesi.
 
 Örnek:
 
@@ -45088,7 +45011,6 @@ Time Series Database, verilerin zaman damgasıyla birlikte kaydedildiği ve sani
 
 ## Nasıl çalışır?
 
-Sistemler belirli aralıklarla durum raporu gönderir ve bu veritabanı bu raporları zamana göre sıralı bir şekilde diskine yazar. Sorgulama yaparken geçmişe dönük trendleri ve anlık değişimleri çok hızlı bir şekilde grafikleştirmenize olanak tanır.
 
 ## Nerede kullanılır?
 
@@ -47292,7 +47214,6 @@ Piyasadaki geçici heyecanlara kapılmadan, bir şirketin veya varlığın temel
 
 ## Nasıl çalışır?
 
-Şirketin finansal raporları, borçları ve gelecekteki potansiyeli analiz edilerek gerçek değeri hesaplanır.
 
 ## Nerede kullanılır?
 
@@ -48448,7 +48369,6 @@ Vulnerability scanning (Türkçe karşılığıyla **zafiyet tarama**), açıkla
 
 ## Tanım ve Kelime Kökeni
 
-"Vulnerability" **zafiyet** demektir. Sürümler ve ayarlar tehdit veritabanıyla kıyaslanır, açıklar raporlanır. Dijital devriye görevidir.
 
 ## Gündelik Hayatta Nasıl Bilinir ve Kullanılır?
 
@@ -51504,7 +51424,6 @@ markitdown belge.pdf > belge.md
 
 Girdi
 
-rapor.pdf · sunum.pptx · tablo.xlsx
 
 Çıktı
 
@@ -54489,7 +54408,6 @@ pnpm dev
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Bir yapay zekâ yöneticisi gibi davranarak, belirlediğim ana iş hedefine ulaşmak için gerekli olan alt görevleri tanımla, bu görevleri uygun ajanlara ata, bütçe sınırlarını belirle ve yapılan çalışmaları düzenli olarak raporlayarak süreçteki ilerlemeyi kontrol et.
 
 Depo: https://github.com/paperclipai/paperclip. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -57591,7 +57509,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 # Yapay zekâ ajanları ile operasyon yönetimi
 
-LobeHub, yapay zekâ ajanlarını işe alma, zamanlama ve raporlama süreçleriyle yöneterek 7 gün 24 saat çalışan bir yapay zekâ ekibi operasyonu (AI team operations) oluşturmayı sağlıyor. Platform, farklı ajanları tek bir merkezden organize ederek iş akışlarını otomatize eden bir yönetici arayüzü sunuyor.
 
 - ★ 86.435
 - TypeScript
@@ -57738,7 +57655,6 @@ npm run dev
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-MiroFish aracını kullanarak bir simülasyon başlatmak istiyorum. Öncelikle .env dosyamı yapılandırmam gerekiyor; LLM API anahtarımı ve Zep Cloud bilgilerimi bu dosyaya nasıl doğru şekilde eklerim? Ardından, elimdeki veri setini veya hikaye metnini sisteme yükleyerek ajanların etkileşime geçeceği bir dijital dünya oluşturmak için hangi adımları izlemeliyim? Simülasyonun sonuçlarını ve tahmin raporunu en verimli şekilde nasıl alabilirim?
 
 Depo: https://github.com/666ghj/MiroFish. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -58448,7 +58364,6 @@ Cloudflare tarafından geliştirilen security-audit-skill, kodlama ajanlarının
 
 - Kod tabanında çok aşamalı güvenlik taraması yapar
 - Bulguları bağımsız doğrulama ile onaylar
-- Standartlaştırılmış güvenlik raporları oluşturur
 
 ## Kurulum
 
@@ -58471,7 +58386,6 @@ npx skills add https://github.com/cloudflare/security-audit-skill \
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Bu kod tabanı için kapsamlı bir güvenlik denetimi başlat. Mimariyi haritalandırarak giriş noktalarını belirle, ardından güvenlik açıklarını tespit etmek için çok aşamalı bir tarama gerçekleştir. Bulduğun her bir güvenlik açığı adayını bağımsız bir doğrulama sürecinden geçirerek doğrulanmış, doğrulanması gereken veya reddedilmiş olarak sınıflandır. Sonuçları yapılandırılmış bir formatta raporla ve tüm bulguları projenin güvenlik standartlarına göre belgele.
 
 Depo: https://github.com/cloudflare/security-audit-skill. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -58980,7 +58894,6 @@ Strix, uygulamalardaki güvenlik açıklarını tespit etmek ve gidermek için t
 ## Ne kazandırır?
 
 - Uygulamalardaki zafiyetleri otomatik tespit eder
-- Kanıtlanabilir güvenlik raporları oluşturur
 - CI/CD süreçlerine entegre edilebilir
 
 ## Kurulum
@@ -59003,7 +58916,6 @@ strix --target ./app-directory
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Strix aracını kullanarak belirlediğim hedef üzerinde kapsamlı bir güvenlik taraması gerçekleştir. Taramayı başlatırken gerekli API anahtarlarımı yapılandır ve bulguları doğrulanabilir kanıtlarla birlikte raporla. Uygulama dizinimdeki veya belirttiğim URL üzerindeki zafiyetleri analiz ederek, bulguları ve çözüm önerilerini içeren detaylı bir rapor sun.
 
 Depo: https://github.com/usestrix/strix. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -59449,7 +59361,6 @@ Büyük dil modelleri (large language models) ile desteklenen bu sistem, çok ka
 
 ## Ne kazandırır?
 
-- Çok kaynaklı piyasa verileriyle otomatik yatırım raporları
 - Mesajlaşma uygulamalarına anlık bildirim desteği
 - Kişiselleştirilmiş portföy için görselleştirilmiş paneller
 
@@ -59465,7 +59376,6 @@ python main.py
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Sen profesyonel bir finansal analiz asistanısın. Paylaştığım borsa verilerini, teknik göstergeleri ve güncel haber akışlarını kullanarak yatırım kararlarını destekleyecek bir rapor hazırla. Analizinde; temel verileri, piyasa trendlerini, olası riskleri ve büyüme potansiyeli taşıyan katalizörleri belirgin bir şekilde vurgula. Çıktıyı, yatırımcının hızlıca aksiyon alabileceği şekilde net, objektif ve görselleştirilmiş bir tablo formatında sun.
 
 Depo: https://github.com/ZhuLinsen/daily_stock_analysis. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -65428,7 +65338,6 @@ iFixAi, yapay zekâ ajanlarının kendilerine verilen görevleri doğru şekilde
 ## Ne kazandırır?
 
 - Yapay zekâ ajanlarinizin görevlerini dogru yapip yapmadigini test eder.
-- Iki dakikadan kisa sürede ayrintili analiz raporu sunar.
 - Sistem açiklarini ve gözden kaçan hatalari önceden yakalar.
 
 ## Kurulum
@@ -65457,7 +65366,6 @@ ifixai run                      # no flags needed; reports land in ./ifixai-resu
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Yapay zekâ ajanimin dogru çalisip çalisgini ve hedeflere ulasip ulasmadigini denetlemek istiyorum. Bu amaçla iFixAi adli araci kullanarak gerekli testleri yap ve sonuçlari raporla.
 
 Depo: https://github.com/ifixai-ai/iFixAi. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -66823,7 +66731,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 # Finansal hizmetler için yapay zekâ şablonları
 
-Anthropic tarafından yayınlanan bu Python kütüphanesi, finansal hizmetler sektörüne yönelik yapay zekâ uygulamaları geliştirmek için hazır şablonlar ve kod örnekleri sunuyor. Finansal veri analizi ve raporlama süreçlerini otomatikleştirmek isteyen geliştiricilere rehberlik etmeyi amaçlıyor.
 
 - ★ 41.295
 - GitHub Trending · 2026-09-21
@@ -66863,7 +66770,6 @@ Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli ara
 
 Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
 
-- **Kimin için:** Finans sektöründe veri analizi ve raporlama süreçlerini otomatikleştirmek isteyen geliştiriciler.
 - **Lisans:** Apache-2.0
 
 ## Bağlantılar
@@ -66998,7 +66904,6 @@ Maigret, kullanıcı adlarını temel alarak 3000'den fazla internet sitesi üze
 
 - 3000'den fazla sitede kullanıcı adı bazlı tarama yapar.
 - Kişilere dair detaylı dijital ayak izi dosyası oluşturur.
-- Elde edilen verileri görselleştirir ve raporlar sunar.
 
 ## Kurulum
 
@@ -67022,7 +66927,6 @@ maigret kullanici-adi
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Maigret aracını kullanarak hedef bir kullanıcı adı üzerinde kapsamlı bir dijital ayak izi taraması yapmak istiyorum. Lütfen bu kullanıcı adının 3000'den fazla internet sitesindeki varlığını kontrol etmemi sağlayacak temel komutu ve elde ettiğim verileri raporlamam için kullanabileceğim parametreleri açıkla.
 
 Depo: https://github.com/soxoj/maigret. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -68252,7 +68156,6 @@ GoogleTest ve GoogleMock, modern C++ projelerinde birim testleri, sahte nesneler
 - **Gelişmiş Mock altyapısı (GoogleMock):** Bağımlılıkları izole etmek için MOCK_METHOD ile arayüzleri kolayca taklit edebilme ve çağrı beklentilerini tanımlama.
 - **Parametrik test yeteneği:** Aynı test mantığını onlarca farklı girdi ve veri kümesi üzerinde tek bir şablonla otomatik olarak tekrarlayabilme.
 - **Çoklu platform ve thread güvenliği:** Linux, macOS ve Windows ortamlarında thread-safe mimari ve ölüm testleri (death tests) ile çökme senaryolarını doğrulama.
-- **CI/CD ve raporlama entegrasyonu:** JUnit uyumlu XML ve JSON çıktı formatları ile GitHub Actions, Jenkins ve GitLab CI boru hatlarıyla kusursuz entegrasyon.
 
 ## Kurulum
 
@@ -70203,7 +70106,6 @@ Trivy, Aqua Security ve açık kaynak topluluğu tarafından geliştirilen, mode
 
 - **Trivy DB ve yerel önbellek:** NVD, GitHub Advisory Database, Red Hat, Debian, Ubuntu ve Alpine güvenlik bültenlerini içeren hafif bir veritabanı önbelleğini otomatik indirir. Taramalar bu yerel önbellek üzerinden yapıldığı için ağ kısıtlaması olan ortamlarda dahi ışık hızında çalışır.
 - **Statik katman analizi:** Konteyner imajlarını çalıştırmadan veya Docker daemon'a ihtiyaç duymadan doğrudan OCI katmanlarını ayrıştırır. Bu yaklaşım tarama sürecinde sistem güvenliğini riske atmaz.
-- **IaC motoru ve Rego politikaları:** Altyapı şablonlarını Open Policy Agent (OPA) uyumlu kurallarla denetler. Güvenli olmayan açık portlar veya root yetkisiyle çalışan servisler anında raporlanır.
 - **SBOM standartlaşması:** Paket yöneticisi kilit dosyalarını (package-lock.json, poetry.lock, Cargo.lock vb.) tarayarak uygulamanızın bağımlılık haritasını eksiksiz çıkarır.
 
 ## DevSecOps ve CI/CD boru hattı entegrasyonu
@@ -70211,8 +70113,6 @@ Trivy, Aqua Security ve açık kaynak topluluğu tarafından geliştirilen, mode
 Trivy, modern yazılım dağıtım süreçlerinde bir kalite kapısı (quality gate) olarak konumlandırılır. Güvenlik açıklarının üretime sızmasını engellemek için CI/CD aşamasında belirli ciddiyet eşikleri tanımlanabilir:
 
 - **Erken aşama geri bildirimi:** Geliştiriciler kodlarını uzak depoya göndermeden önce yerel ortamlarında Trivy çalıştırarak açık kaynak kütüphanelerindeki zafiyetleri anında görür.
-- **Otomatik SARIF raporlama:** Üretilen SARIF çıktıları GitHub Code Scanning veya GitLab Security panolarına aktarılarak ekiplerin merkezi zafiyet takibi yapması sağlanır.
-- **Canlı küme denetimi (Trivy Operator):** Kubernetes ortamında çalışan iş yüklerini sürekli izleyerek yeni keşfedilen sıfırıncı gün (0-day) açıklarını anlık olarak raporlar.
 
 ## Kod bilmiyorsanız
 
@@ -70354,7 +70254,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 # Yapay zekâ destekli hata avcılığı yetenek paketi
 
-elementalsouls/Claude-BugHunter, hata ayıklama ve dış kırmızı takım (red-team) çalışmaları için Claude Code üzerinde çalışan bir yetenek paketi sunuyor. Python diliyle geliştirilen bu araç, 24 temel güvenlik açığı sınıfını kapsayan rapor desenleri ile altyapı saldırı matrislerini içeren kapsamlı bir içerik sağlıyor.
 
 - ★ 35.191
 - Python
@@ -70466,7 +70365,6 @@ docker compose up -d
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-PentAGI sistemini kullanarak hedef sistem üzerinde otonom bir sızma testi başlatmak istiyorum. Docker ortamında çalışan bu yapay zekâ ajanının, güvenlik açıklarını tespit etmesi, nmap ve sqlmap gibi araçları kullanarak tarama yapması ve bulguları detaylı bir rapor halinde sunması için gerekli iş akışını nasıl yapılandırabilirim?
 
 Depo: https://github.com/vxcontrol/pentagi. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -70544,7 +70442,6 @@ Context-mode, yapay zekâ kodlama ajanları için bağlam penceresi optimizasyon
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Yapay zekâ ajanım, bundan sonra veri işleme görevlerini doğrudan yapmak yerine, bu veriyi analiz edecek kodu yazıp çalıştırmanı istiyorum. Veri boyutunu minimize etmek için context-mode araçlarını kullan, oturum geçmişimi SQLite üzerinde tut ve sadece gerekli olan sonuçları bana raporla. Gereksiz açıklamalardan kaçınarak sadece kod üretimine ve verimli bağlam yönetimine odaklan.
 
 Depo: https://github.com/mksglu/context-mode. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -70701,7 +70598,6 @@ npm install -g @openai/codex
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Claude Code içerisinde Codex eklentisini kullanarak mevcut kodum üzerinde bir inceleme başlat ve bulguları raporla. Eğer karmaşık bir görev varsa, bunu /codex:rescue komutu ile Codex'e devret ve arka planda çalıştırarak ilerlemeyi /codex:status ile takip etmemi sağla.
 
 Depo: https://github.com/openai/codex-plugin-cc. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -73348,7 +73244,6 @@ NVIDIA tarafından geliştirilen SkillSpector, yapay zekâ ajanlarına ait yeten
 
 - Yapay zekâ ajan yeteneklerindeki güvenlik açıklarını ve kötü niyetli kalıpları tespit eder.
 - Statik analiz ve isteğe bağlı yapay zekâ değerlendirmesi ile iki aşamalı güvenlik taraması sunar.
-- Risk puanlaması ve detaylı raporlama ile ajanların güvenliğini doğrulamayı sağlar.
 
 ## Kurulum
 
@@ -77242,7 +77137,6 @@ Go diliyle geliştirilen hey, web sunucularının performansını ölçmek için
 
 - Web uygulamalarına kolayca istek yükü gönderir.
 - Eşzamanlı çalışan işçi sayısını ve toplam istek adetini belirler.
-- HTTP/2 uç noktalarını destekler ve sonuçları raporlar.
 
 ## Nasıl başlanır?
 
@@ -77347,7 +77241,6 @@ Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli ara
 
 Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
 
-- **Kimin için:** Raporlar, finansal belgeler veya araştırma makaleleri gibi yapılandırılmış metin verilerine hızlıca ihtiyaç duyan geliştiriciler için uygundur.
 - **Lisans:** MIT
 
 ## Bağlantılar
@@ -81677,7 +81570,6 @@ OpenAI tarafından geliştirilen codex-security, güvenlik açıklarını bulmak
 
 ## Ne kazandırır?
 
-- Güvenlik açıklarını tarayın ve raporlayın
 - Yama önerileri oluşturun
 - Tehdit modelleri kaydedin
 
@@ -81754,7 +81646,6 @@ Semantica, yapay zekâ sistemleri için bağlamsal veri yönetimi sağlayan çiz
 
 - Karar süreçlerini izlenebilir ve denetlenebilir kılar
 - Verileri ilişkisel bir bilgi çizgesine dönüştürür
-- Düzenlemelere uygun şeffaf raporlama sağlar
 
 ## Kurulum
 
@@ -81776,7 +81667,6 @@ semantica
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Semantica kullanarak verilerimi yapılandırılmış bir bilgi çizgesine dönüştür. Karar süreçlerimi izlenebilir hale getirmek için verileri ilişkisel bir yapıda tut, böylece yapay zekâ sistemimin aldığı kararların nedenlerini şeffaf bir şekilde denetleyebilir ve raporlayabilirim.
 
 Depo: https://github.com/semantica-agi/semantica. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -83676,7 +83566,6 @@ uvx --refresh --from "langgraph-cli[inmem]" --with-editable . --python 3.11 lang
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Open Deep Research aracını kullanarak [ARAŞTIRMA KONUNUZU BURAYA YAZIN] hakkında derinlemesine bir analiz yap. Araştırma sürecini planla, internet üzerinden verileri topla ve bulgularını sentezleyerek kapsamlı bir rapor oluştur.
 
 Depo: https://github.com/langchain-ai/open_deep_research. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -86131,7 +86020,6 @@ npm run desktop:dev
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Sen benim yapay zekâ asistanımsın. holaOS çalışma alanımı kullanarak dosyalarım, araçlarım ve uygulamalarım üzerinde çalışmanı istiyorum. Ortak hafızayı kullanarak geçmiş projelerimdeki bağlamı hatırla ve Claude Code veya Codex gibi ajanları entegre ederek görevlerimi gerçekleştir. Notion, Gmail ve Slack gibi bağlı hesaplarımdaki verileri kullanarak iş akışlarımı yönet, raporlar oluştur ve gerçek dosyalar (.xlsx, .pptx, .docx) halinde kaydet.
 
 Depo: https://github.com/holaboss-ai/holaOS. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -87589,7 +87477,6 @@ Checkstyle'ı yazılım geliştirme döngüsünün parçası haline getirmek kod
 
 - **GitHub Actions ile Pull Request Kapısı:** Her PR açıldığında checkstyle denetimini çalıştırarak standart dışı kodların ana dala girmesini engelleyin.
 - **IDE Entegrasyonu (IntelliJ & Eclipse):** Geliştiricilerin kod yazarken gerçek zamanlı stil uyarıları almasını sağlayarak geri bildirim döngüsünü hızlandırın.
-- **HTML ve XML Raporları Üretimi:** Kod tabanındaki teknik borcu ve stil ihlallerini grafik ve tablolar halinde raporlayarak arşivleyin.
 
 ## Kod bilmiyorsanız
 
@@ -88807,7 +88694,6 @@ Ever Gauzy, kurumsal kaynak planlama (ERP), müşteri ilişkileri yönetimi (CRM
 ## Ne kazandırır?
 
 - Kurumsal kaynak planlama ve müşteri ilişkileri yönetimi süreçlerini tek merkezden yönetin.
-- Çalışan performansını, zaman takibini ve proje süreçlerini detaylı raporlarla izleyin.
 - Finansal işlemler, envanter yönetimi ve satış süreçlerini modüler yapıyla dijitalleştirin.
 
 ## Nasıl başlanır?
@@ -89550,7 +89436,6 @@ pnpm dev
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-PI-Desktop üzerinde çalışıyorum. Yerel projelerimdeki kodları analiz etmen, dosyaları düzenlemen ve terminal komutlarını çalıştırman için sana yetki veriyorum. İşlemleri yaparken önce bir uygulama planı oluşturmanı, kritik değişikliklerde benden onay almanı ve tüm süreci şeffaf bir şekilde raporlamanı istiyorum. Kod yazarken mevcut proje yapısına sadık kal ve hata durumunda gerekli testleri yaparak ilerle.
 
 Depo: https://github.com/vastsa/PI-Desktop. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -90096,7 +89981,6 @@ ODS, kurumsal veri gizliliğini koruyarak güçlü yapay zekâ entegrasyonları 
 
 - **Gizli Şirket Belgeleriyle Çalışma:** Sözleşmeler, finansal tablolar ve kurum içi yazışmaları buluta çıkarmadan yerel RAG ile sorgulayın.
 - **Yerel Kod Analizi ve Geliştirme Asistanı:** Özel yazılım projelerinizi indeksleyerek VS Code veya Cursor üzerinde yerel yapay zekâ kod tamamlaması sağlayın.
-- **Otonom Veri İşleme Ajanları:** Yerel dosya sistemindeki raporları okuyup özetleyen ve format dönüştüren arka plan görevleri tanımlayın.
 
 ## Kod bilmiyorsanız
 
@@ -91676,7 +91560,6 @@ Hiring-agent, özgeçmişleri değerlendirmek ve puanlamak için tasarlanmış b
 
 - PDF formatındaki özgeçmişleri otomatik ayrıştırır.
 - GitHub verileriyle adayları zenginleştirir.
-- Adil ve açıklanabilir puanlama raporu sunar.
 
 ## Kurulum
 
@@ -91707,7 +91590,6 @@ python score.py /path/to/resume.pdf
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Bir işe alım uzmanı gibi davranarak, sağlanan özgeçmiş verilerini ve GitHub üzerindeki teknik katkıları analiz et. Adayın projelerini, teknik becerilerini ve iş deneyimlerini objektif kriterlere göre puanla. Puanlamanı yaparken adayın GitHub üzerindeki kod kalitesini, katkı sıklığını ve projelerinin gerçek dünya uygulamalarıyla olan ilgisini göz önünde bulundur. Sonuç olarak, adayın güçlü ve zayıf yönlerini belirten, şeffaf ve adil bir değerlendirme raporu oluştur.
 
 Depo: https://github.com/interviewstreet/hiring-agent. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -91984,7 +91866,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 # Matematiksel modelleme için yapay zekâ
 
-Matematiksel modelleme süreçlerini otomatikleştiren MathModelAgent, karmaşık problemleri çözerek doğrudan teslim edilebilir akademik makaleler üretiyor. Python tabanlı bu yazılım, veri analizi ve raporlama aşamalarını birleştirerek modelleme iş akışlarını hızlandırıyor.
 
 - ★ 6.483
 - Python
@@ -92000,7 +91881,6 @@ Matematiksel modelleme süreçlerini otomatikleştiren MathModelAgent, karmaşı
 ## Ne kazandırır?
 
 - Problemi analiz edip kod yazarak akademik makale oluşturur
-- Typst biçimlendirme diliyle profesyonel PDF raporları hazırlar
 - İnsan denetimli iş akışıyla hata payını en aza indirir
 
 ## Kurulum
@@ -92029,7 +91909,6 @@ claude: /1start-mathmodel 完成这个数学建模任务
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Sen bir matematiksel modelleme uzmanısın. MathModelAgent kullanarak verdiğim karmaşık problemi analiz et, gerekli matematiksel modelleri kur, Python kodlarını yazarak verileri analiz et ve sonuçları akademik bir makale formatında raporla. Çalışma boyunca Typst şablonlarını kullan, hata kontrollerini yap ve her aşamada profesyonel akademik standartlara bağlı kal.
 
 Depo: https://github.com/jihe520/MathModelAgent. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -92039,7 +91918,6 @@ Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli ara
 
 Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
 
-- **Kimin için:** Matematiksel modelleme yarışmalarına katılan veya akademik raporlama süreçlerini hızlandırmak isteyen araştırmacılar ve öğrenciler içindir.
 
 ## Bağlantılar
 
@@ -92237,7 +92115,6 @@ omh setup
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Hermes Agent üzerinde Oh My Hermes eklentisini kur ve yapılandır. Kurulum sürecinde işletim sistemi için uygun olan yükleyiciyi kullan, etkileşimli model kurulumunu tamamla, model zinciri görüşmesini yap ve doctor adımlarını çalıştır. Mevcut Hermes yapılandırmasını koruyarak sadece belgelenmiş kurulum değişikliklerini uygula ve işlem sonucunu raporla.
 
 Depo: https://github.com/rlaope/oh-my-hermes. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -93168,7 +93045,6 @@ autohedge
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-AutoHedge sistemini kullanarak bir yatırım stratejisi oluşturmak istiyorum. Sistemdeki Director Agent ile piyasa analizi yapmanı, Quant Agent ile teknik verileri değerlendirmeni ve Risk Management Agent ile pozisyon büyüklüğünü belirlemeni istiyorum. İşlemleri gerçekleştirmeden önce tüm risk analizlerini yapay zekâ tabanlı bu çerçeve üzerinden raporla.
 
 Depo: https://github.com/The-Swarm-Corporation/AutoHedge. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -93639,7 +93515,6 @@ npx wigolo doctor
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Wigolo kullanarak web üzerinde araştırma yap, verileri çek ve bulgularını kaynak göstererek sentezle. İşlemleri gerçekleştirirken yerel öncelikli (local-first) çalışma prensibine sadık kal, API anahtarı gerektirmeyen temel araçları kullan ve elde ettiğin sonuçları yapılandırılmış bir şekilde raporla.
 
 Depo: https://github.com/KnockOutEZ/wigolo. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -93718,7 +93593,6 @@ AIPOCH tarafından geliştirilen Open Science, bilimsel araştırmalar için yer
 ## Ne kazandırır?
 
 - Python ve R kodlarını çalıştırarak tekrarlanabilir bilimsel analizler yapın
-- Bilimsel veri kaynaklarına bağlanarak otomatik raporlar, tablolar ve grafikler oluşturun
 - Yerel tabanlı yapay zekâ ajanlarıyla literatür taramasından simülasyona kadar tüm süreci yönetin
 
 ## Kurulum
@@ -94085,7 +93959,6 @@ Apache Maven, Java tabanlı projelerde yazılım oluşturma süreçlerini yönet
 
 - Yazılım oluşturma süreçlerini standartlaştırır
 - Proje nesne modeli ile merkezi yönetim sağlar
-- Raporlama ve dokümantasyon süreçlerini yönetir
 
 ## Kurulum
 
@@ -94308,7 +94181,6 @@ Python tabanlı User-Scanner, tek bir kullanıcı adı veya e-posta üzerinden 4
 - **Geniş platform kapsamı:** GitHub, Reddit, Twitter, Steam, Telegram ve 465'i aşkın sitede tek seferde hesap varlığı doğrulama.
 - **Asenkron yüksek hızlı tarama:** asyncio ve aiohttp tabanlı mimarisiyle yüzlerce hedefi saniyeler içinde paralel sorgulama.
 - **Yanlış pozitif filtreleme:** HTTP durum kodlarının yanı sıra yanıt gövdesindeki hata metinlerini doğrulayan akıllı tespit mekanizması.
-- **JSON ve CSV rapor dışa aktarma:** Analiz sonuçlarını adli bilişim ve güvenlik raporlarında kullanılmak üzere yapılandırılmış formatlarda kaydetme.
 - **Gizlilik ve yerel yürütme:** Hiçbir sorguyu üçüncü taraf sunuculara göndermeden tamamen yerel makineden çalıştırma imkânı.
 
 ## Kurulum
@@ -94419,7 +94291,6 @@ Hyperresearch, internet üzerindeki verileri toplayan, analiz eden ve bunları k
 
 - Tek bir komutla 250'den fazla kaynağı tarar ve doğrular.
 - Elde edilen bilgileri kalıcı ve aranabilir bir bilgi tabanında saklar.
-- Akademik ve teknik kaynakları çapraz sorgulayarak tarafsız raporlar üretir.
 
 ## Kurulum
 
@@ -94434,7 +94305,6 @@ pip install hyperresearch && hyperresearch install
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Sen bir derin araştırma uzmanısın. Hyperresearch aracını kullanarak [ARAŞTIRMA KONUNUZU BURAYA YAZIN] hakkında kapsamlı bir rapor hazırla. Araştırma sürecinde tarafsız kal, tüm iddiaları kaynaklarla doğrula ve elde ettiğin verileri kalıcı bilgi tabanına ekle. Raporu oluştururken akademik ve teknik kaynakları önceliklendir, çelişkili bilgileri analiz et ve sonuçları net bir şekilde özetle.
 
 Depo: https://github.com/jordan-gibbs/hyperresearch. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -94444,7 +94314,6 @@ Başlamadan önce hangi işletim sisteminde çalıştığımızı ve gerekli ara
 
 Her adımın sonunda ekranda ne görmem gerektiğini söyle. Bir hata oluşursa hata mesajını sana olduğu gibi yapıştıracağım, birlikte düzeltelim.
 
-- **Kimin için:** Karmaşık konularda çok sayıda kaynağı hızla tarayıp güvenilir ve düzenli raporlar elde etmek isteyen araştırmacılar ve yazarlar içindir.
 - **Lisans:** MIT
 
 ## Bağlantılar
@@ -94570,7 +94439,6 @@ NVIDIA tarafından geliştirilen SkillEvaluator, yapay zekâ ajanlarının yeten
 
 - Yapay zekâ ajan yeteneklerinin kalitesini kontrol eder
 - Ajan becerilerinin görev sonuçlarına etkisini ölçer
-- Katmanlı çerçeve ile ayrıntılı raporlar sunar
 
 ## Kurulum
 
@@ -96788,7 +96656,6 @@ Spotify tarafından geliştirilen portal-ai-plugins, Spotify Portal sistemini Cl
 ## Ne kazandırır?
 
 - yazilim katalogunda dogal dille arama yapin
-- servis ozetleri ve durum raporlari uretin
 - portal islemlerini guvenli sekilde calistirin
 
 ## Nasıl başlanır?
@@ -97123,7 +96990,6 @@ TreScout her gün GitHub, Hacker News ve Hugging Face'te öne çıkanları Türk
 
 # Yapay zekâ ile otomatik sızma testi
 
-VulnClaw, yapay zekâ ajanları (AI agents) ve model bağlam protokolü (Model Context Protocol) araç zincirini kullanarak sızma testi süreçlerini otomatize ediyor. Araç, doğal dil komutlarını işleyerek bilgi toplama, zafiyet tarama, istismar ve raporlama adımlarını uçtan uca gerçekleştiriyor.
 
 - ★ 2.646
 - Python
@@ -97139,7 +97005,6 @@ VulnClaw, yapay zekâ ajanları (AI agents) ve model bağlam protokolü (Model C
 
 - Doğal dil komutlarıyla uçtan uca sızma testi
 - Hedef odaklı otonom güvenlik taraması
-- Otomatik raporlama ve Python PoC üretimi
 
 ## Kurulum
 
@@ -97175,7 +97040,6 @@ vulnclaw run <target>
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Sen bir sızma testi uzmanısın. VulnClaw aracını kullanarak hedef sistem üzerinde bilgi toplama, zafiyet tarama ve istismar adımlarını gerçekleştir. İşlemleri yaparken hedef odaklı求解 (solve) motorunu kullan, bulgularını doğrula ve süreç sonunda yapılandırılmış bir rapor ile Python tabanlı PoC kodunu oluştur. Her aşamada elde ettiğin gerçek verileri temel alarak ilerle ve varsayımlardan kaçın.
 
 Depo: https://github.com/Unclecheng-li/VulnClaw. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -97822,7 +97686,6 @@ clodds start
 
 Yapay zekâ ajanınıza (Claude Code · Codex · Antigravity) yapıştırın
 
-Sen bir ticaret asistanısın. CloddsBot kullanarak kripto para piyasaları ve tahmin platformları üzerinde 118'den fazla stratejiyle analiz yapmanı istiyorum. Risk yönetimi kurallarını uygulayarak, belirlediğim bütçe dahilinde otomatik alım satım işlemlerini yönet ve piyasa verilerini izleyerek bana rapor sun.
 
 Depo: https://github.com/alsk1992/CloddsBot. Kurulum ve çalıştırmada bu deponun README dosyasındaki resmî talimatları esas al.
 
@@ -98386,7 +98249,6 @@ Harvey Labs, hukuk alanındaki görevleri destekleyen yapay zekâ ajanlarının 
 
 ## Nasıl başlanır?
 
-Başlamak için GitHub sayfasındaki dokümanlar arasında yer alan docs/tutorial.md dosyasını inceleyin. Bu rehber, bir birleşme ve satın alma veri odası görevini uçtan uca nasıl yöneteceğinizi, kurulumdan rapor incelemeye kadar tüm adımlarıyla anlatmaktadır.
 
 - [Resmî kaynak →](https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark)
 

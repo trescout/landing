@@ -45,3 +45,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://trescout.com/sitemap.xml
+Disallow: /reports/
+Disallow: /en/reports/
+Disallow: /fr/reports/
+Disallow: /pt/reports/
+Disallow: /es/reports/
+Disallow: /de/reports/
