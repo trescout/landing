@@ -46,7 +46,6 @@ Weil es komplexe Aufgaben in Sekundenschnelle erledigen kann und dabei Daten ver
 - [Machine Learning for Trading](https://trescout.com/de/discover/machine-learning-for-trading/)
 - [Higgsfield](https://trescout.com/de/discover/higgsfield/)
 - [Bonsai-demo](https://trescout.com/de/discover/bonsai-demo/)
-- [Maths Cs AI Compendium](https://trescout.com/de/discover/maths-cs-ai-compendium/)
 
 Diese Erklärung wurde für TreScout mit KI in einfacher Sprache verfasst und **maschinell übersetzt** aus dem türkischen Original · maßgeblich ist die türkische Fassung. Wenn etwas falsch oder unvollständig wirkt, schreiben Sie an [hello@trescout.com](mailto:hello@trescout.com). [Auf Türkisch lesen →](https://trescout.com/dictionary/machine-learning/)
 

@@ -22,12 +22,6 @@
           "url": "https://github.com/chenyme/grok2api",
           "summary": "Dieses Gateway (API-Gateway) wurde für die Plattformen Grok Build, Grok Web und Grok Console entwickelt und vereint die Verwaltung mehrerer Konten in einem einzigen Zentrum. Das in der Go-Sprache geschriebene Tool bietet eine verwaltbare Benutzeroberfläche, indem es den Benutzerzugriff auf verschiedene Grok-Dienste standardisiert.",
           "meta": "Go · ★ 5.927 · +186 heute"
-        },
-        {
-          "title": "HenryNdubuaku/maths-cs-ai-compendium",
-          "url": "https://github.com/HenryNdubuaku/maths-cs-ai-compendium",
-          "summary": "Maths-cs-ai-compendium bietet eine umfassende Sammlung von Ressourcen zu Mathematik, Informatik und künstlicher Intelligenz für Ingenieure, die sich auf künstliche Intelligenz und maschinelles Lernen spezialisieren möchten. Dieses Repository dient als strukturierter Studienführer zur Stärkung der theoretischen Grundlagen und zur Entwicklung forschungstechnischer Fähigkeiten.",
-          "meta": "TypeScript · ★ 5.424 · +112 heute"
         }
       ]
     },

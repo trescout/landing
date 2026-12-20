@@ -88,12 +88,6 @@
           "url": "https://github.com/Graphify-Labs/graphify",
           "summary": "Graphify transforme différents types de données tels que les fichiers de code, les schémas de base de données et les documents des projets logiciels en une structure de graphe de connaissances interrogeable. Cet outil permet aux assistants de codage IA de comprendre le contexte du projet de manière plus globale.",
           "meta": "Python · ★ 86 756 · +1 851 aujourd'hui"
-        },
-        {
-          "title": "HenryNdubuaku/maths-cs-ai-compendium",
-          "url": "https://github.com/HenryNdubuaku/maths-cs-ai-compendium",
-          "summary": "Maths-cs-ai-compendium propose une collection complète de ressources couvrant les mathématiques, l'informatique et l'intelligence artificielle pour les ingénieurs qui souhaitent se spécialiser dans l'intelligence artificielle et l'apprentissage automatique. Ce référentiel sert de guide d'étude structuré pour renforcer les fondements théoriques et développer les compétences en ingénierie de recherche.",
-          "meta": "TypeScript · ★ 5 424 · +112 aujourd'hui"
         }
       ]
     },

@@ -2,7 +2,7 @@
 
 > TreScout scans GitHub, Hacker News and Hugging Face every day, summarizes the highlights and publishes one daily report on the web and as a PDF. Reports are public; no account is needed to read them.
 
-Last updated: 2026-12-07 · 721 tools · 863 terms
+Last updated: 2026-12-20 · 720 tools · 863 terms
 
 ## Tech Dictionary
 
@@ -1597,7 +1597,6 @@ Daily highlights of trending open-source projects with setup commands and AI-pow
 - [Karukan](https://trescout.com/en/discover/karukan/) (raw: https://trescout.com/en/discover/karukan.md): Developed with the Rust language, Karukan is a neural kana-kanji conversion engine (neura…
 - [Starnet](https://trescout.com/en/discover/starnet/) (raw: https://trescout.com/en/discover/starnet.md): Starnet allows artificial intelligence agents to perform real tasks on the computer with…
 - [Lighthouse](https://trescout.com/en/discover/lighthouse/) (raw: https://trescout.com/en/discover/lighthouse.md): Lighthouse is a code coverage tool developed in C language and designed for low-level sys…
-- [Maths Cs AI Compendium](https://trescout.com/en/discover/maths-cs-ai-compendium/) (raw: https://trescout.com/en/discover/maths-cs-ai-compendium.md): Maths-cs-ai-compendium is for engineers who want to specialize in artificial intelligence…
 - [Needle](https://trescout.com/en/discover/needle/) (raw: https://trescout.com/en/discover/needle.md): Developed by Cactus Compute, Needle can be used in small hardware such as phones, wearabl…
 
 ## Reports

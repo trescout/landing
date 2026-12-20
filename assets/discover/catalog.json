@@ -33145,41 +33145,6 @@
     "last_seen": "2026-08-08"
   },
   {
-    "slug": "maths-cs-ai-compendium",
-    "title": "Maths Cs AI Compendium",
-    "tagline": "Maths-cs-ai-compendium, yapay zekâ ve makine öğrenimi (machine learning) alanında uzmanlaşmak isteyen mühendisler için…",
-    "meta": "★ 7.220 · TypeScript",
-    "image": "/assets/discover/og/maths-cs-ai-compendium.webp",
-    "source": "GitHub",
-    "date": "2026-07-15",
-    "tags": [
-      "Yapay zekâ araçları",
-      "Geliştirici aracı"
-    ],
-    "stars": 0,
-    "lite": false,
-    "headline": "Yapay zekâ ve mühendislik için kapsamlı rehber",
-    "last_review": "2026-12-06",
-    "guncellemeler": [
-      {
-        "tarih": "2026-08-02",
-        "yildiz": 7220,
-        "onceki_yildiz": 5424
-      },
-      {
-        "tarih": "2026-11-28",
-        "yildiz": 0,
-        "onceki_yildiz": 7220
-      }
-    ],
-    "tagline_en": "Maths-cs-ai-compendium is for engineers who want to specialize in artificial intelligence and machine learning…",
-    "tagline_fr": "Maths-cs-ai-compendium s'adresse aux ingénieurs qui souhaitent se spécialiser dans l'intelligence artificielle et l'apprentissage automatique…",
-    "tagline_pt": "Compêndio Maths-cs-ai é para engenheiros que desejam se especializar em inteligência artificial e aprendizado de máquina…",
-    "tagline_es": "Maths-cs-ai-compendium es para ingenieros que desean especializarse en inteligencia artificial y aprendizaje automático...",
-    "tagline_de": "Maths-cs-ai-compendium richtet sich an Ingenieure, die sich auf künstliche Intelligenz und maschinelles Lernen spezialisieren möchten …",
-    "last_seen": "2026-07-18"
-  },
-  {
     "slug": "openinterpreter",
     "title": "Openinterpreter",
     "tagline": "Open Interpreter, yerel bilgisayar ortamında kod çalıştırarak yazılım geliştirme süreçlerini otomatize eden bir kodlama ajanı…",

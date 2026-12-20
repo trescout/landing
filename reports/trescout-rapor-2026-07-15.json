@@ -88,12 +88,6 @@
           "url": "https://github.com/Graphify-Labs/graphify",
           "summary": "Graphify, yazılım projelerindeki kod dosyaları, veritabanı şemaları ve dokümanlar gibi farklı veri türlerini sorgulanabilir bir bilgi çizgesi (knowledge graph) yapısına dönüştürüyor. Bu araç, yapay zekâ destekli kodlama asistanlarının (AI coding assistants) proje bağlamını daha bütünsel bir şekilde anlamasını sağlıyor.",
           "meta": "Python · ★ 86.756 · +1.851 bugün"
-        },
-        {
-          "title": "HenryNdubuaku/maths-cs-ai-compendium",
-          "url": "https://github.com/HenryNdubuaku/maths-cs-ai-compendium",
-          "summary": "Maths-cs-ai-compendium, yapay zekâ ve makine öğrenimi (machine learning) alanında uzmanlaşmak isteyen mühendisler için matematik, bilgisayar bilimleri ve yapay zekâ konularını kapsayan kapsamlı bir kaynak derlemesi sunuyor. Bu depo, teorik temelleri güçlendirmek ve araştırma mühendisliği becerilerini geliştirmek amacıyla yapılandırılmış bir çalışma rehberi görevi görüyor.",
-          "meta": "TypeScript · ★ 5.424 · +112 bugün"
         }
       ]
     },
