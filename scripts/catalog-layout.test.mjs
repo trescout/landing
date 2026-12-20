@@ -16,7 +16,9 @@ test('legacy generator wrappers retain content and replace the old signup once',
 });
 
 for (const locale of ['', 'en', 'fr', 'pt', 'es', 'de']) {
-  for (const kind of ['dictionary', 'discover', 'reports', `reports/${locale ? 'fresh' : 'tekrarsiz'}`]) {
+  // Rapor katalogları artık public landing'de bulunmaz; üretim çıktısı private
+  // app arşivine gider. Public sözleşme yalnız sözlük ve keşfi denetler.
+  for (const kind of ['dictionary', 'discover']) {
     test(`${locale || 'tr'}/${kind}: sidebar, consent, static content and repeatable generation`, () => {
       const html = readFileSync(new URL(`../${locale ? locale + '/' : ''}${kind}/index.html`, import.meta.url), 'utf8');
       assert.equal((html.match(/class="catalog-sidebar"/g) || []).length, 1);
