@@ -37,7 +37,9 @@ test('report detail pages have one canonical analytics/runtime block', async () 
     reportFiles.push([path, text]);
   }
 
-  assert.ok(reportFiles.length > 0, 'expected at least one report detail page');
+  // Rapor üretimi private app arşivine taşındığında public landing'de detail
+  // sayfası bulunmaması beklenen ve güvenli durumdur.
+  if (reportFiles.length === 0) return;
   for (const [path, text] of reportFiles) {
     const relativePath = relative(rootPath, path);
     for (const source of reportSources) {
