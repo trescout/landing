@@ -1,0 +1,919 @@
+{
+  "snapshotVersion": 1,
+  "date": "2026-12-20",
+  "capturedAt": "2026-12-20T16:49:55.230Z",
+  "editorial": "Enquanto os filtros de segurança dos modelos de inteligência artificial chegam ao ponto de restringir áreas de estudo científico, modelos de nova geração de alto desempenho continuam ganhando velocidade no mundo de código aberto. Especialmente as discussões sobre os obstáculos na escrita de código voltada para a biologia revelam claramente a busca dos desenvolvedores pelo equilíbrio entre protocolos de segurança e liberdade acadêmica.",
+  "sections": [
+    {
+      "sourceName": "github",
+      "items": [
+        {
+          "title": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "summary": "O GNM, desenvolvido pelo Google, oferece um ecossistema aberto para modelos humanos paramétricos e pilhas de percepção (perception stacks). Este projeto, que começa com o GNM Head, visa criar o modelo humano paramétrico tridimensional mais preciso e completo.",
+          "meta": "Python · ★ 3.801 · +1.241 hoje",
+          "snapshot": {
+            "sourceId": "google/GNM",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 3801,
+              "engagementCount": 1241,
+              "rank": 1,
+              "extra": {
+                "starsToday": 1241,
+                "baglam": "readme"
+              }
+            },
+            "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. Welcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model."
+          }
+        },
+        {
+          "title": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "summary": "HiveForensics-AI/knolo-core é uma estrutura (framework) de código aberto que permite que agentes de inteligência artificial compartilhem informações entre si. Ao transformar informações em uma imagem de conhecimento (Knowledge Image) portátil e verificável, permite que sejam usadas localmente sem a necessidade de um banco de dados vetorial.",
+          "meta": "JavaScript · ★ 674 · +326 hoje",
+          "snapshot": {
+            "sourceId": "HiveForensics-AI/knolo-core",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "JavaScript",
+              "popularity": 674,
+              "engagementCount": 326,
+              "rank": 2,
+              "extra": {
+                "starsToday": 326
+              }
+            },
+            "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+          }
+        },
+        {
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "summary": "Leonxlnx/cinetic é um pacote de habilidades que permite que agentes de codificação criem trailers cinematográficos e gráficos em movimento (motion design). A ferramenta Cinetic Studio ajuda os agentes a gerenciar todo o processo, desde a escrita do roteiro até a edição da animação, oferecendo ao usuário tanto o vídeo finalizado quanto o código-fonte que ele pode modificar.",
+          "meta": "TypeScript · ★ 6.386 · +1.368 hoje",
+          "snapshot": {
+            "sourceId": "Leonxlnx/cinetic",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 6386,
+              "engagementCount": 1368,
+              "rank": 3,
+              "extra": {
+                "starsToday": 1368,
+                "baglam": "readme"
+              }
+            },
+            "description": "Cinematic launch films and motion design from code, directed by your coding agent. Cinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it."
+          }
+        },
+        {
+          "title": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "summary": "AG-UI é um protocolo de comunicação de código aberto e baseado em eventos, desenvolvido para conectar agentes de inteligência artificial a interfaces de usuário. Escrito em TypeScript, este protocolo visa padronizar a forma como os agentes interagem com aplicações de front-end.",
+          "meta": "TypeScript · ★ 23.210 · +91 hoje",
+          "snapshot": {
+            "sourceId": "ag-ui-protocol/ag-ui",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 23210,
+              "engagementCount": 91,
+              "rank": 4,
+              "extra": {
+                "starsToday": 91,
+                "baglam": "readme"
+              }
+            },
+            "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. AG-UI is an open, lightweight, event-based protocol that standardizes how AI agents connect to user-facing applications."
+          }
+        },
+        {
+          "title": "1jehuang/jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "summary": "Desenvolvido na linguagem Rust, o jcode é uma ferramenta de agente de codificação de alto desempenho projetada para fluxos de trabalho intensivos de desenvolvimento de software com múltiplos agentes. Preparado para gerenciar processos de desenvolvimento complexos, este projeto foi configurado especificamente para rodar via PowerShell em ambiente Windows.",
+          "meta": "Rust · ★ 22.931 · +180 hoje",
+          "snapshot": {
+            "sourceId": "1jehuang/jcode",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 22931,
+              "engagementCount": 180,
+              "rank": 5,
+              "extra": {
+                "starsToday": 180,
+                "baglam": "readme"
+              }
+            },
+            "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows. Windows: Open PowerShell (not Git Bash) and run:"
+          }
+        },
+        {
+          "title": "antirez/ds4",
+          "url": "https://github.com/antirez/ds4",
+          "summary": "DwarfStar é um motor de inferência local projetado para executar grandes modelos de linguagem (LLM), como o DeepSeek 4 Flash e o DeepSeek 4.1 Flash, em hardware de nível de consumidor. Este software baseado em C, que oferece suporte a Metal, CUDA e ROCm, visa executar modelos de inteligência artificial específicos de forma otimizada em computadores pessoais.",
+          "meta": "C · ★ 24.984 · +202 hoje",
+          "snapshot": {
+            "sourceId": "antirez/ds4",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "C",
+              "popularity": 24984,
+              "engagementCount": 202,
+              "rank": 6,
+              "extra": {
+                "starsToday": 202,
+                "baglam": "readme"
+              }
+            },
+            "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm. DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision…"
+          }
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "summary": "sickn33/agentic-awesome-skills oferece uma biblioteca com mais de 3.823 habilidades reutilizáveis para ferramentas de inteligência artificial como Claude Code, Codex, Cursor e Gemini CLI. O projeto, que fornece funções como descoberta de catálogo local, seleção baseada em agentes e visualização de planos com o componente AAS Core, funciona com suporte a interface de linha de comando (CLI) e Model Context Protocol (MCP).",
+          "meta": "Python · ★ 52.567 · +613 hoje",
+          "snapshot": {
+            "sourceId": "sickn33/agentic-awesome-skills",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 52567,
+              "engagementCount": 613,
+              "rank": 7,
+              "extra": {
+                "starsToday": 613
+              }
+            },
+            "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+          }
+        },
+        {
+          "title": "google-research/harness2",
+          "url": "https://github.com/google-research/harness2",
+          "summary": "O harness2, desenvolvido pelo Google, é um sistema que permite que modelos de inteligência artificial funcionem como agentes, combinando-os com componentes como prompts, ferramentas, memória e habilidades. Este processo visa gerenciar fluxos de trabalho baseados em agentes, otimizando a infraestrutura ao redor do modelo.",
+          "meta": "Python · ★ 30.695 · +357 hoje",
+          "snapshot": {
+            "sourceId": "google-research/harness2",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 30695,
+              "engagementCount": 357,
+              "rank": 8,
+              "extra": {
+                "starsToday": 357,
+                "baglam": "readme"
+              }
+            },
+            "description": "A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system."
+          }
+        },
+        {
+          "title": "SnailSploit/Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "summary": "SnailSploit/Claude-Red é uma biblioteca composta por habilidades de segurança focadas em ataques, desenvolvida para o sistema de habilidades do Claude. Oferece metodologias especializadas para várias superfícies de ataque, como injeção de SQL (SQLi) e evasão de detecção e resposta de endpoint (EDR), por meio de arquivos estruturados.",
+          "meta": "Python · ★ 12.810 · +191 hoje",
+          "snapshot": {
+            "sourceId": "SnailSploit/Claude-Red",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Python",
+              "popularity": 12810,
+              "engagementCount": 191,
+              "rank": 9,
+              "extra": {
+                "starsToday": 191
+              }
+            },
+            "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
+          }
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "summary": "fastrepl/anarlog é um bloco de notas de inteligência artificial de código aberto e com prioridade local (local-first), projetado para reuniões privadas. Esta aplicação, que não utiliza bots, armazena dados em um banco de dados SQLite local, oferecendo uma alternativa a serviços como o Granola para gerenciar notas de reuniões.",
+          "meta": "Rust · ★ 11.488 · +532 hoje",
+          "snapshot": {
+            "sourceId": "fastrepl/anarlog",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Rust",
+              "popularity": 11488,
+              "engagementCount": 532,
+              "rank": 10,
+              "extra": {
+                "starsToday": 532
+              }
+            },
+            "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+          }
+        },
+        {
+          "title": "immich-app/immich",
+          "url": "https://github.com/immich-app/immich",
+          "summary": "Immich é uma solução de gerenciamento de mídia de alto desempenho que você pode hospedar em seu próprio servidor (self-hosted), desenvolvida para gerenciar fotos e vídeos. Esta plataforma, que oferece aos usuários a oportunidade de organizar e acessar seus arquivos de mídia pessoais, foi escrita na linguagem TypeScript.",
+          "meta": "TypeScript · ★ 122.751 · +684 hoje",
+          "snapshot": {
+            "sourceId": "immich-app/immich",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 122751,
+              "engagementCount": 684,
+              "rank": 11,
+              "extra": {
+                "starsToday": 684,
+                "baglam": "readme"
+              }
+            },
+            "description": "High performance self-hosted photo and video management solution. Access the demo here. For the mobile app, you can use for the Server Endpoint URL."
+          }
+        },
+        {
+          "title": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "summary": "OpenHack é um scanner de segurança de IA local de código aberto que analisa códigos-fonte e realiza testes de intrusão (pentest) em aplicações web para as quais você tem autorização. Os usuários podem definir um projeto ou alvo e conectar seus próprios provedores de IA para visualizar as descobertas através do painel do scanner ou do terminal.",
+          "meta": "TypeScript · ★ 2.597 · +512 hoje",
+          "snapshot": {
+            "sourceId": "openhackai/OpenHack",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "TypeScript",
+              "popularity": 2597,
+              "engagementCount": 512,
+              "rank": 12,
+              "extra": {
+                "starsToday": 512,
+                "baglam": "readme"
+              }
+            },
+            "description": "The #1 Open Source Pentest Harness. OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal."
+          }
+        },
+        {
+          "title": "ZigZagBoi1/V14.00-v14.23-Research",
+          "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+          "summary": "ZigZagBoi1/V14.00-v14.23-Research é uma pesquisa de jailbreak de código aberto voltada para as versões de firmware do console de videogame PlayStation 5 entre 14.00 e 14.23. O projeto completa processos de leitura e escrita de kernel (kernel R/W), permitindo que os usuários criem suas próprias compilações.",
+          "meta": "Assembly · ★ 882 · +42 hoje",
+          "snapshot": {
+            "sourceId": "ZigZagBoi1/V14.00-v14.23-Research",
+            "capturedAt": "2026-12-20T16:49:56.169Z",
+            "metadata": {
+              "language": "Assembly",
+              "popularity": 882,
+              "engagementCount": 42,
+              "rank": 13,
+              "extra": {
+                "starsToday": 42,
+                "baglam": "readme"
+              }
+            },
+            "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own. Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hackernews",
+      "items": [
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "summary": "Estão em curso debates sobre a Anthropic estar se tornando uma ameaça que restringe a liberdade científica. Os processos de desenvolvimento de modelos de inteligência artificial e os impactos desses processos nas pesquisas científicas estão sendo criticados no mundo da tecnologia.",
+          "meta": "2.742 pontos · 893 comentários",
+          "snapshot": {
+            "sourceId": "50965083",
+            "capturedAt": "2026-12-20T16:49:55.557Z",
+            "metadata": {
+              "popularity": 2742,
+              "engagementCount": 893,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50965083",
+                  "popularity": 2742,
+                  "engagementCount": 893
+                }
+              ],
+              "rank": 1,
+              "extra": {
+                "createdAt": "2026-12-19T14:06:24Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50965083"
+              }
+            },
+            "description": "See also https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50965083",
+              "popularity": 2742,
+              "engagementCount": 893
+            }
+          ]
+        },
+        {
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "summary": "Usuários relatam que o modelo Opus 5.5 recusa solicitações de escrita de código relacionadas à biologia. É afirmado que este modelo de IA, utilizado em pesquisas biomédicas, enfrenta restrições em tarefas relacionadas a essa área.",
+          "meta": "1.701 pontos · 507 comentários",
+          "snapshot": {
+            "sourceId": "50968353",
+            "capturedAt": "2026-12-20T16:49:55.557Z",
+            "metadata": {
+              "popularity": 1701,
+              "engagementCount": 507,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50968353",
+                  "popularity": 1701,
+                  "engagementCount": 507
+                }
+              ],
+              "rank": 2,
+              "extra": {
+                "createdAt": "2026-12-19T18:29:30Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50968353"
+              }
+            },
+            "description": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where sci"
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50968353",
+              "popularity": 1701,
+              "engagementCount": 507
+            }
+          ]
+        },
+        {
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "summary": "O artigo compartilhado por Lukas Schwab sugere métodos alternativos para desenvolvedores evitarem os custos de uso da API do Claude (uma ponte digital que permite que o software se comunique com outros softwares). O conteúdo em questão oferece estratégias técnicas para usuários que buscam soluções mais econômicas em vez de utilizar esses serviços pagos.",
+          "meta": "917 pontos · 410 comentários",
+          "snapshot": {
+            "sourceId": "50971112",
+            "capturedAt": "2026-12-20T16:49:55.557Z",
+            "metadata": {
+              "popularity": 917,
+              "engagementCount": 410,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50971112",
+                  "popularity": 917,
+                  "engagementCount": 410
+                }
+              ],
+              "rank": 3,
+              "extra": {
+                "createdAt": "2026-12-19T22:47:07Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50971112"
+              }
+            }
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50971112",
+              "popularity": 917,
+              "engagementCount": 410
+            }
+          ]
+        },
+        {
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "summary": "LEXUGE/robotic é uma ferramenta que permite aos proprietários de sites bloquear o tráfego pertencente às redes de recursos da Anthropic. Este software oferece um método para os desenvolvedores gerenciarem seu próprio tráfego de rede.",
+          "meta": "876 pontos · 386 comentários",
+          "snapshot": {
+            "sourceId": "50976255",
+            "capturedAt": "2026-12-20T16:49:55.557Z",
+            "metadata": {
+              "popularity": 876,
+              "engagementCount": 386,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50976255",
+                  "popularity": 876,
+                  "engagementCount": 386
+                }
+              ],
+              "rank": 4,
+              "extra": {
+                "createdAt": "2026-12-20T12:37:23Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50976255",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50976255",
+              "popularity": 876,
+              "engagementCount": 386
+            }
+          ]
+        },
+        {
+          "title": "What code looks like when you're blind",
+          "url": "https://quin.fyi/posts/what-code-looks-like.html",
+          "summary": "Um desenvolvedor com deficiência visual explica que realiza o processo de codificação usando o editor de texto Notepad2 e ouvindo com um leitor de tela a uma velocidade de aproximadamente 910 palavras por minuto. O desenvolvedor afirma que utiliza um método próprio de alfabeto Braille para visualizar a estrutura do código em sua mente.",
+          "meta": "465 pontos · 59 comentários",
+          "snapshot": {
+            "sourceId": "50965110",
+            "capturedAt": "2026-12-20T16:49:55.557Z",
+            "metadata": {
+              "popularity": 465,
+              "engagementCount": 59,
+              "discussions": [
+                {
+                  "source": "hackernews",
+                  "url": "https://news.ycombinator.com/item?id=50965110",
+                  "popularity": 465,
+                  "engagementCount": 59
+                }
+              ],
+              "rank": 5,
+              "extra": {
+                "createdAt": "2026-12-19T14:10:05Z",
+                "hnUrl": "https://news.ycombinator.com/item?id=50965110",
+                "baglam": "sayfa"
+              }
+            },
+            "description": "I write code in Notepad2, listen to it at about 910 words a minute, and picture it in a variety of braille that I'm pretty sure I made up."
+          },
+          "discussions": [
+            {
+              "source": "hackernews",
+              "url": "https://news.ycombinator.com/item?id=50965110",
+              "popularity": 465,
+              "engagementCount": 59
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sourceName": "huggingface",
+      "items": [
+        {
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "DeepSeek-V4.1-Flash-1214 é um modelo de inteligência artificial que processa entradas visuais e de texto para produzir saídas de texto. Corrigindo as deficiências das versões anteriores, este modelo apresenta um desempenho semelhante a outros modelos de código aberto (open source) de seu tamanho.",
+          "meta": "♥ 4.227 · 121.760 downloads",
+          "snapshot": {
+            "sourceId": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "capturedAt": "2026-12-20T16:49:55.406Z",
+            "metadata": {
+              "popularity": 4227,
+              "engagementCount": 121760,
+              "rank": 1,
+              "extra": {
+                "trendingScore": 3378,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "deepseek_v41",
+                  "text-generation",
+                  "image-text-to-text",
+                  "conversational",
+                  "license:mit",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "8-bit",
+                  "fp8",
+                  "deploy:azure",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. DeepSeek-V4.1-Flash-1214 is an upgraded release building on DeepSeek-V4.1-Flash and DeepSeek-V4.1-Flash-1017, systematically addressing key limitations from earlier versions. Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance on par with open-source models several times its size, though it still trails leading proprietary models."
+          }
+        },
+        {
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "Publicado no Hugging Face, o mistralai/NemoChonk-Nano-95B-A7B-Preview é um modelo de imagem para texto (image-to-text) capaz de processar entradas visuais e de texto. Com um total de 95,2 bilhões de parâmetros, este modelo de mistura de especialistas (mixture-of-experts) pode rodar em uma única unidade de processamento gráfico (GPU) graças aos seus 6,7 bilhões de parâmetros ativos.",
+          "meta": "♥ 1.891 · 20.465 downloads",
+          "snapshot": {
+            "sourceId": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "capturedAt": "2026-12-20T16:49:55.406Z",
+            "metadata": {
+              "popularity": 1891,
+              "engagementCount": 20465,
+              "rank": 2,
+              "extra": {
+                "trendingScore": 1709,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "vLLM",
+                  "conversational",
+                  "image-text-to-text",
+                  "en",
+                  "fr",
+                  "de",
+                  "es",
+                  "pt",
+                  "it",
+                  "ja",
+                  "ko",
+                  "ru",
+                  "zh",
+                  "ar",
+                  "fa",
+                  "id",
+                  "ms",
+                  "ne",
+                  "pl",
+                  "ro",
+                  "sr",
+                  "sv",
+                  "tr",
+                  "uk",
+                  "vi",
+                  "hi",
+                  "bn",
+                  "bg",
+                  "hr",
+                  "cs",
+                  "da",
+                  "nl",
+                  "et",
+                  "fi",
+                  "el",
+                  "hu",
+                  "ga",
+                  "lv",
+                  "lt",
+                  "mt",
+                  "sk",
+                  "sl",
+                  "th",
+                  "he",
+                  "ta",
+                  "te",
+                  "kn",
+                  "ml",
+                  "mr",
+                  "gu",
+                  "ur",
+                  "or",
+                  "license:other",
+                  "eval-results",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B active parameters, small enough to serve on a single GPU."
+          }
+        },
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "summary": "Compartilhado no Hugging Face, o Qwen/Qwen4-35B-A3B é um modelo de inteligência artificial capaz de converter entradas visuais e de texto em texto. Projetada para uma inferência eficiente, a arquitetura Qwen4 é preferida especialmente em instalações locais e auto-hospedadas (self-hosted).",
+          "meta": "♥ 10.863 · 439.362 downloads",
+          "snapshot": {
+            "sourceId": "Qwen/Qwen4-35B-A3B",
+            "capturedAt": "2026-12-20T16:49:55.406Z",
+            "metadata": {
+              "popularity": 10863,
+              "engagementCount": 439362,
+              "rank": 3,
+              "extra": {
+                "trendingScore": 1083,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "qwen4_moe",
+                  "image-text-to-text",
+                  "license:apache-2.0",
+                  "eval-results",
+                  "endpoints_compatible",
+                  "deploy:azure",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment."
+          }
+        },
+        {
+          "title": "meta-models/Muse-Glimmer-1.5-30B",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "summary": "Compartilhado no Hugging Face, o meta-models/Muse-Glimmer-1.5-30B é um modelo de linguagem causal de 30 bilhões de parâmetros capaz de processar entradas baseadas em imagem e texto. Desenvolvido para fluxos de trabalho baseados em agentes e tarefas de codificação, o modelo visa oferecer inferência mais rápida e gerenciamento de contexto longo em instalações locais.",
+          "meta": "♥ 971 · 14.907 downloads",
+          "snapshot": {
+            "sourceId": "meta-models/Muse-Glimmer-1.5-30B",
+            "capturedAt": "2026-12-20T16:49:55.406Z",
+            "metadata": {
+              "popularity": 971,
+              "engagementCount": 14907,
+              "rank": 4,
+              "extra": {
+                "trendingScore": 892,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "transformers",
+                  "safetensors",
+                  "muse_glimmer",
+                  "image-text-to-text",
+                  "conversational",
+                  "arxiv:2504.13181",
+                  "arxiv:2609.19969",
+                  "license:apache-2.0",
+                  "endpoints_compatible",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment. Built on the Muse Glimmer 1.0 architecture, it delivers stronger agentic and coding capabilities, more efficient reasoning, longer context handling, and faster local inference, without increasing model size."
+          }
+        },
+        {
+          "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "summary": "Compartilhado no Hugging Face, o mistralai/NemoChonk-Flash-422B-A24B-Preview é um modelo de inteligência artificial capaz de processar entradas visuais e de texto. Parte da família NemoChonk, este modelo visa oferecer um equilíbrio de alto desempenho, velocidade e custo, especialmente em codificação e fluxos de trabalho baseados em agentes.",
+          "meta": "♥ 698 · 5.548 downloads",
+          "snapshot": {
+            "sourceId": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+            "capturedAt": "2026-12-20T16:49:55.406Z",
+            "metadata": {
+              "popularity": 698,
+              "engagementCount": 5548,
+              "rank": 5,
+              "extra": {
+                "trendingScore": 582,
+                "pipelineTag": "image-text-to-text",
+                "tags": [
+                  "vLLM",
+                  "conversational",
+                  "image-text-to-text",
+                  "en",
+                  "fr",
+                  "de",
+                  "es",
+                  "pt",
+                  "it",
+                  "ja",
+                  "ko",
+                  "ru",
+                  "zh",
+                  "ar",
+                  "fa",
+                  "id",
+                  "ms",
+                  "ne",
+                  "pl",
+                  "ro",
+                  "sr",
+                  "sv",
+                  "tr",
+                  "uk",
+                  "vi",
+                  "hi",
+                  "bn",
+                  "bg",
+                  "hr",
+                  "cs",
+                  "da",
+                  "nl",
+                  "et",
+                  "fi",
+                  "el",
+                  "hu",
+                  "ga",
+                  "lv",
+                  "lt",
+                  "mt",
+                  "sk",
+                  "sl",
+                  "th",
+                  "he",
+                  "ta",
+                  "te",
+                  "kn",
+                  "ml",
+                  "mr",
+                  "gu",
+                  "ur",
+                  "or",
+                  "license:other",
+                  "eval-results",
+                  "region:us"
+                ],
+                "baglam": "kart"
+              }
+            },
+            "description": "image-text-to-text model. Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with particular strength in agentic and coding workloads."
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "hfpapers",
+      "items": [
+        {
+          "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+          "url": "https://huggingface.co/papers/2612.23707",
+          "summary": "O artigo compartilhado pela Hugging Face examina as vulnerabilidades às quais os modelos de linguagem são expostos em interações de múltiplas rodadas e os métodos de auto-jogo online (online self-play) usados para resolver esses problemas. O estudo visa abordar o desvio de distribuição (distribution shift) que ocorre porque os métodos de segurança atuais são limitados a interações de rodada única.",
+          "meta": "1 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.23707",
+            "capturedAt": "2026-12-20T16:49:55.437Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 1,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.23707",
+                "publishedAt": "2026-12-15T00:00:00.000Z",
+                "githubRepo": "https://github.com/facebookresearch/parry",
+                "githubStars": 0
+              }
+            },
+            "description": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share "
+          }
+        },
+        {
+          "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+          "url": "https://huggingface.co/papers/2612.22924",
+          "summary": "Surround é um método que gera vídeos de 360 graus controlados por câmera a partir de um número limitado de imagens de perspectiva. Ele visa superar o problema do campo de visão limitado das técnicas atuais de síntese de nova visão (novel-view synthesis) usando condicionamento 3D persistente (persistent 3D conditioning).",
+          "meta": "3 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.22924",
+            "capturedAt": "2026-12-20T16:49:55.437Z",
+            "metadata": {
+              "popularity": 3,
+              "engagementCount": 2,
+              "rank": 2,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.22924",
+                "publishedAt": "2026-12-14T18:55:40.000Z",
+                "githubRepo": "https://github.com/facebookresearch/surround",
+                "githubStars": 90
+              }
+            },
+            "description": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-con"
+          }
+        },
+        {
+          "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+          "url": "https://huggingface.co/papers/2612.27739",
+          "summary": "BSM Atlas é um banco de dados criado para classificar teorias de força e matéria além do Modelo Padrão. Dados teóricos obtidos de mais de 146 mil artigos acadêmicos usando agentes de inteligência artificial são disponibilizados aos pesquisadores por meio desta plataforma.",
+          "meta": "1 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.27739",
+            "capturedAt": "2026-12-20T16:49:55.437Z",
+            "metadata": {
+              "popularity": 1,
+              "engagementCount": 2,
+              "rank": 3,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.27739",
+                "publishedAt": "2026-12-17T01:36:40.000Z",
+                "githubRepo": "https://github.com/bastoscostadavi/bsm-atlas",
+                "githubStars": 1
+              }
+            },
+            "description": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. "
+          }
+        },
+        {
+          "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "url": "https://huggingface.co/papers/2612.28290",
+          "summary": "O artigo compartilhado no Hugging Face aborda o tema 'Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis', um método que permite que agentes de IA com capacidades de busca se auto-aperfeiçoem. O modelo Cirrus-Search-35B, desenvolvido com base no Qwen3.5-35B-A3B, visa otimizar os processos de coleta e verificação de informações em consultas complexas com seus próprios resultados de busca.",
+          "meta": "12 curtidas · 3 comentários",
+          "snapshot": {
+            "sourceId": "2612.28290",
+            "capturedAt": "2026-12-20T16:49:55.437Z",
+            "metadata": {
+              "popularity": 12,
+              "engagementCount": 3,
+              "rank": 4,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.28290",
+                "publishedAt": "2026-12-17T09:52:55.000Z",
+                "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
+                "githubStars": 81
+              }
+            },
+            "description": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the q"
+          }
+        },
+        {
+          "title": "Benchmarking Embodied Fluid Intelligence",
+          "url": "https://huggingface.co/papers/2612.29393",
+          "summary": "O artigo 'Benchmarking Embodied Fluid Intelligence', compartilhado pela Hugging Face, apresenta um benchmark chamado Flint, que mede a capacidade dos modelos de IA de compreender e usar estruturas físicas em ambientes desconhecidos. Este estudo avalia a capacidade dos agentes de resolver quebra-cabeças físicos complexos usando dados visuais de uma perspectiva em primeira pessoa em ambientes tridimensionais.",
+          "meta": "10 curtidas · 2 comentários",
+          "snapshot": {
+            "sourceId": "2612.29393",
+            "capturedAt": "2026-12-20T16:49:55.437Z",
+            "metadata": {
+              "popularity": 10,
+              "engagementCount": 2,
+              "rank": 5,
+              "extra": {
+                "arxivUrl": "https://arxiv.org/abs/2612.29393",
+                "publishedAt": "2026-12-17T18:51:00.000Z",
+                "githubRepo": "https://github.com/apple-aiml-research/ml-flint",
+                "githubStars": 3
+              }
+            },
+            "description": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of th"
+          }
+        }
+      ]
+    },
+    {
+      "sourceName": "lobsters",
+      "items": []
+    },
+    {
+      "sourceName": "releases",
+      "items": []
+    }
+  ],
+  "glossary": [
+    {
+      "term": "perception stacks",
+      "explanation": "O conjunto de camadas de software que permite que a inteligência artificial perceba e dê sentido ao seu ambiente."
+    },
+    {
+      "term": "framework",
+      "explanation": "Infraestrutura pronta que fornece uma certa ordem e estrutura ao desenvolver software, facilitando o trabalho."
+    },
+    {
+      "term": "Knowledge Image",
+      "explanation": "Método de armazenamento de dados no dispositivo de forma portátil e verificável, sem a necessidade de internet ou bancos de dados externos."
+    },
+    {
+      "term": "motion design",
+      "explanation": "A arte de animar gráficos, textos ou imagens para dar-lhes vida em um ambiente digital."
+    },
+    {
+      "term": "LLM",
+      "explanation": "Modelos de inteligência artificial treinados com volumes massivos de dados, capazes de compreender a linguagem humana e gerar texto."
+    },
+    {
+      "term": "reusable skills",
+      "explanation": "Pacotes de habilidades prontos que as ferramentas de inteligência artificial podem usar repetidamente em diferentes tarefas."
+    },
+    {
+      "term": "CLI",
+      "explanation": "Interface baseada em texto que permite gerenciar programas inserindo comandos escritos em vez de usar o mouse."
+    },
+    {
+      "term": "MCP",
+      "explanation": "Protocolo de conexão que permite que modelos de inteligência artificial se comuniquem de forma padronizada com diferentes fontes de dados e ferramentas."
+    },
+    {
+      "term": "agent",
+      "explanation": "Software autônomo capaz de realizar tarefas por conta própria, combinando modelos de inteligência artificial com componentes como ferramentas e memória."
+    },
+    {
+      "term": "SQLi",
+      "explanation": "Método de exploração de vulnerabilidades de segurança do sistema através da inserção de códigos maliciosos em consultas de banco de dados."
+    },
+    {
+      "term": "EDR",
+      "explanation": "Software de segurança que monitora atividades suspeitas em sistemas de computador e fornece proteção contra ataques cibernéticos."
+    },
+    {
+      "term": "local-first",
+      "explanation": "Princípio de funcionamento onde os dados são armazenados e processados principalmente no próprio dispositivo do usuário, em vez de na nuvem."
+    },
+    {
+      "term": "self-hosted",
+      "explanation": "Hospedagem de um software no próprio computador ou servidor privado do usuário, em vez de no servidor de terceiros."
+    },
+    {
+      "term": "pentest",
+      "explanation": "Testes de intrusão controlados realizados por pessoas autorizadas com o objetivo de testar a segurança de um sistema."
+    },
+    {
+      "term": "firmware",
+      "explanation": "Software incorporado ao dispositivo que permite que o hardware execute suas funções básicas."
+    },
+    {
+      "term": "open source",
+      "explanation": "Tipo de software cujo código-fonte está aberto para que qualquer pessoa possa inspecionar, modificar e melhorar."
+    }
+  ]
+}
